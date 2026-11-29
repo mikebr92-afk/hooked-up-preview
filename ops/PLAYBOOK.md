@@ -273,6 +273,8 @@ listing issues: `no-photos`, `few-photos`, `hero-flagged`), `records.json` (curr
   `{"slug","verdict":"improve|replace|fill","keep_current":["02.webp","01.webp"],"hero":{"file":"images/candidates/<slug>/c03.webp","source_url":"…","reason":"…"}|null,"extras":[{"file","source_url","reason"}],"remove":[{"file":"03.webp","reason":"…"}],"centering":[0.5,0.4]?,"notes":""}`.
   Final order = `hero` (or the first of `keep_current`), then the rest of `keep_current`, then `extras` (max 5).
   Anything not in `keep_current` is dropped, so list every current photo you keep.
-- `details.json`: `[{"slug","corrections":{"phone":"…"},"_sources":["…"],"_notes":""}]` for contact/boat fixes only.
+- `details.json`: `[{"slug","corrections":{"website":"…"},"_sources":["…"],"_notes":""}]` for website, social and boat fixes only.
+  **Never put operator phone numbers or emails in any file that gets committed** (the repo is not private storage);
+  list them in `photo-report.txt` in your output folder only.
 - `photo-report.txt`: per listing, one line: verdict and why. Plus anything that needs the owner (e.g. a photo you
   suspect is not theirs but can't confirm).
