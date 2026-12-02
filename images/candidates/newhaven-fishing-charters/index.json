@@ -1,0 +1,950 @@
+{
+  "slug": "newhaven-fishing-charters",
+  "request_hash": "f12cdb79fdab",
+  "collected_at": "2026-12-02T19:26:59.296Z",
+  "pages_fetched": [
+    "https://www.newhavenfishingcharters.com.au/",
+    "https://www.newhavenfishingcharters.com.au/cart",
+    "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/about",
+    "https://www.newhavenfishingcharters.com.au/faqs",
+    "https://www.newhavenfishingcharters.com.au/location",
+    "https://www.newhavenfishingcharters.com.au/fish-species",
+    "https://www.newhavenfishingcharters.com.au/reports",
+    "https://www.newhavenfishingcharters.com.au/online-bookings",
+    "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1731,
+      "height": 909,
+      "original": "1731x909",
+      "source": "http://static1.squarespace.com/static/6afb671fd431120891bd0fc1/t/6b0b8931be1c4958624d7313/1795918129921/Newhaven+Fishing+Charters+Promotional+Banner.png?format=1500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2500x1875",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c03.webp",
+      "width": 1973,
+      "height": 833,
+      "original": "1973x833",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/83846c89-c1d7-4cc0-a8e0-878b3a2bf8b6/FISHING+CHARTERS+WHITE+HIGH+RES.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 666,
+      "original": "2500x833",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/0f9d396a-75f1-41b6-a890-f0b0303d11d0/FISHING+CHARTERS+WHITE+LOW+RES.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1500,
+      "height": 633,
+      "original": "1500x633",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/83846c89-c1d7-4cc0-a8e0-878b3a2bf8b6/FISHING+CHARTERS+WHITE+HIGH+RES.png?format=1500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1920,
+      "height": 1080,
+      "original": "1920x1080",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2500x1875",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1000,
+      "height": 1000,
+      "original": "1000x1000",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 688,
+      "height": 758,
+      "original": "688x758",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 698,
+      "height": 931,
+      "original": "698x931",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 640,
+      "height": 1421,
+      "original": "640x1421",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2500x1875",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1200,
+      "height": 896,
+      "original": "1200x896",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 689,
+      "height": 919,
+      "original": "689x919",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 1500,
+      "height": 1000,
+      "original": "1500x1000",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839398-K9JBY7LU5E8NVT63KMJS/Fishing+Charter+Location.?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1448,
+      "height": 1086,
+      "original": "1448x1086",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c17.webp",
+      "width": 941,
+      "height": 1472,
+      "original": "941x1472",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c18.webp",
+      "width": 1199,
+      "height": 1312,
+      "original": "1199x1312",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c19.webp",
+      "width": 1784,
+      "height": 2000,
+      "original": "2400x2690",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c20.webp",
+      "width": 1448,
+      "height": 1086,
+      "original": "1448x1086",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1796182454099-36ZPS6EN4YANSKVR7OSO/Western+Port+Snapper+Fishing+on+the+Corals.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c21.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2500x1875",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795908548157-PJ6B3NQDK102NBFYA4I9/father-son-western-port-snapper-charter-november-2026.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c22.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2387x1790",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795895977965-PVSWWPBX85CW9ZXP43HU/Hastings%2BFishing%2BCharter.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c23.webp",
+      "width": 1352,
+      "height": 1014,
+      "original": "1352x1014",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795632996514-H1AHVC607UBPDZA4U8S3/western-port-snapper-fishing-report-november-2026.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "priority": false
+    },
+    {
+      "file": "c24.webp",
+      "width": 1536,
+      "height": 1024,
+      "original": "1536x1024",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "priority": false
+    },
+    {
+      "file": "c25.webp",
+      "width": 2000,
+      "height": 1125,
+      "original": "2500x1406",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "priority": false
+    },
+    {
+      "file": "c26.webp",
+      "width": 1125,
+      "height": 750,
+      "original": "1125x750",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "priority": false
+    },
+    {
+      "file": "c27.webp",
+      "width": 1200,
+      "height": 1200,
+      "original": "1200x1200",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "priority": false
+    },
+    {
+      "file": "c28.webp",
+      "width": 1376,
+      "height": 768,
+      "original": "1376x768",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/faqs",
+      "priority": false
+    },
+    {
+      "file": "c29.webp",
+      "width": 1500,
+      "height": 1200,
+      "original": "1500x1200",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/faqs",
+      "priority": false
+    },
+    {
+      "file": "c30.webp",
+      "width": 2000,
+      "height": 1125,
+      "original": "2500x1406",
+      "source": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/b3f2dc8e-d3f1-44c2-a5de-087aefe94190/Rhyll+Jetty+Low+Tide.jpg?format=2500w",
+      "page": "https://www.newhavenfishingcharters.com.au/location",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/",
+      "bytes": 989081
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/cart",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/cart",
+      "bytes": 162603
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "bytes": 490783
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/about",
+      "bytes": 249958
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/faqs",
+      "bytes": 237099
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/location",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/location",
+      "bytes": 236328
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/fish-species",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/fish-species",
+      "bytes": 251466
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/reports",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/reports",
+      "bytes": 259487
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/online-bookings",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/online-bookings",
+      "bytes": 153363
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters",
+      "bytes": 372767
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/0f9d396a-75f1-41b6-a890-f0b0303d11d0/FISHING+CHARTERS+WHITE+LOW+RES.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=2500w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png",
+      "error": "too small 300x300"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839398-K9JBY7LU5E8NVT63KMJS/Fishing+Charter+Location."
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=1000w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=300w",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=500w",
+      "error": "too small 500x375"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/49648478-d6ad-4eff-81d7-5f8466cf839f/FISHING+CHARTER+COWES.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=500w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=750w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=1000w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/4553a138-6737-4520-bec2-147c9f5e3bcd/white+phone.png?format=1500w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=100w",
+      "error": "too small 100x56"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=300w",
+      "error": "too small 300x169"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=500w",
+      "error": "too small 500x281"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/962de5d7-da75-4b26-b476-fcf71ea7d55a/Snapper+Phillip+Island.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=300w",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=500w",
+      "error": "too small 500x375"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/20f50965-0e18-412c-a15f-642c42582ebf/Snapper+Fishing+Charter+Western+Port.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a2d87981-6ccf-4ad9-8e91-7211cf9ad862/PHILLIP+ISLAND+SNAPPER.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=100w",
+      "error": "too small 100x110"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=300w",
+      "error": "too small 300x331"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=500w",
+      "error": "too small 500x551"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/d89fdf61-c8b3-4c6d-8dea-6cf0d114edf0/Ladies+Fishing+Charter+San+Remo.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=100w",
+      "error": "too small 100x133"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=300w",
+      "error": "too small 300x400"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=500w",
+      "error": "too small 500x667"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860839350-AR4DNJEEUMCX65QH5T22/Kids+Fishing+Charter+Phillip+Island.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=100w",
+      "error": "too small 100x222"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=300w",
+      "error": "too small 300x666"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=500w",
+      "error": "too small 500x1110"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/80e9499d-a1e3-4c2f-9065-0c99d3b82e4b/Tuna+Fishing+Charter+Victoria.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=300w",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=500w",
+      "error": "too small 500x375"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/df4d23d5-9091-4c24-ae2a-13fd022ff312/Private+Fishing+Charter+Phillip+Island.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=300w",
+      "error": "too small 300x224"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=500w",
+      "error": "too small 500x373"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/279121da-37a4-4a89-ae62-a5649ea4c2ab/imgg-gil-cxwqf1mp.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=100w",
+      "error": "too small 100x133"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=300w",
+      "error": "too small 300x400"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=500w",
+      "error": "too small 500x667"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/15623e3f-6dcd-463a-8b26-7665cca9f3b0/King+George+Whiting+Western+Port.jpg?format=1500w"
+    },
+    {
+      "dup": "http://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/83846c89-c1d7-4cc0-a8e0-878b3a2bf8b6/FISHING+CHARTERS+WHITE+HIGH+RES.png?format=2500w"
+    },
+    {
+      "dup": "http://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/83846c89-c1d7-4cc0-a8e0-878b3a2bf8b6/FISHING+CHARTERS+WHITE+HIGH+RES.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=300w",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=500w",
+      "error": "too small 500x375"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a55b6f6b-11a2-4bdb-9d79-d05e29a1b7ac/Snapper+Fishing+Charter+Near+Melbourne+Western+Port.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=100w",
+      "error": "too small 100x156"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=300w",
+      "error": "too small 300x469"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=500w",
+      "error": "too small 500x782"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/628fcdea-002c-41f2-9c47-465e85a8b122/Western+Port+Snapper+Charter+Infographic.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=100w",
+      "error": "too small 100x109"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=300w",
+      "error": "too small 300x328"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=500w",
+      "error": "too small 500x547"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/6f5f7334-7780-4a52-8f52-ab384def5158/Western+Port+Snapper+Fishing+Best+Times.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=100w",
+      "error": "too small 100x112"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=300w",
+      "error": "too small 300x336"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=500w",
+      "error": "too small 500x560"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/7fc4b3d8-45a4-43ef-a1c0-209ac9bc7ea7/Best+Snapper+Fishing+Western+Port.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1796182454099-36ZPS6EN4YANSKVR7OSO/Western+Port+Snapper+Fishing+on+the+Corals.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795908548157-PJ6B3NQDK102NBFYA4I9/father-son-western-port-snapper-charter-november-2026.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795895977965-PVSWWPBX85CW9ZXP43HU/Hastings%2BFishing%2BCharter.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1795632996514-H1AHVC607UBPDZA4U8S3/western-port-snapper-fishing-report-november-2026.png"
+    },
+    {
+      "image": "http://static1.squarespace.com/static/6afb671fd431120891bd0fc1/t/6afb672ad431120891bd1325/1795662159433/exp+%2815%29.png?format=1500w",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=2500w",
+      "error": "too small 514x337"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG",
+      "error": "too small 514x337"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=2500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/5f9e999a-0839-4d73-8934-6e672c22af03/Fishing+Charter+Cape+Woolami.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=100w",
+      "error": "too small 100x56"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=300w",
+      "error": "too small 300x168"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=500w",
+      "error": "too small 500x281"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/a4b42ef2-88bd-4a47-a9c7-26e922059198/Fishing+Charter+Boat+Victoria.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=100w",
+      "error": "too small 100x65"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=300w",
+      "error": "too small 300x197"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=500w",
+      "error": "too small 500x328"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=750w",
+      "error": "too small 514x337"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=1000w",
+      "error": "too small 514x337"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842417-NERR08FLNZATHD2WORAM/BBQ+Boat+Cruise+Western+Port.JPG?format=1500w",
+      "error": "too small 514x337"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842430-LF6FQ8007GYNCT1BGQRR/Charter+Boat.jpeg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842436-S9FGI89WTI8TPU98S5VZ/Crew+Tom.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860842445-6ZQYESF70JKB2IT4M9CR/Crew+Kate.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=100w",
+      "error": "too small 100x56"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=300w",
+      "error": "too small 300x167"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=500w",
+      "error": "too small 500x279"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/654ef4c2-ef75-4174-b8a0-dd789456e365/Fishing+Charter+near+Hastings.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=100w",
+      "error": "too small 100x80"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=300w",
+      "error": "too small 300x240"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=500w",
+      "error": "too small 500x400"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/6afb671fd431120891bd0fc1/1794860841479-FUJAK3IZTLEC6INJBYBW/Banana+on+boat.png?format=1500w"
+    }
+  ]
+}
