@@ -1,0 +1,17 @@
+{
+  "slug": "newhaven-geo",
+  "request_hash": "399b42766572",
+  "collected_at": "2026-12-02T19:30:33.866Z",
+  "pages_fetched": [
+    "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3Bway%5B%22man_made%22%3D%22pier%22%5D(around%3A2000%2C-38.465%2C145.300)%3Bout%20center%20tags%3B"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3Bway%5B%22man_made%22%3D%22pier%22%5D(around%3A2000%2C-38.465%2C145.300)%3Bout%20center%20tags%3B",
+      "status": 406,
+      "final_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3Bway%5B%22man_made%22%3D%22pier%22%5D(around%3A2000%2C-38.465%2C145.300)%3Bout%20center%20tags%3B",
+      "bytes": 558
+    }
+  ]
+}

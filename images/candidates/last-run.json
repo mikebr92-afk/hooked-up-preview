@@ -1,10 +1,14 @@
 {
-  "finished_at": "2026-12-02T19:29:23.009Z",
+  "finished_at": "2026-12-02T19:30:33.866Z",
   "summary": [
     {
       "slug": "newhaven-extra",
+      "skipped": true
+    },
+    {
+      "slug": "newhaven-geo",
       "candidates": 0,
-      "pages": 3
+      "pages": 1
     },
     {
       "slug": "newhaven-fishing-charters",
