@@ -29,6 +29,14 @@ reach 2+ listings.
 
 
 
+## Partners (joined via operator application)
+- **Newhaven Fishing Charters** (Rhyll Jetty, Phillip Island; skipper/owner Tom Graae): first operator application, 2 Dec 2026.
+  Listing built from the application and the operator's site (permission to use their photos). Private prices are from
+  the application (the site's hourly rates give $1,540/$1,925 for 11-15 people). Photos held back for review: the
+  "red cliffs" boat shot (looks AI-generated) and heavily AI-enhanced catch shots (snapper-charter page PNGs).
+  Map pin is approximate (Rhyll foreshore by the jetty): confirm with Tom. Kids Learn to Fish ($85/rod, school holidays)
+  is described in the FAQ and highlights rather than listed as a trip, so the headline price is the $160 shared trip.
+
 ## Held (not listed) — confirm by phone before adding
 
 - **Queenscliff Fishing Charters & Scenic Tours** () — 
@@ -274,7 +282,7 @@ VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, round 4 SEO/GEO 
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-11-20 from data/operators.json: 14 live listings._
+_Generated 2026-12-02 from data/operators.json: 15 live listings._
 
 ### Melbourne & Port Phillip (`port-phillip`) — 5 listings, page live
 - `geelong-fishing-charters` — Geelong Fishing Charters · Geelong, Melbourne & Port Phillip · https://www.geelongfishingcharter.com.au/ · checked 2026-11-03
@@ -283,7 +291,8 @@ _Generated 2026-11-20 from data/operators.json: 14 live listings._
 - `sharkmen-fishing-charters` — Sharkmen Fishing Charters · Carrum, Melbourne & Port Phillip · https://sharkmen.com.au/ · checked 2026-11-03
 - `unreel-fishing-charters` — Unreel Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.unreelfishingcharters.com.au/ · checked 2026-11-03
 
-### Western Port & Phillip Island (`western-port`) — 3 listings, page live
+### Western Port & Phillip Island (`western-port`) — 4 listings, page live
+- `newhaven-fishing-charters` — Newhaven Fishing Charters · Rhyll, Phillip Island · https://www.newhavenfishingcharters.com.au · checked 2026-12-02
 - `cassar-fishing-charters` — Cassar Fishing Charters · Hastings, Western Port & Phillip Island · https://www.cassarfishingcharters.com.au/ · checked 2026-11-03
 - `im-hooked-fishing-charters` — I'm Hooked Fishing Charters · Hastings, Western Port & Phillip Island · https://imhookedfishingcharters.com.au/ · checked 2026-11-03
 - `westernport-fishing-charters` — Westernport Fishing Charters · Hastings, Western Port & Phillip Island · https://www.westernportfishingcharters.com.au/ · checked 2026-11-03

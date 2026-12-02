@@ -140,7 +140,7 @@ WebSearch used: 18 of 25.
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-11-20 from data/operators.json: 42 live listings._
+_Generated 2026-12-02 from data/operators.json: 42 live listings._
 
 ### Sydney (`sydney`) — 9 listings, page live
 - `ambition-charters-sydney` — Ambition Game Fishing Charters · Watsons Bay, Sydney · https://ambitioncharters.com.au/ · checked 2026-10-29

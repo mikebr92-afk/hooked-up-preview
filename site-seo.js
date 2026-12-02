@@ -522,7 +522,7 @@ export const LOCS = {
     season: "Spring is the drawcard. Melbourne operators run their main snapper season from about October to December, with some extending it into January or April, and run three sessions a day at the peak. Whiting and calamari fish well for most of the year, gummy sharks are a cooler-season target from Queenscliff, and kingfish and tuna turn up outside the Heads from about January to early April.",
   },
   "western-port": {
-    n: "Western Port & Phillip Island", short: "Western Port", in: "in Western Port and around Phillip Island", parent: "victoria", c: ["western port","westernport","hastings","phillip island","san remo","stony point","cowes"], state: "VIC",
+    n: "Western Port & Phillip Island", short: "Western Port", in: "in Western Port and around Phillip Island", parent: "victoria", c: ["western port","westernport","hastings","phillip island","san remo","stony point","cowes","rhyll"], state: "VIC",
     intro: [
       "Western Port lies just east of Port Phillip, wrapped around French Island and Phillip Island, with strong tidal currents and deep channels. Hastings is the charter hub, with boats leaving the Hastings boat ramp and Western Port Marina, and Stony Point and Corinella also used. The bay is known for big spring snapper, King George whiting, and gummy sharks in the channels.",
       "Hastings is also the main launch for Melbourne's offshore trips into Bass Strait, where charters chase kingfish, southern bluefin tuna and mako sharks. Boats range from trailered catamarans for six to eight anglers to a 15 metre vessel that takes groups of up to 20.",
@@ -1124,8 +1124,11 @@ export function charterGuide(op, cards) {
   }
   // Species
   if ((op.primary_species || []).length) {
-    const sp = (op.species_tags && op.species_tags.length ? op.species_tags : op.primary_species).slice(0, 8)
-      .map((x) => (seasonOf(op, x) ? `${x} (${lc(seasonOf(op, x))})` : x));
+    // Skip a generic name when a more specific one is listed ("Tuna" after "Southern Bluefin Tuna"), and keep the
+    // season in one set of brackets ("September to March, peak November to December").
+    const tags = op.species_tags && op.species_tags.length ? op.species_tags : op.primary_species;
+    const sp = tags.filter((x) => !tags.some((y) => y !== x && y.endsWith(' ' + x))).slice(0, 8)
+      .map((x) => (seasonOf(op, x) ? `${x} (${lc(seasonOf(op, x)).replace(/\s*\((.*)\)\s*$/, ', $1')})` : x));
     faq.push([`What fish can you catch with ${N}?`, `${N} targets ${list(sp)}. What's biting depends on the season and conditions on the day.`]);
   }
   // Group size / private vs shared
@@ -1174,12 +1177,15 @@ export function charterMeta(op, cards) {
   const sp = (op.primary_species || []).slice(0, 3);
   const ct = cheapestTrip(op);
   const { mode, kinds } = styleWords(op);
-  const what = [mode, kinds.length ? list(kinds) : '', 'fishing charters'].filter(Boolean).join(' ');
+  const whatOf = (withKinds) => [mode, withKinds && kinds.length ? list(kinds) : '', 'fishing charters'].filter(Boolean).join(' ');
   const from = town && place.short && !place.short.toLowerCase().includes(town.toLowerCase()) && !town.toLowerCase().includes(place.short.toLowerCase()) ? ` from ${town}` : '';
-  const mk = (fromTxt, nSp) => `${op.name} runs ${what} ${place.L ? place.in : town ? `from ${town}` : place.in}${place.L ? fromTxt : ''}`
+  const mk = (fromTxt, nSp, withKinds = true) => `${op.name} runs ${whatOf(withKinds)} ${place.L ? place.in : town ? `from ${town}` : place.in}${place.L ? fromTxt : ''}`
     + (nSp ? `, targeting ${list(sp.slice(0, nSp))}` : '') + '.' + (ct ? ` From ${money(ct.price)} ${unitText(ct.price_model)}.` : '');
-  // Keep it to ~160 characters: drop the suburb, then trim the species list.
-  let desc = [[from, 3], ['', 3], ['', 2], ['', 1], ['', 0]].map(([f, k]) => mk(f, Math.min(k, sp.length))).find((d) => d.length <= 160) || mk('', 0);
+  // Keep it to ~160 characters: drop the suburb, then trim the species list. If even one species won't fit, drop the
+  // style words rather than the species (species are what people search for).
+  const sn = (k) => Math.min(k, sp.length);
+  let desc = [[from, 3, true], ['', 3, true], ['', 2, true], ['', 1, true], ['', 3, false], ['', 2, false], ['', 1, false], ['', 0, true]]
+    .map(([f, k, w]) => mk(f, sn(k), w)).find((d) => d.length <= 160) || mk('', 0, false);
   const tail = ' Compare trips and enquire direct.';
   if ((desc + tail).length <= 160) desc += tail;
 
