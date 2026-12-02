@@ -121,7 +121,7 @@ for (const r of incoming) {
   const rec = {
     id: old ? old.id : `op-${String(nextId++).padStart(3, '0')}`,
     slug: r.slug, name: r.name, status: 'active', hotspot: r._hotspot || '',
-    partner_status: old?.partner_status === 'engaged' ? 'engaged' : 'directory', notes: '', featured: false,
+    partner_status: ['engaged', 'partner'].includes(old?.partner_status) ? old.partner_status : 'directory', notes: old?.notes || '', featured: false,
     date_added: old?.date_added || today, verified_at: today, description: r.description,
     primary_location: tidyLocation(r.primary_location), location_tags: r.location_tags || [], state: r.state, region_tags: r.region_tags || [],
     departure_address: r.departure_address || '', latitude: r.latitude, longitude: r.longitude,
@@ -133,16 +133,17 @@ for (const r of incoming) {
     survey_certification: r.survey_certification || '', boat_features: r.boat_features || [],
     price_from: priced.length ? Math.min(...priced) : null, price_to: priced.length ? Math.max(...priced) : null,
     price_currency: 'AUD', price_model: ct ? ct.price_model : (trips[0]?.price_model || 'per_group'),
-    captains: (r.captains || []).map((c) => ({ name: c.name, bio: c.bio || '', years_experience: c.years_experience ?? null, photo_url: null, accreditations: [] })),
+    captains: (r.captains || []).map((c) => { const oc = (old?.captains || []).find((x) => x.name === c.name);
+      return { name: c.name, bio: c.bio || '', years_experience: c.years_experience ?? null, photo_url: oc?.photo_url || null, accreditations: oc?.accreditations || [] }; }),
     whats_included: r.whats_included || [], what_to_bring: r.what_to_bring || [],
     cancellation_policy: r.cancellation_policy || '', weather_policy: r.weather_policy || '',
     rating: null, review_count: 0, reviews: [],
     hero_image: hero, gallery, ...(og ? { og_image: og } : {}),
-    captain_photos: [], boat_photos: [], catch_photos: [],
-    phone: '', email: '', website: r.website || '', abn: '', instagram: r.instagram || '', facebook: r.facebook || '',
+    captain_photos: [], boat_photos: old?.boat_photos || [], catch_photos: [],
+    phone: '', email: '', website: r.website || '', abn: r.abn || old?.abn || '', instagram: r.instagram || '', facebook: r.facebook || '',
     years_in_business: r.years_in_business ?? null, accreditations: r.accreditations || [], search_keywords: r.search_keywords || [],
     // optional researched SEO fields (phase-2 patches); kept when re-building an existing record
-    ...Object.fromEntries(['lead', 'highlights', 'areas_fished', 'faqs', 'same_as', 'also_serves']
+    ...Object.fromEntries(['lead', 'highlights', 'areas_fished', 'faqs', 'same_as', 'also_serves', 'seo_title', 'seo_description']
       .map((k) => [k, r[k] ?? old?.[k]]).filter(([, v]) => v != null && !(Array.isArray(v) && !v.length))
       .map(([k, v]) => [k, k === 'faqs' ? v.filter((f) => f.q && f.a).map((f) => ({ q: f.q, a: f.a })) : v])),
   };

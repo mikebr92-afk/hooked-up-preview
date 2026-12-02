@@ -1072,9 +1072,10 @@ export function photoAlt(op, i = 0, cards) {
   const p = charterPlace(op, cards);
   const where = p.L ? p.L.short : townOf(op);
   const sp = (op.primary_species || [])[0];
+  const what = /charter|fishing|sportfish/i.test(op.name) ? op.name : `${op.name} fishing charter`;
   return i === 0
-    ? `${op.name} fishing charter${where ? `, ${where}` : ''}${sp ? ` — ${sp.toLowerCase().replace(/^./, (c) => c.toUpperCase())} fishing` : ''}`
-    : `${op.name} fishing charter${where ? `, ${where}` : ''} — photo ${i + 1}`;
+    ? `${what}${where ? `, ${where}` : ''}${sp ? ` — ${sp.toLowerCase().replace(/^./, (c) => c.toUpperCase())} fishing` : ''}`
+    : `${what}${where ? `, ${where}` : ''} — photo ${i + 1}`;
 }
 
 export function charterGuide(op, cards) {
@@ -1155,7 +1156,11 @@ export function charterGuide(op, cards) {
   }
   // Operator-specific questions (researched and sourced per listing)
   for (const f of op.faqs || []) if (f && f.q && f.a) faq.push([f.q, f.a]);
-  if (LICENCE[op.state]) faq.push(LICENCE[op.state]);
+  if (LICENCE[op.state]) {
+    const [lq, la] = LICENCE[op.state];
+    const cod = [...(op.species_tags || []), ...(op.primary_species || [])].includes('Murray Cod');
+    faq.push([lq, cod ? la : la.replace(/\s*Murray cod[^.]*\./, '')]);
+  }
 
   return { facts, faq, place, highlights: op.highlights || [], lead: op.lead || '' };
 }
@@ -1171,6 +1176,8 @@ export function charterMeta(op, cards) {
   if (!where) t = `${op.name} – ${/fishing|charter/i.test(op.name) ? 'Trips & Prices' : 'Fishing Charter Trips & Prices'}`;
   else if (/fishing|charter/i.test(op.name)) t = `${op.name}, ${where}`;
   else t = `${op.name} – ${where} Fishing Charter`;
+  // A hand-written title (partner listings) wins over the generated one.
+  if (op.seo_title) t = op.seo_title;
   // Long operator names: drop the brand suffix rather than truncate the useful part.
   const title = `${t} | ${BRAND}`.length <= 65 ? `${t} | ${BRAND}` : t;
 
@@ -1188,6 +1195,7 @@ export function charterMeta(op, cards) {
     .map(([f, k, w]) => mk(f, sn(k), w)).find((d) => d.length <= 160) || mk('', 0, false);
   const tail = ' Compare trips and enquire direct.';
   if ((desc + tail).length <= 160) desc += tail;
+  if (op.seo_description && op.seo_description.length <= 160) desc = op.seo_description;
 
   const path = '/charters/' + op.slug;
   const url = SITE + path;
@@ -1199,7 +1207,7 @@ export function charterMeta(op, cards) {
   const trips = op.trips || [];
   const prices = trips.map((x) => x.price).filter((x) => x > 0);
   const g = charterGuide(op, cards);
-  const sameAs = [op.website, op.facebook, op.instagram, ...(op.same_as || [])].filter((u) => /^https?:\/\//.test(u || ''));
+  const sameAs = [...new Set([op.website, op.facebook, op.instagram, ...(op.same_as || [])].filter((u) => /^https?:\/\//.test(u || '')).map((u) => u.replace(/\/$/, '')))];
   const areas = [place.L && place.L.n, ...(op.areas_fished || []), ...(op.location_tags || [])].filter((x, i, a) => x && a.indexOf(x) === i);
   const biz = {
     '@type': 'LocalBusiness',
@@ -1217,7 +1225,15 @@ export function charterMeta(op, cards) {
     areaServed: areas.map((n) => ({ '@type': 'Place', name: n })),
   };
   if (sameAs.length) biz.sameAs = sameAs;
-  if ((op.species_tags || op.primary_species || []).length) biz.knowsAbout = [...new Set([...(op.species_tags || []), ...(op.primary_species || [])])].map((s) => `${s} fishing`);
+  if ((op.species_tags || op.primary_species || []).length) {
+    const spAll = [...new Set([...(op.primary_species || []), ...(op.species_tags || [])])];
+    // "Tuna" adds nothing next to "Southern Bluefin Tuna"
+    biz.knowsAbout = spAll.filter((x) => !spAll.some((y) => y !== x && y.endsWith(' ' + x))).map((s) => `${s} fishing`);
+  }
+  if (op.abn) biz.taxID = op.abn;
+  const crew = (op.captains || []).filter((c) => c.name);
+  if (crew.length) biz.employee = crew.map((c, i) => ({ '@type': 'Person', name: c.name, ...(i === 0 ? { jobTitle: 'Skipper' } : {}),
+    ...(c.bio ? { description: clip(c.bio, 240) } : {}), ...(c.photo_url ? { image: c.photo_url.startsWith('http') ? c.photo_url : SITE + c.photo_url } : {}) }));
   if (op.latitude && op.longitude) biz.geo = { '@type': 'GeoCoordinates', latitude: op.latitude, longitude: op.longitude };
   if (imgs.length) biz.image = imgs;
   if (prices.length) {
