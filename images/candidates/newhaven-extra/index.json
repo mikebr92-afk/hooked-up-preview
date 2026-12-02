@@ -1,0 +1,31 @@
+{
+  "slug": "newhaven-extra",
+  "request_hash": "e101c5604758",
+  "collected_at": "2026-12-02T19:29:23.009Z",
+  "pages_fetched": [
+    "https://www.newhavenfishingcharters.com.au/terms",
+    "https://nominatim.openstreetmap.org/search?q=Rhyll%20Jetty%2C%20Victoria%2C%20Australia&format=json",
+    "https://nominatim.openstreetmap.org/search?q=Rhyll%2C%20Phillip%20Island%2C%20Victoria&format=json"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/terms",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/terms",
+      "bytes": 235761
+    },
+    {
+      "page": "https://nominatim.openstreetmap.org/search?q=Rhyll%20Jetty%2C%20Victoria%2C%20Australia&format=json",
+      "status": 629,
+      "final_url": "https://nominatim.openstreetmap.org/search?q=Rhyll%20Jetty%2C%20Victoria%2C%20Australia&format=json",
+      "bytes": 437
+    },
+    {
+      "page": "https://nominatim.openstreetmap.org/search?q=Rhyll%2C%20Phillip%20Island%2C%20Victoria&format=json",
+      "status": 629,
+      "final_url": "https://nominatim.openstreetmap.org/search?q=Rhyll%2C%20Phillip%20Island%2C%20Victoria&format=json",
+      "bytes": 437
+    }
+  ]
+}
