@@ -1,0 +1,31 @@
+{
+  "slug": "newhaven-live",
+  "request_hash": "f21b3c17b4f7",
+  "collected_at": "2026-12-02T19:49:17.843Z",
+  "pages_fetched": [
+    "https://hookedtrips.com/charters/newhaven-fishing-charters",
+    "https://hookedtrips.com/fishing-charters/western-port",
+    "https://hookedtrips.com/images/operators/newhaven-fishing-charters/card.webp"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://hookedtrips.com/charters/newhaven-fishing-charters",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/charters/newhaven-fishing-charters",
+      "bytes": 799324
+    },
+    {
+      "page": "https://hookedtrips.com/fishing-charters/western-port",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/fishing-charters/western-port",
+      "bytes": 793655
+    },
+    {
+      "page": "https://hookedtrips.com/images/operators/newhaven-fishing-charters/card.webp",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/images/operators/newhaven-fishing-charters/card.webp",
+      "bytes": 31129
+    }
+  ]
+}
