@@ -1,0 +1,24 @@
+{
+ "requests": [
+  {
+   "slug": "cand-twilight-3",
+   "pages": [
+    "https://twilightfishingcharters.com.au/sitemap.ols.xml",
+    "https://twilightfishingcharters.com.au/sitemap.ola.xml"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "cand-kraken-3",
+   "pages": [
+    "https://krakenfishingcharters.com.au/sitemap.ols.xml",
+    "https://krakenfishingcharters.com.au/sitemap.ola.xml"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
