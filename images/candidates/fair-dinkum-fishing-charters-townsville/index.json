@@ -1,7 +1,7 @@
 {
   "slug": "fair-dinkum-fishing-charters-townsville",
   "request_hash": "099b5d6ec9f5",
-  "collected_at": "2026-12-10T23:43:29.172Z",
+  "collected_at": "2026-12-10T23:45:02.202Z",
   "pages_fetched": [
     "https://www.fairdinkumfishing.com.au/gallery",
     "https://www.fairdinkumfishing.com.au/services/the-punt",
@@ -160,31 +160,31 @@
       "page": "https://www.fairdinkumfishing.com.au/gallery",
       "status": 200,
       "final_url": "https://www.fairdinkumfishing.com.au/gallery",
-      "bytes": 74891
+      "bytes": 74873
     },
     {
       "page": "https://www.fairdinkumfishing.com.au/services/the-punt",
       "status": 200,
       "final_url": "https://www.fairdinkumfishing.com.au/services/the-punt",
-      "bytes": 54110
+      "bytes": 54125
     },
     {
       "page": "https://www.fairdinkumfishing.com.au/services/lil-punt",
       "status": 200,
       "final_url": "https://www.fairdinkumfishing.com.au/services/lil-punt",
-      "bytes": 45480
+      "bytes": 45525
     },
     {
       "page": "https://www.fairdinkumfishing.com.au/about",
       "status": 200,
       "final_url": "https://www.fairdinkumfishing.com.au/about",
-      "bytes": 35929
+      "bytes": 35940
     },
     {
       "page": "https://www.fairdinkumfishing.com.au/",
       "status": 200,
       "final_url": "https://www.fairdinkumfishing.com.au/",
-      "bytes": 41446
+      "bytes": 41480
     },
     {
       "image": "https://www.fairdinkumfishing.com.au/templates/yootheme/cache/bc/775133_945996178783706_835506644046751230_o-bc28f8a8.jpeg",

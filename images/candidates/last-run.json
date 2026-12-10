@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:43:29.462Z",
+  "finished_at": "2026-12-10T23:45:07.913Z",
   "summary": [
     {
       "slug": "qnfb-gone-fishing-cairns",
@@ -147,7 +147,8 @@
     },
     {
       "slug": "fair-dinkum-fishing-charters-townsville",
-      "skipped": true
+      "candidates": 16,
+      "pages": 8
     },
     {
       "slug": "qnfb-fareharbor",
@@ -164,8 +165,12 @@
     },
     {
       "slug": "qnfb-hookup-contact",
-      "candidates": 0,
-      "pages": 1
+      "skipped": true
+    },
+    {
+      "slug": "fair-dinkum-fishing-charters-townsville-hi",
+      "candidates": 5,
+      "pages": 0
     }
   ]
 }
