@@ -28,6 +28,7 @@ published on the website (both are excluded in `.assetsignore`).
   | `crawl.mjs` | compare raw and rendered pages (needs Playwright) |
   | `enquiry.mjs` | test the enquiry form end to end (needs Playwright) |
   | `count-check.mjs` | check every count shown on the site against the live data (needs Playwright) |
+  | `apply_hotspots.mjs` | add new destination hot spots proposed by agents (`new-hotspots.json`) to `LOCS` in `site-seo.js` |
   | `indexnow.mjs` | tell Bing/Yandex (IndexNow) which pages changed; runs automatically after each deploy (`.github/workflows/indexnow.yml`) |
 
 ## Running a state agent (orchestrator steps)
