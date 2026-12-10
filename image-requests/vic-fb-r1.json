@@ -1,0 +1,126 @@
+{
+ "requests": [
+  {
+   "slug": "fbvic-disc-mpg",
+   "pages": [
+    "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-melbourne",
+    "https://www.melbourneplaygrounds.com.au/c-54225/",
+    "https://www.melbourneplaygrounds.com.au/mallacoota-fishing-charters-and-tours",
+    "https://playsport.com/twilightfishingcharters_ag_5656bdd6/about"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "cand-reel-thing",
+   "pages": [
+    "https://www.reelthingcharters.com.au/",
+    "https://reelthingcharters.com.au/",
+    "https://www.thereelthingcharters.com.au/",
+    "https://www.thereelthingcharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-twilight",
+   "pages": [
+    "https://www.twilightfishingcharters.com.au/",
+    "https://twilightfishingcharters.com/",
+    "https://www.twilightcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-major-look",
+   "pages": [
+    "https://www.majorlookfishingcharters.com.au/",
+    "https://majorlookcharters.com.au/",
+    "https://www.majorlook.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-freetime",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/",
+    "https://freetimeadventurecharters.com/",
+    "https://www.freetimecharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-fin-chaser",
+   "pages": [
+    "https://www.finchaserfishingcharters.com.au/",
+    "https://finchaser.com.au/",
+    "https://www.finchasercharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-orca",
+   "pages": [
+    "https://www.orcacharters.com.au/",
+    "https://orcafishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-how-many",
+   "pages": [
+    "https://www.howmanyfishingcharters.com.au/",
+    "https://howmanycharters.com.au/",
+    "https://www.howmanyfishing.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-pelagics",
+   "pages": [
+    "https://www.pelagicscharters.com.au/",
+    "https://pelagicscharters.com/",
+    "https://www.pelagicfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-kraken",
+   "pages": [
+    "https://www.krakenfishingcharters.com.au/",
+    "https://krakenfishingcharters.com/",
+    "https://www.krakencharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-sorrento",
+   "pages": [
+    "https://www.sorrentofishingcharters.com.au/",
+    "https://www.ripcharters.com.au/",
+    "https://ripcharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  }
+ ]
+}
