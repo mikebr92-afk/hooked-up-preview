@@ -1,0 +1,119 @@
+{
+ "requests": [
+  {
+   "slug": "cand-sorrento-fc",
+   "pages": [
+    "https://www.sorrentofishing.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-proline",
+   "pages": [
+    "https://www.prolinecharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-joe-farr",
+   "pages": [
+    "https://joefish.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-timeout",
+   "pages": [
+    "https://www.timeoutfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-hoookn",
+   "pages": [
+    "https://hoookn.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-gotta-love",
+   "pages": [
+    "https://gottalovefishingvic.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-island-offshore",
+   "pages": [
+    "https://www.islandoffshorecharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-ace",
+   "pages": [
+    "https://www.acefishing.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-gamerec",
+   "pages": [
+    "https://gamerec.fishing/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-freetime-3",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/family-friendly-fishing-charter",
+    "https://www.freetimeadventurecharters.com.au/faq",
+    "https://www.freetimeadventurecharters.com.au/fishing-charters-geelong",
+    "https://www.freetimeadventurecharters.com.au/private-charters",
+    "https://www.freetimeadventurecharters.com.au/snapper-and-gummy-shark-charters",
+    "https://www.freetimeadventurecharters.com.au/kids-fishing-charters",
+    "https://www.freetimeadventurecharters.com.au/s/stories/charter-fishing-in-portarlington-from-local-fisherman-to-skipper",
+    "https://www.freetimeadventurecharters.com.au/s/stories/snapper-season-2026"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "fbvic-murray-guess",
+   "pages": [
+    "https://www.murraycodfishingcharters.com.au/",
+    "https://www.mulwalafishingcharters.com.au/",
+    "https://www.yarrawongafishingcharters.com.au/",
+    "https://www.echucafishingcharters.com.au/",
+    "https://www.murrayriverfishingcharters.com.au/",
+    "https://www.mildurafishingcharters.com.au/",
+    "https://www.lakehumefishingcharters.com.au/",
+    "https://www.murraycodguide.com.au/",
+    "https://www.codfishingadventures.com.au/",
+    "https://www.visitthemurray.com.au/see-do/the-river/fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
