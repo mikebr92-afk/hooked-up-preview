@@ -1,0 +1,24 @@
+{
+  "slug": "cand-twilight-3",
+  "request_hash": "3a5d1720f4b9",
+  "collected_at": "2026-12-10T23:50:00.958Z",
+  "pages_fetched": [
+    "https://twilightfishingcharters.com.au/sitemap.ols.xml",
+    "https://twilightfishingcharters.com.au/sitemap.ola.xml"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://twilightfishingcharters.com.au/sitemap.ols.xml",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/sitemap.ols.xml",
+      "bytes": 235
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/sitemap.ola.xml",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/sitemap.ola.xml",
+      "bytes": 2358
+    }
+  ]
+}

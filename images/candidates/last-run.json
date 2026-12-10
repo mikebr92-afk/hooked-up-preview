@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:49:18.481Z",
+  "finished_at": "2026-12-10T23:50:01.694Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
@@ -151,13 +151,21 @@
     },
     {
       "slug": "cand-twilight-2",
-      "candidates": 1,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "cand-kraken-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-twilight-3",
       "candidates": 0,
-      "pages": 1
+      "pages": 2
+    },
+    {
+      "slug": "cand-kraken-3",
+      "candidates": 0,
+      "pages": 2
     }
   ]
 }

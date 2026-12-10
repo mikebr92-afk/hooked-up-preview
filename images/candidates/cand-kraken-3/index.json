@@ -1,0 +1,24 @@
+{
+  "slug": "cand-kraken-3",
+  "request_hash": "7a80b80baffc",
+  "collected_at": "2026-12-10T23:50:01.694Z",
+  "pages_fetched": [
+    "https://krakenfishingcharters.com.au/sitemap.ols.xml",
+    "https://krakenfishingcharters.com.au/sitemap.ola.xml"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://krakenfishingcharters.com.au/sitemap.ols.xml",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/sitemap.ols.xml",
+      "bytes": 1183
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/sitemap.ola.xml",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/sitemap.ola.xml",
+      "bytes": 3773
+    }
+  ]
+}
