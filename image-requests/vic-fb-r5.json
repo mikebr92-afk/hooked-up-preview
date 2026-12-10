@@ -1,0 +1,42 @@
+{
+ "requests": [
+  {
+   "slug": "cand-freetime-5",
+   "pages": [
+    "https://freetimeadventurecharters.rezdy.com/719077/fishing-charter-4-hour",
+    "https://freetimeadventurecharters.rezdy.com/740438/fishing-charter-snapper-gummy-shark-5-hour",
+    "https://freetimeadventurecharters.rezdy.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "lead-bagout",
+   "pages": [
+    "https://bagoutfishingcharters.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "lead-reeltime",
+   "pages": [
+    "https://reeltimefishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "lead-magnet",
+   "pages": [
+    "https://www.magnetfishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  }
+ ]
+}
