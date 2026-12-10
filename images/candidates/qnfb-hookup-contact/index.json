@@ -1,0 +1,17 @@
+{
+  "slug": "qnfb-hookup-contact",
+  "request_hash": "fb37ad384131",
+  "collected_at": "2026-12-10T23:43:29.462Z",
+  "pages_fetched": [
+    "https://www.hookupfishing.com.au/contact-us"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.hookupfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/contact-us",
+      "bytes": 470982
+    }
+  ]
+}
