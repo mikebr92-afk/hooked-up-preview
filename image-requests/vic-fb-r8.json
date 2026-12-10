@@ -1,0 +1,36 @@
+{
+ "requests": [
+  {
+   "slug": "cand-twilight-4",
+   "pages": [
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-4-people-1",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-3-people-1",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-2-people-2",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-3-people-book-here",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-4-people-book-here",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-2-people-book-here"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-kraken-4",
+   "pages": [
+    "https://krakenfishingcharters.com.au/ola/services/portland-8-hour-weekday-tuna-charter-minimum-5-to-run",
+    "https://krakenfishingcharters.com.au/ola/services/tuna-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/private-tuna-or-deep-sea-bottom-bouncing-charter-max-10-people-book-entire-boat",
+    "https://krakenfishingcharters.com.au/ola/services/mixed-bag-bottom-boucing-offshore-fishing",
+    "https://krakenfishingcharters.com.au/ola/services/8-hour-mixed-fishing-charter-up-to-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/portland-private-offshore-deep-sea-bottom-bouncing-fishing-charter-max-10-passengers",
+    "https://krakenfishingcharters.com.au/ola/services/private-8-hour-mixed-fishing-charter-up-to-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/portland-inshore-4-hour-mixed-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/portland-private-inshore-5-hour-mixed-fishing-charter-max-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/seal-watching-3-hr-charter-portland-by-phone-up-booking-only-entire-private-charter-max-10-people"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
