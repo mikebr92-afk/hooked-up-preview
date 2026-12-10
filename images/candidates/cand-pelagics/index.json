@@ -1,0 +1,27 @@
+{
+  "slug": "cand-pelagics",
+  "request_hash": "e1b57445cfec",
+  "collected_at": "2026-12-10T23:35:03.234Z",
+  "pages_fetched": [
+    "https://www.pelagicscharters.com.au/",
+    "https://pelagicscharters.com/",
+    "https://www.pelagicfishingcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.pelagicscharters.com.au/",
+      "status": 200,
+      "final_url": "https://pelagicscharters.com.au/",
+      "bytes": 9829
+    },
+    {
+      "page": "https://pelagicscharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.pelagicfishingcharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "slug": "cand-sorrento",
+  "request_hash": "23e132fa5baf",
+  "collected_at": "2026-12-10T23:35:25.902Z",
+  "pages_fetched": [
+    "https://www.sorrentofishingcharters.com.au/",
+    "https://www.ripcharters.com.au/",
+    "https://ripcharters.com/",
+    "https://ripcharters.fishing/",
+    "https://ripcharters.fishing/about-us/",
+    "https://ripcharters.fishing/fishing-trips/",
+    "https://ripcharters.fishing/deep-sea-fishing/",
+    "https://ripcharters.fishing/snapper-reef-fishing/",
+    "https://ripcharters.fishing/bucks-day-charters/",
+    "https://ripcharters.fishing/fun-fishing-trips/",
+    "https://ripcharters.fishing/fishing-gallery/",
+    "https://ripcharters.fishing/contact-us/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1536,
+      "height": 1024,
+      "original": "1536x1024",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/09/bass-strait-fishing-charters-sorrento-05.webp",
+      "page": "https://www.ripcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 710,
+      "original": "2100x746",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01.webp",
+      "page": "https://www.ripcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1116,
+      "original": "2100x1172",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1.webp",
+      "page": "https://www.ripcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1116,
+      "original": "2100x1172",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me.webp",
+      "page": "https://www.ripcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1024,
+      "height": 683,
+      "original": "1024x683",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/09/bass-strait-fishing-charters-sorrento-05-1024x683.webp",
+      "page": "https://www.ripcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2100x1575",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula.webp",
+      "page": "https://ripcharters.fishing/about-us/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2100x1575",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff.webp",
+      "page": "https://ripcharters.fishing/fishing-trips/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1632,
+      "height": 1224,
+      "original": "1632x1224",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-private-group-fishing-charter-mornington-peninsula.webp",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": true
+    },
+    {
+      "file": "c09.webp",
+      "width": 960,
+      "height": 960,
+      "original": "960x960",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2015/09/295139_10152128042135457_1291646336_n.jpg",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1116,
+      "original": "2100x1172",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-charter-nearby.webp",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/sorrento-fishing-charters-flathead-fishing-charter-fishing-charters-near-melbourne.webp",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charters-private-group-fishing-charter-mornington-peninsula.webp",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/deep-sea-fishing-charters-private-group-fishing-charter-bass-strait.webp",
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 965,
+      "height": 865,
+      "original": "965x865",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/08/port-phillip-bay-fishing-charters.webp",
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "priority": true
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2100x1575",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-school-group-fishing-clinics-port-phillip-bay.webp",
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://ripcharters.fishing/wp-content/uploads/2026/10/sorrento-fishing-charters-school-group-fishing-clinics-bass-strait.webp",
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.sorrentofishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.ripcharters.com.au/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/",
+      "bytes": 131705
+    },
+    {
+      "page": "https://ripcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://ripcharters.fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/",
+      "bytes": 131705
+    },
+    {
+      "page": "https://ripcharters.fishing/about-us/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/about-us/",
+      "bytes": 145829
+    },
+    {
+      "page": "https://ripcharters.fishing/fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fishing-trips/",
+      "bytes": 117515
+    },
+    {
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/deep-sea-fishing/",
+      "bytes": 102611
+    },
+    {
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "bytes": 103235
+    },
+    {
+      "page": "https://ripcharters.fishing/bucks-day-charters/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/bucks-day-charters/",
+      "bytes": 105166
+    },
+    {
+      "page": "https://ripcharters.fishing/fun-fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fun-fishing-trips/",
+      "bytes": 101584
+    },
+    {
+      "page": "https://ripcharters.fishing/fishing-gallery/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fishing-gallery/",
+      "bytes": 197609
+    },
+    {
+      "page": "https://ripcharters.fishing/contact-us/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/contact-us/",
+      "bytes": 141479
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIawo2H8YdoGePNrx0v4PANFRb-1-jKrwdjhRDAS5Cc8Z2fiA=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocLzbdsnADOieDifWcbiK_8vKNDnkyh26H3MIhvTcP81mIVPrw=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocKO9Bgo6lWQ4Gb9FZ7GAMFWVIcwa5FZdKDQmRGMzhC0XWWhpQ=w40-h40-c-rp-mo-ba12-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a-/ALV-UjXyn9KmQLljnfRZKOjxt4X45bqnrd4Kui-FnueQi4xzEvmbq1oLFw=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocKnYKxBVfi-Au984GHRPEEp26S5ljCx89a12iqy9Mpp1zjMVw=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocLWqW2Bn0gHn_JXIG7VWkH7HtBui8gZO5WNQRQqAWhnurmxIg=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIVgTWgCWpfOHsdKMNoJ4MMKY0X1URwOdscq_vi_ZnmhyHZjA=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a-/ALV-UjUvPC4prKqSBZqUFxOWn1wWrgP4cP5X_xyMwzCa2ZViBAZaUxG_=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIW11aAds3GBM515aHr2XmUP9h3g_VaVd9tiyzASIYBHd7b2Q=w40-h40-c-rp-mo-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIaZJUeZVwRqdFJcLJwlDbvXirdJoBgBuJmiH7TCJ0t_2-FXw=w40-h40-c-rp-mo-ba12-br100",
+      "error": "too small 40x40"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIawo2H8YdoGePNrx0v4PANFRb-1-jKrwdjhRDAS5Cc8Z2fiA=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocLzbdsnADOieDifWcbiK_8vKNDnkyh26H3MIhvTcP81mIVPrw=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocKO9Bgo6lWQ4Gb9FZ7GAMFWVIcwa5FZdKDQmRGMzhC0XWWhpQ=w80-h80-c-rp-mo-ba12-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a-/ALV-UjXyn9KmQLljnfRZKOjxt4X45bqnrd4Kui-FnueQi4xzEvmbq1oLFw=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocKnYKxBVfi-Au984GHRPEEp26S5ljCx89a12iqy9Mpp1zjMVw=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocLWqW2Bn0gHn_JXIG7VWkH7HtBui8gZO5WNQRQqAWhnurmxIg=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIVgTWgCWpfOHsdKMNoJ4MMKY0X1URwOdscq_vi_ZnmhyHZjA=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a-/ALV-UjUvPC4prKqSBZqUFxOWn1wWrgP4cP5X_xyMwzCa2ZViBAZaUxG_=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIW11aAds3GBM515aHr2XmUP9h3g_VaVd9tiyzASIYBHd7b2Q=w80-h80-c-rp-mo-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://lh3.googleusercontent.com/a/ACg8ocIaZJUeZVwRqdFJcLJwlDbvXirdJoBgBuJmiH7TCJ0t_2-FXw=w80-h80-c-rp-mo-ba12-br100",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/09/bass-strait-fishing-charters-sorrento-05-300x200.webp",
+      "error": "too small 300x200"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/09/bass-strait-fishing-charters-sorrento-05-768x512.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01-300x107.webp",
+      "error": "too small 300x107"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01-1024x364.webp",
+      "error": "too small 1024x364"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01-768x273.webp",
+      "error": "too small 768x273"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01-1536x546.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/08/fishing-charters-from-sorrento-01-2048x728.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1-300x167.webp",
+      "error": "too small 300x167"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1-1024x571.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1-768x429.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1-1536x857.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/bucks-day-ideas-near-melbourne1-2048x1143.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me-300x167.webp",
+      "error": "too small 300x167"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me-1024x571.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me-768x429.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me-1536x857.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/snapper-fishing-charter-near-me-2048x1143.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula-300x225.webp",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula-1024x768.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula-768x576.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula-1536x1152.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/reef-fishing-charter-snapper-season-fishing-port-phillip-bay-mornington-peninsula-2048x1536.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff-300x225.webp",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff-1024x768.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff-768x576.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff-1536x1152.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/charter-fishing-boat-hire-school-group-fishing-clinics-queenscliff-2048x1536.webp"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-private-group-fishing-charter-mornington-peninsula-300x225.webp",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-private-group-fishing-charter-mornington-peninsula-1024x768.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-private-group-fishing-charter-mornington-peninsula-768x576.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/10/fishing-trips-fishing-tours-private-group-fishing-charter-mornington-peninsula-1536x1152.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/09/bass-strait-and-port-phillip-bay-fishing.webp"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2016/04/IMG_1080-e1791960707465.jpg"
+    },
+    {
+      "image": "https://ripcharters.fishing/wp-content/uploads/2026/08/port-phillip-bay-fishing-charters-300x269.webp",
+      "error": "too small 300x269"
+    },
+    {
+      "dup": "https://ripcharters.fishing/wp-content/uploads/2026/08/port-phillip-bay-fishing-charters-768x688.webp"
+    }
+  ]
+}

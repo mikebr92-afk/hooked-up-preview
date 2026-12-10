@@ -1,0 +1,20 @@
+{
+  "slug": "cand-orca",
+  "request_hash": "0a786475d6fa",
+  "collected_at": "2026-12-10T23:34:51.982Z",
+  "pages_fetched": [
+    "https://www.orcacharters.com.au/",
+    "https://orcafishingcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.orcacharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://orcafishingcharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

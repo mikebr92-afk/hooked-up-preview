@@ -1,0 +1,38 @@
+{
+  "slug": "fbvic-disc-mpg",
+  "request_hash": "84939113b237",
+  "collected_at": "2026-12-10T23:34:13.833Z",
+  "pages_fetched": [
+    "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-melbourne",
+    "https://www.melbourneplaygrounds.com.au/c-54225/",
+    "https://www.melbourneplaygrounds.com.au/mallacoota-fishing-charters-and-tours",
+    "https://playsport.com/twilightfishingcharters_ag_5656bdd6/about"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-melbourne",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-melbourne",
+      "bytes": 61789
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/c-54225/",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/c-54225/",
+      "bytes": 215297
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/mallacoota-fishing-charters-and-tours",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/mallacoota-fishing-charters-and-tours",
+      "bytes": 49741
+    },
+    {
+      "page": "https://playsport.com/twilightfishingcharters_ag_5656bdd6/about",
+      "status": 200,
+      "final_url": "https://playsport.com/twilightfishingcharters_ag_5656bdd6/about",
+      "bytes": 252465
+    }
+  ]
+}

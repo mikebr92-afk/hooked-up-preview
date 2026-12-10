@@ -1,0 +1,27 @@
+{
+  "slug": "cand-major-look",
+  "request_hash": "c835d430b38e",
+  "collected_at": "2026-12-10T23:34:34.333Z",
+  "pages_fetched": [
+    "https://www.majorlookfishingcharters.com.au/",
+    "https://majorlookcharters.com.au/",
+    "https://www.majorlook.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.majorlookfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://majorlookcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.majorlook.com.au/",
+      "status": 403,
+      "final_url": "https://www.majorlook.com.au/",
+      "bytes": 5421
+    }
+  ]
+}

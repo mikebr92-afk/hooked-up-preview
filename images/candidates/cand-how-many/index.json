@@ -1,0 +1,203 @@
+{
+  "slug": "cand-how-many",
+  "request_hash": "853bfe3a872d",
+  "collected_at": "2026-12-10T23:35:01.926Z",
+  "pages_fetched": [
+    "https://www.howmanyfishingcharters.com.au/",
+    "https://howmanycharters.com.au/",
+    "https://www.howmanyfishing.com.au/",
+    "https://www.howmanyfishing.com.au/charter-day",
+    "https://www.howmanyfishing.com.au/policies",
+    "https://www.howmanyfishing.com.au/guest-declaration",
+    "https://www.howmanyfishing.com.au/manage-availability"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1774,
+      "height": 887,
+      "original": "1774x887",
+      "source": "https://www.howmanyfishing.com.au/five-species-underwater.png",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 1200,
+      "height": 1600,
+      "original": "1200x1600",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-01.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "2048x1365",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-02.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-03.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-04.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-05.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 720,
+      "height": 960,
+      "original": "720x960",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-06.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-07.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-08.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-09.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-10.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1429,
+      "height": 2000,
+      "original": "1462x2046",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-11.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-12.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-13.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-15.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.howmanyfishing.com.au/gallery/gallery-16.jpg",
+      "page": "https://www.howmanyfishing.com.au/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.howmanyfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://howmanycharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.howmanyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.howmanyfishing.com.au/",
+      "bytes": 30635
+    },
+    {
+      "page": "https://www.howmanyfishing.com.au/charter-day",
+      "status": 200,
+      "final_url": "https://www.howmanyfishing.com.au/charter-day",
+      "bytes": 32048
+    },
+    {
+      "page": "https://www.howmanyfishing.com.au/policies",
+      "status": 200,
+      "final_url": "https://www.howmanyfishing.com.au/policies",
+      "bytes": 42552
+    },
+    {
+      "page": "https://www.howmanyfishing.com.au/guest-declaration",
+      "status": 200,
+      "final_url": "https://www.howmanyfishing.com.au/guest-declaration",
+      "bytes": 15718
+    },
+    {
+      "page": "https://www.howmanyfishing.com.au/manage-availability",
+      "status": 200,
+      "final_url": "https://auth.openai.com/log-in-or-create-account",
+      "bytes": 88412
+    },
+    {
+      "dup": "https://www.howmanyfishing.com.au/gallery/gallery-14.jpg"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "cand-kraken",
+  "request_hash": "e0602d219126",
+  "collected_at": "2026-12-10T23:35:07.670Z",
+  "pages_fetched": [
+    "https://www.krakenfishingcharters.com.au/",
+    "https://krakenfishingcharters.com/",
+    "https://www.krakencharters.com.au/",
+    "https://krakenfishingcharters.com.au/",
+    "https://krakenfishingcharters.com.au/shop",
+    "https://krakenfishingcharters.com.au/m/account",
+    "https://krakenfishingcharters.com.au/m/create-account",
+    "https://krakenfishingcharters.com.au/m/bookings",
+    "https://krakenfishingcharters.com.au/m/orders"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1080,
+      "height": 606,
+      "original": "1080x606",
+      "source": "https://img1.wsimg.com/isteam/videos/DjlAPNB",
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 600,
+      "height": 600,
+      "original": "600x600",
+      "source": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/17184.jpg/:/cr=t:10.93%25,l:0%25,w:100%25,h:78.15%25/rs=w:600,h:600,cg:true",
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 600,
+      "height": 450,
+      "original": "600x450",
+      "source": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/facebook_1790951682479_7511795805631230188.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:600,cg:true",
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 600,
+      "height": 400,
+      "original": "600x400",
+      "source": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/blob-e0cb79f.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:600,cg:true",
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 600,
+      "height": 450,
+      "original": "600x450",
+      "source": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/official%20shimano.jpg/:/cr=t:12.41%25,l:0%25,w:100%25,h:75.19%25/rs=w:600,h:451.12781954887214,cg:true",
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.krakenfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/",
+      "bytes": 290628
+    },
+    {
+      "page": "https://krakenfishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.krakencharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/",
+      "bytes": 290628
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/shop",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/shop",
+      "bytes": 95286
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/m/account",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/m/login?r=%2Fm%2Faccount",
+      "bytes": 99394
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/m/create-account",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/m/create-account",
+      "bytes": 100937
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/m/bookings",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/m/login?r=%2Fm%2Fbookings",
+      "bytes": 99394
+    },
+    {
+      "page": "https://krakenfishingcharters.com.au/m/orders",
+      "status": 200,
+      "final_url": "https://krakenfishingcharters.com.au/m/login?r=%2Fm%2Forders",
+      "bytes": 99394
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/blob-f361a7c.png/:/rs=h:200,cg:true,m/qt=q:95",
+      "error": "too small 193x200"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/1000046638.png/:/rs=w:600,h:300,cg:true,m/cr=w:600,h:300",
+      "error": "too small 600x300"
+    },
+    {
+      "image": "h:600/qt=q:95",
+      "error": "fetch failed"
+    },
+    {
+      "image": "h:605",
+      "error": "fetch failed"
+    },
+    {
+      "image": "h:900",
+      "error": "fetch failed"
+    },
+    {
+      "image": "cg:true",
+      "error": "fetch failed"
+    },
+    {
+      "image": "i:true/qt=q:1/ll=n:true",
+      "error": "fetch failed"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/9e42f66a-4ed2-40f2-a227-874816641d76/blob-f361a7c.png/:/rs=h:105,cg:true,m/qt=q:95",
+      "error": "too small 102x105"
+    },
+    {
+      "image": "h:315/qt=q:95",
+      "error": "fetch failed"
+    }
+  ]
+}

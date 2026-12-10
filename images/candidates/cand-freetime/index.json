@@ -1,0 +1,39 @@
+{
+  "slug": "cand-freetime",
+  "request_hash": "bf2db69b0b96",
+  "collected_at": "2026-12-10T23:34:35.976Z",
+  "pages_fetched": [
+    "https://www.freetimeadventurecharters.com.au/",
+    "https://freetimeadventurecharters.com/",
+    "https://www.freetimecharters.com.au/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://www.freetimeadventurecharters.com.au/uploads/b/a1e7bac0-4efd-11f0-9e12-03823cd0f456/IMG_1330%202_MTI0Mz.JPG",
+      "page": "https://www.freetimeadventurecharters.com.au/",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/",
+      "bytes": 62962
+    },
+    {
+      "page": "https://freetimeadventurecharters.com/",
+      "status": 404,
+      "final_url": "https://freetimeadventurecharters.com/freetimeadventurecharters.com.au",
+      "bytes": 0
+    },
+    {
+      "page": "https://www.freetimecharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

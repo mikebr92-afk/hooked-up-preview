@@ -1,0 +1,30 @@
+{
+  "slug": "cand-reel-thing",
+  "request_hash": "acf9be8349a6",
+  "collected_at": "2026-12-10T23:34:13.951Z",
+  "pages_fetched": [
+    "https://www.reelthingcharters.com.au/",
+    "https://reelthingcharters.com.au/",
+    "https://www.thereelthingcharters.com.au/",
+    "https://www.thereelthingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.reelthingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelthingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.thereelthingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.thereelthingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}
