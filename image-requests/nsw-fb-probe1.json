@@ -1,0 +1,114 @@
+{
+ "requests": [
+  {
+   "slug": "probe-sheriff",
+   "pages": [
+    "https://www.australias.guide/nsw/attraction-tour/eurobodalla/narooma/montague-island-game-and-sport-fishing-charters/",
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+    "https://www.sheriffcharters.com.au/",
+    "https://playsport.com/thesheriff_ag_3e6b1234"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-findfishfast",
+   "pages": [
+    "https://findfishfast.com.au/",
+    "https://www.findfishfast.com/",
+    "https://www.fishfindercharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-shft",
+   "pages": [
+    "https://www.sydneyharbourfishingtours.com.au/",
+    "https://www.sydneyharbourfishingtours.com/",
+    "https://www.mapquest.com/au/new-south-wales/shell-cove-bay-795476045"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-cronullafc",
+   "pages": [
+    "https://www.cronullafishingcharters.com.au/",
+    "https://www.cronullafishingcharters.com/",
+    "https://www.weekendnotes.com/southern-sydney-fishing-tours/",
+    "https://www.weekendnotes.com/all-at-sea-fishing-charters-sydney/",
+    "https://www.sutherlandshireaustralia.com.au/things-to-do/fishing-tours-and-charters/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-shoki",
+   "pages": [
+    "https://www.shokicharters.com.au/",
+    "https://www.shokicharters.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-warrigal",
+   "pages": [
+    "https://www.warrigalfishingcharters.com.au/",
+    "https://www.warrigalfishingcharters.com/",
+    "https://www.warrigalcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-easyes",
+   "pages": [
+    "https://www.easyesfishingcharters.com.au/",
+    "https://www.easyesguidedfishing.com.au/",
+    "https://www.easyes.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-fwal",
+   "pages": [
+    "https://www.fishingwithalocal.com.au/",
+    "https://www.fishingwithalocal.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-broadbill",
+   "pages": [
+    "https://www.bermaguibroadbill.com.au/",
+    "https://www.bermaguibroadbillfishingcharters.com.au/",
+    "https://www.bermaguibroadbillcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "probe-captainwave",
+   "pages": [
+    "https://www.captainwave.com.au/",
+    "https://www.mvcaptainwave.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
