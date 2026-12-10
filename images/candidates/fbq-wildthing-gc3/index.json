@@ -1,0 +1,38 @@
+{
+  "slug": "fbq-wildthing-gc3",
+  "request_hash": "c73677d3530a",
+  "collected_at": "2026-12-10T23:44:16.516Z",
+  "pages_fetched": [
+    "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+    "https://wildthingfishingcharters.com.au/charters/",
+    "https://wildthingfishingcharters.com.au/contacts-us/",
+    "https://wildthingfishingcharters.com.au/about/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+      "bytes": 49456
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/",
+      "bytes": 70844
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/contacts-us/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/contacts-us/",
+      "bytes": 49443
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/about/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/about/",
+      "bytes": 49437
+    }
+  ]
+}

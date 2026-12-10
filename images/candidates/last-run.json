@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:42:36.136Z",
+  "finished_at": "2026-12-10T23:44:19.155Z",
   "summary": [
     {
       "slug": "beach-shack-charters",
@@ -59,18 +59,15 @@
     },
     {
       "slug": "fbq-wildthing-gc2",
-      "candidates": 7,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "fbq-1770-brau",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-discovery-ls",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-gladstone-eco2",
@@ -79,8 +76,17 @@
     },
     {
       "slug": "fbq-beachshack-fb",
+      "skipped": true
+    },
+    {
+      "slug": "fbq-wildthing-gc3",
       "candidates": 0,
-      "pages": 1
+      "pages": 4
+    },
+    {
+      "slug": "fbq-beachcomber2",
+      "candidates": 0,
+      "pages": 5
     },
     {
       "slug": "fbq-disc-herveybay",
