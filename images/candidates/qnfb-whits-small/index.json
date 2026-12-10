@@ -1,0 +1,54 @@
+{
+  "slug": "qnfb-whits-small",
+  "request_hash": "6b98bd6d8dac",
+  "collected_at": "2026-12-10T23:40:21.108Z",
+  "pages_fetched": [
+    "https://www.phoenixfishingcharters.com.au/",
+    "https://www.catchmydriftcharters.com.au/",
+    "https://www.hellobacking.com.au/",
+    "https://www.whitsundaysfishingguide.com.au/",
+    "https://www.whitsundayssportsnspear.com.au/",
+    "https://getoutandabout.com.au/",
+    "https://www.a1fishing.com.au/",
+    "https://a1fishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.phoenixfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.catchmydriftcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.hellobacking.com.au/",
+      "status": 200,
+      "final_url": "https://hellobacking.com.au/",
+      "bytes": 184110
+    },
+    {
+      "page": "https://www.whitsundaysfishingguide.com.au/",
+      "status": 200,
+      "final_url": "https://www.whitsundaysfishingguide.com.au/",
+      "bytes": 1402378
+    },
+    {
+      "page": "https://www.whitsundayssportsnspear.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://getoutandabout.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.a1fishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://a1fishingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

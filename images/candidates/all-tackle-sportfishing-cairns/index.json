@@ -1,0 +1,159 @@
+{
+  "slug": "all-tackle-sportfishing-cairns",
+  "request_hash": "1b13f5e5c27e",
+  "collected_at": "2026-12-10T23:38:58.705Z",
+  "pages_fetched": [
+    "https://alltacklesportfishing.com/",
+    "https://alltacklesportfishing.com/lure_fly.php",
+    "https://alltacklesportfishing.com/fishing_safari.php",
+    "https://alltacklesportfishing.com/lure_fly_hinchinbrook.php",
+    "https://alltacklesportfishing.com/gallery.php",
+    "https://alltacklesportfishing.com/company.php",
+    "https://alltacklesportfishing.com/faq.php"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/lurefly3.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/tour1.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 960,
+      "height": 541,
+      "original": "960x541",
+      "source": "https://alltacklesportfishing.com/img/hinchinbrook2.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/tinaroo1.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/tour3.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 861,
+      "height": 600,
+      "original": "861x600",
+      "source": "https://alltacklesportfishing.com/img/top1.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 861,
+      "height": 600,
+      "original": "861x600",
+      "source": "https://alltacklesportfishing.com/img/top2.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 861,
+      "height": 600,
+      "original": "861x600",
+      "source": "https://alltacklesportfishing.com/img/top3.jpg",
+      "page": "https://alltacklesportfishing.com/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/lurefly1.jpg",
+      "page": "https://alltacklesportfishing.com/lure_fly.php",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/fishingsafari3.jpg",
+      "page": "https://alltacklesportfishing.com/fishing_safari.php",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 960,
+      "height": 540,
+      "original": "960x540",
+      "source": "https://alltacklesportfishing.com/img/hinchinbrook.jpg",
+      "page": "https://alltacklesportfishing.com/lure_fly_hinchinbrook.php",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://alltacklesportfishing.com/",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/",
+      "bytes": 33371
+    },
+    {
+      "page": "https://alltacklesportfishing.com/lure_fly.php",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/lure_fly.php",
+      "bytes": 28873
+    },
+    {
+      "page": "https://alltacklesportfishing.com/fishing_safari.php",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/fishing_safari.php",
+      "bytes": 29352
+    },
+    {
+      "page": "https://alltacklesportfishing.com/lure_fly_hinchinbrook.php",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/lure_fly_hinchinbrook.php",
+      "bytes": 18574
+    },
+    {
+      "page": "https://alltacklesportfishing.com/gallery.php",
+      "status": 404,
+      "final_url": "https://alltacklesportfishing.com/gallery.php",
+      "bytes": 7589
+    },
+    {
+      "page": "https://alltacklesportfishing.com/company.php",
+      "status": 404,
+      "final_url": "https://alltacklesportfishing.com/company.php",
+      "bytes": 7589
+    },
+    {
+      "page": "https://alltacklesportfishing.com/faq.php",
+      "status": 404,
+      "final_url": "https://alltacklesportfishing.com/faq.php",
+      "bytes": 7589
+    }
+  ]
+}

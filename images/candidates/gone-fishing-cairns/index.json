@@ -1,0 +1,225 @@
+{
+  "slug": "gone-fishing-cairns",
+  "request_hash": "05116c5588cf",
+  "collected_at": "2026-12-10T23:38:33.648Z",
+  "pages_fetched": [
+    "https://gonefishingcairns.com.au/",
+    "https://gonefishingcairns.com.au/about-us/",
+    "https://gonefishingcairns.com.au/fishing-charters/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1083,
+      "original": "2046x1108",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2024/04/Hero6.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1920,
+      "height": 975,
+      "original": "1920x975",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2024/04/HomeHero3.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c03.webp",
+      "width": 1920,
+      "height": 975,
+      "original": "1920x975",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2024/04/Hero4.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c04.webp",
+      "width": 1239,
+      "height": 1249,
+      "original": "1239x1249",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/340763407_619565986312489_391119240880895946_n-e1713683572881.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1126,
+      "height": 2000,
+      "original": "1153x2048",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/IMG_9443.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 810,
+      "height": 1080,
+      "original": "810x1080",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/c22f39dfb3d2908404b4ad0778e4636c.jpeg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 607,
+      "height": 1080,
+      "original": "607x1080",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/1067966a6a1cab597d52fd36139713e1.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1400,
+      "height": 1050,
+      "original": "1400x1050",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/caption.jpg",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 693,
+      "height": 693,
+      "original": "693x693",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp.png",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1264,
+      "height": 963,
+      "original": "1264x963",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3.png",
+      "page": "https://gonefishingcairns.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1800,
+      "height": 914,
+      "original": "1800x914",
+      "source": "https://gonefishingcairns.com.au/wp-content/uploads/2024/04/Hero5.jpg",
+      "page": "https://gonefishingcairns.com.au/fishing-charters/",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://gonefishingcairns.com.au/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/",
+      "bytes": 196480
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/about-us/",
+      "bytes": 189723
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/fishing-charters/",
+      "bytes": 199876
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/FB.png",
+      "error": "too small 52x52"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2024/04/Insta.png",
+      "error": "too small 52x52"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/price_thumb.jpg",
+      "error": "too small 389x250"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/catch-cook.jpg",
+      "error": "too small 390x251"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/book_thumb.jpg",
+      "error": "too small 390x251"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/340763407_619565986312489_391119240880895946_n-e1713683572881-196x235.jpg",
+      "error": "too small 196x235"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/IMG_9443-196x235.jpg",
+      "error": "too small 196x235"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/c22f39dfb3d2908404b4ad0778e4636c-196x235.jpeg",
+      "error": "too small 196x235"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/1067966a6a1cab597d52fd36139713e1-196x235.jpg",
+      "error": "too small 196x235"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2020/09/caption-196x235.jpg",
+      "error": "too small 196x235"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-146x146.png",
+      "error": "too small 146x146"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-50x50.png",
+      "error": "too small 50x50"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-75x75.png",
+      "error": "too small 75x75"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2026/06/BOQE2026-Stamp-80x80.png",
+      "error": "too small 80x80"
+    },
+    {
+      "dup": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-1024x780.png"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-300x229.png",
+      "error": "too small 300x229"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-150x114.png",
+      "error": "too small 150x114"
+    },
+    {
+      "dup": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-768x585.png"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-192x146.png",
+      "error": "too small 192x146"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-50x38.png",
+      "error": "too small 50x38"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2025/08/2025-26-Ambassador-of-Tourism-2-3-98x75.png",
+      "error": "too small 98x75"
+    },
+    {
+      "image": "https://gonefishingcairns.com.au/wp-content/uploads/2016/07/home_biker_subheader.jpg",
+      "error": "HTTP 404"
+    }
+  ]
+}

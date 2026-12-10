@@ -1,0 +1,92 @@
+{
+  "slug": "qnfb-fair-dinkum2",
+  "request_hash": "b88b583ebf4f",
+  "collected_at": "2026-12-10T23:40:18.121Z",
+  "pages_fetched": [
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+    "https://www.fairdinkumcharters.com.au/",
+    "https://fairdinkumfishing.com.au/",
+    "https://playsport.com/Fishing",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/experiences",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/about",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/contact",
+    "https://playsport.com/loc/au/fishing/queensland",
+    "https://playsport.com/Fishing/organisers",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95?session=166d3506-ed64-4a58-86dc-4f0ad6ea9812",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/schedule",
+    "https://www.fairdinkumfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+      "bytes": 300015
+    },
+    {
+      "page": "https://www.fairdinkumcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://fairdinkumfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/",
+      "bytes": 41478
+    },
+    {
+      "page": "https://playsport.com/Fishing",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing",
+      "bytes": 246818
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/experiences",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/experiences",
+      "bytes": 192299
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/about",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/about",
+      "bytes": 258105
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/contact",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/contact",
+      "bytes": 256297
+    },
+    {
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "status": 200,
+      "final_url": "https://playsport.com/loc/au/fishing/queensland",
+      "bytes": 240529
+    },
+    {
+      "page": "https://playsport.com/Fishing/organisers",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing/organisers",
+      "bytes": 207685
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95?session=166d3506-ed64-4a58-86dc-4f0ad6ea9812",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95?session=166d3506-ed64-4a58-86dc-4f0ad6ea9812",
+      "bytes": 305208
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/schedule",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95/schedule",
+      "bytes": 112217
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/",
+      "bytes": 41475
+    }
+  ]
+}

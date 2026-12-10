@@ -1,115 +1,163 @@
 {
-  "finished_at": "2026-12-10T23:35:48.323Z",
+  "finished_at": "2026-12-10T23:40:22.272Z",
   "summary": [
     {
       "slug": "qnfb-gone-fishing-cairns",
-      "candidates": 0,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "qnfb-hook-up-charters",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "qnfb-get-out-about",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "qnfb-a1-fishing",
-      "candidates": 0,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "qnfb-all-tackle",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "qnfb-fair-dinkum",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "qnfb-airlie-adventures",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "qnfb-paradise",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "qnfb-topwater",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "qnfb-latitude16",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "qnfb-pd-sportfishing",
-      "candidates": 0,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "qnfb-cape-york-sportsfishing",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-bounty-hunter",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-odds-on",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-adrenaline",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-reel-teaser",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-eclipse-weipa",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-fnsf-nomad",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-bulletproof",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-aquis",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-ab-marlin",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-aus-sportfishing-charters",
+      "skipped": true
+    },
+    {
+      "slug": "gone-fishing-cairns",
+      "candidates": 11,
+      "pages": 3
+    },
+    {
+      "slug": "hook-up-fishing-charters-port-douglas",
+      "candidates": 16,
+      "pages": 4
+    },
+    {
+      "slug": "all-tackle-sportfishing-cairns",
+      "candidates": 11,
+      "pages": 7
+    },
+    {
+      "slug": "airlie-beach-fishing-adventures",
+      "candidates": 16,
+      "pages": 1
+    },
+    {
+      "slug": "aquis-reef-charters-port-douglas",
+      "candidates": 16,
+      "pages": 3
+    },
+    {
+      "slug": "topwater-sportfishing-cairns",
+      "candidates": 16,
+      "pages": 4
+    },
+    {
+      "slug": "cape-york-sportsfishing-albany-island",
+      "candidates": 16,
+      "pages": 3
+    },
+    {
+      "slug": "qnfb-paradise2",
       "candidates": 0,
       "pages": 8
     },
     {
-      "slug": "qnfb-bounty-hunter",
+      "slug": "qnfb-fair-dinkum2",
       "candidates": 0,
-      "pages": 6
+      "pages": 12
     },
     {
-      "slug": "qnfb-odds-on",
+      "slug": "qnfb-reefinity",
       "candidates": 0,
       "pages": 3
     },
     {
-      "slug": "qnfb-adrenaline",
+      "slug": "qnfb-reel-teaser2",
       "candidates": 0,
-      "pages": 2
+      "pages": 3
     },
     {
-      "slug": "qnfb-reel-teaser",
+      "slug": "qnfb-latitude16b",
       "candidates": 0,
-      "pages": 2
+      "pages": 3
     },
     {
-      "slug": "qnfb-eclipse-weipa",
+      "slug": "qnfb-whits-small",
       "candidates": 0,
-      "pages": 12
+      "pages": 8
     },
     {
-      "slug": "qnfb-fnsf-nomad",
+      "slug": "qnfb-misc-small",
       "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "qnfb-bulletproof",
-      "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "qnfb-aquis",
-      "candidates": 0,
-      "pages": 12
-    },
-    {
-      "slug": "qnfb-ab-marlin",
-      "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "qnfb-aus-sportfishing-charters",
-      "candidates": 0,
-      "pages": 2
+      "pages": 5
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "slug": "qnfb-reefinity",
+  "request_hash": "d50c7fc99dac",
+  "collected_at": "2026-12-10T23:40:18.875Z",
+  "pages_fetched": [
+    "https://www.reefinity.com.au/",
+    "https://reefinityfishingcharters.com.au/",
+    "https://reefinity.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.reefinity.com.au/",
+      "status": 404,
+      "final_url": "https://www.reefinity.com.au/",
+      "bytes": 22
+    },
+    {
+      "page": "https://reefinityfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reefinity.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

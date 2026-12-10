@@ -1,0 +1,62 @@
+{
+  "slug": "qnfb-paradise2",
+  "request_hash": "5e6a9f0a4d45",
+  "collected_at": "2026-12-10T23:40:08.797Z",
+  "pages_fetched": [
+    "https://paradisesportfishing.com.au/",
+    "http://www.paradisesportfishing.com.au/",
+    "https://www.bizcommunity.com/Company/ParadiseSportfishingAdventures",
+    "https://www.trip.com/travel-guide/attraction/cairns/paradise-sportfishing-adventures-33196696/",
+    "https://www.bizcommunity.com/advertise/contactus",
+    "https://www.bizcommunity.com/Tourism",
+    "https://www.bizcommunity.com/CheckContent.aspx?l=14&c=188&url=/Company/ParadiseSportfishingAdventures",
+    "https://www.bizcommunity.com/MyAccount/SubmitGallery.aspx"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://paradisesportfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "http://www.paradisesportfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.bizcommunity.com/Company/ParadiseSportfishingAdventures",
+      "status": 200,
+      "final_url": "https://www.bizcommunity.com/Company/ParadiseSportfishingAdventures",
+      "bytes": 81574
+    },
+    {
+      "page": "https://www.trip.com/travel-guide/attraction/cairns/paradise-sportfishing-adventures-33196696/",
+      "status": 200,
+      "final_url": "https://verify.trip.com/static/tripVerify.html?returnUrl=https%3A%2F%2Fwww.trip.com%2Ftravel-guide%2Fattraction%2Fcairns%2Fparadise-sportfishing-adventures-33196696%2F&ref=&bgref=w2ceUSide1dfV%2Bsmqgz6IuDlex5pPDiHmiDP6SXtWGiUPPwfsBu1TrWGqRd3OEYOsBn2%2BacxBl8rBNwLKazXAdfXfd2rvXedFmQRsY8tuiVGoeTCXa1XfWnOiWPlx9E87c3zqgOsxMIask%2BMbacrS2s7sgJqRf2jx1kmsaeUKx3%2BiKUXHcFUXE0Uw8byxHRipbzMAtjympm1%2FlHazuX7kBnO%2BGnLe8lrGDZtj5JgaIwByXi17cvnEhZb76zVehVv",
+      "bytes": 7811
+    },
+    {
+      "page": "https://www.bizcommunity.com/advertise/contactus",
+      "status": 200,
+      "final_url": "https://www.bizcommunity.com/advertise/contactus",
+      "bytes": 29704
+    },
+    {
+      "page": "https://www.bizcommunity.com/Tourism",
+      "status": 200,
+      "final_url": "https://www.bizcommunity.com/Tourism",
+      "bytes": 119234
+    },
+    {
+      "page": "https://www.bizcommunity.com/CheckContent.aspx?l=14&c=188&url=/Company/ParadiseSportfishingAdventures",
+      "status": 410,
+      "final_url": "https://www.bizcommunity.com/CheckContent.aspx?l=14&c=188&url=/Company/ParadiseSportfishingAdventures",
+      "bytes": 6123
+    },
+    {
+      "page": "https://www.bizcommunity.com/MyAccount/SubmitGallery.aspx",
+      "status": 200,
+      "final_url": "https://www.bizcommunity.com/Signin.aspx?fa=9&l=196&c=1&menu=73&ru=https%3a%2f%2fwww.bizcommunity.com%2fMyAccount%2fSubmitGallery.aspx",
+      "bytes": 27308
+    }
+  ]
+}

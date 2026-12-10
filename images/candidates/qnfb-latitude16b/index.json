@@ -1,0 +1,27 @@
+{
+  "slug": "qnfb-latitude16b",
+  "request_hash": "e340ea3fb015",
+  "collected_at": "2026-12-10T23:40:19.530Z",
+  "pages_fetched": [
+    "https://www.latitude16portdouglas.com.au/",
+    "https://latitude16fishing.com.au/",
+    "https://latitude16fishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.latitude16portdouglas.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://latitude16fishing.com.au/",
+      "status": 404,
+      "final_url": "https://latitude16fishing.com.au/",
+      "bytes": 2356
+    },
+    {
+      "page": "https://latitude16fishingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

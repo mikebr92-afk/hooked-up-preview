@@ -1,0 +1,39 @@
+{
+  "slug": "qnfb-misc-small",
+  "request_hash": "76d7ce33f2de",
+  "collected_at": "2026-12-10T23:40:22.272Z",
+  "pages_fetched": [
+    "https://oddsonbarra.com/",
+    "https://oddsonfishingadventures.com/",
+    "https://www.bulletproofcharters.com.au/",
+    "https://www.adrenalinecharterscairns.com.au/",
+    "https://www.adrenalinecharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://oddsonbarra.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://oddsonfishingadventures.com/",
+      "status": 200,
+      "final_url": "https://oddsonfishingadventures.com/",
+      "bytes": 27530
+    },
+    {
+      "page": "https://www.bulletproofcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.adrenalinecharterscairns.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.adrenalinecharters.com/",
+      "status": 403,
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=adrenalinecharters.com",
+      "bytes": 5606
+    }
+  ]
+}
