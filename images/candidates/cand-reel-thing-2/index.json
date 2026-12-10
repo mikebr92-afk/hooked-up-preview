@@ -1,0 +1,410 @@
+{
+  "slug": "cand-reel-thing-2",
+  "request_hash": "11c0529acfac",
+  "collected_at": "2026-12-10T23:39:56.597Z",
+  "pages_fetched": [
+    "https://www.thereelthing.com.au/",
+    "https://www.reelthingfishingcharters.com.au/",
+    "https://reelthingcharters.com/",
+    "https://www.thereelthing.com.au/about",
+    "https://www.thereelthing.com.au/prices",
+    "https://www.thereelthing.com.au/contact",
+    "https://www.thereelthing.com.au/gallery"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1298,
+      "original": "4275x2775",
+      "source": "https://static.wixstatic.com/media/1ab336_bc427bb66f1b43c5a16610a7da307148%7Emv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1496,
+      "original": "2178x1629",
+      "source": "https://static.wixstatic.com/media/1ab336_de3b77ebb1484e4ea6c93a28ab50a841~mv2.png",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 960,
+      "height": 720,
+      "original": "960x720",
+      "source": "https://static.wixstatic.com/media/1ab336_91fb8315c72a453badd0ed82fe4f901f~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 709,
+      "height": 531,
+      "original": "709x531",
+      "source": "https://static.wixstatic.com/media/1ab336_c31bbf9bb40144baa3d6490545b866b5~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 709,
+      "height": 945,
+      "original": "709x945",
+      "source": "https://static.wixstatic.com/media/1ab336_8069a4633b1847b5a98e9a62868fdcd0~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1920,
+      "height": 1080,
+      "original": "1920x1080",
+      "source": "https://static.wixstatic.com/media/1ab336_dcec41c84bbb47f9ad559a8559b13643f000.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 709,
+      "height": 531,
+      "original": "709x531",
+      "source": "https://static.wixstatic.com/media/1ab336_9b0bbe7c4bea4523b52656b5957fa496~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 709,
+      "height": 531,
+      "original": "709x531",
+      "source": "https://static.wixstatic.com/media/1ab336_f076395596964d0283ab168e82f32d73~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1536x2048",
+      "source": "https://static.wixstatic.com/media/1ab336_380a6fa501ef40ad9abd66985e939474~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1359,
+      "height": 719,
+      "original": "1359x719",
+      "source": "https://static.wixstatic.com/media/1ab336_2753a6de0c734d36a1ee468f6fc6311b~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "4032x3024",
+      "source": "https://static.wixstatic.com/media/1ab336_7b0b1e83e93c4c2ea6f93cc54d1a7be3~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "4032x3024",
+      "source": "https://static.wixstatic.com/media/1ab336_4a84e67d1fcd443aa0f0775006878fa2~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 709,
+      "height": 945,
+      "original": "709x945",
+      "source": "https://static.wixstatic.com/media/1ab336_bfde8933353f47d3897ad59f5dd61a96%7Emv2.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 709,
+      "height": 420,
+      "original": "709x420",
+      "source": "https://static.wixstatic.com/media/1ab336_9b0bbe7c4bea4523b52656b5957fa496~mv2.jpg/v1/fill/w_709,h_420,al_c,q_80,enc_avif,quality_auto/20211215_195322.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 709,
+      "height": 420,
+      "original": "709x420",
+      "source": "https://static.wixstatic.com/media/1ab336_f076395596964d0283ab168e82f32d73~mv2.jpg/v1/fill/w_709,h_420,al_c,q_80,enc_avif,quality_auto/146917335_1636415636565641_273433584882384375_n.jpg",
+      "page": "https://www.thereelthing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "4032x3024",
+      "source": "https://static.wixstatic.com/media/1ab336_458eb20c0126487ca6bad341490fe99c~mv2.jpg",
+      "page": "https://www.thereelthing.com.au/about",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.thereelthing.com.au/",
+      "status": 200,
+      "final_url": "https://www.thereelthing.com.au/",
+      "bytes": 883669
+    },
+    {
+      "page": "https://www.reelthingfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelthingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.thereelthing.com.au/about",
+      "status": 200,
+      "final_url": "https://www.thereelthing.com.au/about",
+      "bytes": 629218
+    },
+    {
+      "page": "https://www.thereelthing.com.au/prices",
+      "status": 200,
+      "final_url": "https://www.thereelthing.com.au/prices",
+      "bytes": 657453
+    },
+    {
+      "page": "https://www.thereelthing.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.thereelthing.com.au/contact",
+      "bytes": 670734
+    },
+    {
+      "page": "https://www.thereelthing.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.thereelthing.com.au/gallery",
+      "bytes": 652899
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/1ab336_bc427bb66f1b43c5a16610a7da307148%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1ab336_bc427bb66f1b43c5a16610a7da307148%7Emv2.jpg"
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/1ab336_bc427bb66f1b43c5a16610a7da307148~mv2.jpg"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01ab6619093f45388d66736ec22e5885.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "error": "too small 201x201"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_ba81fdf63b4d48048bd3fabd9c7b88fc~mv2.jpg",
+      "error": "too small 775x385"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_ba81fdf63b4d48048bd3fabd9c7b88fc~mv2.jpg/v1/fill/w_185,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_ba81fdf63b4d48048bd3fabd9c7b88fc~mv2.jpg",
+      "error": "too small 185x92"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_06d856181c0d4474bc70d3ead6cb0fa6~mv2.png",
+      "error": "too small 431x423"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_06d856181c0d4474bc70d3ead6cb0fa6~mv2.png/v1/fill/w_330,h_324,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screen%20Shot%202022-11-07%20at%2018_17_21.png",
+      "error": "too small 330x324"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "error": "too small 201x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png",
+      "error": "too small 201x201"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "error": "too small 201x201"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_18,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "error": "too small 18x18"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/Untitled%202.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/01ab6619093f45388d66736ec22e5885.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/20211215_195322.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/146917335_1636415636565641_273433584882384375_n.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/Screen%20Shot%202022-11-07%20at%2018_17_21.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.thereelthing.com.au/quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_bfde8933353f47d3897ad59f5dd61a96%7Emv2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/1ab336_bfde8933353f47d3897ad59f5dd61a96%7Emv2.jpg",
+      "error": "too small 32x32"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_bfde8933353f47d3897ad59f5dd61a96%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ab336_bfde8933353f47d3897ad59f5dd61a96%7Emv2.jpg",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_de3b77ebb1484e4ea6c93a28ab50a841~mv2.png/v1/fill/w_84,h_63,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled%202.png",
+      "error": "too small 84x63"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_de3b77ebb1484e4ea6c93a28ab50a841~mv2.png/v1/fill/w_168,h_126,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled%202.png",
+      "error": "too small 168x126"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01ab6619093f45388d66736ec22e5885.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_91fb8315c72a453badd0ed82fe4f901f~mv2.jpg/v1/fill/w_58,h_44,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_91fb8315c72a453badd0ed82fe4f901f~mv2.jpg",
+      "error": "too small 58x44"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_c31bbf9bb40144baa3d6490545b866b5~mv2.jpg/v1/fill/w_59,h_44,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_c31bbf9bb40144baa3d6490545b866b5~mv2.jpg",
+      "error": "too small 59x44"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_8069a4633b1847b5a98e9a62868fdcd0~mv2.jpg/v1/fill/w_59,h_78,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_8069a4633b1847b5a98e9a62868fdcd0~mv2.jpg",
+      "error": "too small 59x78"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_dcec41c84bbb47f9ad559a8559b13643f000.jpg/v1/fill/w_59,h_33,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_dcec41c84bbb47f9ad559a8559b13643f000.jpg",
+      "error": "too small 59x33"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_9b0bbe7c4bea4523b52656b5957fa496~mv2.jpg/v1/fill/w_370,h_219,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20211215_195322.jpg",
+      "error": "too small 370x219"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_f076395596964d0283ab168e82f32d73~mv2.jpg/v1/fill/w_370,h_219,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/146917335_1636415636565641_273433584882384375_n.jpg",
+      "error": "too small 370x219"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_380a6fa501ef40ad9abd66985e939474~mv2.jpg/v1/fill/w_105,h_139,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_380a6fa501ef40ad9abd66985e939474~mv2.jpg",
+      "error": "too small 105x139"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_2753a6de0c734d36a1ee468f6fc6311b~mv2.jpg/v1/fill/w_147,h_78,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_2753a6de0c734d36a1ee468f6fc6311b~mv2.jpg",
+      "error": "too small 147x78"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_7b0b1e83e93c4c2ea6f93cc54d1a7be3~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_7b0b1e83e93c4c2ea6f93cc54d1a7be3~mv2.jpg",
+      "error": "too small 147x110"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_4a84e67d1fcd443aa0f0775006878fa2~mv2.jpg/v1/fill/w_88,h_66,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1ab336_4a84e67d1fcd443aa0f0775006878fa2~mv2.jpg",
+      "error": "too small 88x66"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/1ab336_06d856181c0d4474bc70d3ead6cb0fa6~mv2.png/v1/fill/w_517,h_508,al_c,lg_1,q_85,enc_avif,quality_auto/Screen%20Shot%202022-11-07%20at%2018_17_21.png",
+      "error": "too small 517x508"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_2533d1d4c31245408717d17b946bc8d8~mv2.png",
+      "error": "too small 36x36"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_36,h_36,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "error": "too small 36x36"
+    }
+  ]
+}

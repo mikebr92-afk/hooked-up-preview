@@ -1,0 +1,94 @@
+{
+  "slug": "fbvic-disc-mpg2",
+  "request_hash": "e21191d96840",
+  "collected_at": "2026-12-10T23:39:22.872Z",
+  "pages_fetched": [
+    "https://www.melbourneplaygrounds.com.au/sorrento-fishing-charters-sorrento",
+    "https://www.melbourneplaygrounds.com.au/proline-fishing-charters-sorrento",
+    "https://www.melbourneplaygrounds.com.au/joe-farr-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/timeout-fishing-charters-rye",
+    "https://www.melbourneplaygrounds.com.au/hoookn-adventures-multiple-locations",
+    "https://www.melbourneplaygrounds.com.au/gotta-love-fishing-st-kilda-werribee-south",
+    "https://www.melbourneplaygrounds.com.au/island-offshore-charters-san-remo",
+    "https://www.melbourneplaygrounds.com.au/ace-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington",
+    "https://www.melbourneplaygrounds.com.au/game-and-recreational-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-regional",
+    "https://www.melbourneplaygrounds.com.au/rip-charters-sorrento"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/sorrento-fishing-charters-sorrento",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/sorrento-fishing-charters-sorrento",
+      "bytes": 49061
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/proline-fishing-charters-sorrento",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/proline-fishing-charters-sorrento",
+      "bytes": 48595
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/joe-farr-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/joe-farr-fishing-charters",
+      "bytes": 51372
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/timeout-fishing-charters-rye",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/timeout-fishing-charters-rye",
+      "bytes": 48903
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/hoookn-adventures-multiple-locations",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/hoookn-adventures-multiple-locations",
+      "bytes": 49516
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/gotta-love-fishing-st-kilda-werribee-south",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/gotta-love-fishing-st-kilda-werribee-south",
+      "bytes": 50010
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/island-offshore-charters-san-remo",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/island-offshore-charters-san-remo",
+      "bytes": 49227
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/ace-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/ace-fishing-charters",
+      "bytes": 48309
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington",
+      "bytes": 49768
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/game-and-recreational-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/game-and-recreational-fishing-charters",
+      "bytes": 48329
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-regional",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-regional",
+      "bytes": 54836
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/rip-charters-sorrento",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/rip-charters-sorrento",
+      "bytes": 49388
+    }
+  ]
+}

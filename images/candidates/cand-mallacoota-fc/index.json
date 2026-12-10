@@ -1,0 +1,24 @@
+{
+  "slug": "cand-mallacoota-fc",
+  "request_hash": "07787d0dc1a1",
+  "collected_at": "2026-12-10T23:39:42.784Z",
+  "pages_fetched": [
+    "https://www.mallacootafishingcharters.com/",
+    "https://mallacootafishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mallacootafishingcharters.com/",
+      "status": 200,
+      "final_url": "https://www.mallacootafishingcharters.com/",
+      "bytes": 65785
+    },
+    {
+      "page": "https://mallacootafishingcharters.com/",
+      "status": 200,
+      "final_url": "https://mallacootafishingcharters.com/",
+      "bytes": 65785
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "slug": "cand-orca-2",
+  "request_hash": "7d0febca394a",
+  "collected_at": "2026-12-10T23:39:58.550Z",
+  "pages_fetched": [
+    "https://www.orcachartersmelbourne.com.au/",
+    "https://www.orcafishingcharters.com/",
+    "https://orcacharters.com/",
+    "https://orcacharters.com/index.html",
+    "https://orcacharters.com/charterCompany.html",
+    "https://orcacharters.com/bahaBoat.html",
+    "https://orcacharters.com/driftBoat.html",
+    "https://orcacharters.com/walleyeBoat.html",
+    "https://orcacharters.com/river.html",
+    "https://orcacharters.com/lake.html",
+    "https://orcacharters.com/wading.html",
+    "https://orcacharters.com/custom.html"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 800,
+      "height": 600,
+      "original": "800x600",
+      "source": "https://orcacharters.com/assets/img/baha/2024baha.jpg",
+      "page": "https://orcacharters.com/bahaBoat.html",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.orcachartersmelbourne.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.orcafishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://orcacharters.com/",
+      "status": 200,
+      "final_url": "https://orcacharters.com/",
+      "bytes": 14631
+    },
+    {
+      "page": "https://orcacharters.com/index.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/index.html",
+      "bytes": 14631
+    },
+    {
+      "page": "https://orcacharters.com/charterCompany.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/charterCompany.html",
+      "bytes": 10958
+    },
+    {
+      "page": "https://orcacharters.com/bahaBoat.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/bahaBoat.html",
+      "bytes": 11465
+    },
+    {
+      "page": "https://orcacharters.com/driftBoat.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/driftBoat.html",
+      "bytes": 11678
+    },
+    {
+      "page": "https://orcacharters.com/walleyeBoat.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/walleyeBoat.html",
+      "bytes": 11752
+    },
+    {
+      "page": "https://orcacharters.com/river.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/river.html",
+      "bytes": 11688
+    },
+    {
+      "page": "https://orcacharters.com/lake.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/lake.html",
+      "bytes": 12024
+    },
+    {
+      "page": "https://orcacharters.com/wading.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/wading.html",
+      "bytes": 10832
+    },
+    {
+      "page": "https://orcacharters.com/custom.html",
+      "status": 200,
+      "final_url": "https://orcacharters.com/custom.html",
+      "bytes": 9486
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/youtube.png",
+      "error": "too small 144x60"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/facebook.png",
+      "error": "too small 80x80"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/07.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/02.jpg",
+      "error": "too small 1000x370"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/03.jpg",
+      "error": "too small 1000x370"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/04.jpg",
+      "error": "too small 1000x370"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/05.jpg",
+      "error": "too small 1000x370"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/slideshow/06.jpg",
+      "error": "too small 1000x370"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/baha.jpg",
+      "error": "too small 230x200"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/drift.jpg",
+      "error": "too small 230x200"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/home/walleye.jpg",
+      "error": "too small 230x200"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/charter/captJeff.jpg",
+      "error": "too small 600x348"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/drift/drift2.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/walleye/walleyeboat.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/river/01.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/river/02.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/river/03.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/river/04.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/river/05.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/01.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/02.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/03.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/04.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/05.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/06.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/lake/07.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/wading/01.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/wading/02.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/wading/03.jpg",
+      "error": "too small 700x350"
+    },
+    {
+      "image": "https://orcacharters.com/assets/img/custom/custom.jpg",
+      "error": "too small 750x350"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "cand-pelagics-2",
+  "request_hash": "c4831346f255",
+  "collected_at": "2026-12-10T23:39:39.510Z",
+  "pages_fetched": [
+    "https://pelagicscharters.com.au/sitemap.xml",
+    "https://pelagicscharters.com.au/about",
+    "https://pelagicscharters.com.au/charters",
+    "https://pelagicscharters.com.au/faq"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://pelagicscharters.com.au/sitemap.xml",
+      "status": 404,
+      "final_url": "https://pelagicscharters.com.au/sitemap.xml",
+      "bytes": 0
+    },
+    {
+      "page": "https://pelagicscharters.com.au/about",
+      "status": 200,
+      "final_url": "https://pelagicscharters.com.au/about",
+      "bytes": 9829
+    },
+    {
+      "page": "https://pelagicscharters.com.au/charters",
+      "status": 200,
+      "final_url": "https://pelagicscharters.com.au/charters",
+      "bytes": 9829
+    },
+    {
+      "page": "https://pelagicscharters.com.au/faq",
+      "status": 200,
+      "final_url": "https://pelagicscharters.com.au/faq",
+      "bytes": 9829
+    }
+  ]
+}

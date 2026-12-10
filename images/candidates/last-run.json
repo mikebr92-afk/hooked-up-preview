@@ -1,59 +1,83 @@
 {
-  "finished_at": "2026-12-10T23:35:25.902Z",
+  "finished_at": "2026-12-10T23:39:58.550Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
-      "candidates": 0,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "cand-reel-thing",
+      "skipped": true
+    },
+    {
+      "slug": "cand-twilight",
+      "skipped": true
+    },
+    {
+      "slug": "cand-major-look",
+      "skipped": true
+    },
+    {
+      "slug": "cand-freetime",
+      "skipped": true
+    },
+    {
+      "slug": "cand-fin-chaser",
+      "skipped": true
+    },
+    {
+      "slug": "cand-orca",
+      "skipped": true
+    },
+    {
+      "slug": "cand-how-many",
+      "skipped": true
+    },
+    {
+      "slug": "cand-pelagics",
+      "skipped": true
+    },
+    {
+      "slug": "cand-kraken",
+      "skipped": true
+    },
+    {
+      "slug": "cand-sorrento",
+      "skipped": true
+    },
+    {
+      "slug": "fbvic-disc-mpg2",
+      "candidates": 0,
+      "pages": 12
+    },
+    {
+      "slug": "cand-fin-chaser-2",
+      "candidates": 16,
+      "pages": 5
+    },
+    {
+      "slug": "cand-pelagics-2",
       "candidates": 0,
       "pages": 4
     },
     {
-      "slug": "cand-twilight",
-      "candidates": 1,
-      "pages": 12
-    },
-    {
-      "slug": "cand-major-look",
+      "slug": "cand-freetime-2",
       "candidates": 0,
       "pages": 3
     },
     {
-      "slug": "cand-freetime",
-      "candidates": 1,
-      "pages": 3
-    },
-    {
-      "slug": "cand-fin-chaser",
-      "candidates": 16,
-      "pages": 12
-    },
-    {
-      "slug": "cand-orca",
+      "slug": "cand-mallacoota-fc",
       "candidates": 0,
       "pages": 2
     },
     {
-      "slug": "cand-how-many",
+      "slug": "cand-reel-thing-2",
       "candidates": 16,
       "pages": 7
     },
     {
-      "slug": "cand-pelagics",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "cand-kraken",
-      "candidates": 5,
-      "pages": 9
-    },
-    {
-      "slug": "cand-sorrento",
-      "candidates": 16,
+      "slug": "cand-orca-2",
+      "candidates": 1,
       "pages": 12
     }
   ]
