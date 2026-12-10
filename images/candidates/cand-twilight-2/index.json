@@ -1,0 +1,129 @@
+{
+  "slug": "cand-twilight-2",
+  "request_hash": "a413fa08131d",
+  "collected_at": "2026-12-10T23:49:18.352Z",
+  "pages_fetched": [
+    "https://twilightfishingcharters.com.au/sitemap.xml",
+    "https://twilightfishingcharters.com.au/photo-gallery",
+    "https://twilightfishingcharters.com.au/fishing-licence"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 901,
+      "original": "2560x1153",
+      "source": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20251216_213710_Original.jpeg",
+      "page": "https://twilightfishingcharters.com.au/photo-gallery",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://twilightfishingcharters.com.au/sitemap.xml",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/sitemap.xml",
+      "bytes": 375
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/photo-gallery",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/photo-gallery",
+      "bytes": 136628
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/fishing-licence",
+      "status": 404,
+      "final_url": "https://twilightfishingcharters.com.au/fishing-licence",
+      "bytes": 90911
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260108_193254_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x422"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260108_213111_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x167"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260111_202648_Original-ec86f29.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x221"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20251121_175505-4067826.jpg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x228"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/att.v2W3AicBJ22hTXCq7NKmvaXQHt836xpFoMuBNUYJ2.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x555"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/att.T3pmMHMQ-ylH4iKh_d0upS0PUItamEL-QJp1IkUEh.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:370,cg:true",
+      "error": "too small 370x266"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/att.LI5D5VLTxIcHAQ6S-Dtk_wZ7oVALpPc5MO0CN0gSM.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x268"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/IMG_0031.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x220"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260129_150010_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x480"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260125_162840_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x789"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260125_163222_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x541"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260126_152029_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x253"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260130_140215_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x823"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260215_150712_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x617"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260125_162643_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x722"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260125_162954_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x870"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260207_111621_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x664"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260210_210452_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x593"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/IMG_0024.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x263"
+    },
+    {
+      "image": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20260127_132724_Original.jpeg/:/rs=w:370,cg:true,m",
+      "error": "too small 370x563"
+    },
+    {
+      "image": "https://twilightfishingcharters.com.au/m",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "cg:true",
+      "error": "fetch failed"
+    }
+  ]
+}

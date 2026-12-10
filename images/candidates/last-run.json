@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:47:23.303Z",
+  "finished_at": "2026-12-10T23:49:18.481Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
@@ -135,21 +135,27 @@
     },
     {
       "slug": "cand-freetime-5",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "lead-bagout",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "lead-reeltime",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "lead-magnet",
+      "skipped": true
+    },
+    {
+      "slug": "cand-twilight-2",
+      "candidates": 1,
+      "pages": 3
+    },
+    {
+      "slug": "cand-kraken-2",
       "candidates": 0,
       "pages": 1
     }
