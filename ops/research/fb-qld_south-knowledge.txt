@@ -1,0 +1,71 @@
+QLD SOUTH - FISHINGBOOKER GAP SWEEP: KNOWLEDGE UPDATES (checked 2026-12-10)
+For ops/states/qld.md. Research text and photo candidates are on branch operator-images/state-qld-south-fb under
+research/fbq-*/ and images/candidates/fbq-*/ (plus beach-shack-charters/).
+
+NEW LISTINGS (listings.json, all gold-coast)
+- paradise-fishing-charters-gold-coast: Paradise Fishing Charters, 1 Muriel Henchman Dr, Main Beach; 52 ft Westcoaster;
+  shared 5/7/9 h at $220/$270/$320 pp. FishingBooker 11500 (4.6, 34 reviews). Home page lists Dec 2026 / Jan 2027 trip dates.
+- wild-thing-fishing-charters-gold-coast: Wild Thing Fishing Charters, Broadwater Parklands, Marine Parade, Southport;
+  30 ft Shark Cat; mixed 5 h $220 pp (min 7), 7 h $270 pp, private 5/7/9 h $2,100/$2,600/$3,100. FishingBooker 39354
+  (4.6, 80 reviews; reviews dated Dec 2025 and Jun 2026). Own blog posts Jun-Jul 2026.
+- beachcomber-charters-gold-coast: Beachcomber Charters, Howard Street boat ramp, Runaway Bay; 8.86 m aluminium boat;
+  Broadwater shared from $100, private $850-$1,000, offshore $200 pp / $1,200 private. NOT confirmed on FishingBooker:
+  added on its own merits (new owners Dave and Belinda since 2025; July 2026 products). Owner may drop it if only
+  FishingBooker operators are wanted.
+- Gold Coast goes from 3 to 6 listings.
+
+DUPLICATES FOUND (FishingBooker names that are already listed under another name; do NOT add)
+- "Noosa Charters - Wild Thing 2" (FB 2574, 4.4 from 169) = noosacharters.com, run by Noosa Watersports from the same
+  jetty (256 Gympie Tce) as the listed Noosa Bluewater Charters (which names Wild Thing as one of its three boats).
+  noosacharters.com shows $260 / $315 / $365 for 5 / 7 / 9 h (owner may want it in Noosa Bluewater's same_as and a
+  price check against that listing). One June 2026 FB review (2.3/5) complains about undersized fish used as bait.
+- "Fishing Offshore Noosa - Trekka 2" (FB 2577, 4.3 from ~94) = Noosa Bluewater's boat Trekka 2.
+- "Deep Sea Fishing Co. Sunshine Coast" (FB 33895) = second FB listing of the listed Deep Sea Fishing Co. Noosa.
+- "What A Catch Mooloolaba", "BK's Gold Coast Fishing Charters", "Salty Fishing Charters" (Pelican Waters),
+  "Fish The Deep", "Hooker 1" are already listed. Hooker 1's FB listing says it cannot accept reservations there.
+- Top Gear (FB 13178, 4.7 from 232) is popular on FB but is on do-not-add. Not added.
+
+FISHINGBOOKER COVERAGE BY AREA (what the search results show)
+- Gold Coast: FB shows ~8 charters; all are now listed, held or do-not-add.
+- Sunshine Coast / Noosa / Caloundra / Bribie: every popular FB charter is already listed except Fishing Smooth Water (held).
+- Brisbane / Moreton Bay: FB's 13-14 "Brisbane" charters are mostly Noosa and Gold Coast boats; only Brisbane
+  Sportfishing (Cleveland, just listed) is local and new (held).
+- Rainbow Beach / Tin Can Bay: FB shows 5, all Noosa boats. Hervey Bay: no FB listing tied to Urangan could be identified.
+- Bundaberg, Gladstone, Yeppoon, Agnes Water/1770, Burnett Heads: no FishingBooker charters at all.
+- Jumpinpin and Redcliffe: no FB pages or charters. Coolangatta/Tweed: FB pages only show Gold Coast boats and
+  Reef & River (held); Tweed Heads is NSW.
+
+AGNES WATER & 1770 (top-prize gap): NOT FILLED
+- No FishingBooker operator. Fishing Offshore 1770 is still QICA-only with no phone. Reef Fishing Charters 1770 (boat
+  sold) and 1770 Creek2Reef (closed) remain out. Hooked On 1770 is still the only listing.
+- Suggest the owner phones the Agnes Water Visitor Information Centre / 1770 Marina for Fishing Offshore 1770's number.
+
+HELD / LEADS (held.json, with phones where published)
+- Discovery Fishing Charters (Gold Coast): FB 647, 4.2 from 114, reviews Oct 2025. No own site or socials found. Needs a
+  site or Facebook link from the operator.
+- Gold Coast Fishing Tours (Runaway Bay, skipper Vincent): FB 31583, 4.9 from 123. FB-only.
+- Reef & River Charters (Main Beach, Shaun Austin): FB 46011, 4.9 from 8. Still FB-only.
+- Fishing Smooth Water (Mooloolaba, Steve Wilkes): [phone redacted]. FB 13162, 4.8 from 38; newest dated FB review is
+  Mar 2025 (an operator cancellation). Site (c) 2024. Phone to confirm, then list.
+- Brisbane Sportfishing (Ben): [phone redacted]. Premium GT/lure charters, $850 half day / $1,300 full day for up to 3;
+  6.6 m Bonito 660 "SEA 3PO". No dated evidence. Phone to confirm.
+- Beach Shack Fishing Charters (Sandstone Point): [phone redacted]. Website "Coming Soon"; its boat "Prospector" name now
+  appears on What A Catch at Mooloolaba (sold?). Probably stopped.
+- Big Dolphin Fishing Charters (Tin Can Bay, Rick): PlaySport only, dead business.site page.
+- Get Hooked Fishing Charters (Urangan) and MV Princess II (Urangan): directory-only leads.
+- Gladstone Fishing Charters & Eco Tours: QICA page returned 502 twice; still unchecked.
+
+WATCHLIST (FishingBooker 2025-26 evidence)
+- Night Crossing, Kanimbla, MV Mikat, Hooked On 1770: none of the four has a FishingBooker listing; no 2025-26 FB
+  review evidence found. Only a PlaySport directory entry for MV Night Crossing (undated). Status unchanged; the phone
+  checks recommended in round 5 still stand.
+
+PHOTO CONCERN
+- Paradise Fishing Charters' 2021 "IMG_28xx" photos (and a Kawasaki-shirt mahi mahi shot) come from the same shoot as a
+  photo on Wild Thing Fishing Charters' site (IMG_2827-1, also uploaded Nov 2021). Both sites may share a web developer or
+  a history. Those photos are not used; Paradise's listing uses its 2015-16 uploads only. Paradise's testimonials also look
+  generic (one names "Gone Fishing Charters"), so none are quoted.
+
+NO NEW HOT SPOTS. All three listings use gold-coast, so no new-hotspots.json or guides.json.
+
+SEARCH BUDGET: 35 of 40 WebSearches used.

@@ -212,7 +212,7 @@ RESEARCH
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-07 from data/operators.json: 49 live listings._
+_Generated 2026-12-10 from data/operators.json: 52 live listings._
 
 ### Cairns (`cairns`) — 6 listings, page live
 - `cairns-reef-fishing` — Cairns Reef Fishing · Marlin Marina, Cairns · https://www.cairnsreeffishing.com.au/ · checked 2026-10-29
@@ -221,6 +221,14 @@ _Generated 2026-12-07 from data/operators.json: 49 live listings._
 - `fnq-fishing-adventures-cairns` — FNQ Fishing Adventures · Cairns · https://www.fnqfishingadventures.com.au/ · checked 2026-10-29
 - `tropic-barra-adventures-cairns` — Tropic Barra Adventures · Cairns · https://www.tropicbarraadventures.com.au/ · checked 2026-10-29
 - `tropical-sportfisher-cairns` — Tropical Sportfisher · Cairns · https://www.tropicalsportfisher.com/ · checked 2026-10-29
+
+### Gold Coast (`gold-coast`) — 6 listings, page live
+- `beachcomber-charters-gold-coast` — Beachcomber Charters · Runaway Bay, Gold Coast · https://www.beachcombercharters.com.au/ · checked 2026-12-10
+- `bks-gold-coast-fishing-charters` — BKs Gold Coast Fishing Charters · Runaway Bay, Gold Coast · https://bksfishing.com.au/ · checked 2026-10-29
+- `fish-the-deep-charters` — Fish The Deep Charters · Main Beach, Gold Coast · https://www.fishthedeep.com/ · checked 2026-10-29
+- `hooker-1-fishing-charters-gold-coast` — Hooker 1 Fishing Charters · Main Beach, Gold Coast · https://goldcoastfishingtrips.net.au/ · checked 2026-10-29
+- `paradise-fishing-charters-gold-coast` — Paradise Fishing Charters · Main Beach, Gold Coast · https://paradisefishingcharters.com.au/ · checked 2026-12-10
+- `wild-thing-fishing-charters-gold-coast` — Wild Thing Fishing Charters · Southport, Gold Coast · https://wildthingfishingcharters.com.au/ · checked 2026-12-10
 
 ### Brisbane & Moreton Bay (`brisbane`) — 4 listings, page live
 - `brisbane-fishing-tour` — Brisbane Fishing Tour · Manly, Brisbane & Moreton Bay · https://www.brisbanefishingtour.com.au/ · checked 2026-10-29
@@ -244,11 +252,6 @@ _Generated 2026-12-07 from data/operators.json: 49 live listings._
 - `eastern-voyager-gladstone` — Eastern Voyager · Gladstone · https://easternvoyager.com.au/ · checked 2026-10-29
 - `mv-mikat-charters-gladstone` — MV Mikat Charters · Gladstone · https://mikatcharters.com.au/ · checked 2026-10-29
 - `night-crossing-fishing-adventures-gladstone` — Night Crossing Fishing Adventures · Gladstone · https://nightcrossing.com.au/ · checked 2026-10-29
-
-### Gold Coast (`gold-coast`) — 3 listings, page live
-- `bks-gold-coast-fishing-charters` — BKs Gold Coast Fishing Charters · Runaway Bay, Gold Coast · https://bksfishing.com.au/ · checked 2026-10-29
-- `fish-the-deep-charters` — Fish The Deep Charters · Main Beach, Gold Coast · https://www.fishthedeep.com/ · checked 2026-10-29
-- `hooker-1-fishing-charters-gold-coast` — Hooker 1 Fishing Charters · Main Beach, Gold Coast · https://goldcoastfishingtrips.net.au/ · checked 2026-10-29
 
 ### Hinchinbrook & Lucinda (`hinchinbrook`) — 3 listings, page live
 - `ian-moody-sportfishing-charters` — Ian Moody Sportfishing Charters · Cardwell, Hinchinbrook & Lucinda · https://www.facebook.com/Ian-Moody-Sportfishing-Charters-1906230329651429/ · checked 2026-10-29
