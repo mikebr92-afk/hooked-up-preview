@@ -1,0 +1,45 @@
+{
+ "requests": [
+  {
+   "slug": "sydney-harbour-fishing-tours",
+   "pages": [
+    "https://www.sydneyharbourfishingtours.com.au/aboutus.html",
+    "https://www.sydneyharbourfishingtours.com.au/faq.html",
+    "https://www.sydneyharbourfishingtours.com.au/legal.html",
+    "https://www.sydneyharbourfishingtours.com.au/vouchers.html",
+    "https://www.sydneyharbourfishingtours.com.au/skipperhire.html",
+    "https://www.sydneyharbourfishingtours.com.au/news.html"
+   ],
+   "follow": false,
+   "force": true,
+   "text": true,
+   "max": 16
+  },
+  {
+   "slug": "sheriff-charters-narooma",
+   "pages": [
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters/five-hour-morning-reef-fish"
+   ],
+   "follow": false,
+   "force": true,
+   "text": true,
+   "max": 16
+  },
+  {
+   "slug": "fishing-with-a-local",
+   "pages": [
+    "https://fishingwithalocal.com.au/all-services/holiday-experiences/",
+    "https://fishingwithalocal.com.au/all-services/advanced-fishing/",
+    "https://fishingwithalocal.com.au/all-services/kids-school-events/",
+    "https://fishingwithalocal.com.au/all-services/family-fishing/",
+    "https://fishingwithalocal.com.au/all-services/corp-govt-fishing/",
+    "https://widgets.bokun.io/online-sales/ac9a937a-8acc-455c-893b-01b37774eb7c/product-list/107677",
+    "https://fishingwithalocal.com.au/in-the-media/"
+   ],
+   "follow": false,
+   "force": true,
+   "text": true,
+   "max": 16
+  }
+ ]
+}
