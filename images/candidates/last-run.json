@@ -1,35 +1,44 @@
 {
-  "finished_at": "2026-12-10T23:40:06.943Z",
+  "finished_at": "2026-12-10T23:42:31.004Z",
   "summary": [
     {
       "slug": "sydney-harbour-fishing-tours",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "sheriff-charters-narooma",
-      "candidates": 9,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "bermagui-broadbill-fishing-charters",
-      "candidates": 16,
-      "pages": 5
+      "skipped": true
+    },
+    {
+      "slug": "fishing-with-a-local",
+      "skipped": true
+    },
+    {
+      "slug": "shoki-charters",
+      "skipped": true
+    },
+    {
+      "slug": "warrigal-fishing-charters",
+      "skipped": true
+    },
+    {
+      "slug": "sydney-harbour-fishing-tours",
+      "candidates": 0,
+      "pages": 6
+    },
+    {
+      "slug": "sheriff-charters-narooma",
+      "candidates": 2,
+      "pages": 1
     },
     {
       "slug": "fishing-with-a-local",
       "candidates": 16,
-      "pages": 10
-    },
-    {
-      "slug": "shoki-charters",
-      "candidates": 16,
-      "pages": 10
-    },
-    {
-      "slug": "warrigal-fishing-charters",
-      "candidates": 16,
-      "pages": 1
+      "pages": 7
     },
     {
       "slug": "probe-sheriff",

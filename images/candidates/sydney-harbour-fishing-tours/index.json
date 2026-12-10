@@ -1,164 +1,84 @@
 {
   "slug": "sydney-harbour-fishing-tours",
-  "request_hash": "0fefb592abb4",
-  "collected_at": "2026-12-10T23:36:08.878Z",
+  "request_hash": "92ed68005de5",
+  "collected_at": "2026-12-10T23:41:59.080Z",
   "pages_fetched": [
-    "https://www.sydneyharbourfishingtours.com.au/",
-    "https://www.sydneyharbourfishingtours.com.au/index.html",
-    "https://www.sydneyharbourfishingtours.com.au/charters.html",
-    "https://www.sydneyharbourfishingtours.com.au/inshore.html",
-    "https://www.sydneyharbourfishingtours.com.au/offshore.html",
-    "https://www.sydneyharbourfishingtours.com.au/singlestrips.html",
-    "https://www.sydneyharbourfishingtours.com.au/kidsfishing.html",
-    "https://www.sydneyharbourfishingtours.com.au/corporatedays.html",
-    "https://www.sydneyharbourfishingtours.com.au/tailoredtrips.html",
-    "https://www.sydneyharbourfishingtours.com.au/contactus.html"
+    "https://www.sydneyharbourfishingtours.com.au/aboutus.html",
+    "https://www.sydneyharbourfishingtours.com.au/faq.html",
+    "https://www.sydneyharbourfishingtours.com.au/legal.html",
+    "https://www.sydneyharbourfishingtours.com.au/vouchers.html",
+    "https://www.sydneyharbourfishingtours.com.au/skipperhire.html",
+    "https://www.sydneyharbourfishingtours.com.au/news.html"
   ],
   "candidates": [],
   "log": [
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/",
+      "page": "https://www.sydneyharbourfishingtours.com.au/aboutus.html",
       "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/",
-      "bytes": 9928
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/aboutus.html",
+      "bytes": 7790
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/index.html",
+      "page": "https://www.sydneyharbourfishingtours.com.au/faq.html",
       "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/index.html",
-      "bytes": 9928
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/faq.html",
+      "bytes": 7343
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/charters.html",
+      "page": "https://www.sydneyharbourfishingtours.com.au/legal.html",
       "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/charters.html",
-      "bytes": 9330
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/legal.html",
+      "bytes": 13638
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/inshore.html",
+      "page": "https://www.sydneyharbourfishingtours.com.au/vouchers.html",
       "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/inshore.html",
-      "bytes": 8560
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/vouchers.html",
+      "bytes": 8182
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/offshore.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/offshore.html",
-      "bytes": 9336
+      "page": "https://www.sydneyharbourfishingtours.com.au/skipperhire.html",
+      "status": 404,
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/skipperhire.html",
+      "bytes": 796
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/singlestrips.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/singlestrips.html",
-      "bytes": 7657
+      "page": "https://www.sydneyharbourfishingtours.com.au/news.html",
+      "status": 404,
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/news.html",
+      "bytes": 796
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/kidsfishing.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/kidsfishing.html",
-      "bytes": 8714
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/stuart.jpg",
+      "error": "too small 193x150"
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/corporatedays.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/corporatedays.html",
-      "bytes": 8576
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/seamus.jpg",
+      "error": "too small 192x151"
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/tailoredtrips.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/tailoredtrips.html",
-      "bytes": 8511
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/marybeth.jpg",
+      "error": "too small 200x117"
     },
     {
-      "page": "https://www.sydneyharbourfishingtours.com.au/contactus.html",
-      "status": 200,
-      "final_url": "https://www.sydneyharbourfishingtours.com.au/contactus.html",
-      "bytes": 7626
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/slide-1a.jpg",
-      "error": "too small 351x215"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/slide-2a.jpg",
-      "error": "too small 351x214"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/slide-3a.jpg",
-      "error": "too small 351x214"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/fish01.jpg",
-      "error": "too small 250x262"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/fishingreport.jpg",
-      "error": "too small 210x200"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/mel.jpg",
-      "error": "too small 250x241"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/mulloway.jpg",
-      "error": "too small 200x68"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/fish03.jpg",
-      "error": "too small 250x188"
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/samson.jpg",
+      "error": "too small 200x92"
     },
     {
       "image": "https://www.sydneyharbourfishingtours.com.au/images/kingfish.jpg",
       "error": "too small 200x58"
     },
     {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/singles.jpg",
-      "error": "too small 250x188"
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/voucher.jpg",
+      "error": "too small 296x126"
     },
     {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/amberjack.jpg",
-      "error": "too small 200x87"
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/voucher01.jpg",
+      "error": "too small 296x222"
     },
     {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/kidsfishing.jpg",
-      "error": "too small 250x198"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/3gen.jpg",
-      "error": "too small 250x188"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/flathead.jpg",
-      "error": "too small 200x59"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/sydney.jpg",
-      "error": "too small 336x153"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/group01.jpg",
-      "error": "too small 336x180"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/mahi.jpg",
-      "error": "too small 200x81"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/stella.jpg",
-      "error": "too small 336x285"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/squid.jpg",
-      "error": "too small 220x126"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/marlin.jpg",
-      "error": "too small 200x66"
-    },
-    {
-      "image": "https://www.sydneyharbourfishingtours.com.au/images/tiagra.jpg",
-      "error": "too small 200x211"
+      "image": "https://www.sydneyharbourfishingtours.com.au/images/trevally.jpg",
+      "error": "too small 200x92"
     }
   ]
 }
