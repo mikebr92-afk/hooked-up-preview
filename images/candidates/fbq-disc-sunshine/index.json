@@ -1,0 +1,24 @@
+{
+  "slug": "fbq-disc-sunshine",
+  "request_hash": "a2cac13bbbae",
+  "collected_at": "2026-12-10T23:33:52.834Z",
+  "pages_fetched": [
+    "https://www.visitsunshinecoast.com/things-to-do/fishing-charters",
+    "https://www.visitsunshinecoast.com/things-to-do/tours/fishing-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitsunshinecoast.com/things-to-do/fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitsunshinecoast.com/things-to-do/fishing-charters",
+      "bytes": 7489
+    },
+    {
+      "page": "https://www.visitsunshinecoast.com/things-to-do/tours/fishing-tours",
+      "status": 404,
+      "final_url": "https://www.visitsunshinecoast.com/things-to-do/tours/fishing-tours",
+      "bytes": 7489
+    }
+  ]
+}

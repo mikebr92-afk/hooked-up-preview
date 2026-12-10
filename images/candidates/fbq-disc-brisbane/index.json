@@ -1,0 +1,24 @@
+{
+  "slug": "fbq-disc-brisbane",
+  "request_hash": "85032b267b87",
+  "collected_at": "2026-12-10T23:33:44.457Z",
+  "pages_fetched": [
+    "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region/tours/beach-shack-charters-f654",
+    "https://visit.brisbane.qld.au/things-to-do/tours-and-experiences/fishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region/tours/beach-shack-charters-f654",
+      "status": 200,
+      "final_url": "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region/tours/beach-shack-charters-f654",
+      "bytes": 264360
+    },
+    {
+      "page": "https://visit.brisbane.qld.au/things-to-do/tours-and-experiences/fishing-charters",
+      "status": 200,
+      "final_url": "https://visit.brisbane.qld.au/things-to-do/tours-and-experiences/fishing-charters",
+      "bytes": 114678
+    }
+  ]
+}

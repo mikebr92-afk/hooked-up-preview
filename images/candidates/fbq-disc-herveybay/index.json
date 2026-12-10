@@ -1,0 +1,31 @@
+{
+  "slug": "fbq-disc-herveybay",
+  "request_hash": "905266183cc3",
+  "collected_at": "2026-12-10T23:33:43.259Z",
+  "pages_fetched": [
+    "https://www.discoverherveybay.com/hervey-bay-fishing-charters",
+    "https://www.discoverherveybay.com/Fishing/charters.htm",
+    "https://www.visitfrasercoast.com/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.discoverherveybay.com/hervey-bay-fishing-charters",
+      "status": 403,
+      "final_url": "https://www.discoverherveybay.com/hervey-bay-fishing-charters",
+      "bytes": 5470
+    },
+    {
+      "page": "https://www.discoverherveybay.com/Fishing/charters.htm",
+      "status": 403,
+      "final_url": "https://www.discoverherveybay.com/Fishing/charters.htm",
+      "bytes": 5447
+    },
+    {
+      "page": "https://www.visitfrasercoast.com/fishing",
+      "status": 403,
+      "final_url": "https://www.visitfrasercoast.com/fishing",
+      "bytes": 5472
+    }
+  ]
+}

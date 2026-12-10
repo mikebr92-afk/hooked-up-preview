@@ -1,0 +1,31 @@
+{
+  "slug": "fbq-disc-1770",
+  "request_hash": "3eeb33477b88",
+  "collected_at": "2026-12-10T23:33:47.420Z",
+  "pages_fetched": [
+    "https://visitagnes1770.com.au/fishing-agnes-water-1770",
+    "https://www.gladstoneregion.info/fishing/1770-agnes-water/",
+    "https://www.gladstoneregion.info/fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visitagnes1770.com.au/fishing-agnes-water-1770",
+      "status": 200,
+      "final_url": "https://visitagnes1770.com.au/fishing-agnes-water-1770",
+      "bytes": 12079
+    },
+    {
+      "page": "https://www.gladstoneregion.info/fishing/1770-agnes-water/",
+      "status": 403,
+      "final_url": "https://www.gladstoneregion.info/fishing/1770-agnes-water/",
+      "bytes": 5556
+    },
+    {
+      "page": "https://www.gladstoneregion.info/fishing/",
+      "status": 403,
+      "final_url": "https://www.gladstoneregion.info/fishing/",
+      "bytes": 5481
+    }
+  ]
+}

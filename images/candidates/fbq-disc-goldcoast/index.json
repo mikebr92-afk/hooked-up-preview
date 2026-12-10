@@ -1,0 +1,24 @@
+{
+  "slug": "fbq-disc-goldcoast",
+  "request_hash": "8e64b8d2f7b8",
+  "collected_at": "2026-12-10T23:33:52.644Z",
+  "pages_fetched": [
+    "https://www.destinationgoldcoast.com/things-to-do/tours-and-experiences/fishing-charters",
+    "https://www.destinationgoldcoast.com/things-to-do/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.destinationgoldcoast.com/things-to-do/tours-and-experiences/fishing-charters",
+      "status": 404,
+      "final_url": "https://experiencegoldcoast.com/things-to-do/tours-and-experiences/fishing-charters",
+      "bytes": 78590
+    },
+    {
+      "page": "https://www.destinationgoldcoast.com/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://experiencegoldcoast.com/things-to-do/fishing",
+      "bytes": 78559
+    }
+  ]
+}

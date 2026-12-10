@@ -1,0 +1,20 @@
+{
+  "slug": "fbq-disc-capricorn",
+  "request_hash": "bc82dde13e5a",
+  "collected_at": "2026-12-10T23:33:49.597Z",
+  "pages_fetched": [
+    "https://www.capricornholidays.com.au/things-to-do/fishing",
+    "https://www.explorecapricorn.com.au/things-to-do/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.capricornholidays.com.au/things-to-do/fishing",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.explorecapricorn.com.au/things-to-do/fishing",
+      "error": "fetch failed"
+    }
+  ]
+}

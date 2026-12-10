@@ -1,0 +1,22 @@
+{
+  "slug": "fbq-disc-rainbow",
+  "request_hash": "c7fb82c34e32",
+  "collected_at": "2026-12-10T23:33:49.041Z",
+  "pages_fetched": [
+    "https://rainbowbeachcommunitynews.com.au/visitor-guide/fish",
+    "https://www.visitsunshinecoast.com/guide/fishing-in-the-gympie-region"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://rainbowbeachcommunitynews.com.au/visitor-guide/fish",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitsunshinecoast.com/guide/fishing-in-the-gympie-region",
+      "status": 200,
+      "final_url": "https://www.visitsunshinecoast.com/guide/fishing-in-the-gympie-region",
+      "bytes": 255285
+    }
+  ]
+}
