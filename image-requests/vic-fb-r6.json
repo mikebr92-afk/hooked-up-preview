@@ -1,0 +1,24 @@
+{
+ "requests": [
+  {
+   "slug": "cand-twilight-2",
+   "pages": [
+    "https://twilightfishingcharters.com.au/sitemap.xml",
+    "https://twilightfishingcharters.com.au/photo-gallery",
+    "https://twilightfishingcharters.com.au/fishing-licence"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-kraken-2",
+   "pages": [
+    "https://krakenfishingcharters.com.au/sitemap.xml"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
