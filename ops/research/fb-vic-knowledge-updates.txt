@@ -1,0 +1,98 @@
+VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, FishingBooker gap sweep, checked 2026-12-10)
+=========================================================================================================
+
+0. DELIVERABLES
+---------------
+  listings.json  6 new listings, validate-listings.mjs --seo: 0 errors, 2 warnings (Freetime and Kraken have no published price).
+  held.json      10 records (real businesses, not listable yet - each with what was found and a phone number where published).
+  new-hotspots.json / guides.json: NOT produced - no new hot spot reached 2 listings (see 5).
+  Pipeline: operator-images/state-vic-fb, requests image-requests/vic-fb-r1..r8.json. WebSearch used: 28 of 40.
+  Partner Newhaven Fishing Charters not touched.
+
+1. NEW LISTINGS (all _hotspot port-phillip unless stated)
+---------------------------------------------------------
+  fin-chaser-fishing-charters   Carrum / Martha Cove / Portland. Skipper-owner Aleks Matic, 9.1 m Clayton Gallant "Barrel Buster" (10 pax).
+                                Snapper 5 h $200 wkday / $220 wkend pp from Carrum (Oct-Jan); kingfish, tuna, squid from Martha Cove (Jan-Mar);
+                                Portland SBT Apr-Jul. FishingBooker 45900 (9-11 reviews). -> add "also serves: portland".
+  sorrento-fishing-charters     Sorrento Pier. Skipper Theo (marine biologist), 41 ft Westcoaster "Lady Timaru", Class 2C for 18, 12 guests.
+                                Shared 4 h $150 to 10 h $350 pp; kids 4 h $150; private 4 h $1,500 to 10 h $3,500 for up to 10.
+                                Probably FishingBooker 47987 "Sorrento Fishing Charters - We Make It Count" (41 ft, Sorrento Pier) - matched by name/boat, not confirmed.
+  rip-charters                  Sorrento Pier, est. 1986 (40 years in 2026). 42 ft Randall flybridge "Big Blue", Captain Phil.
+                                Snapper & reef 5 h $180 / 6 h $210 pp (min 7, max 12); bucks private 4 h $1,800 / 5 h $2,160 for 12.
+                                New domain ripcharters.fishing (old ripcharters.com.au). Not on FishingBooker. WATCHLIST lead resolved -> listed.
+  gotta-love-fishing            St Kilda Marina or Wyndham Harbour (Werribee South) - first inner-Melbourne/western-bay departure on the site.
+                                Family-owned, 15+ years, 8 m boat with toilet, up to 8. Pinkies/calamari/flathead 5 h $190 pp (all year), snapper
+                                5 h $220 (Oct-Jan), KG whiting 5 h $220 (Jan-Sep), gummy whole boat 6 h $1,800 (up to 6). Not on FishingBooker.
+  freetime-adventure-charters   Portarlington Harbour (Bellarine). 4 h family trip (BBQ, drinks, TV, toilet), 4:30 pm snapper/gummy evening trip
+                                (5-6 h), school-holiday kids' trips, private. FishingBooker 44949 (4.9 from 12). Prices only in Rezdy (blocked) -
+                                OWNER: add prices, boat and skipper.
+  kraken-fishing-charters       portland. Portland Marina, 10.5 m Pro Marine aluminium cat. 8 h tuna (shared min 6 / private up to 10), 8 h mako &
+                                deep-drop, 8 h and 5 h mixed, seal tours. FishingBooker 40279 (4.5 from 3; reviews Jan + Feb 2025).
+                                Prices only in the GoDaddy booking widget. Photos weak - request better ones. Possible rename "Kraken Sportfishing"
+                                (June 2026 FishingBooker reviews) - confirm.
+
+  Coverage after this round: port-phillip 5 -> 10; portland 1 dedicated -> 2 (+ Fin Chaser also-serves); murray-river still 1 (page not live).
+
+2. FISHINGBOOKER VICTORIA - POPULARITY MAP (search snippets; counts vary by snapshot)
+-------------------------------------------------------------------------------------
+  Already listed: I'm Hooked (95-126 reviews, 4.8), Pro Red (148, 4.7), Westernport Fishing Charters (24-31, 4.4).
+  The Reel Thing Charters, Carrum + St Kilda (149-166 + 19 reviews) - OWN SITE SAYS "CLOSED UNTIL FURTHER NOTICE" (thereelthing.com.au,
+      (c) 2022, skipper Mark Ratchford, [phone redacted]). Do not list; FishingBooker listing still live.
+  Twilight Fishing Charters, Williamstown (110-117, 4.8) - HELD (no durations/prices readable); top priority phone call [phone redacted].
+  Major Look Fishing Charters, Queenscliff (30-37, 4.9; June 2026 reviews) - HELD (site Cloudflare-blocked, no phone found).
+  Freetime (12, 4.9), Fin Chaser (9-11), Kraken (3), How Many (3, new, held), Orca Charters (Martha Cove/Safety Beach, Capt. Michael Atwell,
+      28 ft, new, no reviews; no own site found - orcacharters.com is an unrelated New York business), Pelagics Charters (Capt. Simon,
+      Port Fairy/Portland, held), Sorrento Fishing Charters - We Make It Count (listed).
+  No FishingBooker operators found for Western Port beyond the listed three, Phillip Island, Gippsland, Lakes Entrance, Mallacoota,
+  the Murray (Victoria/NSW border), Lake Eildon or the High Country. "Fishing with Jollip Guiding" (FB 53541) is a NSW (Coraki) guide
+  fishing Glenlyon Dam - not Victorian.
+
+3. WATCHLIST (2025-26 FishingBooker review evidence)
+----------------------------------------------------
+  Westernport Fishing Charters: YES - several 2026 FishingBooker reviews (incl. an early-2026 4-hour trip), Captain Robin Gray still named.
+      Still trading; ownership/sale still unconfirmed - phone [phone redacted].
+  Geelong Fishing Charters: not found on FishingBooker (no review evidence either way). Own site + Visit Geelong Bellarine listing current.
+  Lake Hume Hire: no FishingBooker presence found.
+  WildCast (Mildura): no FishingBooker presence; the Rezdy product "WildCast Adventures Tour" still appears in search (murrayoffroadadventures.rezdy.com/760071).
+  Rip Charters (Sorrento lead): not on FishingBooker; own site current ((c) 2026) -> LISTED.
+
+4. CLOSURES / CHANGES / FLAGS
+-----------------------------
+  - The Reel Thing Charters (Carrum/St Kilda): closed until further notice per own site.
+  - Mallacoota Fishing Charters and Tours (Bastion Point Rd; guides Matt and Luke; [phone redacted] / [phone redacted]): own site says
+    "Currently not operating". Melbourne Playgrounds still lists it.
+  - Reel Time Fishing (Carrum, [phone redacted]): reeltimefishing.com.au now redirects to finchaserfishingcharters.com.au - likely rebranded
+    as Fin Chaser. Treat as the same business.
+  - Sorrento Fishing Charters says it is "not affiliated with any other fishing charter operators"; Rip Charters' Google reviews on its
+    site name a skipper Theo. Different boats and sites; owner may want to confirm there is no overlap.
+  - Rip Charters: Melbourne Playgrounds still lists three boats (Rip Runner, Big Blue, Kestrel III); current site shows Big Blue only.
+
+5. GAPS
+-------
+  MURRAY RIVER: still 1 listing. 3 more searches (FishingBooker Murray towns x2, guided cod tours Swan Hill/Robinvale/Torrumbarry/Barmah/Cobram)
+    and 9 guessed domains found no second Murray guide. FishingBooker has none for the Victorian Murray. Same phone bets as before:
+    Lake Hume Hire [phone redacted]; WildCast [phone redacted].
+  MALLACOOTA: the only dedicated operator found is not operating -> no new hot spot.
+  WESTERN PORT / GIPPSLAND / EILDON: no FishingBooker gap operators.
+  Search-result leads found on the way (not checked in depth):
+    - Bagout Fishing Charters, Carrum (bagoutfishingcharters.com, [phone redacted]): TRADING - post "2026/2027 Snapper Fishing Season Is On!"
+      dated 24 Sep 2026; $200 pp snapper, private $1,600 for 8; bluefin from $350. Not on FishingBooker. Good next-round listing.
+    - Magnet Fishing Charters, Werribee South (magnetfishing.com.au, [phone redacted]): site did not load.
+    - Ace Fishing Charters, Hastings (acefishing.com.au; (03) 5979 1002 / [phone redacted]): site did not load.
+    - Corio Bay Fishing & Cruise Charters (Geelong), Impulse Charters (Queenscliff): Melbourne Playgrounds only.
+    - Riverdowns Fly Fishing (Howqua, guide Andy Matenson) and Brenda Gailey (msguidedff.com.au, Eildon/Goulburn): High Country guide leads.
+    - Duffs Fishing Charters & Marine Services (Port Welshpool / Port Albert): Corner Inlet lead - a possible new area if a second operator turns up.
+
+6. TOOLING / DISCOVERY NOTES
+----------------------------
+  - Melbourne Playgrounds guide pages list operators with website links:
+      https://www.melbourneplaygrounds.com.au/guide-fishing-charters-melbourne and .../guide-fishing-charters-regional
+  - visitgeelongbellarine.com.au product pages embed a Mapbox token in image URLs: GitHub push protection rejects the collect commit and the
+    whole run fails. Never put visitgeelongbellarine pages in a pipeline request.
+  - GoDaddy sites (Twilight, Kraken): page text hides bookable services, but /sitemap.ola.xml lists /ola/services/... pages whose titles and
+    meta descriptions give trip names, durations and minimums (no prices); lastmod dates are useful trading evidence.
+  - Square Online sites (Freetime): body is script-rendered, but /sitemap.xml and product-page meta descriptions are readable.
+  - Rezdy storefronts and NetBookings: Rezdy is Cloudflare-blocked; NetBookings (secure.netbookings.com.au/tourism/<id>/viewtours) is readable
+    and shows dated calendars and prices.
+  - WebFetch is not available in this environment (host not allowed); only the pipeline reaches operator sites.
+  - fishingbooker.com not fetched (per instructions); all FishingBooker facts are from search snippets and used only as popularity/trading evidence.

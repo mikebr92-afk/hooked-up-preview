@@ -1,0 +1,505 @@
+{
+ "_status": "Held at review: Kraken has weak photos (no catch shots, 600px), no prices and a possible rename; Freetime facts partly from search summaries, no prices/boat/skipper. Ask the operators, then list.",
+ "records": [
+  {
+   "slug": "freetime-adventure-charters",
+   "name": "Freetime Adventure Charters",
+   "status": "active",
+   "description": "Freetime Adventure Charters runs fishing trips from Portarlington Harbour on the Bellarine Peninsula, near Geelong, on Port Phillip Bay. Its main product is a four-hour family-friendly charter for families and novices, which targets flathead, King George whiting, squid, snapper, mackerel and gummy shark; the crew teaches technique, cleans the catch, cooks a barbecue and supplies drinks and snacks, and there is a toilet and a television on board. An evening trip leaves at 4.30 pm for snapper in season and gummy shark, runs five to six hours and is aimed at intermediate and experienced anglers who want to learn rigs, baits and techniques. Kids' fishing charters run in the school holidays, and private charters can be arranged for groups and celebrations. The operator says all its staff are qualified and experienced.",
+   "primary_location": "Portarlington, Melbourne & Port Phillip",
+   "state": "VIC",
+   "location_tags": [
+    "Portarlington",
+    "Bellarine Peninsula",
+    "Geelong",
+    "Port Phillip Bay"
+   ],
+   "region_tags": [
+    "Bellarine Peninsula",
+    "Geelong",
+    "Port Phillip Bay"
+   ],
+   "departure_address": "Portarlington Harbour (2A Harding Street, Portarlington VIC 3223)",
+   "latitude": -38.1105,
+   "longitude": 144.6555,
+   "primary_species": [
+    "Snapper",
+    "Gummy Shark",
+    "Flathead",
+    "King George Whiting",
+    "Squid"
+   ],
+   "all_species": [
+    {
+     "name": "Snapper",
+     "season": "In season (evening trip)",
+     "notes": "Targeted on the evening snapper and gummy shark charter and caught on family trips."
+    },
+    {
+     "name": "Gummy Shark",
+     "season": "",
+     "notes": "Evening trip target."
+    },
+    {
+     "name": "Flathead",
+     "season": "",
+     "notes": "Family-trip species."
+    },
+    {
+     "name": "King George Whiting",
+     "season": "",
+     "notes": "Family-trip species."
+    },
+    {
+     "name": "Squid",
+     "season": "",
+     "notes": "Family-trip species."
+    },
+    {
+     "name": "Mackerel",
+     "season": "",
+     "notes": "Listed among species caught on the family trip."
+    }
+   ],
+   "species_tags": [
+    "Snapper",
+    "Gummy Shark",
+    "Flathead",
+    "King George Whiting",
+    "Squid",
+    "Mackerel"
+   ],
+   "trip_type_tags": [
+    "Private Charter",
+    "Bay Fishing",
+    "Half Day",
+    "Family Friendly"
+   ],
+   "experience_tags": [
+    "Beginner Friendly",
+    "Families",
+    "Kids Welcome",
+    "Experienced Anglers"
+   ],
+   "trips": [
+    {
+     "name": "Family-friendly fishing charter",
+     "duration_hours": 4,
+     "departure_time": "",
+     "max_group": null,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Fishing gear and bait",
+      "Fish cleaning",
+      "BBQ",
+      "Drinks and snacks"
+     ],
+     "target_species": [
+      "Flathead",
+      "King George Whiting",
+      "Squid",
+      "Snapper",
+      "Gummy Shark"
+     ],
+     "suitability_notes": "Designed for families and novices; the crew teaches techniques. Price shown in the online booking system."
+    },
+    {
+     "name": "Snapper and gummy shark evening charter",
+     "duration_hours": 5,
+     "departure_time": "4:30 pm",
+     "max_group": null,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Fishing gear and bait"
+     ],
+     "target_species": [
+      "Snapper",
+      "Gummy Shark"
+     ],
+     "suitability_notes": "Generally 5 to 6 hours; suited to intermediate and experienced anglers. Price shown in the online booking system."
+    }
+   ],
+   "boat_name": "",
+   "boat_type": "",
+   "boat_length_m": null,
+   "max_capacity": null,
+   "comfortable_capacity": null,
+   "survey_certification": "",
+   "boat_features": [
+    "Toilet on board",
+    "TV on board"
+   ],
+   "captains": [],
+   "whats_included": [
+    "Fishing gear and bait",
+    "Tuition",
+    "Fish cleaned to take home",
+    "BBQ, drinks and snacks (family trip)"
+   ],
+   "what_to_bring": [
+    "Victorian fishing licence (unless exempt)"
+   ],
+   "cancellation_policy": "",
+   "weather_policy": "",
+   "years_in_business": null,
+   "accreditations": [],
+   "website": "https://www.freetimeadventurecharters.com.au/",
+   "facebook": "",
+   "instagram": "",
+   "search_keywords": [
+    "portarlington fishing charter",
+    "geelong fishing charter",
+    "bellarine peninsula fishing charter",
+    "family fishing charter geelong",
+    "kids fishing charter school holidays geelong",
+    "snapper gummy shark charter portarlington"
+   ],
+   "lead": "Freetime Adventure Charters runs four-hour family-friendly fishing trips and evening snapper and gummy shark charters from Portarlington Harbour on the Bellarine Peninsula, near Geelong, with kids' trips in the school holidays and private charters for groups.",
+   "highlights": [
+    "Departs Portarlington Harbour on the Bellarine Peninsula",
+    "Four-hour family trip with BBQ, drinks and snacks",
+    "Evening snapper and gummy shark trip from 4.30 pm",
+    "School-holiday kids' fishing charters",
+    "Toilet and TV on board"
+   ],
+   "areas_fished": [
+    "Port Phillip Bay",
+    "Portarlington"
+   ],
+   "faqs": [
+    {
+     "q": "What is included on the Freetime family fishing charter?",
+     "a": "The four-hour family trip includes tuition, cleaning of the catch, a barbecue, drinks and snacks. There is a toilet and a TV on board.",
+     "source": "https://www.freetimeadventurecharters.com.au/product/family-friendly-fishing-charters/AFM6GU3KHCFE6257D44KBKRW"
+    },
+    {
+     "q": "When does the Freetime snapper and gummy shark trip leave?",
+     "a": "The evening trip departs at 4.30 pm and generally runs five to six hours, targeting snapper in season and gummy shark. It suits intermediate and experienced anglers.",
+     "source": "https://www.freetimeadventurecharters.com.au/product/snapper-and-gummy-shark-charters/HCP6YKYQ35Z57TT2RPXW26PX"
+    }
+   ],
+   "same_as": [
+    "https://fishingbooker.com/charters/view/44949",
+    "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington"
+   ],
+   "_hotspot": "port-phillip",
+   "_verification": "verified",
+   "_sources": [
+    "https://www.freetimeadventurecharters.com.au/",
+    "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+    "https://www.freetimeadventurecharters.com.au/product/family-friendly-fishing-charters/AFM6GU3KHCFE6257D44KBKRW",
+    "https://www.freetimeadventurecharters.com.au/product/snapper-and-gummy-shark-charters/HCP6YKYQ35Z57TT2RPXW26PX",
+    "https://www.freetimeadventurecharters.com.au/product/kids-fishing-charters/HWYBWE6A2QYRJXYMIWLBTGW4",
+    "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington",
+    "https://fishingbooker.com/charters/view/44949 (FishingBooker listing, 4.9 from 12 reviews; seen in search results only)"
+   ],
+   "_checked": "2026-12",
+   "_photos": {
+    "hero": {
+     "file": "images/candidates/cand-freetime-4/c03.webp",
+     "source_url": "https://153284540.cdn6.editmysite.com/uploads/1/5/3/2/153284540/AKVS5QF5CSBEGGRV3BD7RFXR.png",
+     "reason": "Line of snapper on deck from the operator's own product page; near-square 1312x1318."
+    },
+    "extras": [
+     {
+      "file": "images/candidates/cand-freetime/c01.webp",
+      "source_url": "https://www.freetimeadventurecharters.com.au/uploads/b/a1e7bac0-4efd-11f0-9e12-03823cd0f456/IMG_1330%202_MTI0Mz.JPG",
+      "reason": "The charter boat moored at Portarlington (portrait)."
+     }
+    ]
+   },
+   "_notes": "Square Online site renders by JavaScript, so only page titles, meta descriptions and the sitemap were readable; facts come from the operator's own product-page descriptions plus Melbourne Playgrounds (address, Portarlington Harbour, kids' 4-hour trip). Trading: sitemap lastmod Dec 2026 and blog posts dated Feb-Nov 2026 (e.g. 'snapper-season-2026', 23 Nov 2026). Prices are in Rezdy (freetimeadventurecharters.rezdy.com), which is Cloudflare-blocked to the pipeline - owner to add prices, boat and skipper details. FishingBooker shows trips from about US$182-187 (incl. fees) - not used. Kids-as-main-subject photos (freetime-4 c01, c02) not used. Coordinates approximate (Portarlington Harbour)."
+  },
+  {
+   "slug": "kraken-fishing-charters",
+   "name": "Kraken Fishing Charters",
+   "status": "active",
+   "description": "Kraken Fishing Charters describes itself as Portland's newest fishing charter and works offshore in the deep Southern Ocean waters off Portland, which are fed each year by the Bonney Upwelling. The boat is a 10.5 m Pro Marine aluminium catamaran with a toilet and two large eskies, and charters leave from Portland Marina. Eight-hour tuna trips troll for school southern bluefin of 10 to 30 kg with a chance of barrel fish over 100 kg, while deep-sea trips drop baits to 600 m or more with Shimano Beastmaster electric reels for blue-eye trevalla, gemfish, ling, trumpeter and other deep species, weather permitting. There are also eight-hour mako shark and offshore trips, five- and eight-hour mixed fishing charters for snapper, flathead, whiting, sweep and gummy shark, and seal and bird-watching tours. All gear and bait are supplied, the catch is bled, iced, filleted and bagged, and a barbecue and water are provided.",
+   "primary_location": "Portland, Portland & the South West",
+   "state": "VIC",
+   "location_tags": [
+    "Portland",
+    "Portland Bay",
+    "Lawrence Rocks",
+    "Cape Bridgewater"
+   ],
+   "region_tags": [
+    "South West Victoria",
+    "Great Ocean Road & South West"
+   ],
+   "departure_address": "Portland Marina, Lee Breakwater Road, Portland VIC 3305",
+   "latitude": -38.344,
+   "longitude": 141.61,
+   "primary_species": [
+    "Southern Bluefin Tuna",
+    "Shark",
+    "Gummy Shark",
+    "Snapper",
+    "Flathead"
+   ],
+   "all_species": [
+    {
+     "name": "Southern Bluefin Tuna",
+     "season": "Tuna season",
+     "notes": "School fish of 10-30 kg trolled offshore, with a chance of barrels over 100 kg."
+    },
+    {
+     "name": "Shark",
+     "season": "",
+     "notes": "Mako and school sharks on offshore trips."
+    },
+    {
+     "name": "Gummy Shark",
+     "season": "",
+     "notes": ""
+    },
+    {
+     "name": "Snapper",
+     "season": "",
+     "notes": "Mixed-fishing target."
+    },
+    {
+     "name": "Flathead",
+     "season": "",
+     "notes": "Big flathead on mixed trips."
+    },
+    {
+     "name": "Whiting",
+     "season": "",
+     "notes": "Mixed-fishing target."
+    },
+    {
+     "name": "Morwong",
+     "season": "",
+     "notes": "Deep-sea and reef species."
+    },
+    {
+     "name": "Striped Trumpeter",
+     "season": "",
+     "notes": "Tasmanian trumpeter listed among deep-drop species."
+    }
+   ],
+   "species_tags": [
+    "Southern Bluefin Tuna",
+    "Shark",
+    "Gummy Shark",
+    "Snapper",
+    "Flathead",
+    "Whiting",
+    "Morwong",
+    "Striped Trumpeter"
+   ],
+   "trip_type_tags": [
+    "Shared Charter",
+    "Private Charter",
+    "Offshore",
+    "Deep Sea",
+    "Game Fishing",
+    "Full Day"
+   ],
+   "experience_tags": [
+    "Experienced Anglers",
+    "Corporate Groups"
+   ],
+   "trips": [
+    {
+     "name": "Shared 8-hour tuna charter",
+     "duration_hours": 8,
+     "departure_time": "",
+     "max_group": null,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Shimano rods and reels, bait and lures",
+      "BBQ and bottled water",
+      "Fish bled, iced, filleted and bagged"
+     ],
+     "target_species": [
+      "Southern Bluefin Tuna"
+     ],
+     "suitability_notes": "Weekday and weekend departures from Portland Marina; needs a minimum of 6 bookings to run."
+    },
+    {
+     "name": "Private 8-hour tuna charter",
+     "duration_hours": 8,
+     "departure_time": "",
+     "max_group": 10,
+     "price": null,
+     "price_model": "per_group",
+     "what_included": [
+      "Shimano rods and reels, bait and lures",
+      "BBQ and bottled water",
+      "Fish bled, iced, filleted and bagged"
+     ],
+     "target_species": [
+      "Southern Bluefin Tuna"
+     ],
+     "suitability_notes": "Whole boat for up to 10 people."
+    },
+    {
+     "name": "8-hour mako shark and deep-sea charter",
+     "duration_hours": 8,
+     "departure_time": "",
+     "max_group": null,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Shimano rods and reels, bait and lures",
+      "BBQ and bottled water",
+      "Fish bled, iced, filleted and bagged"
+     ],
+     "target_species": [
+      "Shark",
+      "Gummy Shark",
+      "Morwong",
+      "Striped Trumpeter"
+     ],
+     "suitability_notes": "Weather permitting; individual bookings need a minimum of 5-6 people to run; private version for up to 10."
+    },
+    {
+     "name": "8-hour mixed fishing charter",
+     "duration_hours": 8,
+     "departure_time": "",
+     "max_group": 8,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Shimano rods and reels, bait and lures",
+      "BBQ and bottled water",
+      "Fish bled, iced, filleted and bagged"
+     ],
+     "target_species": [
+      "Snapper",
+      "Flathead",
+      "Whiting",
+      "Gummy Shark"
+     ],
+     "suitability_notes": "Up to 8 people, minimum 5 to run; private version for up to 10 ($200 deposit, balance before departure)."
+    },
+    {
+     "name": "5-hour mixed fishing charter",
+     "duration_hours": 5,
+     "departure_time": "",
+     "max_group": null,
+     "price": null,
+     "price_model": "per_person",
+     "what_included": [
+      "Shimano rods and reels, bait and lures",
+      "BBQ and bottled water",
+      "Fish bled, iced, filleted and bagged"
+     ],
+     "target_species": [
+      "Snapper",
+      "Flathead",
+      "Whiting"
+     ],
+     "suitability_notes": "Minimum 4 people to run; private version for up to 10."
+    }
+   ],
+   "boat_name": "",
+   "boat_type": "10.5 m Pro Marine aluminium catamaran",
+   "boat_length_m": 10.5,
+   "max_capacity": 10,
+   "comfortable_capacity": null,
+   "survey_certification": "",
+   "boat_features": [
+    "Toilet on board",
+    "Two 260 L eskies for the catch",
+    "Shimano Beastmaster electric reels for deep dropping",
+    "BBQ"
+   ],
+   "captains": [],
+   "whats_included": [
+    "All rods, reels, bait and lures",
+    "Catch bled, iced, filleted, boned and bagged",
+    "BBQ and bottled water"
+   ],
+   "what_to_bring": [
+    "Esky with ice (left in the car)",
+    "Warm clothes and wet-weather gear for offshore trips",
+    "Hat, sunglasses and sunscreen",
+    "Seasickness tablets if needed",
+    "Current Victorian fishing licence (unless exempt)"
+   ],
+   "cancellation_policy": "",
+   "weather_policy": "If a charter cannot run because of bad weather it is postponed to the next suitable day. Deep dropping needs winds of about 10 knots or less.",
+   "years_in_business": null,
+   "accreditations": [],
+   "website": "https://krakenfishingcharters.com.au/",
+   "facebook": "",
+   "instagram": "",
+   "search_keywords": [
+    "portland tuna charter",
+    "portland fishing charter",
+    "southern bluefin tuna charter portland",
+    "deep drop fishing portland victoria",
+    "mako shark charter portland",
+    "portland deep sea fishing"
+   ],
+   "lead": "Kraken Fishing Charters runs eight-hour southern bluefin tuna, deep-drop and mako shark trips plus five- and eight-hour mixed fishing charters from Portland Marina on a 10.5 m aluminium catamaran, for shared groups or private parties of up to 10.",
+   "highlights": [
+    "Offshore tuna trolling for school and barrel bluefin",
+    "Deep dropping to 600 m with electric reels",
+    "10.5 m aluminium catamaran with toilet",
+    "Catch bled, iced and filleted for you",
+    "Shared or private trips for up to 10"
+   ],
+   "areas_fished": [
+    "Portland Bay",
+    "Southern Ocean off Portland"
+   ],
+   "faqs": [
+    {
+     "q": "Where do Kraken Fishing Charters trips depart?",
+     "a": "Charters depart from Portland Marina.",
+     "source": "https://krakenfishingcharters.com.au/ola/services/portland-8-hour-weekday-tuna-charter-minimum-5-to-run"
+    },
+    {
+     "q": "Are children allowed on Kraken offshore trips?",
+     "a": "Offshore charters are not recommended for children under 12, but the decision is left to the accompanying parent or guardian.",
+     "source": "https://krakenfishingcharters.com.au/"
+    },
+    {
+     "q": "What happens to the fish on a Kraken charter?",
+     "a": "Fish are bled and iced on board, then filleted, boned and bagged back at port, and the day's catch is shared among those on the charter. Bring an esky with ice and leave it in your car.",
+     "source": "https://krakenfishingcharters.com.au/"
+    }
+   ],
+   "same_as": [
+    "https://fishingbooker.com/charters/view/40279"
+   ],
+   "_hotspot": "portland",
+   "_verification": "verified",
+   "_sources": [
+    "https://krakenfishingcharters.com.au/",
+    "https://krakenfishingcharters.com.au/sitemap.ola.xml",
+    "https://krakenfishingcharters.com.au/ola/services/portland-8-hour-weekday-tuna-charter-minimum-5-to-run",
+    "https://krakenfishingcharters.com.au/ola/services/tuna-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/private-tuna-or-deep-sea-bottom-bouncing-charter-max-10-people-book-entire-boat",
+    "https://krakenfishingcharters.com.au/ola/services/8-hour-mixed-fishing-charter-up-to-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/private-8-hour-mixed-fishing-charter-up-to-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/portland-inshore-4-hour-mixed-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/portland-private-inshore-5-hour-mixed-fishing-charter-max-10-people",
+    "https://fishingbooker.com/charters/view/40279 (FishingBooker, 4.5 from 3 reviews; reviews dated Jan and Feb 2025 seen in search results)"
+   ],
+   "_checked": "2026-12",
+   "_photos": {
+    "hero": {
+     "file": "images/candidates/cand-kraken/c03.webp",
+     "source_url": "https://krakenfishingcharters.com.au/",
+     "reason": "Sunset over the ocean from Kraken's deck (rods and Shimano-branded seat); best available, but only 600x450."
+    },
+    "extras": [
+     {
+      "file": "images/candidates/cand-kraken/c02.webp",
+      "source_url": "https://krakenfishingcharters.com.au/",
+      "reason": "Albatrosses offshore on a Kraken trip (600x600)."
+     }
+    ]
+   },
+   "_notes": "Trading: FishingBooker reviews dated January and February 2025 (search results) and booking-service pages modified Oct-Nov 2026 per the site's own sitemap; footer still reads (c) 2023 and the site calls itself 'Portland's newest fishing charter'. Some June 2026 FishingBooker reviews appear under 'Kraken Sportfishing' - may be a rename or a different listing; owner to confirm. Prices are not shown on the site (only in the GoDaddy booking widget); FishingBooker shows the boat as 35 ft for up to 8. Minimum numbers differ between a page title and description (5 vs 6) - both quoted. Photos are weak (small; c04 boat shot has a 'Captain' logo overlay, not used; c01 is a stock-style underwater bait ball, not used): request better photos. Departure coordinates approximate (Portland Marina, Lee Breakwater Rd)."
+  }
+ ]
+}

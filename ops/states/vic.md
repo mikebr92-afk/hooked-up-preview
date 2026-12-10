@@ -282,13 +282,17 @@ VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, round 4 SEO/GEO 
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-10 from data/operators.json: 15 live listings._
+_Generated 2026-12-10 from data/operators.json: 19 live listings._
 
-### Melbourne & Port Phillip (`port-phillip`) — 5 listings, page live
+### Melbourne & Port Phillip (`port-phillip`) — 9 listings, page live
+- `fin-chaser-fishing-charters` — Fin Chaser Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.finchaserfishingcharters.com.au/ · checked 2026-12-10
 - `geelong-fishing-charters` — Geelong Fishing Charters · Geelong, Melbourne & Port Phillip · https://www.geelongfishingcharter.com.au/ · checked 2026-11-03
 - `gone-fishing-charters` — Gone Fishing Charters · Queenscliff, Melbourne & Port Phillip · https://www.gonefishing.com.au/ · checked 2026-11-03
+- `gotta-love-fishing` — Gotta Love Fishing · St Kilda, Melbourne & Port Phillip · https://gottalovefishingvic.com.au/ · checked 2026-12-10
 - `pro-red-fishing-charters` — Pro Red Fishing Charters · Carrum, Melbourne & Port Phillip · https://proredfishingcharters.com.au/ · checked 2026-11-03
+- `rip-charters` — Rip Charters · Sorrento, Melbourne & Port Phillip · https://ripcharters.fishing/ · checked 2026-12-10
 - `sharkmen-fishing-charters` — Sharkmen Fishing Charters · Carrum, Melbourne & Port Phillip · https://sharkmen.com.au/ · checked 2026-11-03
+- `sorrento-fishing-charters` — Sorrento Fishing Charters · Sorrento, Melbourne & Port Phillip · https://www.sorrentofishing.com.au/ · checked 2026-12-10
 - `unreel-fishing-charters` — Unreel Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.unreelfishingcharters.com.au/ · checked 2026-11-03
 
 ### Western Port & Phillip Island (`western-port`) — 4 listings, page live
