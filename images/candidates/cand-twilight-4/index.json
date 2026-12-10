@@ -1,0 +1,93 @@
+{
+  "slug": "cand-twilight-4",
+  "request_hash": "153e393e6d17",
+  "collected_at": "2026-12-10T23:51:01.862Z",
+  "pages_fetched": [
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-4-people-1",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-3-people-1",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-2-people-2",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-3-people-book-here",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-4-people-book-here",
+    "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-2-people-book-here"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1373,
+      "original": "2560x1757",
+      "source": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20241106_200357.jpg",
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-4-people-1",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1008,
+      "height": 756,
+      "original": "1008x756",
+      "source": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/fb_204978541832915_1008x756.jpg",
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-3-people-1",
+      "priority": true
+    },
+    {
+      "file": "c03.webp",
+      "width": 1667,
+      "height": 2000,
+      "original": "1800x2160",
+      "source": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20241211_180722.jpg",
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-2-people-2",
+      "priority": true
+    },
+    {
+      "file": "c04.webp",
+      "width": 1968,
+      "height": 1816,
+      "original": "1968x1816",
+      "source": "https://img1.wsimg.com/isteam/ip/eef4f8da-2f4a-4a4c-9ab7-897f28c65ac9/20240113_213749-6347131.jpg",
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-3-people-book-here",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-4-people-1",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-4-people-1",
+      "bytes": 118887
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-3-people-1",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-3-people-1",
+      "bytes": 119325
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-2-people-2",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/snapper-season-charter-private-group-booking-for-2-people-2",
+      "bytes": 118853
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-3-people-book-here",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-3-people-book-here",
+      "bytes": 120070
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-4-people-book-here",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-4-people-book-here",
+      "bytes": 119523
+    },
+    {
+      "page": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-2-people-book-here",
+      "status": 200,
+      "final_url": "https://twilightfishingcharters.com.au/our-charters/ola/services/calamari-king-george-whiting-salmon-charter-private-group-bookings-for-2-people-book-here",
+      "bytes": 119496
+    },
+    {
+      "image": "i:true/qt=q:1/ll=n:true",
+      "error": "fetch failed"
+    }
+  ]
+}
