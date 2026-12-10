@@ -1,0 +1,53 @@
+{
+ "requests": [
+  {
+   "slug": "cand-sorrento-fc-2",
+   "pages": [
+    "https://www.sorrentofishing.com.au/pages/behind-sfc",
+    "https://www.sorrentofishing.com.au/pages/where-we-fish",
+    "https://www.sorrentofishing.com.au/pages/faq",
+    "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+    "https://www.sorrentofishing.com.au/products/tuna-fishing-charter",
+    "https://www.sorrentofishing.com.au/pages/policies",
+    "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "cand-timeout-2",
+   "pages": [
+    "https://secure.netbookings.com.au/tourism/1891/viewtours",
+    "https://www.timeoutfishingcharters.com.au/gallery/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-freetime-4",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/product/family-friendly-fishing-charters/AFM6GU3KHCFE6257D44KBKRW",
+    "https://www.freetimeadventurecharters.com.au/product/kids-fishing-charters/HWYBWE6A2QYRJXYMIWLBTGW4",
+    "https://www.freetimeadventurecharters.com.au/product/snapper-and-gummy-shark-charters/HCP6YKYQ35Z57TT2RPXW26PX",
+    "https://www.freetimeadventurecharters.com.au/s/shop"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-rip-2",
+   "pages": [
+    "https://ripcharters.fishing/fishing-gallery/",
+    "https://www.melbourneplaygrounds.com.au/bagout-fishing-charters-carrum",
+    "https://www.melbourneplaygrounds.com.au/reel-time-fishing",
+    "https://www.melbourneplaygrounds.com.au/magnet-fishing-charters-werribee-south"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
