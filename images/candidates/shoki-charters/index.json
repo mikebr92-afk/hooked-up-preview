@@ -1,0 +1,793 @@
+{
+  "slug": "shoki-charters",
+  "request_hash": "9d196ef70d12",
+  "collected_at": "2026-12-10T23:39:56.972Z",
+  "pages_fetched": [
+    "https://www.shokicharters.com/",
+    "https://www.shokicharters.com/reviews",
+    "https://www.shokicharters.com/faqs",
+    "https://www.shokicharters.com/terms-of-service",
+    "https://www.shokicharters.com/book-online",
+    "https://www.shokicharters.com/contact-us",
+    "https://www.shokicharters.com/about-us",
+    "https://www.shokicharters.com/your-crew",
+    "https://www.shokicharters.com/gallery",
+    "https://www.shokicharters.com/cart"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 1080,
+      "height": 1920,
+      "original": "1080x1920",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=2500w",
+      "page": "https://www.shokicharters.com/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/reviews",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 2000,
+      "height": 1214,
+      "original": "2500x1518",
+      "source": "https://images.squarespace-cdn.com/content/v1/5ec321c2af33de48734cc929/1618497259178-6XJGK9GR6YAVBQL5L519/20140301_Trade-151_012-2.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/reviews",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/5ec321c2af33de48734cc929/1607694583486-2PQT0LQ193RL7MCB6DX4/20140228_Trade+151_0046.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/reviews",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/5ec321c2af33de48734cc929/1607694644871-IC85FNH781UNZSZEGHDR/Aro+Ha_0428.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/reviews",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1600,
+      "height": 1067,
+      "original": "1600x1067",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=2500w",
+      "page": "https://www.shokicharters.com/faqs",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/terms-of-service",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/f55ebe1d-d7e3-42be-a2cd-0fecbbc90a3a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/book-online",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 900,
+      "height": 540,
+      "original": "900x540",
+      "source": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b20c34f6-ded4-427a-a4d9-44a3da871e5b/fruit.jpg?format=2500w",
+      "page": "https://www.shokicharters.com/book-online",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.shokicharters.com/",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/",
+      "bytes": 309006
+    },
+    {
+      "page": "https://www.shokicharters.com/reviews",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/reviews",
+      "bytes": 247527
+    },
+    {
+      "page": "https://www.shokicharters.com/faqs",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/faqs",
+      "bytes": 260682
+    },
+    {
+      "page": "https://www.shokicharters.com/terms-of-service",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/terms-of-service",
+      "bytes": 233377
+    },
+    {
+      "page": "https://www.shokicharters.com/book-online",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/book-online",
+      "bytes": 288407
+    },
+    {
+      "page": "https://www.shokicharters.com/contact-us",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/contact-us",
+      "bytes": 214009
+    },
+    {
+      "page": "https://www.shokicharters.com/about-us",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/about-us",
+      "bytes": 209642
+    },
+    {
+      "page": "https://www.shokicharters.com/your-crew",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/your-crew",
+      "bytes": 198423
+    },
+    {
+      "page": "https://www.shokicharters.com/gallery",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/gallery",
+      "bytes": 413792
+    },
+    {
+      "page": "https://www.shokicharters.com/cart",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/cart",
+      "bytes": 145823
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=2500w",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=2500w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=2500w",
+      "error": "too small 586x584"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png",
+      "error": "too small 586x584"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=2500w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=2500w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=2500w",
+      "error": "too small 586x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png",
+      "error": "too small 586x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=2500w",
+      "error": "too small 584x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png",
+      "error": "too small 584x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=2500w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=2500w",
+      "error": "too small 2500x396"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg",
+      "error": "too small 2500x396"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/300a6e91-c4f7-4fa4-82f0-ab2dd781e04d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5832.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=100w",
+      "error": "too small 100x178"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=300w",
+      "error": "too small 300x533"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=500w",
+      "error": "too small 500x889"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e6de7909-8d1f-4377-b643-220b4665591c/FRUITE+PLATTER.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/ad3f314e-605b-436b-8317-e51304d3cfdd/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6991.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=750w",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=1000w",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/33a6e6fd-4b37-4650-939a-aa722f2513c0/Screen+Shot+2023-02-22+at+13.27.41.png?format=1500w",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=750w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=1000w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/05c26092-e5d6-4c75-9b4c-e241346157f4/Screen+Shot+2023-02-22+at+13.30.03.png?format=1500w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=300w",
+      "error": "too small 300x299"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=500w",
+      "error": "too small 500x498"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=750w",
+      "error": "too small 586x584"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=1000w",
+      "error": "too small 586x584"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/7e3a8627-fd6b-4c73-ba2c-58fb0cdc4ce2/Screen+Shot+2023-02-22+at+13.50.33.png?format=1500w",
+      "error": "too small 586x584"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=750w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=1000w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/10ecf546-0060-4e23-97d3-cf84728191a4/Screen+Shot+2023-02-22+at+16.01.29.png?format=1500w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=750w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=1000w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/2a11a4db-81e4-463b-ac73-f36ea9e926af/Screen+Shot+2023-02-22+at+16.32.00.png?format=1500w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=750w",
+      "error": "too small 586x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=1000w",
+      "error": "too small 586x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/4e1e8412-e05c-4841-8efc-cad8c50f25f2/Screen+Shot+2023-02-22+at+16.32.37.png?format=1500w",
+      "error": "too small 586x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=300w",
+      "error": "too small 300x301"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=500w",
+      "error": "too small 500x502"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=750w",
+      "error": "too small 584x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=1000w",
+      "error": "too small 584x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/646d765d-4e48-4de5-af40-21deafb35789/Screen+Shot+2023-02-22+at+16.35.36.png?format=1500w",
+      "error": "too small 584x586"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=750w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=1000w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/16019b29-623a-4f9a-8131-ac1802a127d0/Screen+Shot+2023-02-22+at+16.35.43.png?format=1500w",
+      "error": "too small 588x588"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=100w",
+      "error": "too small 100x16"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=300w",
+      "error": "too small 300x48"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=500w",
+      "error": "too small 500x79"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=750w",
+      "error": "too small 750x119"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=1000w",
+      "error": "too small 1000x158"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b78cd559-a807-41ea-ac4b-987019170e08/Boxed+By+Blonde+Butler+Horizontal_Black.jpg?format=1500w",
+      "error": "too small 1500x238"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/76a9d28f-2c9a-43dd-8d44-2e87d1bd65fc/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6255.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/dc8b16c3-fb4b-4d4f-8bbb-2beccce739f9/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6414+-+Edited.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/1c78aeab-d83c-40a3-94fe-bb1a38606965/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6327+-+Edited.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b13699b8-d61f-45c6-b1a7-ab722bf5a20a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6311+-+Edited.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/b7fd8c4a-67ce-45e1-bf73-85ef227ff53a/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6200+-+Edited.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e4127bab-4605-407e-ad94-a1a2d1327d6d/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-5969+-+Edited.png?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/a71f936f-caa5-48e6-aa6e-d4c712c97b78/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6497+-+Edited.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/96438f87-12c2-427d-8c2a-25cea9f327da/Shoki+Charters+CYM+%C2%A9+Salty+Dingo+2021+CG-6331.jpg?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e1cbbffd-50f6-453c-a6fc-116977b91f14/Screen+Shot+2023-02-22+at+13.27.41.png?format=2500w",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/e1cbbffd-50f6-453c-a6fc-116977b91f14/Screen+Shot+2023-02-22+at+13.27.41.png",
+      "error": "too small 590x590"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/cd09c96d-9dcc-4704-ae13-09d7eb720257/Screen+Shot+2023-02-22+at+16.01.29.png?format=2500w",
+      "error": "too small 582x582"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/63f4204242f210029491ce24/cd09c96d-9dcc-4704-ae13-09d7eb720257/Screen+Shot+2023-02-22+at+16.01.29.png",
+      "error": "too small 582x582"
+    }
+  ]
+}

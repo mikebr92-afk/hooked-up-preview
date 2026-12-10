@@ -1,55 +1,75 @@
 {
-  "finished_at": "2026-12-10T23:34:58.154Z",
+  "finished_at": "2026-12-10T23:40:06.943Z",
   "summary": [
     {
-      "slug": "probe-sheriff",
+      "slug": "sydney-harbour-fishing-tours",
       "candidates": 0,
-      "pages": 4
+      "pages": 10
     },
     {
-      "slug": "probe-findfishfast",
-      "candidates": 0,
-      "pages": 3
+      "slug": "sheriff-charters-narooma",
+      "candidates": 9,
+      "pages": 10
     },
     {
-      "slug": "probe-shft",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "probe-cronullafc",
-      "candidates": 0,
+      "slug": "bermagui-broadbill-fishing-charters",
+      "candidates": 16,
       "pages": 5
     },
     {
+      "slug": "fishing-with-a-local",
+      "candidates": 16,
+      "pages": 10
+    },
+    {
+      "slug": "shoki-charters",
+      "candidates": 16,
+      "pages": 10
+    },
+    {
+      "slug": "warrigal-fishing-charters",
+      "candidates": 16,
+      "pages": 1
+    },
+    {
+      "slug": "probe-sheriff",
+      "skipped": true
+    },
+    {
+      "slug": "probe-findfishfast",
+      "skipped": true
+    },
+    {
+      "slug": "probe-shft",
+      "skipped": true
+    },
+    {
+      "slug": "probe-cronullafc",
+      "skipped": true
+    },
+    {
       "slug": "probe-shoki",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "probe-warrigal",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "probe-easyes",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "probe-fwal",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "probe-broadbill",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "probe-captainwave",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     }
   ]
 }
