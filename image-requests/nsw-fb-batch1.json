@@ -1,0 +1,58 @@
+{
+ "requests": [
+  {
+   "slug": "sydney-harbour-fishing-tours",
+   "pages": [
+    "https://www.sydneyharbourfishingtours.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "sheriff-charters-narooma",
+   "pages": [
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "bermagui-broadbill-fishing-charters",
+   "pages": [
+    "https://bermaguibroadbillfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "fishing-with-a-local",
+   "pages": [
+    "https://fishingwithalocal.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "shoki-charters",
+   "pages": [
+    "https://www.shokicharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "warrigal-fishing-charters",
+   "pages": [
+    "https://warrigalfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  }
+ ]
+}
