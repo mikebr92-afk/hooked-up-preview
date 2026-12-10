@@ -1,0 +1,32 @@
+{
+  "slug": "qnfb-a1-fishing",
+  "request_hash": "66a009c2a33c",
+  "collected_at": "2026-12-10T23:34:56.444Z",
+  "pages_fetched": [
+    "https://www.a1fishingcharters.com.au/",
+    "https://a1fishingchartersandtours.com.au/",
+    "https://www.a1fishingchartersandtourswhitsundays.com.au/",
+    "https://localsearch.com.au/profile/a1-fishing-charters-tours-whitsundays-pty-ltd/airlie-beach-qld/mWGx"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.a1fishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://a1fishingchartersandtours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.a1fishingchartersandtourswhitsundays.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://localsearch.com.au/profile/a1-fishing-charters-tours-whitsundays-pty-ltd/airlie-beach-qld/mWGx",
+      "status": 405,
+      "final_url": "https://www.localsearch.com.au/profile/a1-fishing-charters-tours-whitsundays-pty-ltd/airlie-beach-qld/mWGx",
+      "bytes": 2503
+    }
+  ]
+}

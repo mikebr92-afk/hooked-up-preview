@@ -1,0 +1,90 @@
+{
+  "slug": "qnfb-eclipse-weipa",
+  "request_hash": "fa86b3122cd6",
+  "collected_at": "2026-12-10T23:35:39.300Z",
+  "pages_fetched": [
+    "https://www.eclipsefnqfishingcharters.com.au/",
+    "https://eclipsefnqfishingcharters.com/",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03",
+    "https://playsport.com/Fishing",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/experiences",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/about",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/contact",
+    "https://playsport.com/loc/au/fishing/queensland",
+    "https://playsport.com/Fishing/organisers",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03?session=f031cf79-91e2-4b79-b71d-6e49c5087ed9",
+    "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/schedule",
+    "https://playsport.com/weipafishingadventures_ag_d9ae2e61"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.eclipsefnqfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://eclipsefnqfishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03",
+      "bytes": 290774
+    },
+    {
+      "page": "https://playsport.com/Fishing",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing",
+      "bytes": 246818
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/experiences",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/experiences",
+      "bytes": 231811
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/about",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/about",
+      "bytes": 247972
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/contact",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/contact",
+      "bytes": 247727
+    },
+    {
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "status": 200,
+      "final_url": "https://playsport.com/loc/au/fishing/queensland",
+      "bytes": 240529
+    },
+    {
+      "page": "https://playsport.com/Fishing/organisers",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing/organisers",
+      "bytes": 207771
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03?session=f031cf79-91e2-4b79-b71d-6e49c5087ed9",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03?session=f031cf79-91e2-4b79-b71d-6e49c5087ed9",
+      "bytes": 295500
+    },
+    {
+      "page": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/schedule",
+      "status": 200,
+      "final_url": "https://playsport.com/eclipsefnqfishingcharters_ag_97a7ac03/schedule",
+      "bytes": 111977
+    },
+    {
+      "page": "https://playsport.com/weipafishingadventures_ag_d9ae2e61",
+      "status": 200,
+      "final_url": "https://playsport.com/weipafishingadventures_ag_d9ae2e61",
+      "bytes": 217056
+    }
+  ]
+}

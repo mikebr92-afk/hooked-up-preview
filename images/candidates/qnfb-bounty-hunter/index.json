@@ -1,0 +1,48 @@
+{
+  "slug": "qnfb-bounty-hunter",
+  "request_hash": "2206e96e83a9",
+  "collected_at": "2026-12-10T23:35:31.191Z",
+  "pages_fetched": [
+    "https://www.bountyhuntercairns.com/",
+    "https://bountyhuntercharters.com.au/",
+    "https://www.bountyhuntercairns.com.au/",
+    "https://www.bountyhuntercairns.com.au/about/",
+    "https://www.bountyhuntercairns.com.au/charter-options/",
+    "https://www.bountyhuntercairns.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.bountyhuntercairns.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bountyhuntercharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.bountyhuntercairns.com.au/",
+      "status": 200,
+      "final_url": "https://www.bountyhuntercairns.com.au/",
+      "bytes": 107273
+    },
+    {
+      "page": "https://www.bountyhuntercairns.com.au/about/",
+      "status": 200,
+      "final_url": "https://www.bountyhuntercairns.com.au/about/",
+      "bytes": 91533
+    },
+    {
+      "page": "https://www.bountyhuntercairns.com.au/charter-options/",
+      "status": 200,
+      "final_url": "https://www.bountyhuntercairns.com.au/charter-options/",
+      "bytes": 90491
+    },
+    {
+      "page": "https://www.bountyhuntercairns.com.au/contact/",
+      "status": 200,
+      "final_url": "https://www.bountyhuntercairns.com.au/contact/",
+      "bytes": 82914
+    }
+  ]
+}

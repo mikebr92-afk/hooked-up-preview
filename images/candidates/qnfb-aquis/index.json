@@ -1,0 +1,90 @@
+{
+  "slug": "qnfb-aquis",
+  "request_hash": "ab44eb499180",
+  "collected_at": "2026-12-10T23:35:46.880Z",
+  "pages_fetched": [
+    "https://www.aquisfishingcharters.com.au/",
+    "https://aquisreefcharters.com.au/",
+    "https://www.aquisfishing.com/",
+    "https://aquisreefcharters.com.au/all-tours/",
+    "https://aquisreefcharters.com.au/all-tours/full-day-outer-reef-fishing/",
+    "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing/",
+    "https://aquisreefcharters.com.au/all-tours/outer-reef-fishing/",
+    "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing-private/",
+    "https://aquisreefcharters.com.au/all-tours/full-day-fish-and-snorkel-combo/",
+    "https://aquisreefcharters.com.au/about-us/",
+    "https://aquisreefcharters.com.au/faqs/",
+    "https://aquisreefcharters.com.au/contact-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.aquisfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/",
+      "bytes": 179090
+    },
+    {
+      "page": "https://www.aquisfishing.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/",
+      "bytes": 158853
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/full-day-outer-reef-fishing/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/full-day-outer-reef-fishing/",
+      "bytes": 152708
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing/",
+      "bytes": 149801
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/outer-reef-fishing/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/outer-reef-fishing/",
+      "bytes": 153641
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing-private/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/half-day-coastal-fishing-private/",
+      "bytes": 152201
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/all-tours/full-day-fish-and-snorkel-combo/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/all-tours/full-day-fish-and-snorkel-combo/",
+      "bytes": 152603
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/about-us/",
+      "bytes": 133114
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/faqs/",
+      "bytes": 137696
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/contact-us/",
+      "bytes": 145604
+    }
+  ]
+}

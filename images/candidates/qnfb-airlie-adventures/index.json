@@ -1,0 +1,85 @@
+{
+  "slug": "qnfb-airlie-adventures",
+  "request_hash": "4ed6cf8edca1",
+  "collected_at": "2026-12-10T23:35:11.456Z",
+  "pages_fetched": [
+    "https://www.airliebeachfishingadventures.com.au/",
+    "https://airliebeachfishingadventures.com/",
+    "https://www.airliebeachfishingadventures.com.au/blog",
+    "https://www.airliebeachfishingadventures.com.au/category/all-products",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/",
+      "bytes": 2005111
+    },
+    {
+      "page": "https://airliebeachfishingadventures.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/blog",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/blog",
+      "bytes": 1085724
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "bytes": 1559654
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "bytes": 1366172
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "bytes": 1369032
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "bytes": 1366504
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "bytes": 1368736
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "bytes": 1368168
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "bytes": 1368657
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "bytes": 1365965
+    }
+  ]
+}

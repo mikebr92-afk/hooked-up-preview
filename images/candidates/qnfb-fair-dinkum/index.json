@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-fair-dinkum",
+  "request_hash": "3465065278e1",
+  "collected_at": "2026-12-10T23:34:59.888Z",
+  "pages_fetched": [
+    "https://www.fairdinkumfishingcharters.com.au/",
+    "https://fairdinkumfishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fairdinkumfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://fairdinkumfishingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

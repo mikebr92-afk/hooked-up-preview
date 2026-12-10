@@ -1,0 +1,92 @@
+{
+  "slug": "qnfb-hook-up-charters",
+  "request_hash": "1e3b5ba2b8a4",
+  "collected_at": "2026-12-10T23:34:47.609Z",
+  "pages_fetched": [
+    "https://tropicalnorthqueensland.org.au/listing/product/hook-up-fishing-charters/",
+    "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+    "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas",
+    "https://australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+    "https://www.hookupcharters.com.au/",
+    "https://www.hookupfishingcharters.com.au/",
+    "https://www.visitportdouglasdaintree.com/plan-your-trip-2",
+    "https://www.visitportdouglasdaintree.com/cape-tribulation/sailaway-outer-reef-tour-full-day-experience",
+    "https://www.visitportdouglasdaintree.com/port-douglas/sailaway-sunset-tour-evening-experience",
+    "https://www.visitportdouglasdaintree.com/great-barrier-reef/rainforest-to-reef-tour-mossman-gorge-sailaway",
+    "https://www.visitportdouglasdaintree.com/port-douglas/bama-bubu-cultural-tours",
+    "https://www.visitportdouglasdaintree.com/day-tours/$%7Bpost.permalink%7D"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tropicalnorthqueensland.org.au/listing/product/hook-up-fishing-charters/",
+      "status": 403,
+      "final_url": "https://tropicalnorthqueensland.org.au/listing/product/hook-up-fishing-charters/",
+      "bytes": 5679
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+      "bytes": 55341
+    },
+    {
+      "page": "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas",
+      "status": 200,
+      "final_url": "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas",
+      "bytes": 101730
+    },
+    {
+      "page": "https://australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+      "bytes": 276399
+    },
+    {
+      "page": "https://www.hookupcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/",
+      "bytes": 485270
+    },
+    {
+      "page": "https://www.hookupfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/plan-your-trip-2",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/plan-your-trip-2",
+      "bytes": 47427
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/cape-tribulation/sailaway-outer-reef-tour-full-day-experience",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/cape-tribulation/sailaway-outer-reef-tour-full-day-experience",
+      "bytes": 57877
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/port-douglas/sailaway-sunset-tour-evening-experience",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/port-douglas/sailaway-sunset-tour-evening-experience",
+      "bytes": 55170
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/great-barrier-reef/rainforest-to-reef-tour-mossman-gorge-sailaway",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/great-barrier-reef/rainforest-to-reef-tour-mossman-gorge-sailaway",
+      "bytes": 58592
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/port-douglas/bama-bubu-cultural-tours",
+      "status": 200,
+      "final_url": "https://www.visitportdouglasdaintree.com/port-douglas/bama-bubu-cultural-tours",
+      "bytes": 58312
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/day-tours/$%7Bpost.permalink%7D",
+      "status": 404,
+      "final_url": "https://www.visitportdouglasdaintree.com/day-tours/$%7Bpost.permalink%7D",
+      "bytes": 47788
+    }
+  ]
+}

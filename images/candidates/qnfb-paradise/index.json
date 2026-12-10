@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-paradise",
+  "request_hash": "c33dbd3d39de",
+  "collected_at": "2026-12-10T23:35:12.589Z",
+  "pages_fetched": [
+    "https://www.paradisesportfishing.com.au/",
+    "https://paradisesportfishingadventures.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.paradisesportfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://paradisesportfishingadventures.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

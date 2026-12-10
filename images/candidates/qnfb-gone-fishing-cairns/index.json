@@ -1,0 +1,71 @@
+{
+  "slug": "qnfb-gone-fishing-cairns",
+  "request_hash": "e24648f9f64e",
+  "collected_at": "2026-12-10T23:34:35.321Z",
+  "pages_fetched": [
+    "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+    "https://www.gonefishingcairns.com.au/",
+    "https://gonefishingcairns.com/",
+    "https://gonefishingcairns.com.au/",
+    "https://gonefishingcairns.com.au/fishing-charters/",
+    "https://gonefishingcairns.com.au/catch-cook/",
+    "https://gonefishingcairns.com.au/contact/",
+    "https://gonefishingcairns.com.au/about-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+      "status": 403,
+      "final_url": "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+      "bytes": 5656
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+      "bytes": 19299
+    },
+    {
+      "page": "https://www.gonefishingcairns.com.au/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/",
+      "bytes": 196480
+    },
+    {
+      "page": "https://gonefishingcairns.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/",
+      "bytes": 196480
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/fishing-charters/",
+      "bytes": 199876
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/catch-cook/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/catch-cook/",
+      "bytes": 192784
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/contact/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/contact/",
+      "bytes": 207889
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/about-us/",
+      "bytes": 189723
+    }
+  ]
+}

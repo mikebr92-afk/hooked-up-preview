@@ -1,0 +1,62 @@
+{
+  "slug": "qnfb-cape-york-sportsfishing",
+  "request_hash": "f7913240a0fd",
+  "collected_at": "2026-12-10T23:35:21.310Z",
+  "pages_fetched": [
+    "https://www.capeyorksportfishing.com.au/",
+    "https://capeyorksportsfishing.com.au/",
+    "https://www.capeyorksportfishing.com/",
+    "https://www.capeyorksportsfishing.com.au/",
+    "https://www.capeyorksportsfishing.com.au/about-us/",
+    "https://www.capeyorksportsfishing.com.au/whats-included-2/",
+    "https://www.capeyorksportsfishing.com.au/whats-included/",
+    "https://www.capeyorksportsfishing.com.au/enquiries/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.capeyorksportfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://capeyorksportsfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/",
+      "bytes": 186980
+    },
+    {
+      "page": "https://www.capeyorksportfishing.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.capeyorksportsfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/",
+      "bytes": 186980
+    },
+    {
+      "page": "https://www.capeyorksportsfishing.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/about-us/",
+      "bytes": 146707
+    },
+    {
+      "page": "https://www.capeyorksportsfishing.com.au/whats-included-2/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/whats-included-2/",
+      "bytes": 140476
+    },
+    {
+      "page": "https://www.capeyorksportsfishing.com.au/whats-included/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/whats-included/",
+      "bytes": 226584
+    },
+    {
+      "page": "https://www.capeyorksportsfishing.com.au/enquiries/",
+      "status": 200,
+      "final_url": "https://www.capeyorksportsfishing.com.au/enquiries/",
+      "bytes": 163435
+    }
+  ]
+}

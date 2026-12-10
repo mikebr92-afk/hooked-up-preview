@@ -1,0 +1,22 @@
+{
+  "slug": "qnfb-fnsf-nomad",
+  "request_hash": "424b20b9c993",
+  "collected_at": "2026-12-10T23:35:40.114Z",
+  "pages_fetched": [
+    "https://www.queensland.com/in/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+    "https://www.farnorthsportsfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.queensland.com/in/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+      "status": 200,
+      "final_url": "https://www.queensland.com/in/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+      "bytes": 17744
+    },
+    {
+      "page": "https://www.farnorthsportsfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

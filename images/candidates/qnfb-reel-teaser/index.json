@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-reel-teaser",
+  "request_hash": "4af1ed2dc57d",
+  "collected_at": "2026-12-10T23:35:33.773Z",
+  "pages_fetched": [
+    "https://www.reelteaser.com.au/",
+    "https://reelteasersportfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.reelteaser.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteasersportfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

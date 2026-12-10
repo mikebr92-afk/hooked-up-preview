@@ -1,0 +1,25 @@
+{
+  "slug": "qnfb-odds-on",
+  "request_hash": "21a9b4f97cf5",
+  "collected_at": "2026-12-10T23:35:31.648Z",
+  "pages_fetched": [
+    "https://www.oddsonfishingadventures.com.au/",
+    "https://oddsonbarra.com.au/",
+    "https://www.oddsonfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.oddsonfishingadventures.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://oddsonbarra.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.oddsonfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

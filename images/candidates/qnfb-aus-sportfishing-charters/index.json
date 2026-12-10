@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-aus-sportfishing-charters",
+  "request_hash": "5385983ae077",
+  "collected_at": "2026-12-10T23:35:48.323Z",
+  "pages_fetched": [
+    "https://www.australiansportfishingcharters.com.au/",
+    "https://australiansportfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.australiansportfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://australiansportfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

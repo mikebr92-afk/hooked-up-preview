@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-bulletproof",
+  "request_hash": "0c6f3f846a57",
+  "collected_at": "2026-12-10T23:35:40.205Z",
+  "pages_fetched": [
+    "https://www.bulletprooffishingcharters.com.au/",
+    "https://bulletprooffishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.bulletprooffishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bulletprooffishingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "qnfb-ab-marlin",
+  "request_hash": "3d489a3127b4",
+  "collected_at": "2026-12-10T23:35:47.663Z",
+  "pages_fetched": [
+    "https://www.australianblackmarlincharters.com.au/",
+    "https://www.blackmarlin.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.australianblackmarlincharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.blackmarlin.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

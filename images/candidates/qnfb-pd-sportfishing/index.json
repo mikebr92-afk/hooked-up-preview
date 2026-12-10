@@ -1,0 +1,71 @@
+{
+  "slug": "qnfb-pd-sportfishing",
+  "request_hash": "2d07ea1c1fb8",
+  "collected_at": "2026-12-10T23:35:16.849Z",
+  "pages_fetched": [
+    "https://www.portdouglassportfishing.com.au/",
+    "https://portdouglassportfishing.com/",
+    "https://www.portdouglassportfishing.com.au/index.html",
+    "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences.html",
+    "https://www.portdouglassportfishing.com.au/what-to-expect.html",
+    "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-faq.html",
+    "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-reviews.html",
+    "https://www.portdouglassportfishing.com.au/port-douglas-fishing-gallery.html",
+    "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences-enquiry.html"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.portdouglassportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/",
+      "bytes": 13429
+    },
+    {
+      "page": "https://portdouglassportfishing.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/index.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/index.html",
+      "bytes": 13429
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences.html",
+      "bytes": 15831
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/what-to-expect.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/what-to-expect.html",
+      "bytes": 14146
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-faq.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-faq.html",
+      "bytes": 16166
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-reviews.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-charter-reviews.html",
+      "bytes": 15366
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-gallery.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/port-douglas-fishing-gallery.html",
+      "bytes": 17536
+    },
+    {
+      "page": "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences-enquiry.html",
+      "status": 200,
+      "final_url": "https://www.portdouglassportfishing.com.au/port-douglas-reef-experiences-enquiry.html",
+      "bytes": 27195
+    }
+  ]
+}

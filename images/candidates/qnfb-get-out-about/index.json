@@ -1,0 +1,90 @@
+{
+  "slug": "qnfb-get-out-about",
+  "request_hash": "3e4566438488",
+  "collected_at": "2026-12-10T23:34:55.354Z",
+  "pages_fetched": [
+    "https://www.getoutandaboutwhitsundays.com.au/",
+    "https://getoutandaboutwhitsundays.com/",
+    "https://www.airnewzealand.co.nz/activity-deals/operator/whitsundays-airlie-beach-townsville/getoutaboutwhitsundaysfishingtours",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/myBookme",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/adventure/jet-boating",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/activities/fishing",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/beer-tours",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/boat-tours-day-cruises",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/multi-day-tours-cruises",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/scenic-flights",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sightseeing-scenic-tours",
+    "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sunset-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.getoutandaboutwhitsundays.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://getoutandaboutwhitsundays.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.airnewzealand.co.nz/activity-deals/operator/whitsundays-airlie-beach-townsville/getoutaboutwhitsundaysfishingtours",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/operator/whitsundays-airlie-beach-townsville/getoutaboutwhitsundaysfishingtours",
+      "bytes": 128210
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/myBookme",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/myBookme",
+      "bytes": 119715
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/adventure/jet-boating",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/adventure/jet-boating",
+      "bytes": 132141
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/activities/fishing",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/activities/fishing",
+      "bytes": 131839
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/beer-tours",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/beer-tours",
+      "bytes": 131647
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/boat-tours-day-cruises",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/boat-tours-day-cruises",
+      "bytes": 149718
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/multi-day-tours-cruises",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/multi-day-tours-cruises",
+      "bytes": 137712
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/scenic-flights",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/scenic-flights",
+      "bytes": 132652
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sightseeing-scenic-tours",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sightseeing-scenic-tours",
+      "bytes": 169612
+    },
+    {
+      "page": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sunset-tours",
+      "status": 200,
+      "final_url": "https://www.airnewzealand.com/activity-deals/whitsundays-airlie-beach-townsville/activities/tours/sunset-tours",
+      "bytes": 134569
+    }
+  ]
+}

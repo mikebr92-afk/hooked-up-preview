@@ -1,0 +1,25 @@
+{
+  "slug": "qnfb-latitude16",
+  "request_hash": "919919470ee8",
+  "collected_at": "2026-12-10T23:35:14.342Z",
+  "pages_fetched": [
+    "https://www.latitude16fishingcharters.com.au/",
+    "https://latitude16.com.au/",
+    "https://www.latitude16charters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.latitude16fishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://latitude16.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.latitude16charters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}
