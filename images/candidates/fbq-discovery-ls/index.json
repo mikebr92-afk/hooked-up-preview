@@ -1,0 +1,24 @@
+{
+  "slug": "fbq-discovery-ls",
+  "request_hash": "88dad8ce46b5",
+  "collected_at": "2026-12-10T23:42:32.851Z",
+  "pages_fetched": [
+    "https://www.localsearch.com.au/profile/discovery-fishing-charters-australia/main-beach-qld/zeOM",
+    "https://www.top4.com.au/business/discovery-fishing-charters-112094"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.localsearch.com.au/profile/discovery-fishing-charters-australia/main-beach-qld/zeOM",
+      "status": 405,
+      "final_url": "https://www.localsearch.com.au/profile/discovery-fishing-charters-australia/main-beach-qld/zeOM",
+      "bytes": 2503
+    },
+    {
+      "page": "https://www.top4.com.au/business/discovery-fishing-charters-112094",
+      "status": 403,
+      "final_url": "https://www.top4.com.au/business/discovery-fishing-charters-112094",
+      "bytes": 5585
+    }
+  ]
+}

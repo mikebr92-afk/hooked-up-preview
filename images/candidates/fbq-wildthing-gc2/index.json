@@ -1,0 +1,338 @@
+{
+  "slug": "fbq-wildthing-gc2",
+  "request_hash": "0b24da51dfc1",
+  "collected_at": "2026-12-10T23:42:27.490Z",
+  "pages_fetched": [
+    "https://wildthingfishingcharters.com.au/mixed-charters/",
+    "https://wildthingfishingcharters.com.au/private-charters/",
+    "https://wildthingfishingcharters.com.au/7-hour-charters/",
+    "https://wildthingfishingcharters.com.au/about-us/",
+    "https://wildthingfishingcharters.com.au/gallery/",
+    "https://wildthingfishingcharters.com.au/blog/",
+    "https://fareharbor.com/wildthingfishingcharters/items/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1920,
+      "height": 955,
+      "original": "1920x955",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/WTFC-img.jpg",
+      "page": "https://wildthingfishingcharters.com.au/private-charters/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 960,
+      "height": 720,
+      "original": "960x720",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1.jpg",
+      "page": "https://wildthingfishingcharters.com.au/private-charters/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1920,
+      "height": 955,
+      "original": "1920x955",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/WildThing-slider.jpg",
+      "page": "https://wildthingfishingcharters.com.au/private-charters/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 950,
+      "height": 985,
+      "original": "950x985",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287.jpeg",
+      "page": "https://wildthingfishingcharters.com.au/7-hour-charters/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1130,
+      "height": 594,
+      "original": "1130x594",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000.jpeg",
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 848,
+      "height": 1131,
+      "original": "848x1131",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b.jpg",
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1129,
+      "height": 750,
+      "original": "1129x750",
+      "source": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699.jpg",
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://wildthingfishingcharters.com.au/mixed-charters/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/mixed-charters/",
+      "bytes": 49446
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/private-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/private-charters/",
+      "bytes": 66547
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/7-hour-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+      "bytes": 59613
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/about-us/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/about-us/",
+      "bytes": 49440
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/gallery/",
+      "bytes": 58236
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/blog/",
+      "bytes": 122518
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/",
+      "bytes": 1877415
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/imageonline-co-darkenimage.png?id=1555"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/12/cropped-Fish-underwater01.jpg",
+      "error": "too small 1500x313"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/imageonline-co-darkenimage.png?id=1555)"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-300x225.jpg",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-768x576.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-370x278.jpg",
+      "error": "too small 370x278"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-770x578.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-740x555.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/11/IMG_2827-1-600x450.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-289x300.jpeg",
+      "error": "too small 289x300"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-768x796.jpeg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-370x384.jpeg",
+      "error": "too small 370x384"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-770x798.jpeg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-740x767.jpeg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2023/01/image000000-e1673060816287-600x622.jpeg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2021/12/Charters3.jpg",
+      "error": "banner/strip 1920x400"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-2.jpeg",
+      "error": "too small 564x423"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000001-2.jpeg",
+      "error": "too small 564x357"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000002.jpeg",
+      "error": "too small 564x356"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000003.jpeg",
+      "error": "too small 563x291"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/ef216f2b-63c3-4ca8-901e-f8353f6578e3.jpg",
+      "error": "too small 564x395"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/21442ac2-53c4-4ba8-bb33-3b644fc7862a.jpg",
+      "error": "too small 564x303"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-2-300x225.jpeg",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-2-370x278.jpeg",
+      "error": "too small 370x278"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000001-2-300x190.jpeg",
+      "error": "too small 300x190"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000001-2-370x234.jpeg",
+      "error": "too small 370x234"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000002-300x189.jpeg",
+      "error": "too small 300x189"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000002-370x234.jpeg",
+      "error": "too small 370x234"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000003-300x155.jpeg",
+      "error": "too small 300x155"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000003-370x191.jpeg",
+      "error": "too small 370x191"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-300x158.jpeg",
+      "error": "too small 300x158"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-1024x538.jpeg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-768x404.jpeg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-370x194.jpeg",
+      "error": "too small 370x194"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-770x405.jpeg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-740x389.jpeg",
+      "error": "too small 740x389"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/image000000-600x315.jpeg",
+      "error": "too small 600x315"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/ef216f2b-63c3-4ca8-901e-f8353f6578e3-300x210.jpg",
+      "error": "too small 300x210"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/ef216f2b-63c3-4ca8-901e-f8353f6578e3-370x259.jpg",
+      "error": "too small 370x259"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/21442ac2-53c4-4ba8-bb33-3b644fc7862a-300x161.jpg",
+      "error": "too small 300x161"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/21442ac2-53c4-4ba8-bb33-3b644fc7862a-370x199.jpg",
+      "error": "too small 370x199"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-225x300.jpg",
+      "error": "too small 225x300"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-768x1024.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-370x493.jpg",
+      "error": "too small 370x493"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-770x1027.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-740x986.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/4fdd23c1-205b-4a34-9d4f-f554599c3b6b-600x800.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-300x199.jpg",
+      "error": "too small 300x199"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-1024x680.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-768x510.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-370x246.jpg",
+      "error": "too small 370x246"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-770x512.jpg"
+    },
+    {
+      "dup": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-740x492.jpg"
+    },
+    {
+      "image": "https://wildthingfishingcharters.com.au/wp-content/uploads/2026/07/025a9382-1940-46ed-af03-38e0a5f66699-600x399.jpg",
+      "error": "too small 600x399"
+    },
+    {
+      "image": "https://marketing.fareharbor.com/wp-content/uploads/sites/278/2016/10/fh-og-250.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://marketing.fareharbor.com/wp-content/uploads/sites/278/2016/08/fh-twitter-120.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://fareharbor.com/wildthingfishingcharters/items/[!%20rating.ratingImageUrl%20!]",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 65 on line 2121 column 20 of data: attributes construct error"
+    },
+    {
+      "image": "https://fareharbor.com/wildthingfishingcharters/items/[!%20nextActionPayload.imageUrl%20!]",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 65 on line 2121 column 20 of data: attributes construct error"
+    },
+    {
+      "image": "https://marketing.fareharbor.com/wp-content/uploads/sites/278/2017/12/1f4c5.png",
+      "error": "HTTP 404"
+    }
+  ]
+}
