@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:46:09.699Z",
+  "finished_at": "2026-12-10T23:47:23.303Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
@@ -119,23 +119,39 @@
     },
     {
       "slug": "cand-sorrento-fc-2",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "cand-timeout-2",
-      "candidates": 1,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "cand-freetime-4",
-      "candidates": 3,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "cand-rip-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-freetime-5",
       "candidates": 0,
-      "pages": 4
+      "pages": 3
+    },
+    {
+      "slug": "lead-bagout",
+      "candidates": 0,
+      "pages": 10
+    },
+    {
+      "slug": "lead-reeltime",
+      "candidates": 0,
+      "pages": 11
+    },
+    {
+      "slug": "lead-magnet",
+      "candidates": 0,
+      "pages": 1
     }
   ]
 }

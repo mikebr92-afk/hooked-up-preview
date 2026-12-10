@@ -1,0 +1,87 @@
+{
+  "slug": "lead-reeltime",
+  "request_hash": "1e1c4b4d79b6",
+  "collected_at": "2026-12-10T23:47:23.146Z",
+  "pages_fetched": [
+    "https://reeltimefishing.com.au/",
+    "https://finchaserfishingcharters.com.au/shop/cart.php",
+    "https://finchaserfishingcharters.com.au/",
+    "https://finchaserfishingcharters.com.au/.php",
+    "https://finchaserfishingcharters.com.au/content/customer-reviews.php",
+    "https://finchaserfishingcharters.com.au/frequently-asked-questions.php",
+    "https://finchaserfishingcharters.com.au/about-us/about-us.php",
+    "https://finchaserfishingcharters.com.au/contact-us/",
+    "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-portland.php",
+    "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-melbourne.php",
+    "https://finchaserfishingcharters.com.au/content/snapper-fishing-charters-melbourne.php"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://reeltimefishing.com.au/",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/",
+      "bytes": 30598
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/shop/cart.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/shop/cart.php",
+      "bytes": 13266
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/",
+      "bytes": 30607
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/.php",
+      "status": 404,
+      "final_url": "https://finchaserfishingcharters.com.au/.php",
+      "bytes": 1177
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/content/customer-reviews.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/content/customer-reviews.php",
+      "bytes": 17880
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/frequently-asked-questions.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/frequently-asked-questions.php",
+      "bytes": 24616
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/about-us/about-us.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/about-us/about-us.php",
+      "bytes": 11946
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/contact-us/",
+      "bytes": 14100
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-portland.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-portland.php",
+      "bytes": 13437
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-melbourne.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/content/tuna-fishing-charters-melbourne.php",
+      "bytes": 13486
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/content/snapper-fishing-charters-melbourne.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/content/snapper-fishing-charters-melbourne.php",
+      "bytes": 338647
+    }
+  ]
+}

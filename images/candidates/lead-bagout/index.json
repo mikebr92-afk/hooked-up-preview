@@ -1,0 +1,80 @@
+{
+  "slug": "lead-bagout",
+  "request_hash": "adb6bff07cb8",
+  "collected_at": "2026-12-10T23:47:19.172Z",
+  "pages_fetched": [
+    "https://bagoutfishingcharters.com/",
+    "https://bagoutfishingcharters.com/our-charters/",
+    "https://bagoutfishingcharters.com/prices/",
+    "https://bagoutfishingcharters.com/hens-bucks-and-corporate-groups/",
+    "https://bagoutfishingcharters.com/vouchers-deals-and-specials/",
+    "https://bagoutfishingcharters.com/boat/",
+    "https://bagoutfishingcharters.com/news/",
+    "https://bagoutfishingcharters.com/about/",
+    "https://bagoutfishingcharters.com/contact/",
+    "https://bagoutfishingcharters.com/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://bagoutfishingcharters.com/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/",
+      "bytes": 123320
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/our-charters/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/our-charters/",
+      "bytes": 78362
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/prices/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/prices/",
+      "bytes": 87892
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/hens-bucks-and-corporate-groups/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/hens-bucks-and-corporate-groups/",
+      "bytes": 74857
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/vouchers-deals-and-specials/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/vouchers-deals-and-specials/",
+      "bytes": 75996
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/boat/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/boat/",
+      "bytes": 88448
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/news/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/news/",
+      "bytes": 82586
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/about/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/about/",
+      "bytes": 78309
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/contact/",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/contact/",
+      "bytes": 77916
+    },
+    {
+      "page": "https://bagoutfishingcharters.com/contact",
+      "status": 200,
+      "final_url": "https://bagoutfishingcharters.com/contact/",
+      "bytes": 77916
+    }
+  ]
+}

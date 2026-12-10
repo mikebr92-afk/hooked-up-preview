@@ -1,0 +1,15 @@
+{
+  "slug": "lead-magnet",
+  "request_hash": "3d810ca6fae8",
+  "collected_at": "2026-12-10T23:47:23.303Z",
+  "pages_fetched": [
+    "https://www.magnetfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.magnetfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "cand-freetime-5",
+  "request_hash": "d91177a369e3",
+  "collected_at": "2026-12-10T23:47:02.138Z",
+  "pages_fetched": [
+    "https://freetimeadventurecharters.rezdy.com/719077/fishing-charter-4-hour",
+    "https://freetimeadventurecharters.rezdy.com/740438/fishing-charter-snapper-gummy-shark-5-hour",
+    "https://freetimeadventurecharters.rezdy.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://freetimeadventurecharters.rezdy.com/719077/fishing-charter-4-hour",
+      "status": 403,
+      "final_url": "https://freetimeadventurecharters.rezdy.com/719077/fishing-charter-4-hour",
+      "bytes": 5210
+    },
+    {
+      "page": "https://freetimeadventurecharters.rezdy.com/740438/fishing-charter-snapper-gummy-shark-5-hour",
+      "status": 403,
+      "final_url": "https://freetimeadventurecharters.rezdy.com/740438/fishing-charter-snapper-gummy-shark-5-hour",
+      "bytes": 5210
+    },
+    {
+      "page": "https://freetimeadventurecharters.rezdy.com/",
+      "status": 403,
+      "final_url": "https://freetimeadventurecharters.rezdy.com/",
+      "bytes": 5210
+    }
+  ]
+}
