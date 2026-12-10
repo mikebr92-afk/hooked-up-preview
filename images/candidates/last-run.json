@@ -1,13 +1,15 @@
 {
-  "finished_at": "2026-12-10T23:42:31.004Z",
+  "finished_at": "2026-12-10T23:46:18.691Z",
   "summary": [
     {
       "slug": "sydney-harbour-fishing-tours",
-      "skipped": true
+      "candidates": 0,
+      "pages": 10
     },
     {
       "slug": "sheriff-charters-narooma",
-      "skipped": true
+      "candidates": 9,
+      "pages": 10
     },
     {
       "slug": "bermagui-broadbill-fishing-charters",
@@ -15,7 +17,8 @@
     },
     {
       "slug": "fishing-with-a-local",
-      "skipped": true
+      "candidates": 16,
+      "pages": 10
     },
     {
       "slug": "shoki-charters",
@@ -39,6 +42,21 @@
       "slug": "fishing-with-a-local",
       "candidates": 16,
       "pages": 7
+    },
+    {
+      "slug": "montague-island-game-sport-fishing-charters",
+      "candidates": 5,
+      "pages": 1
+    },
+    {
+      "slug": "sydney-harbour-fishing-tours-img",
+      "candidates": 0,
+      "pages": 0
+    },
+    {
+      "slug": "solitary-island-fishing-charters",
+      "candidates": 2,
+      "pages": 3
     },
     {
       "slug": "probe-sheriff",

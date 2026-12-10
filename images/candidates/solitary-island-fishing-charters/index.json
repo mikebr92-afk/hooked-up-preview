@@ -1,0 +1,69 @@
+{
+  "slug": "solitary-island-fishing-charters",
+  "request_hash": "c5e65b8e31f5",
+  "collected_at": "2026-12-10T23:46:18.691Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/destinations/north-coast/clarence-valley/wooli/attractions/solitary-island-fishing-charters",
+    "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/solitary-island-fishing-charters",
+    "https://wooliholidayunits.com.au/about-us-1/fishing-in-wooli"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1110,
+      "height": 403,
+      "original": "1110x403",
+      "source": "https://wooliholidayunits.com.au/static/uploads/images/finshing-in-wooli-wfikbvnuooev.png?autorotate=true&mode=max&upscale=true&width=1110",
+      "page": "https://wooliholidayunits.com.au/about-us-1/fishing-in-wooli",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 814,
+      "height": 541,
+      "original": "814x541",
+      "source": "https://wooliholidayunits.com.au/static/uploads/images/fishing-page-wfqsvptxgmkp.png",
+      "page": "https://wooliholidayunits.com.au/about-us-1/fishing-in-wooli",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/destinations/north-coast/clarence-valley/wooli/attractions/solitary-island-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/destinations/north-coast/clarence-valley/wooli/attractions/solitary-island-fishing-charters",
+      "bytes": 199254
+    },
+    {
+      "page": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/solitary-island-fishing-charters",
+      "status": 403,
+      "final_url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/solitary-island-fishing-charters",
+      "bytes": 123211
+    },
+    {
+      "page": "https://wooliholidayunits.com.au/about-us-1/fishing-in-wooli",
+      "status": 200,
+      "final_url": "https://wooliholidayunits.com.au/about-us-1/fishing-in-wooli",
+      "bytes": 45452
+    },
+    {
+      "image": "https://wooliholidayunits.com.au/static/uploads/images/fishing-page-wfqsvptxgmkp.png?autorotate=true&mode=max&upscale=true&width=540",
+      "error": "too small 540x359"
+    },
+    {
+      "image": "https://wooliholidayunits.com.au/static/uploads/images/express-wfdydclmzbdf-wfomhcbbcpmh.jpg",
+      "error": "too small 43x27"
+    },
+    {
+      "image": "https://wooliholidayunits.com.au/static/uploads/images/master-card-wfarrngtaodo-wffvypfrsnog.jpg",
+      "error": "too small 43x27"
+    },
+    {
+      "image": "https://wooliholidayunits.com.au/static/uploads/images/facebook-wfbhjfbdvcqe-wfctedlbhwqu.jpg",
+      "error": "too small 35x35"
+    },
+    {
+      "dup": "https://wooliholidayunits.com.au/static/uploads/images/finshing-in-wooli-wfikbvnuooev.png"
+    }
+  ]
+}
