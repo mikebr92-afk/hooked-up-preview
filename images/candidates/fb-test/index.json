@@ -1,0 +1,45 @@
+{
+  "slug": "fb-test",
+  "request_hash": "66fcf8a0e2ea",
+  "collected_at": "2026-12-10T23:30:36.496Z",
+  "pages_fetched": [
+    "https://fishingbooker.com/destinations/country/au",
+    "https://fishingbooker.com/destinations/region/au/qld",
+    "https://fishingbooker.com/destinations/location/au/gold-coast",
+    "https://fishingbooker.com/destinations/location/au/sydney",
+    "https://fishingbooker.com/charters/view/17663"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishingbooker.com/destinations/country/au",
+      "status": 403,
+      "final_url": "https://fishingbooker.com/destinations/country/au",
+      "bytes": 5518
+    },
+    {
+      "page": "https://fishingbooker.com/destinations/region/au/qld",
+      "status": 403,
+      "final_url": "https://fishingbooker.com/destinations/region/au/qld",
+      "bytes": 5534
+    },
+    {
+      "page": "https://fishingbooker.com/destinations/location/au/gold-coast",
+      "status": 403,
+      "final_url": "https://fishingbooker.com/destinations/location/au/gold-coast",
+      "bytes": 5577
+    },
+    {
+      "page": "https://fishingbooker.com/destinations/location/au/sydney",
+      "status": 403,
+      "final_url": "https://fishingbooker.com/destinations/location/au/sydney",
+      "bytes": 5556
+    },
+    {
+      "page": "https://fishingbooker.com/charters/view/17663",
+      "status": 403,
+      "final_url": "https://fishingbooker.com/charters/view/17663",
+      "bytes": 5505
+    }
+  ]
+}
