@@ -1,0 +1,339 @@
+{
+ "_status": "Verified and ready to list; waiting on photos from the operator (site images are under 360px). Build with build_listings.mjs once approved photos exist.",
+ "record": {
+  "slug": "sydney-harbour-fishing-tours",
+  "name": "Sydney Harbour Fishing Tours",
+  "status": "active",
+  "description": "Sydney Harbour Fishing Tours is a guided fishing charter business founded by Stuart Reid, a former currency broker who swapped the trading floor for full-time guiding, with Seamus McCleave also working as skipper and guide. Trips fish inside Sydney Harbour and close offshore, where reefs and wrecks are about 20 minutes beyond the Heads and the fish aggregating devices a little further out. Harbour sessions target kingfish, jewfish, trevally, flathead and blackfish, while offshore runs add amberjack, Australian salmon, striped tuna and, in the summer months, mahi mahi and marlin. Guests are collected from D'Albora Marina at The Spit, Tunks Park ramp, Rose Bay, Watsons Bay or Balmoral, with other wharves on request. Private charters take up to five people, with four- and seven-hour sessions, three-hour kids and family trips and seven-hour singles days for solo anglers. Shimano reels, quality rods and a large lure and jig box are supplied, the fishing licence is covered, and tag and release is encouraged.",
+  "primary_location": "The Spit, Sydney",
+  "state": "NSW",
+  "location_tags": [
+   "Sydney Harbour",
+   "The Spit",
+   "Middle Harbour",
+   "Rose Bay",
+   "Watsons Bay",
+   "Balmoral",
+   "Sydney Heads"
+  ],
+  "region_tags": [
+   "Sydney"
+  ],
+  "departure_address": "D'Albora Marina, The Spit, Mosman (also Tunks Park Boat Ramp, Rose Bay Wharf, Watsons Bay Wharf, Balmoral Beach Jetty or other wharves on request)",
+  "latitude": -33.8041,
+  "longitude": 151.2465,
+  "primary_species": [
+   "Kingfish",
+   "Jewfish",
+   "Mahi Mahi",
+   "Snapper",
+   "Flathead"
+  ],
+  "all_species": [
+   {
+    "name": "Kingfish",
+    "season": "",
+    "notes": "Main harbour and close-offshore target, on live bait, jigs and downriggers."
+   },
+   {
+    "name": "Jewfish",
+    "season": "",
+    "notes": "Targeted in the harbour and on close reefs."
+   },
+   {
+    "name": "Snapper",
+    "season": "",
+    "notes": "Close offshore reefs and wrecks."
+   },
+   {
+    "name": "Flathead",
+    "season": "",
+    "notes": "Harbour sand and reef edges."
+   },
+   {
+    "name": "Trevally",
+    "season": "",
+    "notes": "Harbour target."
+   },
+   {
+    "name": "Amberjack",
+    "season": "",
+    "notes": "Close offshore."
+   },
+   {
+    "name": "Australian Salmon",
+    "season": "",
+    "notes": "Close offshore and harbour."
+   },
+   {
+    "name": "Tuna",
+    "season": "",
+    "notes": "Striped tuna close offshore."
+   },
+   {
+    "name": "Mahi Mahi",
+    "season": "Summer months",
+    "notes": "Around the FADs."
+   },
+   {
+    "name": "Marlin",
+    "season": "Summer months",
+    "notes": "Black and striped marlin close offshore."
+   }
+  ],
+  "species_tags": [
+   "Kingfish",
+   "Jewfish",
+   "Snapper",
+   "Flathead",
+   "Trevally",
+   "Amberjack",
+   "Australian Salmon",
+   "Tuna",
+   "Mahi Mahi",
+   "Marlin"
+  ],
+  "trip_type_tags": [
+   "Private Charter",
+   "Shared Charter",
+   "Harbour Fishing",
+   "Offshore",
+   "Sportfishing",
+   "Half Day",
+   "Full Day",
+   "Family Friendly"
+  ],
+  "experience_tags": [
+   "Beginner Friendly",
+   "Families",
+   "Kids Welcome",
+   "Experienced Anglers",
+   "Corporate Groups"
+  ],
+  "trips": [
+   {
+    "name": "Inshore harbour charter (4 hours)",
+    "duration_hours": 4,
+    "departure_time": "Afternoon (1:30 pm in daylight saving months)",
+    "max_group": 5,
+    "price": 900,
+    "price_model": "per_group",
+    "what_included": [
+     "Skipper and guide",
+     "Rods, reels and tackle"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Jewfish",
+     "Trevally",
+     "Flathead"
+    ],
+    "suitability_notes": "Afternoons only. $900 for 1-3 people, $1,100 for 4, $1,200 for 5."
+   },
+   {
+    "name": "Inshore harbour charter (7 hours, weekday)",
+    "duration_hours": 7,
+    "departure_time": "Sunrise",
+    "max_group": 5,
+    "price": 1000,
+    "price_model": "per_group",
+    "what_included": [
+     "Skipper and guide",
+     "Rods, reels and tackle"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Jewfish",
+     "Trevally",
+     "Flathead"
+    ],
+    "suitability_notes": "$1,000 for 1-2 people, $1,200 for 3, $1,400 for 4, $1,600 for 5."
+   },
+   {
+    "name": "Close offshore charter (7 hours, weekday)",
+    "duration_hours": 7,
+    "departure_time": "Sunrise",
+    "max_group": 5,
+    "price": 1200,
+    "price_model": "per_group",
+    "what_included": [
+     "Skipper and guide",
+     "Rods, reels and tackle"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Amberjack",
+     "Jewfish",
+     "Mahi Mahi",
+     "Marlin"
+    ],
+    "suitability_notes": "Starts with bait fishing in the harbour, then reefs, wrecks and FADs outside the Heads. $1,200 for 1-3 people, $1,400 for 4, $1,600 for 5."
+   },
+   {
+    "name": "Weekend charter (7 hours)",
+    "duration_hours": 7,
+    "departure_time": "Sunrise",
+    "max_group": 5,
+    "price": 1400,
+    "price_model": "per_group",
+    "what_included": [
+     "Skipper and guide",
+     "Rods, reels and tackle"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Jewfish",
+     "Snapper"
+    ],
+    "suitability_notes": "$1,400 for 1-4 people, $1,600 for 5."
+   },
+   {
+    "name": "Singles trip (join a charter)",
+    "duration_hours": 7,
+    "departure_time": "",
+    "max_group": 4,
+    "price": 400,
+    "price_model": "per_person",
+    "what_included": [
+     "Skipper and guide",
+     "Rods, reels and tackle"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Jewfish"
+    ],
+    "suitability_notes": "Solo anglers are grouped in fours; dates are advertised on Facebook and the newsletter. Paid in full before the day."
+   },
+   {
+    "name": "Kids and family trip (3 hours)",
+    "duration_hours": 3,
+    "departure_time": "Afternoon",
+    "max_group": 5,
+    "price": 900,
+    "price_model": "per_group",
+    "what_included": [
+     "Skipper",
+     "Equipment and tackle",
+     "Light refreshments"
+    ],
+    "target_species": [
+     "Kingfish",
+     "Flathead",
+     "Trevally"
+    ],
+    "suitability_notes": "Afternoons only, for a family with up to four children under 10. $900 for 1-3 people, $1,000 for 4, $1,100 for 5."
+   }
+  ],
+  "boat_name": "",
+  "boat_type": "",
+  "boat_length_m": null,
+  "max_capacity": 5,
+  "comfortable_capacity": null,
+  "survey_certification": "",
+  "boat_features": [],
+  "captains": [
+   {
+    "name": "Stuart Reid",
+    "bio": "Founder; spent 20 years as a currency broker in London and Sydney before turning to full-time fishing guiding.",
+    "years_experience": null
+   },
+   {
+    "name": "Seamus McCleave",
+    "bio": "Skipper and fishing guide.",
+    "years_experience": null
+   }
+  ],
+  "whats_included": [
+   "Skipper and guide",
+   "Shimano reels and quality rods",
+   "Lures, soft plastics and jigs",
+   "Fishing licence",
+   "Light refreshments on tailored and family trips"
+  ],
+  "what_to_bring": [
+   "Hat or cap",
+   "Sunglasses",
+   "Sunscreen",
+   "Camera",
+   "Sandwich or snack on longer charters",
+   "Your own fishing gear if you like"
+  ],
+  "cancellation_policy": "Full refund for cancellations more than 72 hours before departure; 50% retained between 72 and 24 hours; 100% charged inside 24 hours.",
+  "weather_policy": "Weather cancellations are at the guide's discretion and confirmed by phone the afternoon or evening before, or that morning; the trip is rescheduled or fully refunded.",
+  "years_in_business": null,
+  "accreditations": [],
+  "website": "https://www.sydneyharbourfishingtours.com.au/",
+  "facebook": "https://www.facebook.com/s.h.fishingtours",
+  "instagram": "https://www.instagram.com/sydneyharbourfishingtours/",
+  "search_keywords": [
+   "sydney harbour fishing charter",
+   "sydney harbour kingfish charter",
+   "fishing tours sydney harbour",
+   "the spit fishing charter",
+   "sydney kids fishing trip",
+   "sydney singles fishing charter",
+   "rose bay fishing charter",
+   "sydney offshore fishing guide"
+  ],
+  "lead": "Sydney Harbour Fishing Tours runs private guided trips for up to five from The Spit, Rose Bay, Watsons Bay and Balmoral, chasing harbour kingfish and jewfish and close-offshore reef fish, mahi mahi and marlin, with family and singles trips, from $900 per charter.",
+  "highlights": [
+   "Pick-ups at The Spit, Tunks Park, Rose Bay, Watsons Bay and Balmoral",
+   "Harbour and close-offshore trips; reefs and wrecks about 20 minutes out",
+   "Singles days for solo anglers at $400 per person",
+   "Three-hour kids and family trips on summer afternoons",
+   "Fishing licence included; tag and release encouraged"
+  ],
+  "areas_fished": [
+   "Sydney Harbour",
+   "Middle Harbour",
+   "Sydney Heads",
+   "Close offshore reefs and wrecks",
+   "Sydney FADs"
+  ],
+  "faqs": [
+   {
+    "q": "How do I pay for a Sydney Harbour Fishing Tours charter?",
+    "a": "By bank deposit before the charter or in cash on the day. There are no card facilities on the boat, and singles trips must be paid in full before the day.",
+    "source": "https://www.sydneyharbourfishingtours.com.au/faq.html"
+   },
+   {
+    "q": "Can I keep the fish I catch with Sydney Harbour Fishing Tours?",
+    "a": "Yes, within reason. The company encourages tag and release, especially for big fish.",
+    "source": "https://www.sydneyharbourfishingtours.com.au/faq.html"
+   },
+   {
+    "q": "Can a solo angler join a Sydney Harbour Fishing Tours trip?",
+    "a": "Yes. Singles trips group four solo anglers on a seven-hour charter at $400 each, paid in full beforehand. Dates are advertised on Facebook and in the newsletter.",
+    "source": "https://www.sydneyharbourfishingtours.com.au/singlestrips.html"
+   }
+  ],
+  "same_as": [
+   "https://fishingbooker.com/charters/view/4128",
+   "https://www.facebook.com/s.h.fishingtours",
+   "https://www.instagram.com/sydneyharbourfishingtours/"
+  ],
+  "_hotspot": "sydney",
+  "_verification": "verified",
+  "_sources": [
+   "https://www.sydneyharbourfishingtours.com.au/",
+   "https://www.sydneyharbourfishingtours.com.au/charters.html",
+   "https://www.sydneyharbourfishingtours.com.au/inshore.html",
+   "https://www.sydneyharbourfishingtours.com.au/offshore.html",
+   "https://www.sydneyharbourfishingtours.com.au/singlestrips.html",
+   "https://www.sydneyharbourfishingtours.com.au/kidsfishing.html",
+   "https://www.sydneyharbourfishingtours.com.au/tailoredtrips.html",
+   "https://www.sydneyharbourfishingtours.com.au/aboutus.html",
+   "https://www.sydneyharbourfishingtours.com.au/faq.html",
+   "https://www.sydneyharbourfishingtours.com.au/legal.html",
+   "https://www.sydneyharbourfishingtours.com.au/contactus.html",
+   "https://fishingbooker.com/profile/view/14745",
+   "https://fishingbooker.com/charters/view/4128"
+  ],
+  "_checked": "2026-12",
+  "_photos": {
+   "hero": null,
+   "extras": []
+  },
+  "_notes": "Trading evidence: FishingBooker reviews dated 2026 (a March 2026 kids' trip and a 2026 private kingfish trip) shown in WebSearch results for fishingbooker.com/profile/view/14745 (4.8 from 61 reviews). Own site footer is (c) 2017 and its prices may be dated: FishingBooker shows AU$1,500 per group for a 7-hour weekend charter and AU$700 for a 3-hour kids trip (FishingBooker figures not used). Own site gives no boat name or length (FishingBooker: 25 ft centre console, 2 x 175 hp Suzuki; not used). Kids page names guide Grant; about page names Seamus McCleave - crew may have changed. NO PHOTOS: every image on the own site is under 360 px, and Facebook/Instagram block the pipeline; owner to source photos from the operator."
+ }
+}

@@ -140,14 +140,15 @@ WebSearch used: 18 of 25.
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-10 from data/operators.json: 42 live listings._
+_Generated 2026-12-10 from data/operators.json: 45 live listings._
 
-### Sydney (`sydney`) — 9 listings, page live
+### Sydney (`sydney`) — 10 listings, page live
 - `ambition-charters-sydney` — Ambition Game Fishing Charters · Watsons Bay, Sydney · https://ambitioncharters.com.au/ · checked 2026-10-29
 - `cronulla-reef-fishing-charters` — Cronulla Reef Fishing Charters · Cronulla, Sydney · https://cronullareeffishingcharters.com/ · checked 2026-10-29
 - `deep-blue-charters-sydney` — Deep Blue Charters · Rose Bay, Sydney · https://deepbluecharters.com.au/ · checked 2026-10-29
 - `fishabout-tours-sydney` — Fishabout Tours · The Spit, Sydney · https://www.fishaboutsydney.com.au/ · checked 2026-10-29
 - `reel-adventure-fishing-sydney` — Reel Adventure Fishing · Port Botany, Sydney · https://www.fishsydney.com.au/ · checked 2026-10-29
+- `shoki-charters` — Shoki Charters · Double Bay, Sydney · https://www.shokicharters.com/ · checked 2026-12-10
 - `sydney-charter-fishing-manly` — Sydney Charter Fishing · Manly, Sydney · https://sydneycharterfishing.com.au/ · checked 2026-10-29
 - `sydney-fly-fishing` — Sydney Flyfishing Tours · The Spit, Sydney · https://www.sydneyflyfishing.com.au/ · checked 2026-10-29
 - `sydney-premium-charters-cronulla` — Sydney Premium Charters · Cronulla, Sydney · https://www.sydneypremiumcharters.com.au/ · checked 2026-10-29
@@ -160,20 +161,22 @@ _Generated 2026-12-10 from data/operators.json: 42 live listings._
 - `pacific-blue-fishing-charters-nelson-bay` — Pacific Blue Fishing Charters · Nelson Bay, Port Stephens · https://pacificbluecharters.com.au/ · checked 2026-10-29
 - `reel-contagious-charters-port-stephens` — Reel Contagious Charters · Soldiers Point, Port Stephens · https://www.reelcontagiouscharters.com.au/ · checked 2026-10-29
 
-### Batemans Bay & Narooma (`batemans-bay`) — 3 listings, page live
+### Batemans Bay & Narooma (`batemans-bay`) — 4 listings, page live
 - `fishbermi-charters` — FishBermi Bermagui Fishing Charters · Bermagui, Batemans Bay & Narooma · https://www.fishbermicharters.com.au/ · checked 2026-10-29
 - `game-on-charters-batemans-bay` — Game On Charters Batemans Bay · Batemans Bay · https://gameoncharters.net.au/ · checked 2026-10-29
+- `montague-island-game-sport-fishing-charters` — Montague Island Game and Sport Fishing Charters · Narooma · https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters · checked 2026-12-10
 - `narooma-charters` — Narooma Charters · Narooma · https://naroomacharters.com.au/ · checked 2026-10-29
+
+### Wollongong (`wollongong`) — 4 listings, page live
+- `aquilla-fishing-charters-wollongong` — Aquilla Fishing Charters · Wollongong · https://www.aquillacharters.com.au/ · checked 2026-10-29
+- `fishing-with-a-local` — Fishing with a Local · Gerroa, Wollongong · https://fishingwithalocal.com.au/ · checked 2026-12-10
+- `five-island-charters-wollongong` — Five Island Charters · Wollongong · https://www.fiveislandcharters.com.au/ · checked 2026-10-29
+- `kiama-charter-service` — Kiama Charter Service · Kiama, Wollongong · https://kiamafishing.com.au/ · checked 2026-10-29
 
 ### Merimbula & Eden (`eden`) — 3 listings, page live
 - `freedom-charters-eden` — Freedom Charters · Eden · https://freedomcharters.com.au/ · checked 2026-10-29
 - `fishpen-charters-merimbula` — Fishpen Charters · Merimbula · https://fishpen-charters.squarespace.com/ · checked 2026-10-29
 - `sapphire-coastal-adventures-merimbula` — Sapphire Coastal Adventures · Merimbula · https://www.sapphirecoastaladventures.com.au/ · checked 2026-10-29
-
-### Wollongong (`wollongong`) — 3 listings, page live
-- `aquilla-fishing-charters-wollongong` — Aquilla Fishing Charters · Wollongong · https://www.aquillacharters.com.au/ · checked 2026-10-29
-- `five-island-charters-wollongong` — Five Island Charters · Wollongong · https://www.fiveislandcharters.com.au/ · checked 2026-10-29
-- `kiama-charter-service` — Kiama Charter Service · Kiama, Wollongong · https://kiamafishing.com.au/ · checked 2026-10-29
 
 ### Ballina & Byron Bay (`ballina-byron`) — 2 listings, page live
 - `byron-bay-charters` — Byron Bay Charters · Brunswick Heads, Ballina & Byron Bay · https://byronbaycharters.com.au/ · checked 2026-10-29

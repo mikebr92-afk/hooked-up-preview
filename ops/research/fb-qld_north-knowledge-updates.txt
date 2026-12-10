@@ -1,0 +1,81 @@
+QLD NORTH - FISHINGBOOKER GAP SWEEP - KNOWLEDGE UPDATES (checked 2026-12-10)
+For ops/states/qld.md. Pipeline branch: operator-images/state-qld-north-fb
+Research text: research/qnfb-* and research/<slug>/ ; photos: images/candidates/<slug>/ (Fair Dinkum full-size photos in
+images/candidates/fair-dinkum-fishing-charters-townsville-hi/).
+
+NEW LISTINGS (listings.json, 7; validator --seo: 0 errors, 2 warnings = no published price for Hook Up and Topwater)
+- cairns: gone-fishing-cairns (Gone Fishing Cairns; FB 4.7 from ~518, the most-reviewed Cairns charter on FB)
+- port-douglas: hook-up-fishing-charters-port-douglas (Hook Up Fishing Charters; FB 4.9 from ~310)
+- cairns: all-tackle-sportfishing-cairns (All Tackle Sportfishing; FB 4.8 from ~103; Japanese-language site)
+- townsville: fair-dinkum-fishing-charters-townsville (Fairdinkum Fishing Charters; FB 4.2-4.3 from 67-76)
+- whitsundays: airlie-beach-fishing-adventures (Jim Cole; FB 5.0 from ~75 + 4.8 from ~44 on two listings)
+- port-douglas: aquis-reef-charters-port-douglas (Aquis Fishing Charters, MV White Cloud; FB listing 28407, bookings disabled there)
+- cairns: topwater-sportfishing-cairns (Topwater Sportfishing Charters; FB ~3 reviews; active, 2027 season)
+Hot spot counts after this: cairns 9, port-douglas 5, townsville 3, whitsundays 5.
+No new hot spots proposed (no new area reached 2 confirmed listings), so no new-hotspots.json or guides.json.
+
+OWNER CHECKS ON THE NEW LISTINGS
+- Hook Up: own site is static ((c)2018); trading evidence is the live official TPDD/ATDW listing plus FB review page IDs
+  (/reviews/view/1290837, /1309934) in the 2026 ID range - no visible review date. Prices left null because the only
+  price table (tourismportdouglas.com.au travel planner) still describes the old 5.5 m boat and disagrees with Queensland.com
+  ("from $160 to $1,600"). Phone [phone redacted] if you want current prices.
+- All Tackle: site is in Japanese; facts translated. Only the half-day Fishing Safari has a published price ($120 adult /
+  $110 child). Owner/guide Shigeto Aoyagi. Phone [phone redacted].
+- Fair Dinkum: website intermittently shows a bot check to the pipeline ("One moment, please"); second fetch worked.
+  Its catch photos are only 640 px; listing uses 1920 px boat shots. Phone [phone redacted].
+- Aquis: departure point not published (business at 1 Spinnaker Close). Phone [phone redacted].
+- Topwater: all prices on enquiry; trip durations partly nominal (see _notes). Phone [phone redacted].
+- Gone Fishing Cairns: phone [phone redacted]. Airlie Beach Fishing Adventures: phone [phone redacted].
+
+HELD (held.json) - popular on FishingBooker but no own website/socials/ATDW listing found
+- Get Out & About Whitsundays Fishing & Tours (FB 4.8 from ~205-209; most-reviewed Whitsundays charter on FB; 2026-range
+  review IDs). Only resellers (Bookme/Air NZ, BoatBooker). No phone found.
+- Paradise Sportfishing Adventures, Cairns (FB 4.5 from ~294-327; reviews dated Aug-Sep 2026; Bernd Hess). Website
+  paradisesportfishing.com.au is dead. No phone found. HIGH VALUE.
+- A1 Fishing Charters & Tours Whitsundays (FB 4.4 from ~[phone redacted]; skipper Olly). No site; LocalSearch profile only.
+- Cape York Sportsfishing, Albany Island (only Seisia/Bamaga charter on FB): own site live but undated; [phone redacted].
+  Note Cape York Adventures (Seisia, ATDW, since 1996) also runs Albany Island fishing - check if same lodge.
+- Bounty Hunter Cairns (43 ft marlin boat; site (c)2022): [phone redacted] / [phone redacted].
+- Whitsundays Fishing Guide (Adam, 'Fishing the Whitsundays' group): [phone redacted]; undated site.
+- Odds On Fishing Adventures (Karumba) / Odds On Barra & Reef (Cardwell, Lucinda): FB only, new, no site.
+- Smaller FB-only leads listed in held.json (Latitude 16, Reel Teaser, Australian Black Marlin Charters, Australian
+  Sportfishing Charters, Adrenaline Charters, Reefinity, Adventure North Fly Fishing, Bulletproof, Phoenix, Catch My Drift,
+  Sports 'n' Spear, Hello Backing).
+- Non-FB Weipa leads: Eclipse FNQ Fishing Charters [phone redacted], eclipsefnq.com.au), Far North Sports Fishing-Nomad (ATDW),
+  Weipa Fishing Adventures, Reel Therapy Fishing Charters, Weipa Reel River Sportfishing.
+
+DUPLICATE FOUND (not added)
+- Port Douglas Sportfishing (portdouglassportfishing.com.au, FB listing 36116) is a sister site of the listed Cairns
+  Sportfishing: same family business "since 2004", same skipper Gavin, same Allcorp site, same 13% fuel levy notice from
+  14 Oct 2026. Pick-up 7 Ashford St, Port Douglas; private estuary half day $880 (1-4), 3/4 day $1,320, coastal/inshore
+  half $960, 3/4 $1,425, full-day reef or topwater $1,900; phone [phone redacted]. OWNER: consider adding "Port Douglas" to
+  cairns-sportfishing's location_tags / a cross-listing rather than a second listing.
+
+WATCHLIST (2025-26 FishingBooker evidence)
+- Cairns Sportfishing: FB 4.6-4.7 from 36-59 reviews; no dated review visible in snippets, BUT its sister site
+  portdouglassportfishing.com.au carries a fuel-levy notice dated 14 Oct 2026 -> clearly trading. Can drop from watchlist.
+- Ian Moody Sportfishing: FB Townsville listing now 4.9 from 32 reviews (29-31 in Nov 2026), so reviews are still being
+  added, but no dated review was shown. Listings: Townsville 16164, Cardwell 17663 (4.3 from 5), Lucinda 17662, Mission
+  Beach 26614 (5.0 from 1). Still no phone. Keep on watchlist.
+- Mackay Fly & Sportfishing: not on FishingBooker; no evidence found. Keep held recommendation.
+- Carpentaria Barra: not on FishingBooker (the only Karumba FB charter is Odds On, newly added); no evidence. Keep held
+  recommendation.
+- Daintree River Fishing (David Patterson): not on FishingBooker; no evidence found.
+
+COVERAGE GAPS CONFIRMED VIA FISHINGBOOKER
+- Mackay, Bowen, Weipa: no FishingBooker charters found at all.
+- Mission Beach: only Ian Moody (1 review) and Tropic Barra/Tropical Sportfisher (already listed) list it.
+- Cooktown: only Cairns boats (Bounty Hunter, Adrenaline) list Cooktown departures; Topwater also offers Cooktown day trips.
+- Lockhart River: Topwater runs live-aboard reef trips there (Bligh/Pandora reefs).
+- Hinchinbrook/Lucinda/Cardwell: only Ian Moody and Odds On on FB.
+- Seisia/Bamaga: only Cape York Sportsfishing (held).
+
+OTHER NOTES
+- Gone Fishing Cairns site shows "Best of Queensland Experience 2026" and TTNQ "Ambassador of Tourism 2025/26" badges.
+- Aquis FAQ lists coral reef fin fish closures for 2026 (8-12 Oct, 6-10 Nov) and 2027 (26-30 Oct, 25-29 Nov), matching the
+  dates already in the guides.
+- Fairdinkum's site says the barramundi closure runs "November through February" (DPI east coast: 1 Nov-31 Jan).
+- FishingBooker review IDs: /reviews/view/1120077 showed 2026-dated reviews, so IDs above ~1.12M appear to be 2026.
+  Useful as a rough freshness signal when snippets omit dates.
+
+SEARCH BUDGET: 37 of 40 WebSearches used. No FishingBooker page was fetched; all FB data is from search results only.

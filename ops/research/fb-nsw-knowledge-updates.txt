@@ -1,0 +1,87 @@
+NSW FishingBooker gap sweep (fb12) - knowledge updates for ops/states/nsw.md
+Checked 2026-12-10. Pipeline branch: operator-images/state-nsw-fb (research/<slug>/, images/candidates/<slug>/).
+WebSearch used: 41 of 45. FishingBooker itself was never fetched (WebSearch results only).
+
+== What FishingBooker actually holds in NSW ==
+- FishingBooker's NSW state page lists only about 18-19 charters, heavily Sydney-weighted. Hot-spot pages for Port Macquarie,
+  Coffs Harbour, Yamba/Iluka, Ballina/Byron, Forster/Tuncurry, Lord Howe, Hawkesbury and the Snowy Mountains returned no NSW-based
+  operators (Tweed Heads pages show only Gold Coast boats; Mid North Coast page shows a Sydney boat).
+- Already listed with us and on FishingBooker: Sydney Charter Fishing (4.7/54), Cronulla Reef Fishing Charters, Reel Adventure
+  Fishing, Deep Blue Charters (Avalon IV, Mystery Bay, Mahi Mahi II listings), Ambition (4.9), Sydney Flyfishing Tours, Aquilla
+  (4.7/19), Day Trippin Charters, Narooma Charters (4.9/35, "unable to accept reservations" on FB).
+- Not accepting FB bookings (ignored): Sydney Luxury Charters (Collaroy), Deep Sea Charters - Kingfisher. "Revelation Rentals"
+  (Sydney) looks like boat rental - not checked.
+
+== New listings (listings.json, 4) ==
+1. sydney-harbour-fishing-tours - Sydney Harbour Fishing Tours, The Spit / Rose Bay / Watsons Bay / Balmoral / Tunks Park pick-ups.
+   FB 4.8 from 61 reviews; 2026 reviews (trading). Stuart Reid [phone redacted]. Own site (c) 2017 - prices $900-$1,600 per charter,
+   singles $400 pp; FB shows higher ($1,500 weekend 7 h, $700 kids 3 h) -> owner to confirm. NO PHOTOS (site images <360 px,
+   FB/IG blocked) - ask the operator for photos. FB/IG: facebook.com/s.h.fishingtours, instagram sydneyharbourfishingtours.
+2. shoki-charters - Shoki Charters, Double Bay Wharf (free Rose Bay pick-up). 50 ft Precision flybridge; game fishing $2,750
+   half day (5 h min, up to 8), kids fish-and-swim parties $650/h (4 h min). Capt John Sartori. (+61) 412 177 681,
+   [email redacted] FB 5.0 from 12; reviews Sep 2025 - Apr 2026. Site (c) 2023; Reviews page is template text
+   ("Sydney Boat Hire") - not used. Also sells boat parties/whale watching.
+3. fishing-with-a-local - Fishing with a Local, land-based (beach/rock/estuary) guide George Newcombe, DPI-licensed, 25+ years.
+   Sessions at Killalea (Shellharbour), Kiama, Seven Mile Beach (Gerroa), Shell Cove, Shoalhaven Heads. [phone redacted],
+   [email redacted], PO Box 2164 Bomaderry. Placed under wollongong (could equally sit under jervis-bay).
+   Prices only in the Bokun widget (not readable) -> price on enquiry. Site uploads to Sep 2026.
+4. montague-island-game-sport-fishing-charters - Montague Island Game and Sport Fishing Charters ("Sheriff Charters" on FB,
+   "The Sheriff"), 2 Bluewater Drive, Narooma. Owner-skipper George Bunney, deckhand Dan. [phone redacted], [email redacted]
+   FB 4.8 from 58-63 reviews, review dated 23 Dec 2025. Only source is the Visit NSW (ATDW) listing - no own site/Facebook found;
+   website field = Visit NSW page. No price on Visit NSW (FB: AU$230 pp 5 h, 31 ft, up to 6, licence included - not used).
+   Batemans Bay & Narooma page goes from 3 to 4 listings.
+- Sydney goes from 9 to 11 listings; Wollongong from 3 to 4.
+
+== Same operator, not a new listing ==
+- FishingBooker "Cronulla Fishing Charters" (charters/view/30378; 4.7 from 43-68 reviews, Tonkin Street, 38 ft, up to 10,
+  "family business, 25+ years") is run by Capt. Christian, the same skipper as our cronulla-reef-fishing-charters listing
+  (Romanda, up to 6). Looks like a second, larger boat of the same business. Next refresh: check cronullareeffishingcharters.com
+  for a 38 ft boat and add it to that listing rather than creating a duplicate. FB also shows Cronulla Reef from US$852.
+
+== Held (held.json) ==
+- Find Fish Fast - Fishfinder (Birchgrove, Capt Tony Davis): FB 5.0 from ~91 reviews, the most-reviewed NSW charter there,
+  reviews to Apr 2026 - but no website, socials or tourism listing found. Owner should contact via FB; would be a strong listing.
+- Bermagui Broadbill Fishing & Whale Watching Charters: own site, [phone redacted], [email redacted], skipper Kaz, 35 ft Randell;
+  newest content Aug 2023; "New" on FB Fall 2026 with no reviews. Phone check - nearly listable.
+- Warrigal Fishing Charters (Teramby Rd, Nelson Bay; Facebook WarrigalEastCoastCharters): AI-built site with stock photos only;
+  FB just listed (Capt Andy, 40 ft, marlin/tuna trips). Phone number truncated (0419...).
+- Easy E's Guided Fishing Charters (Port Stephens): FB only, 4 reviews (Oct 2025).
+- MV Captain Wave (Sydney): new FB listing, 39 ft 2024 motor yacht, no site.
+- Wooli Deep Sea Tours (NEW Coffs-area lead): [phone redacted], named by Wooli Holiday Units; deep-sea fishing + whale watching.
+- Solitary Island Fishing Charters (Wooli): an ATDW listing (id 670eeedd..., c. Oct 2024) was indexed but the Visit NSW page is now 404.
+
+== Watchlist: FishingBooker evidence (none found) ==
+- Escape Fishing Charters, Five Island Charters, Central Coast Reef & Game, Fish Port Stephens Estuary Charters, Cushy Fishing
+  Charters: NOT on FishingBooker; a combined search found no FishingBooker profile or 2025-26 review for any of them.
+  Their check-trading flags stand; phone sweep still needed.
+- Coffs Harbour second operator: FishingBooker has no Coffs Harbour, Wooli or Solitary Islands charter. Coffs stays at 1 listing.
+  Best leads: Wooli Deep Sea Tours [phone redacted]), Solitary Island Fishing Charters [phone redacted]), Coffs Harbour International
+  Marina office (02) 6651 4222.
+
+== Non-FishingBooker leads seen in results (not checked; for a future coverage round) ==
+- Central Coast: Terrigal Blue Water Charters (Terrigal Haven, 12 m "Early Riser", phone bookings; PlaySport profile).
+- Ulladulla: Ulladulla Fishing Charters (shoalhaven.com place page; deep sea reef and share trips, up to 8; [phone redacted]).
+- Yamba/Iluka: Reel Time Fishing Charters Yamba (Visit NSW; three boats, free Iluka pick-up).
+- Forster/Tuncurry (no hot spot yet): Forster Fishing Charters (Forster Marina, Visit NSW), Forster-Manning River Fishing Charters
+  (Wallis Lake estuary, max 4), Reel Ocean Adventures (55 ft, fishing + whale watching), Ocean Quest Deep Sea Fishing Charters.
+  Enough for a possible new forster hot spot if two verify.
+- Ballina: Arrow's Fishing Charters (West Ballina; 6 and 8 hour trips, localsearch).
+- Bermagui: Bermagui Bait and Tackle runs a 42 ft charter boat for up to 10.
+- Snowy Mountains trout (no hot spot yet): The Troutfit Guiding (Jindabyne), Lake Jindabyne Trout Fishing Adventures
+  (Steve Williamson), Snowy Monaro Fly Fishing (Paul Bourne, ~30 years, KNP-licensed).
+- Sydney: Sydney Sportfishing Adventures (Harbour, Broken Bay, Hawkesbury), All At Sea Charters (Port Hacking), Flyboat Fishing
+  Charters (Sydney.com listing).
+
+== Pipeline notes ==
+- A "force": true re-request for an existing slug REPLACES that slug's research/ and images/candidates/ folders. For follow-up
+  pages use a new slug, or include every page again. (Batch 1 files were recovered from commit ad3dd74a.)
+- Request field "images": [urls] fetches direct image URLs (used to rebuild the Montague Island photo set from ATDW assets).
+- weekendnotes.com (Cloudflare 403), australiasguide.com (403), nsw.gov.au (403) block the pipeline; Visit NSW pages fetch fine.
+- Leftover candidate folders on the branch that are not used: sheriff-charters-narooma, sydney-harbour-fishing-tours-img,
+  solitary-island-fishing-charters, warrigal-fishing-charters (stock images - never use), probe-*.
+
+== Owner to check ==
+- Sydney Harbour Fishing Tours prices (site 2017 vs FB 2026) and photos.
+- Montague Island Game and Sport Fishing Charters: price, max group and whether the licence is included (phone [phone redacted]).
+- Fishing with a Local: hot spot choice (wollongong vs jervis-bay) and prices.
+- Shoki: other-wharf pick-up fee $40 (FAQ) vs $50 (booking/about pages).
