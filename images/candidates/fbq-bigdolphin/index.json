@@ -1,0 +1,289 @@
+{
+  "slug": "fbq-bigdolphin",
+  "request_hash": "b0df57ecb640",
+  "collected_at": "2026-12-10T23:39:04.671Z",
+  "pages_fetched": [
+    "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01",
+    "https://www.bigdolphinfishingcharters.com.au/",
+    "https://playsport.com/Fishing",
+    "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/about",
+    "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/contact",
+    "https://playsport.com/loc/au/fishing/queensland",
+    "https://playsport.com/Fishing/organisers",
+    "https://playsport.com/tincanbayfishingclub_ag_d2a18721"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 796,
+      "height": 417,
+      "original": "796x417",
+      "source": "https://cdn.playsport.com/image/og-image_vzivkd.png",
+      "page": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 667,
+      "original": "2048x683",
+      "source": "https://cdn.playsport.com/image/q_80,w_2048,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1424,
+      "original": "3000x2136",
+      "source": "https://cdn.playsport.com/image/w_2000,dpr_1.5/e9dbc931515d8ba57b167684adc6f92e.jpeg",
+      "page": "https://playsport.com/tincanbayfishingclub_ag_d2a18721",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01",
+      "status": 200,
+      "final_url": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01",
+      "bytes": 265957
+    },
+    {
+      "page": "https://www.bigdolphinfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://playsport.com/Fishing",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing",
+      "bytes": 246818
+    },
+    {
+      "page": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/about",
+      "status": 200,
+      "final_url": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/about",
+      "bytes": 235095
+    },
+    {
+      "page": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/contact",
+      "status": 200,
+      "final_url": "https://playsport.com/bigdolphinfishingcharters_ag_0a963b01/contact",
+      "bytes": 233676
+    },
+    {
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "status": 200,
+      "final_url": "https://playsport.com/loc/au/fishing/queensland",
+      "bytes": 240529
+    },
+    {
+      "page": "https://playsport.com/Fishing/organisers",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing/organisers",
+      "bytes": 207685
+    },
+    {
+      "page": "https://playsport.com/tincanbayfishingclub_ag_d2a18721",
+      "status": 200,
+      "final_url": "https://playsport.com/tincanbayfishingclub_ag_d2a18721",
+      "bytes": 283747
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_2048,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 2048x636"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_200,c_fill,q_auto:best,dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "too small 400x400"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/cb1561e9600b7becf3b882e88d2f44ed.jpeg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/kcsquvrojgxlfgzgn40i.jpg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/fp1o7bmvc44dwvh0rkkp.jpg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/c107691ea9382dd06e2d046b7ec5e25d.jpeg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/20ed7e4e5714765b730ccc64fe97b586.jpeg",
+      "error": "too small 200x219"
+    },
+    {
+      "image": "https://playsport.com/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/cb1561e9600b7becf3b882e88d2f44ed.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/kcsquvrojgxlfgzgn40i.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/fp1o7bmvc44dwvh0rkkp.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/c107691ea9382dd06e2d046b7ec5e25d.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/20ed7e4e5714765b730ccc64fe97b586.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_640,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 640x199"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_750,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 750x233"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_828,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 828x257"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1080,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1080x335"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1200,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1200x373"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1920,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 1920x596"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_2048,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 2048x636"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_2000,dpr_1.5/cmg3nhoshh8nmb8hsgwa.jpg",
+      "error": "banner/strip 3000x931"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_640,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 640x199"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_750,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 750x233"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_828,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 828x257"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1080,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1080x335"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1200,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1200x373"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1920,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 1920x596"
+    },
+    {
+      "image": "https://playsport.com/loc/au/fishing/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 76 on line 2 column 144680 of data: Opening and ending tag mismatch: html line 1 and body"
+    },
+    {
+      "image": "https://playsport.com/loc/au/fishing/c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 76 on line 2 column 144956 of data: Opening and ending tag mismatch: html line 1 and body"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_256,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 256x85"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_384,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 384x128"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_640,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 640x213"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_750,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 750x250"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_828,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 828x276"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1080,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 1080x360"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_80,w_1200,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_80,w_1920,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/ed8b72fc19bc694cfba79f6b440867ec.jpeg"
+    },
+    {
+      "image": "https://playsport.com/Fishing/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/Fishing/dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1080,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_90,w_200,h_200,c_fill/5249dbc86996a9ecaeb11717438321fc.webp",
+      "error": "too small 186x58"
+    },
+    {
+      "image": "https://playsport.com/c_fill/e9dbc931515d8ba57b167684adc6f92e.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/c_fill/5249dbc86996a9ecaeb11717438321fc.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_2048,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_640,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_750,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_828,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1200,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1920,c_fill/e9dbc931515d8ba57b167684adc6f92e.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/e9dbc931515d8ba57b167684adc6f92e.jpeg"
+    }
+  ]
+}

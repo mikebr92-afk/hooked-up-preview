@@ -1,0 +1,242 @@
+{
+  "slug": "fbq-smooth-water",
+  "request_hash": "68e16443697f",
+  "collected_at": "2026-12-10T23:35:48.250Z",
+  "pages_fetched": [
+    "https://www.fishingsmoothwater.com.au/",
+    "https://fishingsmoothwater.com/",
+    "https://www.fishingsmoothwater.com.au/index.php",
+    "https://www.fishingsmoothwater.com.au/index.php/page-test",
+    "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+    "https://www.fishingsmoothwater.com.au/index.php/about-us",
+    "https://www.fishingsmoothwater.com.au/index.php/book-now",
+    "https://www.fishingsmoothwater.com.au/index.php/velit-esse-molestie",
+    "https://www.fishingsmoothwater.com.au/index.php/integer-consectetur",
+    "https://www.fishingsmoothwater.com.au/index.php/eodem-modo-typi",
+    "https://www.fishingsmoothwater.com.au/index.php/vivamus-sit-amet"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/cod.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/DSC_5690.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/Broadwater/DSC_6412.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1024,
+      "height": 768,
+      "original": "1024x768",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/Sunshine_Coast/morwong-reduced.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/July-16-Pict-6.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/DSC_5557.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 882,
+      "original": "2000x882",
+      "source": "https://www.fishingsmoothwater.com.au/images/base-bg.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2016x1512",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/jack-resized---medium.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1024,
+      "height": 768,
+      "original": "1024x768",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/Bream-40-reduced.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1024,
+      "height": 768,
+      "original": "1024x768",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/family-flathead-78-.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/steve-flathead.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1024,
+      "height": 768,
+      "original": "1024x768",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/Brad.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 768,
+      "height": 768,
+      "original": "768x768",
+      "source": "https://www.fishingsmoothwater.com.au/images/meet-the-team/IMG_3952.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 980,
+      "height": 1024,
+      "original": "980x1024",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/IMG_3132---Copy.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/osservicesbooking/employee/1562973663_DSC_4655.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/book-now",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1024,
+      "height": 682,
+      "original": "1024x682",
+      "source": "https://www.fishingsmoothwater.com.au/images/Charter/Broadwater/DSC_6371.jpg",
+      "page": "https://www.fishingsmoothwater.com.au/index.php/velit-esse-molestie",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.fishingsmoothwater.com.au/",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/",
+      "bytes": 30174
+    },
+    {
+      "page": "https://fishingsmoothwater.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php",
+      "bytes": 30191
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/page-test",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/page-test",
+      "bytes": 22004
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/blog-single-column-4",
+      "bytes": 25879
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/about-us",
+      "bytes": 27736
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/book-now",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/book-now",
+      "bytes": 20549
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/velit-esse-molestie",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/velit-esse-molestie",
+      "bytes": 19138
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/integer-consectetur",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/integer-consectetur",
+      "bytes": 18530
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/eodem-modo-typi",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/eodem-modo-typi",
+      "bytes": 18826
+    },
+    {
+      "page": "https://www.fishingsmoothwater.com.au/index.php/vivamus-sit-amet",
+      "status": 200,
+      "final_url": "https://www.fishingsmoothwater.com.au/index.php/vivamus-sit-amet",
+      "bytes": 18639
+    },
+    {
+      "image": "https://www.fishingsmoothwater.com.au/images/Charter/Sunshine_Coast/whiting-2-reduced.jpg",
+      "error": "too small 576x768"
+    },
+    {
+      "image": "https://www.fishingsmoothwater.com.au/images/Charter/Sunshine_Coast/fingermark_2_reduced.jpg",
+      "error": "too small 576x768"
+    },
+    {
+      "image": "https://www.fishingsmoothwater.com.au/images/banners/Fishing-Smooth-Water-1.png",
+      "error": "too small 473x290"
+    }
+  ]
+}

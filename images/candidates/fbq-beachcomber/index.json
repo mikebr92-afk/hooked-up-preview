@@ -1,0 +1,299 @@
+{
+  "slug": "fbq-beachcomber",
+  "request_hash": "6cd668c3e3ab",
+  "collected_at": "2026-12-10T23:36:24.544Z",
+  "pages_fetched": [
+    "https://www.beachcombercharters.com.au/",
+    "https://beachcombercharters.rezdy.com/index",
+    "https://www.beachcombercharters.com.au/contact-us/",
+    "https://www.beachcombercharters.com.au/whale-watching-private-charter-gold-coast/",
+    "https://www.beachcombercharters.com.au/broadwater-and-island-cruises/whale-watching-gold-coast/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+    "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1080,
+      "height": 1440,
+      "original": "1080x1440",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Broadwater-tuskfish.jpeg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 720,
+      "height": 960,
+      "original": "720x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/Resized_20230424_111416_256536276369664_lg.jpeg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 905,
+      "height": 1280,
+      "original": "905x1280",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/Surfers-Paradise-to-Stradbroke-and-Wavebreak-Islands.jpg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1280,
+      "height": 960,
+      "original": "1280x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/danny_liz_and_co_lg.jpg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 2000,
+      "height": 1234,
+      "original": "2560x1579",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Beachcomber-hero-shot-1.2mb-scaled.jpg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1280,
+      "height": 960,
+      "original": "1280x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/451510b08a064723a7f171060233e5a7family_sunset_lg.jpg",
+      "page": "https://www.beachcombercharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1280,
+      "height": 960,
+      "original": "1280x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/whale-watching-beachcomber-charters3.jpg",
+      "page": "https://www.beachcombercharters.com.au/whale-watching-private-charter-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1920x2560",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/broadwater-tuskfish-scaled.jpg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1169,
+      "height": 1531,
+      "original": "1169x1531",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Cooper-with-mahimahi.jpeg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1280,
+      "height": 960,
+      "original": "1280x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/06/DS2_lg.jpeg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1920x2560",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish-scaled.jpg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1500,
+      "height": 1000,
+      "original": "1500x1000",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2021/10/aerial-view-beautiful-turquoise-sea-ocean-boat-beach-tree-forest-walk-top-view-from-drone-holidays-tourism-concept.jpg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1280,
+      "height": 960,
+      "original": "1280x960",
+      "source": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/08/IMG_3644_lg.jpeg",
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.beachcombercharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/",
+      "bytes": 287648
+    },
+    {
+      "page": "https://beachcombercharters.rezdy.com/index",
+      "status": 403,
+      "final_url": "https://beachcombercharters.rezdy.com/index",
+      "bytes": 5210
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/contact-us/",
+      "bytes": 217713
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/whale-watching-private-charter-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/whale-watching-private-charter-gold-coast/",
+      "bytes": 206223
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/broadwater-and-island-cruises/whale-watching-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/broadwater-and-island-cruises/whale-watching-gold-coast/",
+      "bytes": 206589
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "bytes": 243757
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "bytes": 192315
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "bytes": 193840
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "bytes": 192833
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+      "bytes": 208113
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "bytes": 201908
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/plugins/wp-review-slider-pro/public/css/imgs/yellow1px.png",
+      "error": "too small 1x1"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/plugins/wp-review-slider-pro/public/css/imgs/t14_ai_background.png",
+      "error": "too small 545x419"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Broadwater-tuskfish-225x300.jpeg",
+      "error": "too small 225x300"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Broadwater-tuskfish-768x1024.jpeg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/Resized_20230424_111416_256536276369664_lg-225x300.jpeg",
+      "error": "too small 225x300"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/Surfers-Paradise-to-Stradbroke-and-Wavebreak-Islands-212x300.jpg",
+      "error": "too small 212x300"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/Surfers-Paradise-to-Stradbroke-and-Wavebreak-Islands-724x1024.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/Surfers-Paradise-to-Stradbroke-and-Wavebreak-Islands-768x1086.jpg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/danny_liz_and_co_lg-300x225.jpg",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/danny_liz_and_co_lg-1024x768.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/05/danny_liz_and_co_lg-768x576.jpg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2021/11/beachcombercontact2.png",
+      "error": "too small 980x392"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/04/whale-watching-beachcomber-charters2.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/broadwater-tuskfish.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/broadwater-tuskfish-768x1024.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/broadwater-tuskfish-1152x1536.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/broadwater-tuskfish-1536x2048.jpg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Cooper-with-mahimahi-229x300.jpeg",
+      "error": "too small 229x300"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Cooper-with-mahimahi-782x1024.jpeg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/Cooper-with-mahimahi-768x1006.jpeg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/06/DS2_lg-300x225.jpeg",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/06/DS2_lg-1024x768.jpeg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2026/06/DS2_lg-768x576.jpeg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish-768x1024.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish-1152x1536.jpg"
+    },
+    {
+      "dup": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish-1536x2048.jpg"
+    },
+    {
+      "image": "https://www.beachcombercharters.com.au/wp-content/uploads/2024/08/mum-with-tuskfish-225x300.jpg",
+      "error": "too small 225x300"
+    }
+  ]
+}

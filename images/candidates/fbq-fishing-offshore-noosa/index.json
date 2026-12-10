@@ -1,0 +1,20 @@
+{
+  "slug": "fbq-fishing-offshore-noosa",
+  "request_hash": "ef29f9adcffb",
+  "collected_at": "2026-12-10T23:35:24.597Z",
+  "pages_fetched": [
+    "https://www.fishingoffshorenoosa.com.au/",
+    "https://fishingoffshorenoosa.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishingoffshorenoosa.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://fishingoffshorenoosa.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

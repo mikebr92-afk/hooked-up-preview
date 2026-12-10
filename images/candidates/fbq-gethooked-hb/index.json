@@ -1,0 +1,968 @@
+{
+  "slug": "fbq-gethooked-hb",
+  "request_hash": "b1325dd7e3f6",
+  "collected_at": "2026-12-10T23:37:58.682Z",
+  "pages_fetched": [
+    "https://playsport.com/gethookedfishingcharters_ag_37422582",
+    "https://www.gethookedfishingcharters.com.au/",
+    "https://playsport.com/Fishing",
+    "https://playsport.com/gethookedfishingcharters_ag_37422582/about",
+    "https://playsport.com/gethookedfishingcharters_ag_37422582/contact",
+    "https://playsport.com/loc/au/fishing/queensland",
+    "https://playsport.com/Fishing/organisers",
+    "https://playsport.com/herveybayfraserislandguidedfishing_ag_49542f78",
+    "https://playsport.com/sweetescapecharters_ag_b1649cd4",
+    "https://gethookedfishingcharters.com.au/book-an-adelaide-fishing-charter/",
+    "https://gethookedfishingcharters.com.au/",
+    "https://gethookedfishingcharters.com.au/adelaide-fishing-charter-package-price/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1225,
+      "original": "3000x1837",
+      "source": "https://cdn.playsport.com/image/w_2000,dpr_1.5/3f42882379287c29ef470c254e72a7b8.jpeg",
+      "page": "https://playsport.com/gethookedfishingcharters_ag_37422582",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1920,
+      "height": 1080,
+      "original": "1920x1080",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Get-Hooked-Fishing-Charters-and-Tours-South-Australia.png",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c03.webp",
+      "width": 925,
+      "height": 529,
+      "original": "925x529",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked_websiteglow.png",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1113,
+      "height": 837,
+      "original": "1113x837",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist.png",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 2000,
+      "height": 2000,
+      "original": "3600x3600",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters.png",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 800,
+      "height": 598,
+      "original": "800x598",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1.jpg",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 800,
+      "height": 598,
+      "original": "800x598",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2.jpg",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 800,
+      "height": 598,
+      "original": "800x598",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3.jpg",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1063,
+      "height": 591,
+      "original": "1063x591",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow.png",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1920,
+      "height": 732,
+      "original": "1920x732",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2021/11/bg_abt2.jpg?id=1937",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1922,
+      "height": 1134,
+      "original": "1922x1134",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Background-about2-1-1.jpg?id=1860",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1907,
+      "height": 631,
+      "original": "1907x631",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Adelaide-North-Shores.png?id=1331",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1853,
+      "height": 793,
+      "original": "1853x793",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2025/12/gethooked-featured-img.jpg",
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 796,
+      "height": 417,
+      "original": "796x417",
+      "source": "https://cdn.playsport.com/image/og-image_vzivkd.png",
+      "page": "https://playsport.com/Fishing",
+      "priority": true
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 667,
+      "original": "2048x683",
+      "source": "https://cdn.playsport.com/image/q_80,w_2048,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 955,
+      "height": 566,
+      "original": "955x566",
+      "source": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/blockqoute_bg.jpg?id=1500",
+      "page": "https://gethookedfishingcharters.com.au/adelaide-fishing-charter-package-price/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://playsport.com/gethookedfishingcharters_ag_37422582",
+      "status": 200,
+      "final_url": "https://playsport.com/gethookedfishingcharters_ag_37422582",
+      "bytes": 270948
+    },
+    {
+      "page": "https://www.gethookedfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://gethookedfishingcharters.com.au/",
+      "bytes": 112793
+    },
+    {
+      "page": "https://playsport.com/Fishing",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing",
+      "bytes": 246818
+    },
+    {
+      "page": "https://playsport.com/gethookedfishingcharters_ag_37422582/about",
+      "status": 200,
+      "final_url": "https://playsport.com/gethookedfishingcharters_ag_37422582/about",
+      "bytes": 249081
+    },
+    {
+      "page": "https://playsport.com/gethookedfishingcharters_ag_37422582/contact",
+      "status": 200,
+      "final_url": "https://playsport.com/gethookedfishingcharters_ag_37422582/contact",
+      "bytes": 247722
+    },
+    {
+      "page": "https://playsport.com/loc/au/fishing/queensland",
+      "status": 200,
+      "final_url": "https://playsport.com/loc/au/fishing/queensland",
+      "bytes": 240529
+    },
+    {
+      "page": "https://playsport.com/Fishing/organisers",
+      "status": 200,
+      "final_url": "https://playsport.com/Fishing/organisers",
+      "bytes": 207685
+    },
+    {
+      "page": "https://playsport.com/herveybayfraserislandguidedfishing_ag_49542f78",
+      "status": 200,
+      "final_url": "https://playsport.com/herveybayfraserislandguidedfishing_ag_49542f78",
+      "bytes": 264152
+    },
+    {
+      "page": "https://playsport.com/sweetescapecharters_ag_b1649cd4",
+      "status": 200,
+      "final_url": "https://playsport.com/sweetescapecharters_ag_b1649cd4",
+      "bytes": 287454
+    },
+    {
+      "page": "https://gethookedfishingcharters.com.au/book-an-adelaide-fishing-charter/",
+      "status": 200,
+      "final_url": "https://gethookedfishingcharters.com.au/book-an-adelaide-fishing-charter/",
+      "bytes": 97499
+    },
+    {
+      "page": "https://gethookedfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://gethookedfishingcharters.com.au/",
+      "bytes": 112793
+    },
+    {
+      "page": "https://gethookedfishingcharters.com.au/adelaide-fishing-charter-package-price/",
+      "status": 200,
+      "final_url": "https://gethookedfishingcharters.com.au/adelaide-fishing-charter-package-price/",
+      "bytes": 89825
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1080,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_90,w_200,h_200,c_fill/4b36f9d721b33f7e989b328831563cc1.webp",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://playsport.com/c_fill/3f42882379287c29ef470c254e72a7b8.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/c_fill/4b36f9d721b33f7e989b328831563cc1.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_2048,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_640,c_fill/3f42882379287c29ef470c254e72a7b8.webp",
+      "error": "too small 640x392"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_750,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_828,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1200,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_70,w_1920,c_fill/3f42882379287c29ef470c254e72a7b8.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/3f42882379287c29ef470c254e72a7b8.jpeg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+      "error": "too small 1x1"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/half-and-full-day-fishing-vouchers-get-hooked-fishing-charters-adelaide-02.png",
+      "error": "too small 371x279"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Half-Day.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-3.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-4.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Twilight-Tour.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-5.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Bluefin-Tour.jpg",
+      "error": "too small 390x330"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked.png",
+      "error": "too small 500x500"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Background-layer-13.jpg?id=1508",
+      "error": "banner/strip 1920x535"
+    },
+    {
+      "image": "https://fishing-club.ancorathemes.com/wp-content/uploads/2016/10/Layer-13-copy-3.jpg?id=751",
+      "error": "HTTP 403"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Get-Hooked-Fishing-Charters-and-Tours-South-Australia-1024x576.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/cropped-Get-Hooked_final-file_09022013.png",
+      "error": "too small 512x512"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/cropped-Get-Hooked_final-file_09022013-32x32.png",
+      "error": "too small 32x32"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/cropped-Get-Hooked_final-file_09022013-192x192.png",
+      "error": "too small 192x192"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/cropped-Get-Hooked_final-file_09022013-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/cropped-Get-Hooked_final-file_09022013-270x270.png",
+      "error": "too small 270x270"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Background-layer-13.jpg?id=1508)",
+      "error": "banner/strip 1920x535"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2021/11/bg_abt2.jpg?id=1937)"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Background-about2-1-1.jpg?id=1860)"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Adelaide-North-Shores.png?id=1331)"
+    },
+    {
+      "image": "https://fishing-club.ancorathemes.com/wp-content/uploads/2016/10/Layer-13-copy-3.jpg?id=751)",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-300x226.png",
+      "error": "too small 300x226"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-1024x770.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-768x578.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-370x278.png",
+      "error": "too small 370x278"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-770x579.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/Snapper-King-George-Whiting-Specialist-740x556.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/08/half-and-full-day-fishing-vouchers-get-hooked-fishing-charters-adelaide-02-300x226.png",
+      "error": "too small 300x226"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Half-Day-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Half-Day-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-3-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-3-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-4-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-4-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Twilight-Tour-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Twilight-Tour-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-5-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-5-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Bluefin-Tour-300x254.jpg",
+      "error": "too small 300x254"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Bluefin-Tour-370x313.jpg",
+      "error": "too small 370x313"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Snapper-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/King-George-Whiting-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Squid-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Bluefin-Tuna-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Flathead-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Shark-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Salmon-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Crab-Adelaide-Fishing-Charters-Get-Hooked-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-300x300.png",
+      "error": "too small 300x300"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-1024x1024.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-150x150.png",
+      "error": "too small 150x150"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-768x768.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-1536x1536.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-2048x2048.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-370x370.png",
+      "error": "too small 370x370"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-90x90.png",
+      "error": "too small 90x90"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-180x180.png",
+      "error": "too small 180x180"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-770x770.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-1540x1540.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-740x740.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-550x550.png",
+      "error": "too small 550x550"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/10/Fisherman6-GetHookedFishingCharters-1100x1100.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1-300x224.jpg",
+      "error": "too small 300x224"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1-768x574.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1-370x277.jpg",
+      "error": "too small 370x277"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1-770x576.jpg"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-1-740x553.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2-300x224.jpg",
+      "error": "too small 300x224"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2-768x574.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2-370x277.jpg",
+      "error": "too small 370x277"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2-770x576.jpg"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-2-740x553.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3-300x224.jpg",
+      "error": "too small 300x224"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3-768x574.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3-370x277.jpg",
+      "error": "too small 370x277"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3-770x576.jpg"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters-Adventure-Tours-3-740x553.jpg"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-300x167.png",
+      "error": "too small 300x167"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-1024x569.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-768x427.png"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-370x206.png",
+      "error": "too small 370x206"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-770x428.png"
+    },
+    {
+      "dup": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Fishing-Charters_website-glow-740x411.png"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_2048,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 2048x636"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_200,c_fill,q_auto:best,dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "too small 400x400"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/cb1561e9600b7becf3b882e88d2f44ed.jpeg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/kcsquvrojgxlfgzgn40i.jpg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/fp1o7bmvc44dwvh0rkkp.jpg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/c107691ea9382dd06e2d046b7ec5e25d.jpeg",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_100,c_fill,q_auto:best,dpr_2/20ed7e4e5714765b730ccc64fe97b586.jpeg",
+      "error": "too small 200x219"
+    },
+    {
+      "image": "https://playsport.com/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/cb1561e9600b7becf3b882e88d2f44ed.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/kcsquvrojgxlfgzgn40i.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/fp1o7bmvc44dwvh0rkkp.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/c107691ea9382dd06e2d046b7ec5e25d.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/dpr_2/20ed7e4e5714765b730ccc64fe97b586.jpeg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_640,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 640x199"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_750,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 750x233"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_828,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 828x257"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1080,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1080x335"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1200,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1200x373"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_1920,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 1920x596"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_75,w_2048,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 2048x636"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_2000,dpr_1.5/cmg3nhoshh8nmb8hsgwa.jpg",
+      "error": "banner/strip 3000x931"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_640,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 640x199"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_750,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 750x233"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_828,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 828x257"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1080,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1080x335"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1200,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "too small 1200x373"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1920,c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "banner/strip 1920x596"
+    },
+    {
+      "image": "https://playsport.com/gethookedfishingcharters_ag_37422582/c_fill/3f42882379287c29ef470c254e72a7b8.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/gethookedfishingcharters_ag_37422582/c_fill/4b36f9d721b33f7e989b328831563cc1.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/loc/au/fishing/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 76 on line 2 column 144637 of data: Opening and ending tag mismatch: html line 1 and body"
+    },
+    {
+      "image": "https://playsport.com/loc/au/fishing/c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 76 on line 2 column 144956 of data: Opening and ending tag mismatch: html line 1 and body"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_256,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 256x85"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_384,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 384x128"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_640,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 640x213"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_750,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 750x250"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_828,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 828x276"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_80,w_1080,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp",
+      "error": "too small 1080x360"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_80,w_1200,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/q_80,w_1920,c_fill/ed8b72fc19bc694cfba79f6b440867ec.webp"
+    },
+    {
+      "dup": "https://cdn.playsport.com/image/ed8b72fc19bc694cfba79f6b440867ec.jpeg"
+    },
+    {
+      "image": "https://playsport.com/Fishing/c_fill/cmg3nhoshh8nmb8hsgwa.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/Fishing/dpr_2/q058cmg4uphyyqoreemj.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/w_2000,dpr_1.5/05e328bab9b988a7a7d152df31186ccd.jpeg",
+      "error": "too small 3000x258"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_1080,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 233x20"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_90,w_200,h_200,c_fill/32123275cae9862aca30e51a151d462e.webp",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://playsport.com/c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://playsport.com/c_fill/32123275cae9862aca30e51a151d462e.webp",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_2048,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 2048x176"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_640,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 640x55"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_750,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 233x20"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_828,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 233x20"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_1200,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 233x20"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/q_70,w_1920,c_fill/05e328bab9b988a7a7d152df31186ccd.webp",
+      "error": "too small 1920x165"
+    },
+    {
+      "image": "https://cdn.playsport.com/image/05e328bab9b988a7a7d152df31186ccd.jpeg",
+      "error": "too small 233x20"
+    },
+    {
+      "image": "https://gethookedfishingcharters.com.au/wp-content/uploads/2020/09/Get-Hooked-Tours-Adelaide-Coastline-Mates-Fishing-Enquiries.jpg",
+      "error": "too small 1920x357"
+    },
+    {
+      "image": "https://fishing-club.ancorathemes.com/wp-content/uploads/2016/10/bg_contacts.jpg?id=248",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://fishing-club.ancorathemes.com/wp-content/uploads/2016/10/bg_contacts.jpg?id=248)",
+      "error": "HTTP 403"
+    }
+  ]
+}

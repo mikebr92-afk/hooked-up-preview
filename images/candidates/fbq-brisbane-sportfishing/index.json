@@ -1,0 +1,237 @@
+{
+  "slug": "fbq-brisbane-sportfishing",
+  "request_hash": "43e4916b1c46",
+  "collected_at": "2026-12-10T23:39:38.270Z",
+  "pages_fetched": [
+    "https://www.brisbanesportfishing.com.au/",
+    "https://brisbanesportfishing.com/",
+    "https://www.brisbanesportfishing.com.au/pages/fishing-packages",
+    "https://www.brisbanesportfishing.com.au/pages/about-us",
+    "https://www.brisbanesportfishing.com.au/pages/tackle-talk",
+    "https://www.brisbanesportfishing.com.au/pages/the-vessel",
+    "https://www.brisbanesportfishing.com.au/pages/contact",
+    "https://www.brisbanesportfishing.com.au/customer_authentication/redirect?locale=en&region_country=AU",
+    "https://www.brisbanesportfishing.com.au/cart",
+    "https://www.brisbanesportfishing.com.au/policies/privacy-policy"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1200,
+      "height": 628,
+      "original": "1200x628",
+      "source": "http://www.brisbanesportfishing.com.au/cdn/shop/files/Untitled_1000_x_400_px_2.png?height=628&pad_color=ffffff&v=1722673365&width=1200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2016x1512",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_5688.jpg?v=1722672184&width=3840",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1500x2000",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_0450_2_290b5f78-4769-4917-a59d-be656119f03e.heic?v=1743808703&width=1500",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "3840x2560",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_5794-Enhanced-NR.jpg?v=1772673133&width=3840",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3024x4032",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_9918_abca91d0-9a4e-473e-97d4-5271bf60b3bb.jpg?v=1723091456&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_0033_2.jpg?v=1723092925&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3024x4032",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_8521.jpg?v=1723091499&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3024x4032",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_2043.heic?v=1723095643&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3024x4032",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_2872.jpg?v=1723095965&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1080,
+      "height": 1080,
+      "original": "1080x1080",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/2024-05-21_11-55-27_1716256534.webp?v=1723093622&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3024x4032",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_1498.heic?v=1723092084&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/pages/fishing-packages",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "3840x2560",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_9431-Enhanced-NR.jpg?v=1772763552&width=3840",
+      "page": "https://www.brisbanesportfishing.com.au/pages/fishing-packages",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1500x2000",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_9688.heic?v=1722673071&width=1500",
+      "page": "https://www.brisbanesportfishing.com.au/pages/about-us",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "2000x1333",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_9350-Enhanced-NR.jpg?v=1772765336&width=2000",
+      "page": "https://www.brisbanesportfishing.com.au/pages/about-us",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "2000x1333",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_9472-Enhanced-NR.jpg?v=1772764974&width=2000",
+      "page": "https://www.brisbanesportfishing.com.au/pages/about-us",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "3200x4267",
+      "source": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_0122.heic?v=1723185856&width=3200",
+      "page": "https://www.brisbanesportfishing.com.au/pages/tackle-talk",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.brisbanesportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/",
+      "bytes": 158300
+    },
+    {
+      "page": "https://brisbanesportfishing.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/pages/fishing-packages",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/pages/fishing-packages",
+      "bytes": 134331
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/pages/about-us",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/pages/about-us",
+      "bytes": 126291
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/pages/tackle-talk",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/pages/tackle-talk",
+      "bytes": 145197
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/pages/the-vessel",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/pages/the-vessel",
+      "bytes": 131016
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/pages/contact",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/pages/contact",
+      "bytes": 123882
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/customer_authentication/redirect?locale=en&region_country=AU",
+      "status": 200,
+      "final_url": "https://shopify.com/authentication/71382860022/oauth/authorize?analytics_trace_id=1ce88820-5533-4255-802f-2834d2e06ab1&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJmODFhM2ItYzAubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNzQ2LCJuYmYiOjE3OTY5NDU5NDZ9.B6zhgNLqxG0153OpCLHptIzVCICZSON9uVBPpwPZxP4&client_id=9d219f6b-43b7-434a-a26a-2c193047cd39&locale=en-AU&nonce=d0d25eec-51b4-4615-8f39-28892da8b925&redirect_uri=https%3A%2F%2Fshopify.com%2F71382860022%2Faccount%2Fcallback&region_country=AU&response_type=code&scope=openid+email+customer-account-api%3Afull&state=hWNK8rr3xtpRWU4PIdjCf59d",
+      "bytes": 11185
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/cart",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/cart",
+      "bytes": 123649
+    },
+    {
+      "page": "https://www.brisbanesportfishing.com.au/policies/privacy-policy",
+      "status": 200,
+      "final_url": "https://www.brisbanesportfishing.com.au/policies/privacy-policy",
+      "bytes": 132403
+    },
+    {
+      "dup": "https://www.brisbanesportfishing.com.au/cdn/shop/files/Untitled_1000_x_400_px_2.png?height=628&pad_color=ffffff&v=1722673365&width=1200"
+    },
+    {
+      "image": "https://www.brisbanesportfishing.com.au/cdn/shop/files/Untitled_1000_x_400_px_2.png?v=1722673365&width=600",
+      "error": "too small 600x240"
+    },
+    {
+      "image": "https://www.brisbanesportfishing.com.au/cdn/shop/files/boat_coach_12.png?v=1723093841&width=3200",
+      "error": "too small 500x500"
+    },
+    {
+      "dup": "https://www.brisbanesportfishing.com.au/cdn/shop/files/IMG_5688.jpg?v=1722672184&width=1500"
+    }
+  ]
+}

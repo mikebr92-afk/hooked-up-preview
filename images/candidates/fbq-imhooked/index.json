@@ -1,0 +1,22 @@
+{
+  "slug": "fbq-imhooked",
+  "request_hash": "46428f9af1d1",
+  "collected_at": "2026-12-10T23:36:59.755Z",
+  "pages_fetched": [
+    "https://www.imhookedfishingcharters.com.au/",
+    "https://imhookedcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.imhookedfishingcharters.com.au/",
+      "status": 403,
+      "final_url": "https://www.imhookedfishingcharters.com.au/",
+      "bytes": 14325
+    },
+    {
+      "page": "https://imhookedcharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

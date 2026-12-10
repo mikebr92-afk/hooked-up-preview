@@ -1,0 +1,17 @@
+{
+  "slug": "fbq-gladstone-eco",
+  "request_hash": "e68a6f14243c",
+  "collected_at": "2026-12-10T23:39:39.753Z",
+  "pages_fetched": [
+    "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+      "status": 502,
+      "final_url": "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+      "bytes": 932
+    }
+  ]
+}

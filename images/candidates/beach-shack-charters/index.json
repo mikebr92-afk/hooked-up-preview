@@ -1,0 +1,31 @@
+{
+  "slug": "beach-shack-charters",
+  "request_hash": "d88de4feecd6",
+  "collected_at": "2026-12-10T23:34:48.287Z",
+  "pages_fetched": [
+    "https://beachshackcharters.com.au/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1247,
+      "original": "2492x1554",
+      "source": "http://img1.wsimg.com/isteam/ip/c34fb880-b4e0-4615-967f-238cef204df2/0BD6F3E8-3328-4BB4-B6F9-E1D475F46F20.jpeg",
+      "page": "https://beachshackcharters.com.au/",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://beachshackcharters.com.au/",
+      "status": 200,
+      "final_url": "https://beachshackcharters.com.au/",
+      "bytes": 155139
+    },
+    {
+      "image": "h:600/qt=q:95",
+      "error": "fetch failed"
+    }
+  ]
+}

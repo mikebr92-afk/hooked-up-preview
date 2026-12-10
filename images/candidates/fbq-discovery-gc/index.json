@@ -1,0 +1,20 @@
+{
+  "slug": "fbq-discovery-gc",
+  "request_hash": "7741707221d6",
+  "collected_at": "2026-12-10T23:35:49.629Z",
+  "pages_fetched": [
+    "https://www.discoveryfishingcharters.com.au/",
+    "https://discoveryfishingcharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.discoveryfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://discoveryfishingcharters.com/",
+      "error": "fetch failed"
+    }
+  ]
+}

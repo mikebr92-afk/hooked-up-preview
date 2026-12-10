@@ -1,45 +1,107 @@
 {
-  "finished_at": "2026-12-10T23:33:52.835Z",
+  "finished_at": "2026-12-10T23:39:39.754Z",
   "summary": [
     {
-      "slug": "fbq-disc-herveybay",
+      "slug": "beach-shack-charters",
+      "candidates": 1,
+      "pages": 1
+    },
+    {
+      "slug": "fbq-noosa-wildthing",
+      "candidates": 16,
+      "pages": 8
+    },
+    {
+      "slug": "fbq-fishing-offshore-noosa",
       "candidates": 0,
-      "pages": 3
+      "pages": 2
+    },
+    {
+      "slug": "fbq-smooth-water",
+      "candidates": 16,
+      "pages": 11
+    },
+    {
+      "slug": "fbq-discovery-gc",
+      "candidates": 0,
+      "pages": 2
+    },
+    {
+      "slug": "fbq-wildthing-gc",
+      "candidates": 5,
+      "pages": 2
+    },
+    {
+      "slug": "fbq-beachcomber",
+      "candidates": 13,
+      "pages": 11
+    },
+    {
+      "slug": "fbq-paradise-gc",
+      "candidates": 16,
+      "pages": 12
+    },
+    {
+      "slug": "fbq-imhooked",
+      "candidates": 0,
+      "pages": 2
+    },
+    {
+      "slug": "fbq-gethooked-hb",
+      "candidates": 16,
+      "pages": 12
+    },
+    {
+      "slug": "fbq-hbfc-kj",
+      "candidates": 16,
+      "pages": 12
+    },
+    {
+      "slug": "fbq-bigdolphin",
+      "candidates": 3,
+      "pages": 8
+    },
+    {
+      "slug": "fbq-brisbane-sportfishing",
+      "candidates": 16,
+      "pages": 10
+    },
+    {
+      "slug": "fbq-gladstone-eco",
+      "candidates": 0,
+      "pages": 1
+    },
+    {
+      "slug": "fbq-disc-herveybay",
+      "skipped": true
     },
     {
       "slug": "fbq-disc-brisbane",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-disc-bundy",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-disc-1770",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "fbq-disc-rainbow",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-disc-capricorn",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-disc-goldcoast",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "fbq-disc-sunshine",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     }
   ]
 }
