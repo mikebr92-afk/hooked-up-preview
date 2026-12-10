@@ -1,0 +1,238 @@
+{
+  "slug": "cand-island-offshore",
+  "request_hash": "1bacd7dfd305",
+  "collected_at": "2026-12-10T23:43:11.281Z",
+  "pages_fetched": [
+    "https://www.islandoffshorecharters.com.au/",
+    "https://www.islandoffshorecharters.com.au/aboutus",
+    "https://www.islandoffshorecharters.com.au/packages",
+    "https://www.islandoffshorecharters.com.au/contact",
+    "https://www.islandoffshorecharters.com.au/gallery"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1073,
+      "height": 659,
+      "original": "1073x659",
+      "source": "http://static1.squarespace.com/static/569db934fb36b14cb98563ee/t/5bb2f7899140b7ea0ae08728/1538455673971/boat.jpeg?format=1500w",
+      "page": "https://www.islandoffshorecharters.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1600,
+      "height": 1000,
+      "original": "1600x1000",
+      "source": "https://static1.squarespace.com/static/569db934fb36b14cb98563ee/t/56a59559ab28105c1178a2e3/1453692264444/Ocean+1.jpeg",
+      "page": "https://www.islandoffshorecharters.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405812142-9XO80QYN11LJ0Q63BWKD/IMG_1485.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405812405-9V8167ULLGP6C6EP1DAR/IMG_1487.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405815150-Z7YH3MW93AOGMUVCKB25/IMG_1488.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405815418-NBFVN458PRYPWY12XKJO/IMG_1489.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405817910-3LIL79N184O2RBL78RAM/IMG_1490.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405818212-LZ8MQC89SEOEM9MSMDI0/IMG_1491.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1624,
+      "height": 750,
+      "original": "1624x750",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405820618-0ZDPXY7UC9NBWLBTCCW1/IMG_1494.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405821159-PEPY11ZX1ZG0ILB5OSUD/IMG_1495.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405823323-A34BKQUXL82DZBGZQS27/IMG_1496.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405824402-HC5BCHCACLJDX8A70DTC/IMG_1497.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405826034-NFK98HJW72NAL4D1BKSR/IMG_1498.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405827418-5YYPFT1TEDVDT37B7XAZ/IMG_1499.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405828471-HLXA3I7JA914V5SOMBW2/IMG_1500.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 750,
+      "height": 1624,
+      "original": "750x1624",
+      "source": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405829563-YQADOCUWV4YMYVNXCUW1/IMG_1501.jpg?format=2500w",
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.islandoffshorecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.islandoffshorecharters.com.au/",
+      "bytes": 49465
+    },
+    {
+      "page": "https://www.islandoffshorecharters.com.au/aboutus",
+      "status": 200,
+      "final_url": "https://www.islandoffshorecharters.com.au/aboutus",
+      "bytes": 54686
+    },
+    {
+      "page": "https://www.islandoffshorecharters.com.au/packages",
+      "status": 200,
+      "final_url": "https://www.islandoffshorecharters.com.au/packages",
+      "bytes": 53118
+    },
+    {
+      "page": "https://www.islandoffshorecharters.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.islandoffshorecharters.com.au/contact",
+      "bytes": 56317
+    },
+    {
+      "page": "https://www.islandoffshorecharters.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.islandoffshorecharters.com.au/gallery",
+      "bytes": 99037
+    },
+    {
+      "dup": "https://static1.squarespace.com/static/569db934fb36b14cb98563ee/t/5bb2f7899140b7ea0ae08728/1785292460641/"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1538455672102-EK7WOPD3NBDEJTQ0DDRK/boat.jpeg?format=2500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1538455672102-EK7WOPD3NBDEJTQ0DDRK/boat.jpeg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405812142-9XO80QYN11LJ0Q63BWKD/IMG_1485.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405812405-9V8167ULLGP6C6EP1DAR/IMG_1487.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405815150-Z7YH3MW93AOGMUVCKB25/IMG_1488.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405815418-NBFVN458PRYPWY12XKJO/IMG_1489.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405817910-3LIL79N184O2RBL78RAM/IMG_1490.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405818212-LZ8MQC89SEOEM9MSMDI0/IMG_1491.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405820618-0ZDPXY7UC9NBWLBTCCW1/IMG_1494.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405821159-PEPY11ZX1ZG0ILB5OSUD/IMG_1495.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405823323-A34BKQUXL82DZBGZQS27/IMG_1496.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405824402-HC5BCHCACLJDX8A70DTC/IMG_1497.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405826034-NFK98HJW72NAL4D1BKSR/IMG_1498.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405827418-5YYPFT1TEDVDT37B7XAZ/IMG_1499.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/569db934fb36b14cb98563ee/1600405828471-HLXA3I7JA914V5SOMBW2/IMG_1500.jpg"
+    }
+  ]
+}

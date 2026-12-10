@@ -1,0 +1,15 @@
+{
+  "slug": "cand-ace",
+  "request_hash": "8b59b923c984",
+  "collected_at": "2026-12-10T23:43:11.308Z",
+  "pages_fetched": [
+    "https://www.acefishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.acefishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

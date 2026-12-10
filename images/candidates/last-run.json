@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:39:58.550Z",
+  "finished_at": "2026-12-10T23:43:34.308Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
@@ -47,38 +47,86 @@
     },
     {
       "slug": "fbvic-disc-mpg2",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "cand-fin-chaser-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-pelagics-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-freetime-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-mallacoota-fc",
+      "skipped": true
+    },
+    {
+      "slug": "cand-reel-thing-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-orca-2",
+      "skipped": true
+    },
+    {
+      "slug": "cand-sorrento-fc",
+      "candidates": 16,
+      "pages": 10
+    },
+    {
+      "slug": "cand-proline",
+      "candidates": 12,
+      "pages": 11
+    },
+    {
+      "slug": "cand-joe-farr",
+      "candidates": 14,
+      "pages": 6
+    },
+    {
+      "slug": "cand-timeout",
+      "candidates": 0,
+      "pages": 9
+    },
+    {
+      "slug": "cand-hoookn",
+      "candidates": 8,
+      "pages": 10
+    },
+    {
+      "slug": "cand-gotta-love",
+      "candidates": 16,
+      "pages": 10
+    },
+    {
+      "slug": "cand-island-offshore",
       "candidates": 16,
       "pages": 5
     },
     {
-      "slug": "cand-pelagics-2",
+      "slug": "cand-ace",
       "candidates": 0,
-      "pages": 4
+      "pages": 1
     },
     {
-      "slug": "cand-freetime-2",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "cand-mallacoota-fc",
-      "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "cand-reel-thing-2",
+      "slug": "cand-gamerec",
       "candidates": 16,
-      "pages": 7
+      "pages": 9
     },
     {
-      "slug": "cand-orca-2",
-      "candidates": 1,
-      "pages": 12
+      "slug": "cand-freetime-3",
+      "candidates": 0,
+      "pages": 8
+    },
+    {
+      "slug": "fbvic-murray-guess",
+      "candidates": 0,
+      "pages": 10
     }
   ]
 }

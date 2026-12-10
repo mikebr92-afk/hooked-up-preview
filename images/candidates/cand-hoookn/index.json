@@ -1,0 +1,163 @@
+{
+  "slug": "cand-hoookn",
+  "request_hash": "e941b1390a80",
+  "collected_at": "2026-12-10T23:42:36.854Z",
+  "pages_fetched": [
+    "https://hoookn.com.au/",
+    "https://hoookn.com.au/charters",
+    "https://hoookn.com.au/charters/inshore",
+    "https://hoookn.com.au/charters/offshore",
+    "https://hoookn.com.au/charters/spearfishing",
+    "https://hoookn.com.au/charters/party",
+    "https://hoookn.com.au/charters/retreats",
+    "https://hoookn.com.au/about",
+    "https://hoookn.com.au/contact",
+    "https://hoookn.com.au/book"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/58f9b7e42_IMG_2446.jpeg/v1/fill/w_1200,h_630/58f9b7e42_IMG_2446.jpeg",
+      "page": "https://hoookn.com.au/charters/inshore",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1125,
+      "height": 2000,
+      "original": "3213x5712",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/58f9b7e42_IMG_2446.jpeg",
+      "page": "https://hoookn.com.au/charters/inshore",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/8278b86de_IMG_3659.jpeg/v1/fill/w_1200,h_630/8278b86de_IMG_3659.jpeg",
+      "page": "https://hoookn.com.au/charters/offshore",
+      "priority": true
+    },
+    {
+      "file": "c04.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "5712x4284",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/8278b86de_IMG_3659.jpeg",
+      "page": "https://hoookn.com.au/charters/offshore",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/7d51a4f55_IMG_7625.jpeg/v1/fill/w_1200,h_630/7d51a4f55_IMG_7625.jpeg",
+      "page": "https://hoookn.com.au/charters/spearfishing",
+      "priority": true
+    },
+    {
+      "file": "c06.webp",
+      "width": 1600,
+      "height": 2000,
+      "original": "2605x3256",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/7d51a4f55_IMG_7625.jpeg",
+      "page": "https://hoookn.com.au/charters/spearfishing",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/12d41ef87_IMG_9720.jpeg/v1/fill/w_1200,h_630/12d41ef87_IMG_9720.jpeg",
+      "page": "https://hoookn.com.au/charters/party",
+      "priority": true
+    },
+    {
+      "file": "c08.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/be934ddbd_IMG_3112.jpeg/v1/fill/w_1200,h_630/be934ddbd_IMG_3112.jpeg",
+      "page": "https://hoookn.com.au/charters/retreats",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://hoookn.com.au/",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/",
+      "bytes": 37456
+    },
+    {
+      "page": "https://hoookn.com.au/charters",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters",
+      "bytes": 38016
+    },
+    {
+      "page": "https://hoookn.com.au/charters/inshore",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters/inshore",
+      "bytes": 38238
+    },
+    {
+      "page": "https://hoookn.com.au/charters/offshore",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters/offshore",
+      "bytes": 38239
+    },
+    {
+      "page": "https://hoookn.com.au/charters/spearfishing",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters/spearfishing",
+      "bytes": 38239
+    },
+    {
+      "page": "https://hoookn.com.au/charters/party",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters/party",
+      "bytes": 38207
+    },
+    {
+      "page": "https://hoookn.com.au/charters/retreats",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/charters/retreats",
+      "bytes": 38169
+    },
+    {
+      "page": "https://hoookn.com.au/about",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/about",
+      "bytes": 37974
+    },
+    {
+      "page": "https://hoookn.com.au/contact",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/contact",
+      "bytes": 38008
+    },
+    {
+      "page": "https://hoookn.com.au/book",
+      "status": 200,
+      "final_url": "https://hoookn.com.au/book",
+      "bytes": 37787
+    },
+    {
+      "image": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/7ea78785e_IMG_2708.webp",
+      "error": "too small 512x512"
+    },
+    {
+      "dup": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/12d41ef87_IMG_9720.jpeg"
+    },
+    {
+      "dup": "https://media.base44.com/images/public/6a7e2d04fdd8565624e2d7e9/be934ddbd_IMG_3112.jpeg"
+    }
+  ]
+}

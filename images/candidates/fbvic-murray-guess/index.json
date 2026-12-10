@@ -1,0 +1,62 @@
+{
+  "slug": "fbvic-murray-guess",
+  "request_hash": "909649289d31",
+  "collected_at": "2026-12-10T23:43:34.308Z",
+  "pages_fetched": [
+    "https://www.murraycodfishingcharters.com.au/",
+    "https://www.mulwalafishingcharters.com.au/",
+    "https://www.yarrawongafishingcharters.com.au/",
+    "https://www.echucafishingcharters.com.au/",
+    "https://www.murrayriverfishingcharters.com.au/",
+    "https://www.mildurafishingcharters.com.au/",
+    "https://www.lakehumefishingcharters.com.au/",
+    "https://www.murraycodguide.com.au/",
+    "https://www.codfishingadventures.com.au/",
+    "https://www.visitthemurray.com.au/see-do/the-river/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.murraycodfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.mulwalafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.yarrawongafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.echucafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.murrayriverfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.mildurafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.lakehumefishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.murraycodguide.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.codfishingadventures.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitthemurray.com.au/see-do/the-river/fishing",
+      "status": 200,
+      "final_url": "https://www.visitthemurray.com.au/see-do/the-river/fishing",
+      "bytes": 194613
+    }
+  ]
+}

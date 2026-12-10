@@ -1,0 +1,294 @@
+{
+  "slug": "cand-gamerec",
+  "request_hash": "0f234c3e7abd",
+  "collected_at": "2026-12-10T23:43:30.310Z",
+  "pages_fetched": [
+    "https://gamerec.fishing/",
+    "https://gamerec.fishing/about/",
+    "https://gamerec.fishing/charters/",
+    "https://gamerec.fishing/deep-sea-charters/",
+    "https://gamerec.fishing/bucks-charters/",
+    "https://gamerec.fishing/snapper-fishing-charters/",
+    "https://gamerec.fishing/gallery/",
+    "https://gamerec.fishing/extras/",
+    "https://gamerec.fishing/contact/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 768,
+      "height": 576,
+      "original": "768x576",
+      "source": "https://gamerec.fishing/wp-content/uploads/2023/04/image1.jpg",
+      "page": "https://gamerec.fishing/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 600,
+      "height": 600,
+      "original": "600x600",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/bass-strait-charter-fishing.png",
+      "page": "https://gamerec.fishing/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1920,
+      "height": 1118,
+      "original": "1920x1118",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/main-banner.png",
+      "page": "https://gamerec.fishing/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/007-1.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/IMG_1309-1.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/IMG_1364-1.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "3264x2448",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/bucks3.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "3264x2448",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/gallery1.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2048x1536",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/IMG_4458-1.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1024,
+      "height": 764,
+      "original": "1024x764",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/IMG_0162.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 800,
+      "height": 600,
+      "original": "800x600",
+      "source": "https://gamerec.fishing/wp-content/uploads/2016/06/IMG_4919.jpg",
+      "page": "https://gamerec.fishing/charters/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2560x1920",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/deep-sea-snapper-fishing-scaled.jpeg",
+      "page": "https://gamerec.fishing/deep-sea-charters/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1280,
+      "height": 956,
+      "original": "1280x956",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/bucks-day-fishing-chater.jpg",
+      "page": "https://gamerec.fishing/bucks-charters/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 800,
+      "height": 600,
+      "original": "800x600",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/snapper-fishing-charters.jpg",
+      "page": "https://gamerec.fishing/snapper-fishing-charters/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 800,
+      "height": 1067,
+      "original": "800x1067",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/IMG_3070-scaled-e1573613518791.jpg",
+      "page": "https://gamerec.fishing/snapper-fishing-charters/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1500,
+      "height": 2000,
+      "original": "1920x2560",
+      "source": "https://gamerec.fishing/wp-content/uploads/2019/11/IMG_4601-scaled.jpeg",
+      "page": "https://gamerec.fishing/snapper-fishing-charters/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://gamerec.fishing/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/",
+      "bytes": 28033
+    },
+    {
+      "page": "https://gamerec.fishing/about/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/about/",
+      "bytes": 28189
+    },
+    {
+      "page": "https://gamerec.fishing/charters/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/charters/",
+      "bytes": 26904
+    },
+    {
+      "page": "https://gamerec.fishing/deep-sea-charters/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/deep-sea-charters/",
+      "bytes": 25044
+    },
+    {
+      "page": "https://gamerec.fishing/bucks-charters/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/bucks-charters/",
+      "bytes": 22633
+    },
+    {
+      "page": "https://gamerec.fishing/snapper-fishing-charters/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/snapper-fishing-charters/",
+      "bytes": 26084
+    },
+    {
+      "page": "https://gamerec.fishing/gallery/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/gallery/",
+      "bytes": 22437
+    },
+    {
+      "page": "https://gamerec.fishing/extras/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/extras/",
+      "bytes": 49639
+    },
+    {
+      "page": "https://gamerec.fishing/contact/",
+      "status": 200,
+      "final_url": "https://gamerec.fishing/contact/",
+      "bytes": 32825
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/fish-vector.png",
+      "error": "too small 76x53"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/banner-thumb1.png",
+      "error": "too small 400x231"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/themes/gamerec/images/play-btn.png",
+      "error": "too small 25x24"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/bucks-day-tuna-fishing.jpg",
+      "error": "too small 500x333"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/testimonial-banner.png",
+      "error": "too small 1920x379"
+    },
+    {
+      "image": "http://gamerec.fishing/images/gamerec/gamerec_rip_runner.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/about.png",
+      "error": "too small 557x586"
+    },
+    {
+      "image": "http://gamerec.fishing/wp-content/uploads/2016/06/boat-thumb1.jpg",
+      "error": "too small 280x186"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/CIMG2874-1.jpg",
+      "error": "too small 480x360"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/char-thumb1.jpg",
+      "error": "too small 279x206"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/bucks.jpg",
+      "error": "too small 380x230"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2016/06/snapper.jpg",
+      "error": "too small 380x230"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/deep-sea-fishing-01.jpg",
+      "error": "too small 290x218"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/deep-sea-squid-fishing.jpg",
+      "error": "too small 290x218"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/ocean-snapper-fishing.jpeg",
+      "error": "too small 290x218"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/bucks-day-activities.jpg",
+      "error": "too small 290x218"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/whiting-fishing-charter.jpg",
+      "error": "too small 500x375"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/snapper-fishing-off-shore.jpg",
+      "error": "too small 290x387"
+    },
+    {
+      "image": "https://gamerec.fishing/wp-content/uploads/2019/11/snapper-fishing-port-phillip-bay.jpg",
+      "error": "too small 290x387"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "cand-freetime-3",
+  "request_hash": "1f39f95df09b",
+  "collected_at": "2026-12-10T23:43:33.182Z",
+  "pages_fetched": [
+    "https://www.freetimeadventurecharters.com.au/family-friendly-fishing-charter",
+    "https://www.freetimeadventurecharters.com.au/faq",
+    "https://www.freetimeadventurecharters.com.au/fishing-charters-geelong",
+    "https://www.freetimeadventurecharters.com.au/private-charters",
+    "https://www.freetimeadventurecharters.com.au/snapper-and-gummy-shark-charters",
+    "https://www.freetimeadventurecharters.com.au/kids-fishing-charters",
+    "https://www.freetimeadventurecharters.com.au/s/stories/charter-fishing-in-portarlington-from-local-fisherman-to-skipper",
+    "https://www.freetimeadventurecharters.com.au/s/stories/snapper-season-2026"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/family-friendly-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/family-friendly-fishing-charter",
+      "bytes": 56388
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/faq",
+      "bytes": 60329
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/fishing-charters-geelong",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/fishing-charters-geelong",
+      "bytes": 56500
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/private-charters",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/private-charters",
+      "bytes": 53182
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/snapper-and-gummy-shark-charters",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/snapper-and-gummy-shark-charters",
+      "bytes": 54656
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/kids-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/kids-fishing-charters",
+      "bytes": 54105
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/s/stories/charter-fishing-in-portarlington-from-local-fisherman-to-skipper",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/s/stories/charter-fishing-in-portarlington-from-local-fisherman-to-skipper",
+      "bytes": 50130
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/s/stories/snapper-season-2026",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/s/stories/snapper-season-2026",
+      "bytes": 50130
+    }
+  ]
+}

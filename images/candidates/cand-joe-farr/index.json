@@ -1,0 +1,290 @@
+{
+  "slug": "cand-joe-farr",
+  "request_hash": "799ca38ca21a",
+  "collected_at": "2026-12-10T23:42:19.052Z",
+  "pages_fetched": [
+    "https://joefish.com.au/",
+    "https://joefish.com.au/about-joe/",
+    "https://joefish.com.au/charters/",
+    "https://joefish.com.au/gallery/",
+    "https://joefish.com.au/book-now/",
+    "https://joefish.com.au/about/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1125,
+      "height": 862,
+      "original": "1125x862",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/Captain-Joe-Farr.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 798,
+      "height": 557,
+      "original": "798x557",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/SNAPPER-FISHING-1.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 799,
+      "height": 556,
+      "original": "799x556",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/SMALL-GROUP.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1075,
+      "height": 630,
+      "original": "1075x630",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/joe-fish-boat-1.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1733,
+      "height": 1153,
+      "original": "1733x1153",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/flathead-fishing-joe-farr.jpg",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 798,
+      "height": 556,
+      "original": "798x556",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/FAMILY-FISHING-TRIPS.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 798,
+      "height": 556,
+      "original": "798x556",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/BIG-RED.png",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1632,
+      "height": 1224,
+      "original": "1632x1224",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-fishing-snapper-1.jpg",
+      "page": "https://joefish.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1457,
+      "height": 1160,
+      "original": "1457x1160",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/JoeFarrUSA007.jpg",
+      "page": "https://joefish.com.au/about-joe/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1184,
+      "height": 853,
+      "original": "1184x853",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing.jpg",
+      "page": "https://joefish.com.au/about-joe/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1164,
+      "height": 713,
+      "original": "1164x713",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-boat-docked.jpg",
+      "page": "https://joefish.com.au/gallery/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1178,
+      "height": 738,
+      "original": "1178x738",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr.jpg",
+      "page": "https://joefish.com.au/gallery/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 2000,
+      "height": 1408,
+      "original": "2414x1699",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-fishing-snapper-2a.jpg",
+      "page": "https://joefish.com.au/gallery/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 1872,
+      "height": 1067,
+      "original": "1872x1067",
+      "source": "https://joefish.com.au/wp-content/uploads/2020/10/JOE-FARR-FISHING-CHARTERS2.jpg",
+      "page": "https://joefish.com.au/gallery/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://joefish.com.au/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/",
+      "bytes": 84056
+    },
+    {
+      "page": "https://joefish.com.au/about-joe/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/about-joe/",
+      "bytes": 79237
+    },
+    {
+      "page": "https://joefish.com.au/charters/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/charters/",
+      "bytes": 96428
+    },
+    {
+      "page": "https://joefish.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/gallery/",
+      "bytes": 72707
+    },
+    {
+      "page": "https://joefish.com.au/book-now/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/book-now/",
+      "bytes": 73017
+    },
+    {
+      "page": "https://joefish.com.au/about/",
+      "status": 200,
+      "final_url": "https://joefish.com.au/about-joe/",
+      "bytes": 79237
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/Captain-Joe-Farr-1024x785.png"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/Captain-Joe-Farr-600x460.png"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/Captain-Joe-Farr-300x230.png",
+      "error": "too small 300x230"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/Captain-Joe-Farr-768x588.png"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/JoeFarrUSA007-1024x815.jpg"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/JoeFarrUSA007-600x478.jpg"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/JoeFarrUSA007-300x239.jpg",
+      "error": "too small 300x239"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/JoeFarrUSA007-768x611.jpg"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing-1024x738.jpg"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing-600x432.jpg"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing-300x216.jpg",
+      "error": "too small 300x216"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing-768x553.jpg"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/family-fishing-1000x720.jpg"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/SMALL-GROUP-600x418.png"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/SMALL-GROUP-300x209.png",
+      "error": "too small 300x209"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/SMALL-GROUP-768x534.png"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/FAMILY-FISHING-TRIPS-600x418.png"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/FAMILY-FISHING-TRIPS-300x209.png",
+      "error": "too small 300x209"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/FAMILY-FISHING-TRIPS-768x535.png"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-boat-docked-300x184.jpg",
+      "error": "too small 300x184"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-300x188.jpg",
+      "error": "too small 300x188"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-fishing-snapper-2a-300x211.jpg",
+      "error": "too small 300x211"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-fishing-snapper.jpg"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/joe-farr-fishing-snapper-300x225.jpg",
+      "error": "too small 300x225"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/sunrise-fishing-trip-snaper-sorrento.jpeg"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/sunrise-fishing-trip-snaper-sorrento-300x225.jpeg",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/flathead-fishing-joe-farr-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/BIG-RED-300x209.png",
+      "error": "too small 300x209"
+    },
+    {
+      "dup": "https://joefish.com.au/wp-content/uploads/2020/10/joe-fish-boat.png"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/joe-fish-boat-300x176.png",
+      "error": "too small 300x176"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/SNAPPER-FISHING-1-300x209.png",
+      "error": "too small 300x209"
+    },
+    {
+      "image": "https://joefish.com.au/wp-content/uploads/2020/10/JOE-FARR-FISHING-CHARTERS2-300x171.jpg",
+      "error": "too small 300x171"
+    }
+  ]
+}

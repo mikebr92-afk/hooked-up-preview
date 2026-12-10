@@ -1,0 +1,229 @@
+{
+  "slug": "cand-gotta-love",
+  "request_hash": "835074471e80",
+  "collected_at": "2026-12-10T23:42:55.602Z",
+  "pages_fetched": [
+    "https://gottalovefishingvic.com.au/",
+    "https://gottalovefishingvic.com.au/charters",
+    "https://gottalovefishingvic.com.au/boat-and-crew",
+    "https://gottalovefishingvic.com.au/gallery",
+    "https://gottalovefishingvic.com.au/faqs",
+    "https://gottalovefishingvic.com.au/gift-voucher",
+    "https://gottalovefishingvic.com.au/book",
+    "https://gottalovefishingvic.com.au/scattering-ashes",
+    "https://gottalovefishingvic.com.au/contact-us",
+    "https://gottalovefishingvic.com.au/charters/snapper"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1200,
+      "height": 630,
+      "original": "1200x630",
+      "source": "https://gottalovefishingvic.com.au/og-default.jpg",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Ftwosnappersunny-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fsnapperhaulonthedock-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fsnapperbluesky-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fyounganglercalamari-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Ftwomateswhitingbunches-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1179,
+      "height": 627,
+      "original": "1179x627",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fboatwake-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fboatonthebaysunset-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fboatatmarina-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fsnapperhaulbesidetheboat-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1800,
+      "height": 1350,
+      "original": "1800x1350",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fsunsetfromthestern-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fsnapperglassywater-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fwhitingandcalamarihaul-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fyounganglerbigsnapper-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fbigsnapperondeck-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 1350,
+      "height": 1800,
+      "original": "1350x1800",
+      "source": "https://gottalovefishingvic.com.au/_next/image?url=%2Fmedia%2Fthreemateswhitingnight-v1.jpg&w=1920&q=75&dpl=dpl_BwSr6YJ2cGLdqTt3ntk9GxWMCyAi",
+      "page": "https://gottalovefishingvic.com.au/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://gottalovefishingvic.com.au/",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/",
+      "bytes": 232812
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters",
+      "bytes": 124055
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "bytes": 119230
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/gallery",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/gallery",
+      "bytes": 158435
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/faqs",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/faqs",
+      "bytes": 102391
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/gift-voucher",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/gift-voucher",
+      "bytes": 87248
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/book",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/book",
+      "bytes": 94900
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/scattering-ashes",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/scattering-ashes",
+      "bytes": 111789
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/contact-us",
+      "bytes": 88628
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/snapper",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/snapper",
+      "bytes": 125624
+    },
+    {
+      "image": "https://gottalovefishingvic.com.au/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Ffish-mark.0ir8dp6eoz2vp.png&w=1920&q=75",
+      "error": "too small 518x266"
+    }
+  ]
+}

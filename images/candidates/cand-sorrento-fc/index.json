@@ -1,0 +1,344 @@
+{
+  "slug": "cand-sorrento-fc",
+  "request_hash": "8782a5368f6f",
+  "collected_at": "2026-12-10T23:41:40.412Z",
+  "pages_fetched": [
+    "https://www.sorrentofishing.com.au/",
+    "https://www.sorrentofishing.com.au/pages/contact",
+    "https://www.sorrentofishing.com.au/collections/all-charters",
+    "https://www.sorrentofishing.com.au/cart",
+    "https://www.sorrentofishing.com.au/collections/all-fishing-charters",
+    "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+    "https://www.sorrentofishing.com.au/collections/all-private-fishing-charters",
+    "https://www.sorrentofishing.com.au/products/private-fishing-guide",
+    "https://www.sorrentofishing.com.au/products/sorrento-fishing-charters-gift-voucher"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 600,
+      "height": 400,
+      "original": "600x400",
+      "source": "http://www.sorrentofishing.com.au/cdn/shop/files/Image_02.jpg?v=1774997777",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/SQUID_51617f71-bc4e-4603-99e8-e477286cde23.jpg?v=1793597962&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1280,
+      "height": 1281,
+      "original": "1280x1281",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/007.jpg?v=1773650153&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Bass_Strait_Port_Phillip_Bay_Fishing_charters_Snapper.jpg?v=1775033362&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/FLATHEAD.jpg?v=1793597906&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1280,
+      "height": 1282,
+      "original": "1280x1282",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Mornington_Peninsula_Best_Fishing_Charters_Sorrento_Melbourne_28.jpg?v=1787866609&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Trevally_Fishing_Mornington_Peninsula_Bass_Strait_Port_Phillip_Bay_Melbourne_jpg.webp?v=1786447812&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/shark-fishing-bass-strait.png?v=1785208604&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1080,
+      "height": 1081,
+      "original": "1080x1081",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/IMG_1732.jpg?v=1793597485&width=1080",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1428,
+      "original": "2100x1499",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/king-fish-mornington-peninsula-sorrento-fishing-charters.png?v=1796181300&width=2100",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Best_Group_Charter_Mornington_Peninsula.jpg?v=1779314768&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Bass_Strait_Fishing_Charters_Melbourne_-2_6e4f883a-5c58-4fa9-a871-3e572a9ad58c.png?v=1786393317&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 1280,
+      "height": 1280,
+      "original": "1280x1280",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Kids_Fishing_Charter_Mornington_Peninsula_569ef529-2911-40d3-98fd-8fb300748618.jpg?v=1773699138&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 2000,
+      "height": 2000,
+      "original": "2100x2100",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Blue_Fin_Tuna_King_Fish_Snapper_Squid.png?v=1796344028&width=2100",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 1280,
+      "height": 1281,
+      "original": "1280x1281",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/Fishing_Voucher_Mornington_Peninsula_Bass_Strait_Port_Phillip_Bay_Sorrento.webp?v=1796585863&width=1280",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 2000,
+      "height": 1064,
+      "original": "2100x1117",
+      "source": "https://www.sorrentofishing.com.au/cdn/shop/files/gift-fishing-voucher-mornington-peninsula_0e35e100-5881-4f8e-a133-0252ead2304e.png?v=1786669314&width=2100",
+      "page": "https://www.sorrentofishing.com.au/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.sorrentofishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/",
+      "bytes": 603920
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/contact",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/contact",
+      "bytes": 534495
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/collections/all-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/collections/all-charters",
+      "bytes": 579250
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/cart",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/cart",
+      "bytes": 527970
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/collections/all-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/collections/all-fishing-charters",
+      "bytes": 560951
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "bytes": 661506
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "bytes": 646539
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/collections/all-private-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/collections/all-private-fishing-charters",
+      "bytes": 553299
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/private-fishing-guide",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/private-fishing-guide",
+      "bytes": 630549
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/sorrento-fishing-charters-gift-voucher",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/sorrento-fishing-charters-gift-voucher",
+      "bytes": 650301
+    },
+    {
+      "dup": "https://www.sorrentofishing.com.au/cdn/shop/files/Image_02.jpg?v=1774997777"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/SQUID_51617f71-bc4e-4603-99e8-e477286cde23.jpg?v=1793597962&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/007.jpg?v=1773650153&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Bass_Strait_Port_Phillip_Bay_Fishing_charters_Snapper.jpg?v=1775033362&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/FLATHEAD.jpg?v=1793597906&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Mornington_Peninsula_Best_Fishing_Charters_Sorrento_Melbourne_28.jpg?v=1787866609&width=480",
+      "error": "too small 480x481"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Trevally_Fishing_Mornington_Peninsula_Bass_Strait_Port_Phillip_Bay_Melbourne_jpg.webp?v=1786447812&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/shark-fishing-bass-strait.png?v=1785208604&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/IMG_1732.jpg?v=1793597485&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/c-sorrento-shared-fishing-charters_afd2e364-d40e-43c8-a9fb-41e222cfe854.png?v=1795644844&width=480",
+      "error": "too small 480x116"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/king-fish-mornington-peninsula-sorrento-fishing-charters.png?v=1796181300&width=480",
+      "error": "too small 480x343"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Best_Group_Charter_Mornington_Peninsula.jpg?v=1779314768&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Bass_Strait_Fishing_Charters_Melbourne_-2_6e4f883a-5c58-4fa9-a871-3e572a9ad58c.png?v=1786393317&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Kids_Fishing_Charter_Mornington_Peninsula_569ef529-2911-40d3-98fd-8fb300748618.jpg?v=1773699138&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Blue_Fin_Tuna_King_Fish_Snapper_Squid.png?v=1796344028&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Fishing_Voucher_Mornington_Peninsula_Bass_Strait_Port_Phillip_Bay_Sorrento.webp?v=1796585863&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/best-fishing-charters-melbourne_11a61d8f-a8e8-45f5-944f-7b611c9ccdfb.png?v=1791315016&width=480",
+      "error": "too small 480x45"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/melbourne-best-fishing-charters_2256b396-37b0-42cf-a12a-08942f0ff8ee.png?v=1791314696&width=480",
+      "error": "too small 480x100"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/gift-fishing-voucher-mornington-peninsula_0e35e100-5881-4f8e-a133-0252ead2304e.png?v=1786669314&width=480",
+      "error": "too small 480x255"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Port_Phillip_Bay_Fishing_Charters_Sorrento_Melbourne_8bd35784-7853-467b-a9f0-5c270eb8171a.jpg?v=1795903623&width=480",
+      "error": "too small 480x270"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/dolphins-mornington-peninsula.png?v=1782525070&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/whale-watching-melbourne.png?v=1782524976&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/scenic-ocean-cruise-melbourne_png.png?v=1796344124&width=480",
+      "error": "too small 480x480"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/ash-scattering-at-sea-memorials_b0f72037-2de1-47c8-a5fe-453129b54827.png?v=1795910500&width=480",
+      "error": "too small 480x255"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/c-sorrento-fishing-charters-responsible-fishing-marine-conservation_4ec937f9-5b8e-477e-8720-26d23878deb7.png?v=1795910903&width=480",
+      "error": "too small 480x74"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/mm-sorrento-fishing-charters-responsible-fishing-marine-conservation_878477cc-bb4d-4967-8cf7-04c63d815c32.png?v=1795909095&width=480",
+      "error": "too small 480x242"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/Bass_strait_fishing_charters_melbourne_tuna_snapper_king_fish_squid.jpg?crop=center&height=120&v=1773699597&width=120",
+      "error": "too small 120x120"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/c-sorrento-shared-fishing-charters_afd2e364-d40e-43c8-a9fb-41e222cfe854.png?v=1795644844&width=2100",
+      "error": "banner/strip 2100x506"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/best-fishing-charters-melbourne_11a61d8f-a8e8-45f5-944f-7b611c9ccdfb.png?v=1791315016&width=2100",
+      "error": "too small 2100x196"
+    },
+    {
+      "image": "https://www.sorrentofishing.com.au/cdn/shop/files/melbourne-best-fishing-charters_2256b396-37b0-42cf-a12a-08942f0ff8ee.png?v=1791314696&width=2100",
+      "error": "banner/strip 2100x437"
+    }
+  ]
+}
