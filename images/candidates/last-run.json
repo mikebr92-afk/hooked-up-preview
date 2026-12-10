@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:40:22.272Z",
+  "finished_at": "2026-12-10T23:41:38.169Z",
   "summary": [
     {
       "slug": "qnfb-gone-fishing-cairns",
@@ -91,73 +91,74 @@
     },
     {
       "slug": "gone-fishing-cairns",
-      "candidates": 11,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "hook-up-fishing-charters-port-douglas",
-      "candidates": 16,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "all-tackle-sportfishing-cairns",
-      "candidates": 11,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "airlie-beach-fishing-adventures",
-      "candidates": 16,
-      "pages": 1
+      "skipped": true
     },
     {
       "slug": "aquis-reef-charters-port-douglas",
-      "candidates": 16,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "topwater-sportfishing-cairns",
-      "candidates": 16,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "cape-york-sportsfishing-albany-island",
-      "candidates": 16,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "qnfb-paradise2",
-      "candidates": 0,
-      "pages": 8
+      "skipped": true
     },
     {
       "slug": "qnfb-fair-dinkum2",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "qnfb-reefinity",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "qnfb-reel-teaser2",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "qnfb-latitude16b",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "qnfb-whits-small",
+      "skipped": true
+    },
+    {
+      "slug": "qnfb-misc-small",
+      "skipped": true
+    },
+    {
+      "slug": "fair-dinkum-fishing-charters-townsville",
       "candidates": 0,
       "pages": 8
     },
     {
-      "slug": "qnfb-misc-small",
+      "slug": "qnfb-fareharbor",
       "candidates": 0,
-      "pages": 5
+      "pages": 3
+    },
+    {
+      "slug": "qnfb-cape-york-adventures",
+      "candidates": 0,
+      "pages": 3
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "slug": "qnfb-cape-york-adventures",
+  "request_hash": "ae40f2c4080c",
+  "collected_at": "2026-12-10T23:41:38.169Z",
+  "pages_fetched": [
+    "https://www.queensland.com/in/en/things-to-do/tours/p-648a9f7422db902179ed2982-cape-york-adventures",
+    "https://qld2032.com/tourism/operator/cape-york-adventures-albany-island-9c2044/",
+    "https://capeyorkinfo.org/cape_york_fishing/cy-fishing_charters.html"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.queensland.com/in/en/things-to-do/tours/p-648a9f7422db902179ed2982-cape-york-adventures",
+      "status": 200,
+      "final_url": "https://www.queensland.com/in/en/things-to-do/tours/p-648a9f7422db902179ed2982-cape-york-adventures",
+      "bytes": 16690
+    },
+    {
+      "page": "https://qld2032.com/tourism/operator/cape-york-adventures-albany-island-9c2044/",
+      "status": 200,
+      "final_url": "https://qld2032.com/tourism/operator/cape-york-adventures-albany-island-9c2044/",
+      "bytes": 15814
+    },
+    {
+      "page": "https://capeyorkinfo.org/cape_york_fishing/cy-fishing_charters.html",
+      "status": 200,
+      "final_url": "https://capeyorkinfo.org/cape_york_fishing/cy-fishing_charters.html",
+      "bytes": 8694
+    }
+  ]
+}

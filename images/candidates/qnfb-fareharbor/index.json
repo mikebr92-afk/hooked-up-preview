@@ -1,0 +1,31 @@
+{
+  "slug": "qnfb-fareharbor",
+  "request_hash": "54ff1429c5cf",
+  "collected_at": "2026-12-10T23:41:35.712Z",
+  "pages_fetched": [
+    "https://fareharbor.com/embeds/book/hookupfishing/items/421436/?full-items=yes",
+    "https://fareharbor.com/hookupfishing/items/",
+    "https://fareharbor.com/embeds/book/gonefishingcairns/items/628723/?full-items=yes"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fareharbor.com/embeds/book/hookupfishing/items/421436/?full-items=yes",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/hookupfishing/items/421436/?full-items=yes",
+      "bytes": 2040224
+    },
+    {
+      "page": "https://fareharbor.com/hookupfishing/items/",
+      "status": 200,
+      "final_url": "https://fareharbor.com/hookupfishing/items/",
+      "bytes": 1877382
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/gonefishingcairns/items/628723/?full-items=yes",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/gonefishingcairns/items/628723/?full-items=yes",
+      "bytes": 11459
+    }
+  ]
+}

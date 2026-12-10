@@ -1,0 +1,66 @@
+{
+  "slug": "fair-dinkum-fishing-charters-townsville",
+  "request_hash": "285f87270e02",
+  "collected_at": "2026-12-10T23:41:35.138Z",
+  "pages_fetched": [
+    "https://www.fairdinkumfishing.com.au/",
+    "https://www.fairdinkumfishing.com.au/about",
+    "https://www.fairdinkumfishing.com.au/services",
+    "https://www.fairdinkumfishing.com.au/services/the-punt",
+    "https://www.fairdinkumfishing.com.au/services/lil-punt",
+    "https://www.fairdinkumfishing.com.au/gallery",
+    "https://www.fairdinkumfishing.com.au/contact-us",
+    "https://www.fairdinkumfishing.com.au/terms-conditions"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fairdinkumfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/",
+      "bytes": 12034
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/about",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/about",
+      "bytes": 12011
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services",
+      "bytes": 12014
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services/the-punt",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services/the-punt",
+      "bytes": 12101
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services/lil-punt",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services/lil-punt",
+      "bytes": 12126
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/gallery",
+      "bytes": 12088
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/contact-us",
+      "bytes": 12068
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/terms-conditions",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/terms-conditions",
+      "bytes": 12025
+    }
+  ]
+}
