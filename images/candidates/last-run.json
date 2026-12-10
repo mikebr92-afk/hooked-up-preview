@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-10T23:43:34.308Z",
+  "finished_at": "2026-12-10T23:46:09.699Z",
   "summary": [
     {
       "slug": "fbvic-disc-mpg",
@@ -75,58 +75,67 @@
     },
     {
       "slug": "cand-sorrento-fc",
-      "candidates": 16,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "cand-proline",
-      "candidates": 12,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "cand-joe-farr",
-      "candidates": 14,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "cand-timeout",
-      "candidates": 0,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "cand-hoookn",
-      "candidates": 8,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "cand-gotta-love",
-      "candidates": 16,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "cand-island-offshore",
-      "candidates": 16,
-      "pages": 5
+      "skipped": true
     },
     {
       "slug": "cand-ace",
-      "candidates": 0,
-      "pages": 1
+      "skipped": true
     },
     {
       "slug": "cand-gamerec",
-      "candidates": 16,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "cand-freetime-3",
-      "candidates": 0,
-      "pages": 8
+      "skipped": true
     },
     {
       "slug": "fbvic-murray-guess",
+      "skipped": true
+    },
+    {
+      "slug": "cand-sorrento-fc-2",
       "candidates": 0,
-      "pages": 10
+      "pages": 7
+    },
+    {
+      "slug": "cand-timeout-2",
+      "candidates": 1,
+      "pages": 2
+    },
+    {
+      "slug": "cand-freetime-4",
+      "candidates": 3,
+      "pages": 4
+    },
+    {
+      "slug": "cand-rip-2",
+      "candidates": 0,
+      "pages": 4
     }
   ]
 }

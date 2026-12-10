@@ -1,0 +1,38 @@
+{
+  "slug": "cand-rip-2",
+  "request_hash": "5710b8526941",
+  "collected_at": "2026-12-10T23:46:09.698Z",
+  "pages_fetched": [
+    "https://ripcharters.fishing/fishing-gallery/",
+    "https://www.melbourneplaygrounds.com.au/bagout-fishing-charters-carrum",
+    "https://www.melbourneplaygrounds.com.au/reel-time-fishing",
+    "https://www.melbourneplaygrounds.com.au/magnet-fishing-charters-werribee-south"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://ripcharters.fishing/fishing-gallery/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fishing-gallery/",
+      "bytes": 197609
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/bagout-fishing-charters-carrum",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/bagout-fishing-charters-carrum",
+      "bytes": 47842
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/reel-time-fishing",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/reel-time-fishing",
+      "bytes": 48414
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/magnet-fishing-charters-werribee-south",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/magnet-fishing-charters-werribee-south",
+      "bytes": 48206
+    }
+  ]
+}

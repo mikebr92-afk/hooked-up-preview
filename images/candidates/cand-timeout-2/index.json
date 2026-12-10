@@ -1,0 +1,81 @@
+{
+  "slug": "cand-timeout-2",
+  "request_hash": "cbb569ff7b3e",
+  "collected_at": "2026-12-10T23:46:00.689Z",
+  "pages_fetched": [
+    "https://secure.netbookings.com.au/tourism/1891/viewtours",
+    "https://www.timeoutfishingcharters.com.au/gallery/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 800,
+      "height": 535,
+      "original": "800x535",
+      "source": "https://secure.netbookings.com.au/business-files/experience/timeout-fishing-charters/Tours/1/boat%20photo%20advertising%20shot.jpg",
+      "page": "https://secure.netbookings.com.au/tourism/1891/viewtours",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://secure.netbookings.com.au/tourism/1891/viewtours",
+      "status": 200,
+      "final_url": "https://secure.netbookings.com.au/tourism/1891/viewtours",
+      "bytes": 320949
+    },
+    {
+      "page": "https://www.timeoutfishingcharters.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://www.timeoutfishingcharters.com.au/gallery/",
+      "bytes": 11329
+    },
+    {
+      "dup": "https://secure.netbookings.com.au/business-files/experience/timeout-fishing-charters/Tours/4/boat%20photo%20advertising%20shot.jpg"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/579-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/4-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/32-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/752-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/1325-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/979-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/modules/Gallery/images/folder.png",
+      "error": "too small 74x96"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/632-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/475-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/622-5.jpg",
+      "error": "too small 400x300"
+    },
+    {
+      "image": "https://www.timeoutfishingcharters.com.au/uploads/images/GalleryThumbs/619-5.jpg",
+      "error": "too small 400x300"
+    }
+  ]
+}
