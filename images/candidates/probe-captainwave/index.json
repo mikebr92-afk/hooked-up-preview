@@ -1,0 +1,20 @@
+{
+  "slug": "probe-captainwave",
+  "request_hash": "f9cfe2a69928",
+  "collected_at": "2026-12-10T23:34:58.154Z",
+  "pages_fetched": [
+    "https://www.captainwave.com.au/",
+    "https://www.mvcaptainwave.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.captainwave.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.mvcaptainwave.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

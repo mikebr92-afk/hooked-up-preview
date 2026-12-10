@@ -1,0 +1,24 @@
+{
+  "slug": "probe-fwal",
+  "request_hash": "09cd1a992ae4",
+  "collected_at": "2026-12-10T23:34:51.957Z",
+  "pages_fetched": [
+    "https://www.fishingwithalocal.com.au/",
+    "https://www.fishingwithalocal.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishingwithalocal.com.au/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/",
+      "bytes": 133709
+    },
+    {
+      "page": "https://www.fishingwithalocal.com/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/",
+      "bytes": 133709
+    }
+  ]
+}

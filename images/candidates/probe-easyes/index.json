@@ -1,0 +1,25 @@
+{
+  "slug": "probe-easyes",
+  "request_hash": "8faa9d8131bc",
+  "collected_at": "2026-12-10T23:34:48.084Z",
+  "pages_fetched": [
+    "https://www.easyesfishingcharters.com.au/",
+    "https://www.easyesguidedfishing.com.au/",
+    "https://www.easyes.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.easyesfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.easyesguidedfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.easyes.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

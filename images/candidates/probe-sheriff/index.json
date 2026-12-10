@@ -1,0 +1,36 @@
+{
+  "slug": "probe-sheriff",
+  "request_hash": "7185f04359a8",
+  "collected_at": "2026-12-10T23:34:28.791Z",
+  "pages_fetched": [
+    "https://www.australias.guide/nsw/attraction-tour/eurobodalla/narooma/montague-island-game-and-sport-fishing-charters/",
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+    "https://www.sheriffcharters.com.au/",
+    "https://playsport.com/thesheriff_ag_3e6b1234"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.australias.guide/nsw/attraction-tour/eurobodalla/narooma/montague-island-game-and-sport-fishing-charters/",
+      "status": 403,
+      "final_url": "https://australiasguide.com/",
+      "bytes": 5439
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "bytes": 230367
+    },
+    {
+      "page": "https://www.sheriffcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://playsport.com/thesheriff_ag_3e6b1234",
+      "status": 200,
+      "final_url": "https://playsport.com/thesheriff_ag_3e6b1234",
+      "bytes": 292487
+    }
+  ]
+}

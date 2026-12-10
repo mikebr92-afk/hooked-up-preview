@@ -1,0 +1,29 @@
+{
+  "slug": "probe-shft",
+  "request_hash": "278933e67ad4",
+  "collected_at": "2026-12-10T23:34:40.104Z",
+  "pages_fetched": [
+    "https://www.sydneyharbourfishingtours.com.au/",
+    "https://www.sydneyharbourfishingtours.com/",
+    "https://www.mapquest.com/au/new-south-wales/shell-cove-bay-795476045"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sydneyharbourfishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://www.sydneyharbourfishingtours.com.au/",
+      "bytes": 9928
+    },
+    {
+      "page": "https://www.sydneyharbourfishingtours.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.mapquest.com/au/new-south-wales/shell-cove-bay-795476045",
+      "status": 200,
+      "final_url": "https://www.mapquest.com/au/new-south-wales/shell-cove-bay-795476045",
+      "bytes": 301425
+    }
+  ]
+}

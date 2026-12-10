@@ -1,0 +1,22 @@
+{
+  "slug": "probe-shoki",
+  "request_hash": "cb7188e8f13a",
+  "collected_at": "2026-12-10T23:34:43.886Z",
+  "pages_fetched": [
+    "https://www.shokicharters.com.au/",
+    "https://www.shokicharters.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.shokicharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.shokicharters.com/",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/",
+      "bytes": 309006
+    }
+  ]
+}

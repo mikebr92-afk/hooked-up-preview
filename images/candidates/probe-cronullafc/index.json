@@ -1,0 +1,41 @@
+{
+  "slug": "probe-cronullafc",
+  "request_hash": "ee47866f99d1",
+  "collected_at": "2026-12-10T23:34:43.446Z",
+  "pages_fetched": [
+    "https://www.cronullafishingcharters.com.au/",
+    "https://www.cronullafishingcharters.com/",
+    "https://www.weekendnotes.com/southern-sydney-fishing-tours/",
+    "https://www.weekendnotes.com/all-at-sea-fishing-charters-sydney/",
+    "https://www.sutherlandshireaustralia.com.au/things-to-do/fishing-tours-and-charters/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.cronullafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.cronullafishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.weekendnotes.com/southern-sydney-fishing-tours/",
+      "status": 403,
+      "final_url": "https://www.weekendnotes.com/southern-sydney-fishing-tours/",
+      "bytes": 4919
+    },
+    {
+      "page": "https://www.weekendnotes.com/all-at-sea-fishing-charters-sydney/",
+      "status": 403,
+      "final_url": "https://www.weekendnotes.com/all-at-sea-fishing-charters-sydney/",
+      "bytes": 4919
+    },
+    {
+      "page": "https://www.sutherlandshireaustralia.com.au/things-to-do/fishing-tours-and-charters/",
+      "status": 200,
+      "final_url": "https://www.sutherlandshireaustralia.com.au/things-to-do/fishing-tours-and-charters/",
+      "bytes": 40330
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "probe-findfishfast",
+  "request_hash": "04ba6f9fd6dc",
+  "collected_at": "2026-12-10T23:34:38.904Z",
+  "pages_fetched": [
+    "https://findfishfast.com.au/",
+    "https://www.findfishfast.com/",
+    "https://www.fishfindercharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://findfishfast.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.findfishfast.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.fishfindercharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

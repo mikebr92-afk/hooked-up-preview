@@ -1,0 +1,29 @@
+{
+  "slug": "probe-warrigal",
+  "request_hash": "4968b1b6f86c",
+  "collected_at": "2026-12-10T23:34:47.830Z",
+  "pages_fetched": [
+    "https://www.warrigalfishingcharters.com.au/",
+    "https://www.warrigalfishingcharters.com/",
+    "https://www.warrigalcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.warrigalfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://warrigalfishingcharters.com.au/",
+      "bytes": 78172
+    },
+    {
+      "page": "https://www.warrigalfishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.warrigalcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.warrigalcharters.com.au/",
+      "bytes": 81338
+    }
+  ]
+}
