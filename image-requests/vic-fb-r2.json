@@ -1,0 +1,93 @@
+{
+ "requests": [
+  {
+   "slug": "fbvic-disc-mpg2",
+   "pages": [
+    "https://www.melbourneplaygrounds.com.au/sorrento-fishing-charters-sorrento",
+    "https://www.melbourneplaygrounds.com.au/proline-fishing-charters-sorrento",
+    "https://www.melbourneplaygrounds.com.au/joe-farr-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/timeout-fishing-charters-rye",
+    "https://www.melbourneplaygrounds.com.au/hoookn-adventures-multiple-locations",
+    "https://www.melbourneplaygrounds.com.au/gotta-love-fishing-st-kilda-werribee-south",
+    "https://www.melbourneplaygrounds.com.au/island-offshore-charters-san-remo",
+    "https://www.melbourneplaygrounds.com.au/ace-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/freetime-adventure-charters-portarlington",
+    "https://www.melbourneplaygrounds.com.au/game-and-recreational-fishing-charters",
+    "https://www.melbourneplaygrounds.com.au/guide-fishing-charters-regional",
+    "https://www.melbourneplaygrounds.com.au/rip-charters-sorrento"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "cand-fin-chaser-2",
+   "pages": [
+    "https://www.finchaserfishingcharters.com.au/content/kingfish-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/content/squid-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/",
+    "https://www.finchaserfishingcharters.com.au/blog/fishing-reports/2025-portland-tuna-season-wrap-up.php"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-pelagics-2",
+   "pages": [
+    "https://pelagicscharters.com.au/sitemap.xml",
+    "https://pelagicscharters.com.au/about",
+    "https://pelagicscharters.com.au/charters",
+    "https://pelagicscharters.com.au/faq"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-freetime-2",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+    "https://www.freetimeadventurecharters.com.au/about",
+    "https://www.freetimeadventurecharters.com.au/charters",
+    "https://www.visitgeelongbellarine.com.au/products/freetime-adventure-charters"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "cand-mallacoota-fc",
+   "pages": [
+    "https://www.mallacootafishingcharters.com/",
+    "https://mallacootafishingcharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-reel-thing-2",
+   "pages": [
+    "https://www.thereelthing.com.au/",
+    "https://www.reelthingfishingcharters.com.au/",
+    "https://reelthingcharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  },
+  {
+   "slug": "cand-orca-2",
+   "pages": [
+    "https://www.orcachartersmelbourne.com.au/",
+    "https://www.orcafishingcharters.com/",
+    "https://orcacharters.com/"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": true
+  }
+ ]
+}
