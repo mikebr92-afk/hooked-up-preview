@@ -1,0 +1,100 @@
+QLD NORTH - SEO6 (SEO/GEO PASS ON THE 7 FISHINGBOOKER-SWEEP LISTINGS) - KNOWLEDGE UPDATES (checked 2026-12-11)
+For ops/states/qld.md. Pipeline branch: operator-images/state-qld-north-seo6. Fresh text of all 7 operator sites is in
+research/qns6-* (gone-fishing-cairns, all-tackle, topwater, hook-up, aquis, fair-dinkum, airlie-adventures).
+
+DELIVERABLES
+- seo-patches.json: 7/7. Each lead names the departure point or base, trip styles, main species, who it suits and the
+  "from" price (or "prices on enquiry"), all 45 words or fewer. Every FAQ has a source URL to the operator's own page.
+  Every FishingBooker link was removed from same_as. Six FAQs that overlapped automatic questions (departure, price, group
+  size, children, inclusions) were replaced with operator-specific ones.
+- guides.json: 7/7 (cairns, port-douglas, townsville, whitsundays, tropical-north-queensland, whitsundays-mackay,
+  townsville-hinchinbrook). All existing sections, items and FAQs kept or improved. Summaries, departure points, price
+  items and FAQs now cover the new operators. Official sources added: DPI closed seasons, qld.gov.au tidal limits, GBRMPA
+  EMC, Be Crocwise. Two low-value FAQs were folded into the sections they repeated (Cairns "reef tax" is already in Good
+  to know; Whitsundays "how deep" is already in Where the charters fish).
+- Validator: 0 errors, 0 warnings.
+
+TRADING EVIDENCE (all 7 still trading)
+- All Tackle: update log dated 9 Dec 2026; Hinchinbrook trip video 19-22 Nov 2026.
+- Gone Fishing Cairns: (c)2026, Best of Queensland Experience 2026.
+- Topwater: WHITEHAVEN mothership page and "2027 Northern Topwater Season" schedules.
+- Aquis: 2026-27 closure dates on its FAQ page; live FareHarbor booking.
+- Fair Dinkum: (c)2026.
+- Airlie Beach Fishing Adventures: newest blog post 15 Jun 2025; live booking calendar.
+- Hook Up: WEAKEST. Own site (c)2018, no prices, no dated posts; the homepage describes the 2023 boat.
+
+CORRECTIONS PROPOSED (seo-patches.json "corrections"; owner to approve)
+- airlie-beach-fishing-adventures:
+  - Shared trips are "Per Person (Max 8) ... Min of 6 required to go ahead" on every shared booking page, so max_group
+    goes from 4 to 8, with a minimum-six note.
+  - Added the three published "up to 8" private trips ($2,000 half / $2,600 three-quarter / $3,500 full day), so price_to
+    goes from 1,550 to 3,500.
+  - The description's "standard trips are capped at four" sentence was replaced. The homepage About text still says the
+    vessel is capped at four, contradicting its own booking pages. Possible phone check.
+- aquis-reef-charters-port-douglas: the Fish and Snorkel Combo is now "From A$2,350" (was null), and its itinerary was
+  added (fish 8 am-1 pm, snorkel at Low Isles or Undine Cay). Facebook PortDouglasFishing and Instagram
+  aquisfishingportdouglas are now stored.
+- all-tackle-sportfishing-cairns:
+  - Facebook page stored (linked from the homepage).
+  - Hinchinbrook and Tinaroo trips: max 3 per boat, inclusions (rental tackle, transfers; lunch on Hinchinbrook) and the
+    Tinaroo night schedule.
+  - Guide-language notes on the trips.
+- topwater-sportfishing-cairns: Facebook topwatersportfishingcharters and Instagram topwater_sportfishing_charters stored.
+- fair-dinkum-fishing-charters-townsville: trip inclusions (permits, bait and tackle, rod and reel hire, ice; Lil' Punt
+  lures) and the missing departure times (full day 7 am-3 pm).
+- hook-up-fishing-charters-port-douglas:
+  - whats_included and what_to_bring were empty. They now come from the site's own service pages: rods, reels, lures,
+    bait, insect repellent and bottled water are supplied; BYO is allowed; bring lunch.
+  - Those pages are older (they still mention the old 5.5 m boat and "up to four"), so no boat or group-size facts were
+    taken from them.
+- gone-fishing-cairns: no change needed (prices $130/$250 shared, $800/$1,500 private, C Finger, guide Jacob, est. 1989).
+
+FACTS FOR THE STATE FILE / FUTURE ROUNDS
+- Cairns' cheapest shared estuary trip is All Tackle's Fishing Safari at $120 per adult ($110 child), not Gone Fishing's
+  $130. Guides therefore say "shared estuary half days $120-$150".
+- Japanese guiding (All Tackle):
+  - Lure & Fly trips: the captain is Japanese (owner Shigeto Aoyagi).
+  - Fishing Safari: "Japanese or Aussie guide"; a Japanese guide costs extra (qa.php).
+  - Don't describe the safari as Japanese-guided.
+  - All Tackle also arranges third-party ~43 ft game-boat charters for marlin and GT (charter_boat.php). These are
+    other operators' boats, so they are not listed as a trip.
+- Lake Tinaroo (All Tackle): night fishing, 7 pm to sunrise, 2 nights / 3 days at a caravan park; about 1.5 h from Cairns,
+  about 800 m altitude. Its Hinchinbrook page names Benjamin Flats.
+- Topwater:
+  - KIAMA is "45ft Pleysier" on the heavy-tackle page and "46ft" on the day-trips page.
+  - Expedition ports: Lizard Island (Tydeman/Princess Charlotte Bay), Horn Island (Ashmore, 7 days) and Airlie Beach
+    (Bugatti Reef).
+  - Says it operates "from The Whitsundays to Princess Charlotte Bay".
+- Aquis:
+  - Outer reef grounds are about 20 nm off Port Douglas, reached within the hour.
+  - Boat limits: 3 coral reef fish per person and 2 mackerel per boat. No eskies on board.
+  - Departure point is still unpublished (business address 1 Spinnaker Close).
+- Fair Dinkum:
+  - The operator rates Feb-May (after the wet) and Sep-Nov as best.
+  - Its site says the barra closure is "November through February"; DPI says 1 Nov-31 Jan, and the guides use DPI.
+  - Departure points vary by trip.
+
+OWNER CHECKS
+1. Aquis's own site contradicts itself on catch handling. Trip pages say "gutted, gilled and bagged"; the FAQ says "we do
+   not gut, or clean your fish". The stored whats_included uses the trip-page wording. Its EMC text still says $7 (the
+   charge is $8.50 from 1 Apr 2026).
+2. Airlie Beach Fishing Adventures:
+   - Confirm shared max 8 / min 6 versus the "capped at four" About text.
+   - Departure point is not published.
+3. Hook Up: phone for current prices and a dated sign of 2026 trading. The weakest evidence of the seven.
+4. same_as items to confirm:
+   - Topwater's YouTube "saltwater141" is the channel linked from its site footer; confirm it is the business's.
+   - Airlie Beach Fishing Adventures' Facebook is still named "fishingtincanbay" (the previous business name, linked from
+     its site).
+   - Gone Fishing's TTNQ listing URL returns a bot check to the pipeline.
+5. Cairns Sportfishing's sister site (Port Douglas Sportfishing), from the sweep: still worth a location tag for Port
+   Douglas.
+
+GAPS (unchanged)
+- No official profile (Tripadvisor, ATDW) was found for Aquis, Airlie Beach Fishing Adventures or Fair Dinkum. Search
+  results were FishingBooker only. Their same_as lists are empty or socials only.
+- Bowen, Mission Beach and Cooktown still have no listings. Topwater offers Cooktown day trips (it could be tagged
+  Cooktown if a page is ever created).
+
+SEARCH BUDGET: 3 of 12 WebSearches used (official profiles for Aquis, Airlie Beach Fishing Adventures and Fair Dinkum;
+none found beyond FishingBooker).
