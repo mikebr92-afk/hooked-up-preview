@@ -53,7 +53,7 @@ If an existing listing now looks closed, wrong or rebranded, report it (`_flag`)
   "highlights": ["3–5 factual bullets ≤15 words: what sets them apart"],
   "areas_fished": ["named reefs/islands/rivers/lakes they say they fish, ≤8"],
   "faqs": [{ "q": "operator-specific question", "a": "sourced answer ≤60 words", "source": "https://…" }],  // 1–3
-  "same_as": ["other official profiles: Tripadvisor, tourism listing, Google Maps, FishingBooker, YouTube"],
+  "same_as": ["other official profiles: Tripadvisor, tourism listing, Google Maps, YouTube. Never booking platforms (FishingBooker etc.)"],
 
   "_hotspot": "<hot spot key from your state file>",
   "_verification": "verified|third_party_only",

@@ -1,0 +1,50 @@
+NSW SEO/GEO round seo6 (new FishingBooker listings) - knowledge updates for ops/states/nsw.md
+Checked 2026-12-11. Pipeline branch: operator-images/state-nsw-seo6 (research/seo6-shoki, seo6-fwal, seo6-fwal-tourism, seo6-montague).
+WebSearch used: 4 of 12.
+
+== Listings re-checked (no corrections) ==
+- shoki-charters: own site re-fetched, unchanged (game $2,750 for 5 h min, up to 8, 7 am; kids parties $650/h, 4 h min, up to 12;
+  boat parties $650/h; whale watching $700/h, 3 h min, May-Nov). Footer still (c) 2023. No Visit NSW, Tripadvisor or Google profile
+  found; only FishingBooker, Boatbooker, Sydney Harbour Escapes and Ellaslist (directories, not used).
+  Still open: other-wharf pick-up fee $40 (FAQ page) vs $50 (booking/about pages).
+  FYI: FishingBooker gives the address as 5 David Street (2088) and Boatbooker as 79 Bay Street (2028); own site says Double Bay Wharf.
+- fishing-with-a-local: own site unchanged. NEW official profiles (added to same_as):
+  Visit NSW https://www.visitnsw.com/things-to-do/tours/fishing-local (listed at Bombo Beach, Kiama; "anywhere between Shoalhaven Heads
+  and Shellharbour"; morning sessions from 7 am, night from 5 pm, sunset from 2 h before sunset)
+  Destination Kiama https://kiama.com.au/listings/tours/fishing-with-a-local-2 ; also named on https://kiama.com.au/experience/activities/fishing
+  Prices still only in the Bokun widget. Search snippets (australias.guide) quoted day trips $170-$850 and evening $220-$1,100: not
+  verified on an official page, not used.
+- montague-island-game-sport-fishing-charters: both Visit NSW pages unchanged. A further search found no own site or own Facebook page
+  (FishingBooker "Sheriff Charters" 8235 only; newest review 23 Dec 2025). Price, max group and licence cover still unpublished.
+
+== same_as policy applied ==
+- FishingBooker removed from all three patches. Facebook/Instagram not repeated in same_as when already stored in facebook/instagram
+  (the validator flags these as duplicates). Montague and Shoki same_as are now empty.
+
+== Guide fixes worth noting ==
+- STALE PRICE REMOVED: Sydney summary/intro and the NSW "private game fishing day" item quoted $3,300 for a Sydney game day. That was
+  Blue Reef (removed 20 Nov 2026). Current Sydney private game range is $2,200 (Reel Adventure Marlin Adventure, Wahoo On Point) to
+  $3,000 (Deep Blue Mahi Mahi II); Shoki $2,750 for 5 h.
+- Batemans Bay & Narooma page said "all three operators include licence cover"; it now has four and Montague does not publish licence
+  cover, so the text names Game On, Narooma Charters and FishBermi and says to ask the Sheriff.
+- Wollongong page now covers land-based guiding (Killalea, Kiama, Seven Mile Beach Gerroa, Shoalhaven Heads); licence line is now "all four".
+- Sydney: Double Bay Wharf added as a departure point; FAQ "How far offshore..." folded into the "Where the charters fish" section
+  (FADs about 20 km out) to make room for private game boat and kids' party FAQs (max 8).
+- NSW state page: deep-drop FAQ folded into the Seasons section item to make room for a land-based guide FAQ.
+- Deep Blue Mahi Mahi II full game day: listing data says max 12, round-4 notes said up to 10. Group size left out of the guide; check.
+
+== Official rule sources used ==
+- Rock fishing lifejacket law and declared-area maps: https://www.nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law
+- Wollongong LGA declared; lifejackets mandatory on rock platforms from 23 Nov 2023:
+  https://www.wollongong.nsw.gov.au/council/news/articles/2023/december-2023/life-jackets-now-mandatory-when-rock-fishing
+- Kiama Council was consulting on opting in (yoursay.kiama.nsw.gov.au/rock-fishing-safety); Shellharbour and Shoalhaven status not
+  confirmed. Guides say "check the declared-area maps".
+- Destination Kiama recommends the DPI Illawarra Recreational Fishing Guide:
+  https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0008/614447/Recreational-Fishing-Guide-Illawarra.pdf
+- Destination Kiama land-based spots: Minnamurra River, Kiama Harbour, Blowhole Point, Werri Beach, Crooked River, Black Head and
+  Seven Mile Beach (Gerroa).
+
+== Owner to check ==
+- Montague Island Game and Sport Fishing Charters: price, max group, licence cover (phone; FishingBooker says AU$230 pp, up to 6, licence included).
+- Fishing with a Local: prices (Bokun) and whether to add a "land-based" trip type; the auto meta description currently says "charters".
+- Shoki: $40 vs $50 other-wharf fee.
