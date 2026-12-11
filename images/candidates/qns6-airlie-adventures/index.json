@@ -1,0 +1,94 @@
+{
+  "slug": "qns6-airlie-adventures",
+  "request_hash": "13d4be6ba33b",
+  "collected_at": "2026-12-11T00:01:08.195Z",
+  "pages_fetched": [
+    "https://www.airliebeachfishingadventures.com.au/",
+    "https://www.airliebeachfishingadventures.com.au/category/all-products",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+    "https://www.airliebeachfishingadventures.com.au/blog",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/product-page/valkyrie-neoprene-can-cooler",
+    "https://www.airliebeachfishingadventures.com.au/product-page/reef-chief-mkii-neoprene-can-cooler"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/",
+      "bytes": 2005111
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "bytes": 1559654
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "bytes": 1368657
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "bytes": 1365965
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/blog",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/blog",
+      "bytes": 1085724
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "bytes": 1366172
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "bytes": 1369032
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "bytes": 1366504
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "bytes": 1368736
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "bytes": 1368168
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/product-page/valkyrie-neoprene-can-cooler",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/product-page/valkyrie-neoprene-can-cooler",
+      "bytes": 1281440
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/product-page/reef-chief-mkii-neoprene-can-cooler",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/product-page/reef-chief-mkii-neoprene-can-cooler",
+      "bytes": 1280678
+    }
+  ]
+}

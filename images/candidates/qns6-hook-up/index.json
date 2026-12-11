@@ -1,0 +1,59 @@
+{
+  "slug": "qns6-hook-up",
+  "request_hash": "3564b5d2fc8b",
+  "collected_at": "2026-12-11T00:00:52.301Z",
+  "pages_fetched": [
+    "https://www.hookupfishing.com.au/",
+    "https://www.hookupfishing.com.au/contact-us",
+    "https://www.hookupfishing.com.au/articles",
+    "https://www.hookupfishing.com.au/port-douglas-private-fishing-charte",
+    "https://www.hookupfishing.com.au/copy-of-port-douglas-private-fishin",
+    "https://www.hookupfishing.com.au/fishing-port-douglas",
+    "https://www.hookupfishing.com.au/fishing-tours-port-douglas"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.hookupfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/",
+      "bytes": 485270
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/contact-us",
+      "bytes": 468922
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/articles",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/articles",
+      "bytes": 419557
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/port-douglas-private-fishing-charte",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/port-douglas-private-fishing-charte",
+      "bytes": 478222
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/copy-of-port-douglas-private-fishin",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/copy-of-port-douglas-private-fishin",
+      "bytes": 476847
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/fishing-port-douglas",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/fishing-port-douglas",
+      "bytes": 471464
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/fishing-tours-port-douglas",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/fishing-tours-port-douglas",
+      "bytes": 481797
+    }
+  ]
+}

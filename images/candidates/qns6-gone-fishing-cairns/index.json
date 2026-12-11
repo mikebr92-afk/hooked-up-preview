@@ -1,0 +1,45 @@
+{
+  "slug": "qns6-gone-fishing-cairns",
+  "request_hash": "9d28185bf00d",
+  "collected_at": "2026-12-11T00:00:44.525Z",
+  "pages_fetched": [
+    "https://gonefishingcairns.com.au/",
+    "https://gonefishingcairns.com.au/fishing-charters/",
+    "https://gonefishingcairns.com.au/catch-cook/",
+    "https://gonefishingcairns.com.au/about-us/",
+    "https://gonefishingcairns.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gonefishingcairns.com.au/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/",
+      "bytes": 196480
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/fishing-charters/",
+      "bytes": 199876
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/catch-cook/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/catch-cook/",
+      "bytes": 192784
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/about-us/",
+      "bytes": 189723
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/contact/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/contact/",
+      "bytes": 207889
+    }
+  ]
+}
