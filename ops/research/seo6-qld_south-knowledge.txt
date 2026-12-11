@@ -1,0 +1,47 @@
+QLD SOUTH - SEO6: GOLD COAST NEW LISTINGS, KNOWLEDGE UPDATES (checked 2026-12-11)
+For ops/states/qld.md. Research text is on branch operator-images/state-qld-south-seo6 under research/seo6-paradise,
+research/seo6-wildthing, research/seo6-beachcomber and research/seo6-tourism.
+
+FRESHNESS (all three new Gold Coast listings re-checked on their own sites; no corrections needed)
+- Paradise Fishing Charters (Main Beach): prices unchanged ($220 / $270 / $320 shared for 5 / 7 / 9 h; private on request).
+  Home page lists 7-hour dates 14, 17, 29 and 30 Dec 2026 and the next 9-hour trip on 12 Jan 2027. Blog posts Sep, Nov and
+  9 Dec 2026. Deposit $50 pp, 7-day refund window, 2% card fee. No official socials, Tripadvisor or tourism listing found.
+- Wild Thing Fishing Charters (Broadwater Parklands, Southport): prices unchanged ($220 5 h mixed, $270 7 h, private
+  $2,100 / $2,600 / $3,100 up to 10). Blog reports to 13 Jul 2026. Site footer still (C) 2022. Says phone bookings avoid
+  online booking fees. Minimum numbers conflict on its own site: home page says 5 and 7 h mixed need 7+, the 7-hour page
+  says bookings of 1 to 10.
+- Beachcomber Charters (beach beside Howard Street boat ramp, Runaway Bay): all prices, boat and owners unchanged; (c) 2026.
+  New official profiles found: Experience Gold Coast listing (experiencegoldcoast.com ...beachcomber-charters-au1349917)
+  and Queensland.com/ATDW listing (p-6530b3970d07fc6636b739f2). Both added to same_as.
+
+OWNER CHECKS
+- Wild Thing boat specs ("30 ft Shark Cat, twin Honda 250 hp") are not on the operator's site; FishingBooker says 31 ft.
+  Confirm with the operator or clear boat_type / boat_length_m.
+- Beachcomber coordinates (-27.912, 153.399) may be off: Wikipedia puts the Howard Street ramp at about -27.9049,
+  153.4063 (not an official source). Check on a map before changing.
+- Paradise's testimonials name "John", "Tony" and "Bob" and one mentions "Gone Fishing Charters"; no crew names used.
+- Experience Gold Coast's fishing blog still names Beachcomber's skipper as "Andreas" (pre-2025 owner). Stale third-party text.
+
+SAME_AS POLICY APPLIED
+- FishingBooker removed from Paradise and Wild Thing. Stored website / Facebook / Instagram are no longer repeated in same_as.
+  Paradise and Wild Thing now have empty same_as (two web searches found no other official profiles).
+
+GUIDES (guides.json: queensland, gold-coast, south-east-queensland)
+- Gold Coast: departure points now list the Spit (Fish The Deep, Hooker 1, Paradise), Broadwater Parklands Southport
+  (Wild Thing), Runaway Bay Marina (BKs), the beach beside the Howard Street boat ramp (Beachcomber) and Paradise Point.
+  Prices rebuilt from the six current operators: shared $200-$230 half day, $270 seven hours, $320-$330 nine hours;
+  calm water from $100 shared; private from $450 calm water / $1,200 offshore. New "deep reefs on the 50-fathom line"
+  ground (about 50 km, 100 m). New facet FAQs: calm-water family trips (absorbs the old minimum-age FAQ) and nine-hour
+  long-range days. All True Blue sources and references removed (truebluefishing.com.au was still in both the
+  Gold Coast and SEQ source lists).
+- South East Queensland: summary and calm-water prices now start at $100; prices section filled with items; new FAQ on
+  nine- and 12-hour long-range trips; kids and calm-water FAQs name Beachcomber.
+- Queensland: summary gives calm-water $100-$150 and reef half days $200; Gold Coast region line updated; new FAQ on
+  calm-water family trips (south and Cairns / Bundaberg examples).
+- New official source used: Experience Gold Coast fishing spots blog (Broadwater description, yabby pumping).
+
+GOLD COAST DEPARTURE POINTS (for the state file hot-spot row)
+- gold-coast notes should read: Main Beach / the Spit, Southport (Broadwater Parklands), Runaway Bay (marina and
+  Howard Street boat ramp), Paradise Point; Seaway bar.
+
+SEARCH BUDGET: 4 of 12 WebSearches used.

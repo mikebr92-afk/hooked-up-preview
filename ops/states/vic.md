@@ -282,7 +282,7 @@ VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, round 4 SEO/GEO 
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-10 from data/operators.json: 19 live listings._
+_Generated 2026-12-11 from data/operators.json: 19 live listings._
 
 ### Melbourne & Port Phillip (`port-phillip`) — 9 listings, page live
 - `fin-chaser-fishing-charters` — Fin Chaser Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.finchaserfishingcharters.com.au/ · checked 2026-12-10
@@ -316,6 +316,7 @@ _Generated 2026-12-10 from data/operators.json: 19 live listings._
 - `salty-dog-charters` — Salty Dog Charters · Port Fairy, Portland & the South West · https://www.saltydogcharters.com.au/ · checked 2026-11-03
 
 ### Also listed on other destination pages ("also serves")
+- `fin-chaser-fishing-charters` → portland
 - `pro-red-fishing-charters` → portland
 - `sharkmen-fishing-charters` → portland
 - `unreel-fishing-charters` → portland

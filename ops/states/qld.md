@@ -212,7 +212,7 @@ RESEARCH
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-10 from data/operators.json: 59 live listings._
+_Generated 2026-12-11 from data/operators.json: 59 live listings._
 
 ### Cairns (`cairns`) — 9 listings, page live
 - `all-tackle-sportfishing-cairns` — All Tackle Sportfishing · Cairns City (hotel pick-up), Cairns · https://alltacklesportfishing.com/ · checked 2026-12-10

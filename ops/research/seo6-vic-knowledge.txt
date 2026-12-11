@@ -1,0 +1,77 @@
+VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, seo6 SEO/GEO pass on the 4 new Port Phillip listings, checked 2026-12-11)
+=====================================================================================================================================
+
+0. DELIVERABLES
+---------------
+  seo-patches.json  4 patches (fin-chaser-fishing-charters, sorrento-fishing-charters, rip-charters, gotta-love-fishing).
+  guides.json       victoria, port-phillip, melbourne-bays (Western Port page and Newhaven not touched).
+  validate-seo.mjs: 4/4 patches, 3/3 guides, 0 errors, 0 warnings.
+  Pipeline: operator-images/state-vic-seo6, request image-requests/vic-seo6-r1.json (text only, 5 sites, all HTTP 200).
+  WebSearch used: 3 of 12.
+
+1. CORRECTIONS IN seo-patches.json (all from the operators' own sites)
+---------------------------------------------------------------------
+  rip-charters        Fun fishing trip (4 h) now has a published price: adults $150, children 12 and under $135
+                      -> trip-004 price 150, price_from 180 -> 150. Whole-boat prices added to trip notes: 5 h $2,160 and
+                      6 h $2,520 for 12 (extra $180 / $210 a head, to 16). facebook.com/ripcharters, instagram.com/ripcharters added.
+  fin-chaser          facebook.com/FinChaserFishingCharters and instagram.com/finchaserfishingcharters added. Martha Cove
+                      kingfish/tuna/squid trips run January to END OF MARCH (record said Jan-Apr): departure_address fixed.
+  gotta-love-fishing  facebook.com/gottalovefishingvic added. Session times on the three shared trips: 5:00-10:00 am,
+                      10:30 am-3:30 pm, 4:00-9:00 pm (evening in season and daylight saving only). Trips run 7 days incl. public holidays.
+  sorrento-fishing    No corrections; all prices unchanged. Public holidays +$20 pp (not in record).
+
+2. SAME_AS POLICY APPLIED
+-------------------------
+  FishingBooker removed everywhere. Melbourne Playgrounds directory pages dropped (not official profiles).
+  Kept/added: Visit Victoria listing (Rip); Gotta Love's own "Read all Google reviews" link (Google Business Profile, place id
+  ChIJy8ouVtJQ1moRjV13p6cjV78). Fin Chaser and Sorrento same_as are empty: their only official profiles are Facebook/Instagram,
+  which live in the facebook/instagram fields. The Google short links on Sorrento's and Fin Chaser's sites point to the pier/ramp
+  or are ambiguous, so not used.
+
+3. NAME DISPUTE - SORRENTO FISHING CHARTERS vs RIP CHARTERS (owner, please note)
+--------------------------------------------------------------------------------
+  - sorrentofishing.com.au/pages/official-sorrento-fishing-charters says another operator has started using its established
+    name "Sorrento Fishing Charters" and that it has "no ownership, management or commercial affiliation with Rip Charters".
+  - ripcharters.fishing page titles read "Rip Charters - Sorrento Fishing Charters | Bass Strait Fishing".
+  - Rip's on-site Google reviews (older) name skippers "Theo" and "Jack"; Rip's own pages name Captain Phil. Sorrento FC's skipper is Theo.
+  -> Handled: Sorrento FC has an FAQ stating it is independent (sourced to its own page); "sorrento fishing charter" removed from Rip's
+     search_keywords; guides describe them as "two separate businesses" at Sorrento Pier. Keep the two listings clearly distinct.
+  - Rip's home page still says "celebrating 30 years" and "35 years" in places; About page says est. 1986, 40 years in 2026 (used).
+
+4. MARINE PARK FACT (official source, now cited)
+------------------------------------------------
+  Port Phillip Heads Marine National Park = six sectors: Point Lonsdale, Point Nepean, Popes Eye, Portsea Hole, Mud Islands and
+  Swan Bay; "fishing from the shore or at sea is prohibited"; fish caught outside may be carried through. Source (fetched OK via
+  pipeline): https://www.parks.vic.gov.au/places-to-see/parks/port-phillip-heads-marine-national-park
+  -> The old guide wording "around The Rip, Point Nepean and Popes Eye" was replaced by the six sectors (Rip Charters legitimately
+     anchors on reefs either side of The Rip, outside the sectors). Rip's site mentions fishing toward "Mud Island and South
+     Channel Fort": areas_fished now says "South Channel Fort and Mud Island area"; Mud Islands itself is a no-fishing sector.
+
+5. TRADING EVIDENCE (Dec 2026)
+------------------------------
+  Fin Chaser: booking calendar shows snapper "Join a Group" dates 15-17 Dec 2026; blog "Great start to Snapper season 2025" (13 Nov 2025).
+  Gotta Love: (c) 2026; on-site Google reviews Apr, May, Jul 2026; "136 Google reviews".
+  Sorrento FC: (c) 2026; Shopify booking live. Rip: site current, Trustindex Google reviews widget.
+
+6. AGE RULES FOUND (used in guides)
+-----------------------------------
+  Fin Chaser: suggests age 4+, ages 4-10 with a parent, under-8s wear life jackets (FAQ page).
+  Sorrento FC: kids' charter best for under-12s with a paying adult; unaccompanied minimum 14, ages 14-17 need parental consent;
+               under-4s free on private charters; no child discount otherwise. Private kids' charter is weekdays only; the shared
+               kids' page names no weekday limit -> the record description's "weekday kids' charter" may need softening.
+  Rip: fun trip children 12 and under $135.
+
+7. GUIDE CHANGES (summary)
+--------------------------
+  port-phillip: summary names Carrum, St Kilda Marina, Wyndham Harbour, Martha Cove, Sorrento Pier, Queenscliff, Geelong; seats
+    $150-$240 (Geelong from $80); private bay $1,200-$2,160, deep-sea to $3,500. New departure items (St Kilda Marina, Wyndham
+    Harbour, Sorrento Pier); new facet FAQs (St Kilda/CBD, The Rip from Sorrento); kids, ramp, after-work, offshore FAQs updated.
+  melbourne-bays: departures, prices and kids updated; new FAQs (St Kilda/city side; shared vs private). Western Port items unchanged.
+  victoria: summary adds St Kilda Marina and Sorrento Pier, offshore $270-$500, private to $3,500; new FAQ "charter straight from
+    Melbourne"; tuna FAQ adds Fin Chaser (Portland Apr-Jul) and Martha Cove; marine-park FAQ and licence paragraph use the six sectors.
+
+8. FOLLOW-UPS FOR THE OWNER / NEXT ROUND
+----------------------------------------
+  - Add "also serves: portland" for fin-chaser-fishing-charters (Portland tuna Apr-Jul) if not already done.
+  - Fin Chaser whole-boat snapper price is still only in the booking system (trip-002 price null).
+  - Bagout Fishing Charters (Carrum) remains the strongest unlisted Port Phillip lead (2026/27 season post, $200 pp, private $1,600 for 8).
