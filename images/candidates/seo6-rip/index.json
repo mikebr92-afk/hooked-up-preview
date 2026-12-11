@@ -1,0 +1,66 @@
+{
+  "slug": "seo6-rip",
+  "request_hash": "b07216fe610e",
+  "collected_at": "2026-12-11T00:01:08.876Z",
+  "pages_fetched": [
+    "https://ripcharters.fishing/",
+    "https://ripcharters.fishing/about-us/",
+    "https://ripcharters.fishing/fishing-trips/",
+    "https://ripcharters.fishing/snapper-reef-fishing/",
+    "https://ripcharters.fishing/deep-sea-fishing/",
+    "https://ripcharters.fishing/bucks-day-charters/",
+    "https://ripcharters.fishing/fun-fishing-trips/",
+    "https://ripcharters.fishing/contact-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://ripcharters.fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/",
+      "bytes": 131705
+    },
+    {
+      "page": "https://ripcharters.fishing/about-us/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/about-us/",
+      "bytes": 145829
+    },
+    {
+      "page": "https://ripcharters.fishing/fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fishing-trips/",
+      "bytes": 117515
+    },
+    {
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "bytes": 103235
+    },
+    {
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/deep-sea-fishing/",
+      "bytes": 102611
+    },
+    {
+      "page": "https://ripcharters.fishing/bucks-day-charters/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/bucks-day-charters/",
+      "bytes": 105166
+    },
+    {
+      "page": "https://ripcharters.fishing/fun-fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fun-fishing-trips/",
+      "bytes": 101584
+    },
+    {
+      "page": "https://ripcharters.fishing/contact-us/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/contact-us/",
+      "bytes": 141479
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "seo6-sorrento-fc",
+  "request_hash": "9598f24b1c94",
+  "collected_at": "2026-12-11T00:01:06.505Z",
+  "pages_fetched": [
+    "https://www.sorrentofishing.com.au/",
+    "https://www.sorrentofishing.com.au/pages/where-we-fish",
+    "https://www.sorrentofishing.com.au/pages/faq",
+    "https://www.sorrentofishing.com.au/pages/behind-sfc",
+    "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+    "https://www.sorrentofishing.com.au/pages/contact",
+    "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sorrentofishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/",
+      "bytes": 603920
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/where-we-fish",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/where-we-fish",
+      "bytes": 538205
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/faq",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/faq",
+      "bytes": 542114
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/behind-sfc",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/behind-sfc",
+      "bytes": 536413
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "bytes": 661506
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "bytes": 647722
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+      "bytes": 675804
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/contact",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/contact",
+      "bytes": 534495
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters",
+      "bytes": 536872
+    }
+  ]
+}

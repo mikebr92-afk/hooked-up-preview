@@ -1,0 +1,94 @@
+{
+  "slug": "seo6-gotta-love",
+  "request_hash": "19005abdbb23",
+  "collected_at": "2026-12-11T00:01:12.289Z",
+  "pages_fetched": [
+    "https://gottalovefishingvic.com.au/",
+    "https://gottalovefishingvic.com.au/charters",
+    "https://gottalovefishingvic.com.au/charters/snapper",
+    "https://gottalovefishingvic.com.au/boat-and-crew",
+    "https://gottalovefishingvic.com.au/faqs",
+    "https://gottalovefishingvic.com.au/contact-us",
+    "https://gottalovefishingvic.com.au/gallery",
+    "https://gottalovefishingvic.com.au/gift-voucher",
+    "https://gottalovefishingvic.com.au/book",
+    "https://gottalovefishingvic.com.au/scattering-ashes",
+    "https://gottalovefishingvic.com.au/charters/pinkies-calamari-flathead",
+    "https://gottalovefishingvic.com.au/terms-and-conditions"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gottalovefishingvic.com.au/",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/",
+      "bytes": 232812
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters",
+      "bytes": 124012
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/snapper",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/snapper",
+      "bytes": 125667
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "bytes": 119116
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/faqs",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/faqs",
+      "bytes": 102348
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/contact-us",
+      "bytes": 88628
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/gallery",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/gallery",
+      "bytes": 158392
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/gift-voucher",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/gift-voucher",
+      "bytes": 87248
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/book",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/book",
+      "bytes": 94900
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/scattering-ashes",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/scattering-ashes",
+      "bytes": 111789
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/pinkies-calamari-flathead",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/pinkies-calamari-flathead",
+      "bytes": 125586
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/terms-and-conditions",
+      "bytes": 68857
+    }
+  ]
+}
