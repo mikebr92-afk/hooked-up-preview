@@ -1,20 +1,22 @@
 {
-  "finished_at": "2026-12-11T00:00:20.198Z",
+  "finished_at": "2026-12-11T00:01:19.237Z",
   "summary": [
     {
       "slug": "seo6-shoki",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "seo6-fwal",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "seo6-montague",
+      "skipped": true
+    },
+    {
+      "slug": "seo6-fwal-tourism",
       "candidates": 0,
-      "pages": 2
+      "pages": 3
     }
   ]
 }

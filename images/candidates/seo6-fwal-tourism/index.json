@@ -1,0 +1,31 @@
+{
+  "slug": "seo6-fwal-tourism",
+  "request_hash": "21e3e7e04e69",
+  "collected_at": "2026-12-11T00:01:19.237Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+    "https://kiama.com.au/?p=14260",
+    "https://kiama.com.au/experience/activities/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+      "bytes": 282153
+    },
+    {
+      "page": "https://kiama.com.au/?p=14260",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours/fishing-with-a-local-2",
+      "bytes": 148516
+    },
+    {
+      "page": "https://kiama.com.au/experience/activities/fishing",
+      "status": 200,
+      "final_url": "https://kiama.com.au/experience/activities/fishing",
+      "bytes": 132652
+    }
+  ]
+}
