@@ -1,0 +1,94 @@
+{
+  "slug": "seo6-wildthing",
+  "request_hash": "83c1bb889e58",
+  "collected_at": "2026-12-11T00:00:57.989Z",
+  "pages_fetched": [
+    "https://wildthingfishingcharters.com.au/",
+    "https://wildthingfishingcharters.com.au/charters/",
+    "https://wildthingfishingcharters.com.au/charters/private-charters/",
+    "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+    "https://wildthingfishingcharters.com.au/blog/",
+    "https://fareharbor.com/wildthingfishingcharters/items/",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20physicalLocation.googleDirectionsUrl%20!]",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.stop.pickup.mapUrl%20!]",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.googleCalendarEventTemplateUrl%20!]",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20order.icsUrl%20||%20booking.icsUrl%20!]",
+    "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.yahooCalendarEventTemplateUrl%20!]"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://wildthingfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/",
+      "bytes": 78527
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/",
+      "bytes": 70844
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/private-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/private-charters/",
+      "bytes": 66547
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+      "bytes": 59613
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/blog/",
+      "bytes": 122518
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/",
+      "bytes": 1877415
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20physicalLocation.googleDirectionsUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20physicalLocation.googleDirectionsUrl%20!]",
+      "bytes": 1877515
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+",
+      "bytes": 1877549
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.stop.pickup.mapUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.stop.pickup.mapUrl%20!]",
+      "bytes": 1877495
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.googleCalendarEventTemplateUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.googleCalendarEventTemplateUrl%20!]",
+      "bytes": 1877519
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20order.icsUrl%20||%20booking.icsUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20order.icsUrl%20||%20booking.icsUrl%20!]",
+      "bytes": 1877519
+    },
+    {
+      "page": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.yahooCalendarEventTemplateUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/wildthingfishingcharters/items/[!%20booking.yahooCalendarEventTemplateUrl%20!]",
+      "bytes": 1877517
+    }
+  ]
+}

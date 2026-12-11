@@ -1,0 +1,66 @@
+{
+  "slug": "seo6-beachcomber",
+  "request_hash": "85b695454d1c",
+  "collected_at": "2026-12-11T00:01:02.185Z",
+  "pages_fetched": [
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+    "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+    "https://www.beachcombercharters.com.au/about-us/",
+    "https://www.beachcombercharters.com.au/contact-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "bytes": 243757
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "bytes": 193840
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "bytes": 192315
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "bytes": 192833
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "bytes": 201908
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/private-broadwater-fishing-4-hour-afternoon-session/",
+      "bytes": 208113
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/about-us/",
+      "bytes": 209497
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/contact-us/",
+      "bytes": 217713
+    }
+  ]
+}

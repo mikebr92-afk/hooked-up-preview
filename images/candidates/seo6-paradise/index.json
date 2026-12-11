@@ -1,0 +1,94 @@
+{
+  "slug": "seo6-paradise",
+  "request_hash": "bf4eb66d79d1",
+  "collected_at": "2026-12-11T00:00:49.438Z",
+  "pages_fetched": [
+    "https://paradisefishingcharters.com.au/",
+    "https://paradisefishingcharters.com.au/prices/",
+    "https://paradisefishingcharters.com.au/contact-us/",
+    "https://paradisefishingcharters.com.au/terms-conditions/",
+    "https://paradisefishingcharters.com.au/blog/",
+    "https://paradisefishingcharters.com.au/gallery/",
+    "https://paradisefishingcharters.com.au/services/5-hour-deep-seareef-option/",
+    "https://paradisefishingcharters.com.au/services/7-hour-deep-sea-reef-option/",
+    "https://paradisefishingcharters.com.au/services/9-hour-deep-seareef-option/",
+    "https://paradisefishingcharters.com.au/privacy-policy/",
+    "https://paradisefishingcharters.com.au/what-fishing-charter-crew-notices-before-you-cast/",
+    "https://paradisefishingcharters.com.au/author/third_party_user/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://paradisefishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/",
+      "bytes": 135448
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/prices/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/prices/",
+      "bytes": 55052
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/contact-us/",
+      "bytes": 56356
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/terms-conditions/",
+      "bytes": 74822
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/blog/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/blog/",
+      "bytes": 70835
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/gallery/",
+      "bytes": 69791
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/services/5-hour-deep-seareef-option/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/",
+      "bytes": 135448
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/services/7-hour-deep-sea-reef-option/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/",
+      "bytes": 135448
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/services/9-hour-deep-seareef-option/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/",
+      "bytes": 135448
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/privacy-policy/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/privacy-policy/",
+      "bytes": 58497
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/what-fishing-charter-crew-notices-before-you-cast/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/what-fishing-charter-crew-notices-before-you-cast/",
+      "bytes": 92425
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/author/third_party_user/",
+      "status": 200,
+      "final_url": "https://paradisefishingcharters.com.au/",
+      "bytes": 135448
+    }
+  ]
+}
