@@ -1,0 +1,24 @@
+{
+  "slug": "seo6-montague",
+  "request_hash": "c45a74247282",
+  "collected_at": "2026-12-11T00:00:20.197Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters/five-hour-morning-reef-fish"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "bytes": 230367
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters/five-hour-morning-reef-fish",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters/five-hour-morning-reef-fish",
+      "bytes": 194660
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "seo6-fwal",
+  "request_hash": "d39cfd69002a",
+  "collected_at": "2026-12-11T00:00:19.648Z",
+  "pages_fetched": [
+    "https://fishingwithalocal.com.au/",
+    "https://fishingwithalocal.com.au/all-services/holiday-experiences/",
+    "https://fishingwithalocal.com.au/all-services/kids-school-events/",
+    "https://fishingwithalocal.com.au/all-services/advanced-fishing/",
+    "https://fishingwithalocal.com.au/all-services/family-fishing/",
+    "https://fishingwithalocal.com.au/faq/",
+    "https://fishingwithalocal.com.au/about/",
+    "https://fishingwithalocal.com.au/contact-us/",
+    "https://fishingwithalocal.com.au/about-us/",
+    "https://fishingwithalocal.com.au/in-the-media/",
+    "https://fishingwithalocal.com.au/faqs/",
+    "https://fishingwithalocal.com.au/indemnity-form/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishingwithalocal.com.au/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/",
+      "bytes": 133709
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/all-services/holiday-experiences/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/all-services/holiday-experiences/",
+      "bytes": 100749
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/all-services/kids-school-events/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/all-services/kids-school-events/",
+      "bytes": 99679
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/all-services/advanced-fishing/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/all-services/advanced-fishing/",
+      "bytes": 119714
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/all-services/family-fishing/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/all-services/family-fishing/",
+      "bytes": 91883
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/faq/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/faqs/",
+      "bytes": 94530
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/about/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/about-us/",
+      "bytes": 113374
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/contact-us/",
+      "bytes": 91161
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/about-us/",
+      "bytes": 113374
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/in-the-media/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/in-the-media/",
+      "bytes": 87956
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/faqs/",
+      "bytes": 94530
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/indemnity-form/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/indemnity-form/",
+      "bytes": 87404
+    }
+  ]
+}
