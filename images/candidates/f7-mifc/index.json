@@ -1,0 +1,31 @@
+{
+  "slug": "f7-mifc",
+  "request_hash": "a094f5861c47",
+  "collected_at": "2026-12-21T22:19:44.549Z",
+  "pages_fetched": [
+    "https://moretonislandfishingcharters.com.au/policies/",
+    "https://moretonislandfishingcharters.com.au/about-us/",
+    "https://moretonislandfishingcharters.com.au/the-vessel/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://moretonislandfishingcharters.com.au/policies/",
+      "status": 200,
+      "final_url": "https://moretonislandfishingcharters.com.au/policies/",
+      "bytes": 98799
+    },
+    {
+      "page": "https://moretonislandfishingcharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://moretonislandfishingcharters.com.au/about-us/",
+      "bytes": 145626
+    },
+    {
+      "page": "https://moretonislandfishingcharters.com.au/the-vessel/",
+      "status": 200,
+      "final_url": "https://moretonislandfishingcharters.com.au/the-vessel/",
+      "bytes": 153867
+    }
+  ]
+}

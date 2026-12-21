@@ -1,0 +1,80 @@
+{
+  "slug": "f7-noosablue",
+  "request_hash": "d41402bde851",
+  "collected_at": "2026-12-21T22:19:38.471Z",
+  "pages_fetched": [
+    "https://noosabluefishing.com.au/",
+    "https://noosabluefishing.com.au/about-us/",
+    "https://noosabluefishing.com.au/blog/",
+    "https://noosabluefishing.com.au/fishing-charters/",
+    "https://noosabluefishing.com.au/private-fishing-charters/",
+    "https://noosabluefishing.com.au/gallery/",
+    "https://noosabluefishing.com.au/gift-certificate-gift-cards/",
+    "https://noosabluefishing.com.au/kiosk/",
+    "https://noosabluefishing.com.au/bar-report/",
+    "https://noosabluefishing.com.au/contact-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://noosabluefishing.com.au/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/",
+      "bytes": 201917
+    },
+    {
+      "page": "https://noosabluefishing.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/about-us/",
+      "bytes": 119978
+    },
+    {
+      "page": "https://noosabluefishing.com.au/blog/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/blog/",
+      "bytes": 128302
+    },
+    {
+      "page": "https://noosabluefishing.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/fishing-charters/",
+      "bytes": 179806
+    },
+    {
+      "page": "https://noosabluefishing.com.au/private-fishing-charters/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/private-fishing-charters/",
+      "bytes": 185960
+    },
+    {
+      "page": "https://noosabluefishing.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/gallery/",
+      "bytes": 232397
+    },
+    {
+      "page": "https://noosabluefishing.com.au/gift-certificate-gift-cards/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/gift-certificate-gift-cards/",
+      "bytes": 119695
+    },
+    {
+      "page": "https://noosabluefishing.com.au/kiosk/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/kiosk/",
+      "bytes": 123640
+    },
+    {
+      "page": "https://noosabluefishing.com.au/bar-report/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/bar-report/",
+      "bytes": 117036
+    },
+    {
+      "page": "https://noosabluefishing.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/contact-us/",
+      "bytes": 154440
+    }
+  ]
+}

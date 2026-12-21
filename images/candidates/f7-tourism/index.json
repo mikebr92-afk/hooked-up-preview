@@ -1,0 +1,73 @@
+{
+  "slug": "f7-tourism",
+  "request_hash": "fefd55380efe",
+  "collected_at": "2026-12-21T22:21:22.410Z",
+  "pages_fetched": [
+    "https://yeppooncapricorncoast.com.au/fishing/",
+    "https://www.visitcapricorncoast.com.au/things-to-do/fishing/",
+    "https://www.visitfrasercoast.com/things-to-do/fishing",
+    "https://www.bundabergregion.org/things-to-do/fishing",
+    "https://www.queensland.com/au/en/things-to-do/nature-and-wildlife/fishing-in-queensland",
+    "https://www.fishostackleworld.com.au/pages/fishing-report",
+    "https://www.gladstoneregion.info/things-to-do/fishing/",
+    "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region",
+    "https://parks.desi.qld.gov.au/parks/moreton-bay/zoning"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://yeppooncapricorncoast.com.au/fishing/",
+      "status": 200,
+      "final_url": "https://yeppooncapricorncoast.com.au/fishing/",
+      "bytes": 201762
+    },
+    {
+      "page": "https://www.visitcapricorncoast.com.au/things-to-do/fishing/",
+      "status": 404,
+      "final_url": "https://www.visitcapricorncoast.com.au/things-to-do/fishing/",
+      "bytes": 10
+    },
+    {
+      "page": "https://www.visitfrasercoast.com/things-to-do/fishing",
+      "status": 403,
+      "final_url": "https://www.visitfrasercoast.com/things-to-do/fishing",
+      "bytes": 5539
+    },
+    {
+      "page": "https://www.bundabergregion.org/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://www.bundabergregion.org/things-to-do/fishing",
+      "bytes": 354509
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/nature-and-wildlife/fishing-in-queensland",
+      "status": 404,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/nature-and-wildlife/fishing-in-queensland",
+      "bytes": 13733
+    },
+    {
+      "page": "https://www.fishostackleworld.com.au/pages/fishing-report",
+      "status": 404,
+      "final_url": "https://www.fishostackleworld.com.au/pages/fishing-report",
+      "bytes": 366396
+    },
+    {
+      "page": "https://www.gladstoneregion.info/things-to-do/fishing/",
+      "status": 403,
+      "final_url": "https://www.gladstoneregion.info/things-to-do/fishing/",
+      "bytes": 5553
+    },
+    {
+      "page": "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region",
+      "status": 200,
+      "final_url": "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region",
+      "bytes": 114526
+    },
+    {
+      "page": "https://parks.desi.qld.gov.au/parks/moreton-bay/zoning",
+      "status": 403,
+      "final_url": "https://parks.desi.qld.gov.au/parks/moreton-bay/zoning",
+      "bytes": 5553
+    }
+  ]
+}

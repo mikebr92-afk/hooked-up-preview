@@ -1,0 +1,45 @@
+{
+  "slug": "f7-kanimbla",
+  "request_hash": "bbed316be140",
+  "collected_at": "2026-12-21T22:18:16.420Z",
+  "pages_fetched": [
+    "https://www.kanimblacharters.net.au/availability/",
+    "https://www.kanimblacharters.net.au/trip-reports/",
+    "https://www.kanimblacharters.net.au/useful-information/",
+    "https://www.kanimblacharters.net.au/useful-info/",
+    "https://www.kanimblacharters.net.au/contact-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.kanimblacharters.net.au/availability/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/availability/",
+      "bytes": 30766
+    },
+    {
+      "page": "https://www.kanimblacharters.net.au/trip-reports/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/trip-reports/",
+      "bytes": 57752
+    },
+    {
+      "page": "https://www.kanimblacharters.net.au/useful-information/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/useful-information/",
+      "bytes": 34952
+    },
+    {
+      "page": "https://www.kanimblacharters.net.au/useful-info/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/useful-information/",
+      "bytes": 34952
+    },
+    {
+      "page": "https://www.kanimblacharters.net.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/contact-us/",
+      "bytes": 41749
+    }
+  ]
+}

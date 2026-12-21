@@ -1,0 +1,73 @@
+{
+  "slug": "f7-agnes",
+  "request_hash": "075463794d48",
+  "collected_at": "2026-12-21T22:18:01.735Z",
+  "pages_fetched": [
+    "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+    "https://www.visitagnes1770.com.au/how-to-get-here/",
+    "https://www.gladstoneregion.info/destinations/agnes-water-1770/",
+    "https://www.discover1770.com.au/fishing/",
+    "https://1770reef.com.au/",
+    "https://www.1770marina.com.au/",
+    "https://parks.desi.qld.gov.au/parks/eurimbula",
+    "https://www.southerngreatbarrierreef.com.au/destinations/agnes-water-and-1770/",
+    "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+      "bytes": 462032
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/how-to-get-here/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/how-to-get-here/",
+      "bytes": 449351
+    },
+    {
+      "page": "https://www.gladstoneregion.info/destinations/agnes-water-1770/",
+      "status": 403,
+      "final_url": "https://www.gladstoneregion.info/destinations/agnes-water-1770/",
+      "bytes": 5595
+    },
+    {
+      "page": "https://www.discover1770.com.au/fishing/",
+      "status": 403,
+      "final_url": "https://www.discover1770.com.au/fishing/",
+      "bytes": 5499
+    },
+    {
+      "page": "https://1770reef.com.au/",
+      "status": 403,
+      "final_url": "https://1770reef.com.au/",
+      "bytes": 5433
+    },
+    {
+      "page": "https://www.1770marina.com.au/",
+      "status": 403,
+      "final_url": "https://www.1770marina.com.au/",
+      "bytes": 5450
+    },
+    {
+      "page": "https://parks.desi.qld.gov.au/parks/eurimbula",
+      "status": 403,
+      "final_url": "https://parks.desi.qld.gov.au/parks/eurimbula",
+      "bytes": 5517
+    },
+    {
+      "page": "https://www.southerngreatbarrierreef.com.au/destinations/agnes-water-and-1770/",
+      "status": 404,
+      "final_url": "https://www.southerngreatbarrierreef.com.au/destinations/agnes-water-and-1770/",
+      "bytes": 21793
+    },
+    {
+      "page": "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/",
+      "status": 200,
+      "final_url": "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/",
+      "bytes": 103989
+    }
+  ]
+}

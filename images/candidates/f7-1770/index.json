@@ -1,0 +1,80 @@
+{
+  "slug": "f7-1770",
+  "request_hash": "92a61a5767eb",
+  "collected_at": "2026-12-21T22:17:51.608Z",
+  "pages_fetched": [
+    "https://www.1770tours.com/index.php",
+    "https://www.1770tours.com/hooked/calendar.php?month=11&year=2026",
+    "https://www.1770tours.com/hooked/calendar.php?month=1&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=2&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=3&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=4&year=2027",
+    "https://www.1770tours.com/our%20vessel.html",
+    "https://www.1770tours.com/contact%20us.html",
+    "https://www.1770tours.com/Pricing.html",
+    "https://www.1770tours.com/av.php"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.1770tours.com/index.php",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/index.php",
+      "bytes": 2161
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php?month=11&year=2026",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php?month=11&year=2026",
+      "bytes": 52250
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php?month=1&year=2027",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php?month=1&year=2027",
+      "bytes": 54145
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php?month=2&year=2027",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php?month=2&year=2027",
+      "bytes": 51717
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php?month=3&year=2027",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php?month=3&year=2027",
+      "bytes": 53922
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php?month=4&year=2027",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php?month=4&year=2027",
+      "bytes": 53346
+    },
+    {
+      "page": "https://www.1770tours.com/our%20vessel.html",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/our%20vessel.html",
+      "bytes": 9818
+    },
+    {
+      "page": "https://www.1770tours.com/contact%20us.html",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/contact%20us.html",
+      "bytes": 6971
+    },
+    {
+      "page": "https://www.1770tours.com/Pricing.html",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/Pricing.html",
+      "bytes": 8231
+    },
+    {
+      "page": "https://www.1770tours.com/av.php",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php",
+      "bytes": 54505
+    }
+  ]
+}

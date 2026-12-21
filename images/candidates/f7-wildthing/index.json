@@ -1,0 +1,45 @@
+{
+  "slug": "f7-wildthing",
+  "request_hash": "54e9fc5992d8",
+  "collected_at": "2026-12-21T22:19:02.770Z",
+  "pages_fetched": [
+    "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+    "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+    "https://wildthingfishingcharters.com.au/about-us/",
+    "https://wildthingfishingcharters.com.au/blog/",
+    "https://wildthingfishingcharters.com.au/contacts-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+      "bytes": 49687
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+      "bytes": 59613
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/about-us/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/about-us/",
+      "bytes": 49671
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/blog/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/blog/",
+      "bytes": 122518
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/contacts-us/",
+      "status": 404,
+      "final_url": "https://wildthingfishingcharters.com.au/contacts-us/",
+      "bytes": 49674
+    }
+  ]
+}

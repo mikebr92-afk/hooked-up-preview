@@ -1,0 +1,80 @@
+{
+  "slug": "f7-doublethreat",
+  "request_hash": "70b31a1fbf32",
+  "collected_at": "2026-12-21T22:19:59.138Z",
+  "pages_fetched": [
+    "https://www.doublethreatchartersyeppoon.com.au/about-us",
+    "https://www.doublethreatchartersyeppoon.com.au/book-now",
+    "https://www.doublethreatchartersyeppoon.com.au/",
+    "https://www.doublethreatchartersyeppoon.com.au/fishing",
+    "https://www.doublethreatchartersyeppoon.com.au/book",
+    "https://www.doublethreatchartersyeppoon.com.au/contact-us",
+    "https://www.doublethreatchartersyeppoon.com.au/general-8",
+    "https://www.doublethreatchartersyeppoon.com.au/fish-t-c",
+    "https://www.doublethreatchartersyeppoon.com.au/gift-voucher-t7c",
+    "https://www.doublethreatchartersyeppoon.com.au/shop"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/about-us",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/about-us",
+      "bytes": 636026
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/book-now",
+      "status": 404,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/book-now",
+      "bytes": 2045
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/",
+      "bytes": 625729
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/fishing",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/fishing",
+      "bytes": 636297
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/book",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/book",
+      "bytes": 608210
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/contact-us",
+      "bytes": 650506
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/general-8",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/general-8",
+      "bytes": 636834
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/fish-t-c",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/fish-t-c",
+      "bytes": 620867
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/gift-voucher-t7c",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/gift-voucher-t7c",
+      "bytes": 607495
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/shop",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/shop",
+      "bytes": 1048967
+    }
+  ]
+}

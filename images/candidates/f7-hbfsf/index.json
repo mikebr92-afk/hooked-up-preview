@@ -1,0 +1,45 @@
+{
+  "slug": "f7-hbfsf",
+  "request_hash": "e05619ef8be5",
+  "collected_at": "2026-12-21T22:19:58.591Z",
+  "pages_fetched": [
+    "https://herveybaysportfishing.com.au/your-guides/",
+    "https://herveybaysportfishing.com.au/our-vessels/",
+    "https://herveybaysportfishing.com.au/trip-reports/",
+    "https://herveybaysportfishing.com.au/fishing-news/",
+    "https://herveybaysportfishing.com.au/fraser-island-black-marlin/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://herveybaysportfishing.com.au/your-guides/",
+      "status": 404,
+      "final_url": "https://herveybaysportfishing.com.au/your-guides/",
+      "bytes": 181824
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/our-vessels/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/our-vessels/",
+      "bytes": 398789
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/trip-reports/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/trip-reports/",
+      "bytes": 413065
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/fishing-news/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/fishing-news/",
+      "bytes": 421718
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/fraser-island-black-marlin/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/fraser-island-black-marlin/",
+      "bytes": 328307
+    }
+  ]
+}

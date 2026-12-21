@@ -1,0 +1,80 @@
+{
+  "slug": "f7-beachcomber",
+  "request_hash": "df6cc497a106",
+  "collected_at": "2026-12-21T22:18:21.901Z",
+  "pages_fetched": [
+    "https://www.beachcombercharters.com.au/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+    "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+    "https://www.beachcombercharters.com.au/about-us/",
+    "https://www.beachcombercharters.com.au/terms-and-conditions/",
+    "https://www.beachcombercharters.com.au/terms-conditions/",
+    "https://www.beachcombercharters.com.au/faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.beachcombercharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/",
+      "bytes": 287648
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+      "bytes": 243757
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+      "bytes": 193840
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+      "bytes": 192315
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+      "bytes": 192833
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+      "bytes": 201908
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/about-us/",
+      "bytes": 209497
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/terms-and-conditions/",
+      "bytes": 196692
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/terms-conditions/",
+      "status": 404,
+      "final_url": "https://www.beachcombercharters.com.au/terms-conditions/",
+      "bytes": 153564
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/faq/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/faq/",
+      "bytes": 218306
+    }
+  ]
+}

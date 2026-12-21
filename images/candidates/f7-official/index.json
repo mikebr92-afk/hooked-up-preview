@@ -1,0 +1,72 @@
+{
+  "slug": "f7-official",
+  "request_hash": "f374f487d94a",
+  "collected_at": "2026-12-21T22:21:16.055Z",
+  "pages_fetched": [
+    "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-waters",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-and-waters",
+    "https://www.gbrmpa.gov.au/know-your-zones",
+    "https://www2.gbrmpa.gov.au/access/zoning",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www.msq.qld.gov.au/safety/preparing-for-a-boating-trip/bar-crossings",
+    "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams",
+    "https://www.marinerescue.qld.gov.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "status": 403,
+      "final_url": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "bytes": 5619
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-waters",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-waters",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-and-waters",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-and-waters",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/know-your-zones",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/zoning",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.msq.qld.gov.au/safety/preparing-for-a-boating-trip/bar-crossings",
+      "status": 403,
+      "final_url": "https://www.msq.qld.gov.au/safety/preparing-for-a-boating-trip/bar-crossings",
+      "bytes": 5643
+    },
+    {
+      "page": "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+      "status": 403,
+      "final_url": "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+      "bytes": 5523
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams",
+      "bytes": 178213
+    },
+    {
+      "page": "https://www.marinerescue.qld.gov.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

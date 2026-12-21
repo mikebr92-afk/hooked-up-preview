@@ -1,0 +1,59 @@
+{
+  "slug": "f7-fishmoreton",
+  "request_hash": "589323b9e48e",
+  "collected_at": "2026-12-21T22:19:41.972Z",
+  "pages_fetched": [
+    "https://www.fishmoreton.com.au/",
+    "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+    "https://www.fishmoreton.com.au/the-fine-print",
+    "https://www.fishmoreton.com.au/offshore-fishing",
+    "https://www.fishmoreton.com.au/bay-fishing",
+    "https://www.fishmoreton.com.au/tourscharters",
+    "https://www.fishmoreton.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishmoreton.com.au/",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/",
+      "bytes": 851734
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+      "bytes": 731799
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/the-fine-print",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/the-fine-print",
+      "bytes": 709768
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/offshore-fishing",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/offshore-fishing",
+      "bytes": 935355
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/bay-fishing",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/bay-fishing",
+      "bytes": 805874
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/tourscharters",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/tourscharters",
+      "bytes": 805917
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/contact",
+      "bytes": 778310
+    }
+  ]
+}

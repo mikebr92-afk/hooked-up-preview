@@ -1,0 +1,87 @@
+{
+  "slug": "f7-hooker1",
+  "request_hash": "1f75ed354578",
+  "collected_at": "2026-12-21T22:18:33.289Z",
+  "pages_fetched": [
+    "https://goldcoastfishingtrips.net.au/about-us/",
+    "https://goldcoastfishingtrips.net.au/terms-conditions/",
+    "https://goldcoastfishingtrips.net.au/blog/",
+    "https://goldcoastfishingtrips.net.au/contact-us/",
+    "https://goldcoastfishingtrips.net.au/",
+    "https://goldcoastfishingtrips.net.au/our-packages/",
+    "https://goldcoastfishingtrips.net.au/marine-activities/",
+    "https://goldcoastfishingtrips.net.au/maximize-your-broadwater-fishing-charter/",
+    "https://goldcoastfishingtrips.net.au/where-to-find-a-charter-on-the-broadwater/",
+    "https://goldcoastfishingtrips.net.au/looking-for-boat-charters/",
+    "https://goldcoastfishingtrips.net.au/a-fishing-charter-experience-that-stands-apart-from-other-charter-boats-in-gold-coast/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://goldcoastfishingtrips.net.au/about-us/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/about-us/",
+      "bytes": 670462
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/terms-conditions/",
+      "bytes": 404461
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/blog/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/blog/",
+      "bytes": 580771
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/contact-us/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/contact-us/",
+      "bytes": 582418
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/",
+      "bytes": 143508
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/our-packages/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/our-packages/",
+      "bytes": 436537
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/marine-activities/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/marine-activities/",
+      "bytes": 511266
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/maximize-your-broadwater-fishing-charter/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/maximize-your-broadwater-fishing-charter/",
+      "bytes": 226350
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/where-to-find-a-charter-on-the-broadwater/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/where-to-find-a-charter-on-the-broadwater/",
+      "bytes": 234963
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/looking-for-boat-charters/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/looking-for-boat-charters/",
+      "bytes": 404119
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/a-fishing-charter-experience-that-stands-apart-from-other-charter-boats-in-gold-coast/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/a-fishing-charter-experience-that-stands-apart-from-other-charter-boats-in-gold-coast/",
+      "bytes": 452575
+    }
+  ]
+}

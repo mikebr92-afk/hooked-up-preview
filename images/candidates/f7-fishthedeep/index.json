@@ -1,0 +1,73 @@
+{
+  "slug": "f7-fishthedeep",
+  "request_hash": "da4cc1c513e1",
+  "collected_at": "2026-12-21T22:18:30.004Z",
+  "pages_fetched": [
+    "https://www.fishthedeep.com/",
+    "https://www.fishthedeep.com/tour/full-day/",
+    "https://www.fishthedeep.com/tour/half-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day-scotts-8-angler-special/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day-10-angler/",
+    "https://www.fishthedeep.com/deep-sea-fishing-gold-coast-vessel-crew/",
+    "https://www.fishthedeep.com/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishthedeep.com/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/",
+      "bytes": 89632
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/full-day/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/full-day/",
+      "bytes": 85813
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/half-day/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/half-day/",
+      "bytes": 82943
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day/",
+      "bytes": 85939
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day/",
+      "bytes": 83017
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day-scotts-8-angler-special/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day-scotts-8-angler-special/",
+      "bytes": 83110
+    },
+    {
+      "page": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day-10-angler/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day-10-angler/",
+      "bytes": 82666
+    },
+    {
+      "page": "https://www.fishthedeep.com/deep-sea-fishing-gold-coast-vessel-crew/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/deep-sea-fishing-gold-coast-vessel-crew/",
+      "bytes": 66308
+    },
+    {
+      "page": "https://www.fishthedeep.com/contact/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/contact/",
+      "bytes": 63852
+    }
+  ]
+}

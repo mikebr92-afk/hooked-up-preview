@@ -1,0 +1,59 @@
+{
+  "slug": "f7-saltys",
+  "request_hash": "8b6acf0a4b36",
+  "collected_at": "2026-12-21T22:19:32.220Z",
+  "pages_fetched": [
+    "https://saltyfishingcharters.com.au/",
+    "https://saltyfishingcharters.com.au/charters/",
+    "https://saltyfishingcharters.com.au/vessels/",
+    "https://saltyfishingcharters.com.au/contact-us/",
+    "https://saltyfishingcharters.com.au/coastal-bar-crossing-experience/",
+    "https://saltyfishingcharters.com.au/whale-watching-adventure/",
+    "https://saltyfishingcharters.com.au/vessels-2/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://saltyfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/",
+      "bytes": 416637
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/charters/",
+      "bytes": 196823
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/vessels/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/vessels/",
+      "bytes": 286655
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/contact-us/",
+      "bytes": 213404
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/coastal-bar-crossing-experience/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/coastal-bar-crossing-experience/",
+      "bytes": 250350
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/whale-watching-adventure/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/whale-watching-adventure/",
+      "bytes": 289691
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/vessels-2/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/vessels-2/",
+      "bytes": 220423
+    }
+  ]
+}

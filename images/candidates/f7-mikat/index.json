@@ -1,0 +1,30 @@
+{
+  "slug": "f7-mikat",
+  "request_hash": "babb6c9de6ab",
+  "collected_at": "2026-12-21T22:18:08.989Z",
+  "pages_fetched": [
+    "https://mikatcharters.com.au/",
+    "https://mikatcharters.com.au/about-us/",
+    "https://mikatcharters.com.au/trip-reports-gallery/",
+    "https://mikatcharters.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://mikatcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://mikatcharters.com.au/about-us/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://mikatcharters.com.au/trip-reports-gallery/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://mikatcharters.com.au/contact/",
+      "error": "fetch failed"
+    }
+  ]
+}

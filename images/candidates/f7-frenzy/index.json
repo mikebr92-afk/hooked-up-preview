@@ -1,0 +1,73 @@
+{
+  "slug": "f7-frenzy",
+  "request_hash": "f4f4befa7a05",
+  "collected_at": "2026-12-21T22:19:45.867Z",
+  "pages_fetched": [
+    "https://www.frenzycharters.com.au/conditions",
+    "https://www.frenzycharters.com.au/our_vessel",
+    "https://www.frenzycharters.com.au/fishing_report",
+    "https://www.frenzycharters.com.au/site_map",
+    "https://www.frenzycharters.com.au/contact_us",
+    "https://www.frenzycharters.com.au/home",
+    "https://www.frenzycharters.com.au/about",
+    "https://www.frenzycharters.com.au/snapshots",
+    "https://www.frenzycharters.com.au/links"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.frenzycharters.com.au/conditions",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/conditions",
+      "bytes": 18511
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/our_vessel",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/our_vessel",
+      "bytes": 19950
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/fishing_report",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/fishing_report",
+      "bytes": 32169
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/site_map",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/site_map",
+      "bytes": 17084
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/contact_us",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/contact_us",
+      "bytes": 25380
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/home",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/home",
+      "bytes": 39926
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/about",
+      "bytes": 22937
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/snapshots",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/snapshots",
+      "bytes": 32032
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/links",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/links",
+      "bytes": 24000
+    }
+  ]
+}
