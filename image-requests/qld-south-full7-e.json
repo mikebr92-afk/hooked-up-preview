@@ -1,0 +1,35 @@
+{
+ "requests": [
+  {
+   "slug": "f7e-mackerel",
+   "pages": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+    "https://statements.qld.gov.au/statements/103271",
+    "https://statements.qld.gov.au/statements/104371",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+    "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2019-0179",
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0179",
+    "https://www.dpi.qld.gov.au/business-priorities/fisheries/monitor/stock/species/spanish-mackerel",
+    "https://www.business.qld.gov.au/industries/farms-fishing-forestry/fisheries/commercial/profile/line/spanish-mackerel"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7e-mrq",
+   "pages": [
+    "https://www.mrq.qld.gov.au/rescue-units/mrq-round-hill",
+    "https://msq.qld.gov.au/Safety/Crossing-a-bar",
+    "https://www.gladstone.qld.gov.au/downloads/file/2575/round-hill-creek-factsheet",
+    "https://www.mrq.qld.gov.au/safety-information",
+    "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+    "https://maps.campendium.com/au/gladstone-qld/sports/m-v-mikat-cruises",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
