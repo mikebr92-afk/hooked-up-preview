@@ -1,0 +1,32 @@
+{
+ "requests": [
+  {
+   "slug": "v9-gov",
+   "pages": [
+    "https://water.vic.gov.au/waterways/blue-green-algae",
+    "https://health.vic.gov.au/water/gippsland-lakes-seafood",
+    "https://www.parks.vic.gov.au/places-to-see/parks/portsea-pier",
+    "https://www.parks.vic.gov.au/mariners-notices/2026/08/14/06/43/No-386T--2026",
+    "https://www.parks.vic.gov.au/news/2026/05/25/03/49/portsea-pier-maintenance-works-june-2026",
+    "https://betterboating.vic.gov.au/",
+    "https://www.parks.vic.gov.au/places-to-see/sites/sorrento-pier",
+    "https://www.parks.vic.gov.au/places-to-see/sites/rhyll-jetty"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v9-nh",
+   "pages": [
+    "https://www.newhavenfishingcharters.com.au/reports/western-port-fishing-charters-hastings-vs-phillip-island-where-should-you-depart-from",
+    "https://www.newhavenfishingcharters.com.au/reports/kids-learn-to-fish-school-holiday-fishing-charters-on-phillip-island",
+    "https://www.newhavenfishingcharters.com.au/reports/1plgsnjurgz35j4051ynmpr2tdqy7z",
+    "https://www.newhavenfishingcharters.com.au/reports/748ny39brvgrmwhcblx94v9e2l6o50"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
