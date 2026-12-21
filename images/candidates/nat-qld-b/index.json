@@ -1,0 +1,52 @@
+{
+  "slug": "nat-qld-b",
+  "request_hash": "dcf1e4954620",
+  "collected_at": "2026-12-21T22:23:22.214Z",
+  "pages_fetched": [
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+    "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety/ciguatera-fish-poisoning",
+    "https://www.health.qld.gov.au/disease-control/conditions/ciguatera",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/no-take-fish",
+    "https://www.dpi.qld.gov.au/business-priorities/fisheries/sustainable/harvest-strategies",
+    "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+      "bytes": 179040
+    },
+    {
+      "page": "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety/ciguatera-fish-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.health.qld.gov.au/disease-control/conditions/ciguatera",
+      "status": 404,
+      "final_url": "https://www.health.qld.gov.au/disease-control/conditions/ciguatera",
+      "bytes": 74530
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/no-take-fish",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/no-take-fish",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.dpi.qld.gov.au/business-priorities/fisheries/sustainable/harvest-strategies",
+      "status": 403,
+      "final_url": "https://www.dpi.qld.gov.au/business-priorities/fisheries/sustainable/harvest-strategies",
+      "bytes": 5694
+    },
+    {
+      "page": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise",
+      "bytes": 190139
+    }
+  ]
+}

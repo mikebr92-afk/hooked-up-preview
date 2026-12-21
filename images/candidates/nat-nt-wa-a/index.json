@@ -1,0 +1,59 @@
+{
+  "slug": "nat-nt-wa-a",
+  "request_hash": "719b68b92444",
+  "collected_at": "2026-12-21T22:21:32.906Z",
+  "pages_fetched": [
+    "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+    "https://nt.gov.au/marine/recreational-fishing/rules/possession-and-size-limits",
+    "https://nt.gov.au/marine/recreational-fishing/possession-and-vessel-limits",
+    "https://nt.gov.au/marine/recreational-fishing/rules/possession-size-and-vessel-limits",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "bytes": 5637
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules/possession-and-size-limits",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules/possession-and-size-limits",
+      "bytes": 5654
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/possession-and-vessel-limits",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/possession-and-vessel-limits",
+      "bytes": 5638
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules/possession-size-and-vessel-limits",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules/possession-size-and-vessel-limits",
+      "bytes": 5683
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+      "bytes": 5788
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+      "bytes": 5790
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "bytes": 134432
+    }
+  ]
+}

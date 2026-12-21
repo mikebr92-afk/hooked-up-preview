@@ -1,0 +1,50 @@
+{
+  "slug": "nat-fed-gen-b",
+  "request_hash": "33297f29d126",
+  "collected_at": "2026-12-21T22:20:40.516Z",
+  "pages_fetched": [
+    "https://australian.museum/learn/animals/fishes/giant-trevally-caranx-ignobilis/",
+    "https://australian.museum/learn/animals/fishes/murray-cod-maccullochella-peelii/",
+    "https://australian.museum/learn/animals/fishes/black-marlin-istiompax-indica/",
+    "https://australian.museum/learn/animals/fishes/barramundi-lates-calcarifer/",
+    "https://www.marlintagging.com.au/",
+    "https://www.fish.gov.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://australian.museum/learn/animals/fishes/giant-trevally-caranx-ignobilis/",
+      "status": 404,
+      "final_url": "https://australian.museum/learn/animals/fishes/giant-trevally-caranx-ignobilis/",
+      "bytes": 131177
+    },
+    {
+      "page": "https://australian.museum/learn/animals/fishes/murray-cod-maccullochella-peelii/",
+      "status": 200,
+      "final_url": "https://australian.museum/learn/animals/fishes/murray-cod-maccullochella-peelii/",
+      "bytes": 214905
+    },
+    {
+      "page": "https://australian.museum/learn/animals/fishes/black-marlin-istiompax-indica/",
+      "status": 404,
+      "final_url": "https://australian.museum/learn/animals/fishes/black-marlin-istiompax-indica/",
+      "bytes": 131173
+    },
+    {
+      "page": "https://australian.museum/learn/animals/fishes/barramundi-lates-calcarifer/",
+      "status": 404,
+      "final_url": "https://australian.museum/learn/animals/fishes/barramundi-lates-calcarifer/",
+      "bytes": 131169
+    },
+    {
+      "page": "https://www.marlintagging.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.fish.gov.au/",
+      "status": 200,
+      "final_url": "https://fish.gov.au/",
+      "bytes": 44472
+    }
+  ]
+}

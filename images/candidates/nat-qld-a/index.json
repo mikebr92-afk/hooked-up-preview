@@ -1,0 +1,51 @@
+{
+  "slug": "nat-qld-a",
+  "request_hash": "b2065708bcc9",
+  "collected_at": "2026-12-21T22:23:18.435Z",
+  "pages_fetched": [
+    "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www.gbrmpa.gov.au/know-your-zones",
+    "https://www.gbrmpa.gov.au/access/zoning/interpreting-zones",
+    "https://www2.gbrmpa.gov.au/access/zoning/interpreting-zones"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "status": 403,
+      "final_url": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "bytes": 5612
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+      "bytes": 249270
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules",
+      "bytes": 182057
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/know-your-zones",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/access/zoning/interpreting-zones",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/zoning/interpreting-zones",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

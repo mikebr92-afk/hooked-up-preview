@@ -1,0 +1,59 @@
+{
+  "slug": "nat-nsw-a",
+  "request_hash": "319fccfc9384",
+  "collected_at": "2026-12-21T22:20:41.124Z",
+  "pages_fetched": [
+    "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/freshwater-bag-and-size-limits",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging/game-fish-tagging",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/yellowtail-kingfish",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/snapper"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits",
+      "bytes": 5735
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/freshwater-bag-and-size-limits",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/freshwater-bag-and-size-limits",
+      "bytes": 5741
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging",
+      "bytes": 5616
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging/game-fish-tagging",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging/game-fish-tagging",
+      "bytes": 5681
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+      "bytes": 5650
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/yellowtail-kingfish",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/yellowtail-kingfish",
+      "bytes": 5651
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/snapper",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/snapper",
+      "bytes": 5603
+    }
+  ]
+}

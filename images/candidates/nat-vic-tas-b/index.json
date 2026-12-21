@@ -1,0 +1,52 @@
+{
+  "slug": "nat-vic-tas-b",
+  "request_hash": "9e243f14bb0d",
+  "collected_at": "2026-12-21T22:23:31.296Z",
+  "pages_fetched": [
+    "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+    "https://www.ifs.tas.gov.au/the-rules/bag-and-size-limits",
+    "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+    "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+      "bytes": 51350
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/the-rules/bag-and-size-limits",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/the-rules/bag-and-size-limits",
+      "bytes": 38305
+    },
+    {
+      "page": "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+      "bytes": 95214
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+      "bytes": 137179
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+      "bytes": 88391
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "bytes": 289137
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "nat-vic-tas-a",
+  "request_hash": "dc3384ce2444",
+  "collected_at": "2026-12-21T22:23:26.230Z",
+  "pages_fetched": [
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/snapper",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/yellowtail-kingfish",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/tuna-southern-bluefin",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons",
+    "https://vfa.vic.gov.au/murraycod",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+    "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/snapper",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/snapper",
+      "bytes": 5950
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/yellowtail-kingfish",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/yellowtail-kingfish",
+      "bytes": 6002
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/tuna-southern-bluefin",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/tuna-southern-bluefin",
+      "bytes": 6009
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons",
+      "bytes": 5739
+    },
+    {
+      "page": "https://vfa.vic.gov.au/murraycod",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/murraycod",
+      "bytes": 5463
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+      "bytes": 5722
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+      "bytes": 42495
+    }
+  ]
+}

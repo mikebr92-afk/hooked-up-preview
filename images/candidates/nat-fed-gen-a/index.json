@@ -1,0 +1,59 @@
+{
+  "slug": "nat-fed-gen-a",
+  "request_hash": "871e701d4a51",
+  "collected_at": "2026-12-21T22:20:33.514Z",
+  "pages_fetched": [
+    "https://www.healthdirect.gov.au/motion-sickness",
+    "https://www.afma.gov.au/species/southern-bluefin-tuna",
+    "https://www.afma.gov.au/fisheries-services/recreational-fishing",
+    "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+    "https://recfishingresearch.org/",
+    "https://www.tunachampions.com.au/",
+    "https://fishesofaustralia.net.au/home/species/3224"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.healthdirect.gov.au/motion-sickness",
+      "status": 200,
+      "final_url": "https://www.healthdirect.gov.au/symptoms/motion-sickness",
+      "bytes": 264074
+    },
+    {
+      "page": "https://www.afma.gov.au/species/southern-bluefin-tuna",
+      "status": 200,
+      "final_url": "https://www.afma.gov.au/species/southern-bluefin-tuna",
+      "bytes": 252455
+    },
+    {
+      "page": "https://www.afma.gov.au/fisheries-services/recreational-fishing",
+      "status": 404,
+      "final_url": "https://www.afma.gov.au/fisheries-services/recreational-fishing",
+      "bytes": 223354
+    },
+    {
+      "page": "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+      "status": 404,
+      "final_url": "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+      "bytes": 142713
+    },
+    {
+      "page": "https://recfishingresearch.org/",
+      "status": 403,
+      "final_url": "https://recfishingresearch.org/",
+      "bytes": 5362
+    },
+    {
+      "page": "https://www.tunachampions.com.au/",
+      "status": 200,
+      "final_url": "https://tunachampions.com.au/",
+      "bytes": 135792
+    },
+    {
+      "page": "https://fishesofaustralia.net.au/home/species/3224",
+      "status": 403,
+      "final_url": "https://fishesofaustralia.net.au/home/species/3224",
+      "bytes": 5439
+    }
+  ]
+}

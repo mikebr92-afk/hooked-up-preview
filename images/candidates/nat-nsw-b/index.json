@@ -1,0 +1,48 @@
+{
+  "slug": "nat-nsw-b",
+  "request_hash": "8d3de456cadc",
+  "collected_at": "2026-12-21T22:21:31.509Z",
+  "pages_fetched": [
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/dusky-flathead",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/black-marlin",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/murray-cod",
+    "https://www.foodauthority.nsw.gov.au/consumer/special-care-foods/fish-and-seafood/ciguatera-poisoning",
+    "https://www.foodauthority.nsw.gov.au/consumer/food-poisoning/fish-ciguatera-poisoning",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-aggregating-devices"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/dusky-flathead",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/dusky-flathead",
+      "bytes": 5632
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/black-marlin",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/black-marlin",
+      "bytes": 5621
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/murray-cod",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/murray-cod",
+      "bytes": 5612
+    },
+    {
+      "page": "https://www.foodauthority.nsw.gov.au/consumer/special-care-foods/fish-and-seafood/ciguatera-poisoning",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.foodauthority.nsw.gov.au/consumer/food-poisoning/fish-ciguatera-poisoning",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-aggregating-devices",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-aggregating-devices",
+      "bytes": 5662
+    }
+  ]
+}
