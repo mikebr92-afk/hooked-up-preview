@@ -1,0 +1,42 @@
+{
+ "requests": [
+  {
+   "slug": "f9-tweed",
+   "pages": [
+    "https://www.visitnsw.com/things-to-do/tours/cushy-fishing-charters-tweed-heads",
+    "https://www.visitnsw.com/things-to-do/tours/northern-rivers-sportfishing",
+    "https://www.addicttackle.com.au/pages/charter-partners",
+    "https://www.kingsclifffishingcharters.com.au/",
+    "https://kingsclifffishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f9-lhi",
+   "pages": [
+    "https://sealordhowe.com.au/",
+    "https://visitnsw.com/destinations/lord-howe-island/fishing",
+    "https://www.lhib.nsw.gov.au/sites/default/files/2022-09/LHIMP_Guide.pdf"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f9-news",
+   "pages": [
+    "https://www.nsw.gov.au/ministerial-releases/new-offshore-artificial-reefs",
+    "https://www.nswgfa.com.au/interclub",
+    "https://www.nswgfa.com.au/tournaments/nelson-bay-port-stephens",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+    "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/lifejackets",
+    "https://www.service.nsw.gov.au/node/563"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
