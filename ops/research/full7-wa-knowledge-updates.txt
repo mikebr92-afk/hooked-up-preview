@@ -1,0 +1,74 @@
+WESTERN AUSTRALIA - knowledge updates for ops/states/wa.md (state-wa, full review round 7, checked 2026-12-21)
+=================================================================================================================
+
+Deliverables: seo-patches.json (12/12), guides.json (7/7), listings.json (1 new), held.json (13), contacts-private.txt
+(phone numbers, do not commit). validate-seo --full: 0 errors, 0 warnings. validate-listings --seo: 0 errors, 0 warnings.
+WebSearch used: 25 of 30. Pipeline branch: operator-images/state-wa-full7 (image-requests/ only).
+
+1. FRESHNESS
+------------
+11 of 12 operator sites read on 2026-12-21. Reel Teaser's site returned an empty page three times, so its _rechecked is
+null; its YouTube channel posted two trips in July 2026 ("Book now for 2027"), so it is trading. None look closed.
+
+2. WHAT WAS WRONG AND IS FIXED (in seo-patches corrections)
+-----------------------------------------------------------
+- All The Gear No Idea: site rewritten. PRIVATE ONLY now, so the $450 shared day is gone. "From" price becomes $1,800 per
+  group. Up to 8 guests (was 6), 8-hour full day, multi-day rates, 2027 island package $19,920. Old price conflict gone.
+- Blue Horizon: PRICE CONFLICT STILL THERE ($340/$3,600 table vs $360/$4,000 FAQ, same page). Listing keeps the FAQ figures
+  and an FAQ now says so openly. Search snippets of its Rezdy store show both $360 and $380. The island live-aboard was
+  listed at $3,900 for 3 days; that is the DAILY rate, now $11,700. Boat text 20m -> 57ft. Group limits 10 and 8.
+- Kuri Bay: four boats, not two. Saba San (8m, 5 anglers) IS Kuri Bay's, per its own FAQ; round 4 wrongly removed it.
+- Apache: description said Fremantle day tours run; they are suspended. Added 12-guest maximum, GST and meal notes.
+- Broome Billfish: dated 2025 award wording removed; seasons added.
+- Offshore Charters WA: a phone number was showing in a public FAQ. Removed.
+- Birchy's: lead said trips leave Kununurra; the operator does not say that. Tagalongs start at Home Valley Station.
+- Cancellation policies added from operators' own terms: Absolute Ocean, Blue Horizon, Innkeeper, Game Time (Akame:
+  "advised on enquiry"). Not published anywhere: Apache live-aboards, Birchy's, Kuri Bay.
+- State page intro said charters include "half-day bottom-fishing trips out of Perth". Not true since the closure. Fixed.
+
+3. RULES (DPIRD pages read first-hand 2026-12-21)
+-------------------------------------------------
+- West Coast bioregion, private boats: demersal scalefish prohibited until spring 2027. Unchanged.
+- Charters: closed for demersals in the Perth metropolitan area; tagged charters elsewhere share 25 tonnes a year. DPIRD's
+  page gives no end date for the metro charter closure; Recfishwest says September 2027.
+- From spring 2027 the West Coast reopens as an exclusive recreational fishing zone. The Ministerial Advisory Committee
+  reports by June 2027 (WA Government, 17 Feb 2026). EXPECT NEW RULES: recheck every WA page in July and September 2027.
+- Not confirmed first-hand: a DPIRD FAQ (Dec 2025, now 404 to us) reportedly defines the metro zone as Lancelin to Preston
+  Beach, which would include Mandurah. Search results also say all West Coast charters need tags from 1 July 2026, and that
+  tags cover fish cooked aboard from 1 November 2026. Kept out of the published pages.
+- Outside the West Coast: 4 mixed demersals a day; red emperor 2 and pink snapper 2 (45cm); coral trout 1; dhufish 1. Now
+  written without "from 1 June 2026" so it doesn't expire. DPIRD confirms the 4/2/2; the rest is Recfishwest's summary.
+- Statewide charter review: consultation closed (extended to 15 May 2026); final recommendations not published.
+- "Until spring 2027" and "until September 2027" stay in the text on purpose: official, still true, and the year matters.
+- DBCA park pages still return 406 to our fetcher; they are cited but were not re-read this round.
+
+4. NEW LISTING
+--------------
+evolution-fishing-charters-exmouth: private only, 15.6m Teraliza, $3,300 a day (6), 2-4 nights $15,000-$22,000 (4). Its site
+was suspended in November and is back, updated April-June 2026. ITS PRICES EXPIRE 31 DECEMBER 2026: recheck in January.
+The Exmouth, Coral Coast and state guides already name Evolution, so publish the listing with (or before) those guides.
+
+5. PRICE RANGES CHANGED (price-facts.json should be regenerated)
+----------------------------------------------------------------
+Exmouth and Coral Coast shared day: $360 only (the $450 trip is gone). Exmouth private: $1,800 half day to $4,000 a day.
+
+6. HELD (detail in held.json)
+-----------------------------
+Closest to listing: Ningaloo Fly Fishing (full own site and rates, needs one call to confirm it is trading), WA Fishing
+Charters (trading, but visitor-centre page only), Pelican (trading, season contradicts itself).
+Checked and excluded: Epic Marine Charters, Busselton (party and sightseeing boat, not a fishing charter).
+Checked, nothing usable: Legend Charters (site error 500), Black Jack Charters and Esperance Diving & Fishing (visitor pages
+404), Montebello Island Safaris and East Kimberley Charters (sites would not load), Abrolhos Adventures (would not load).
+
+7. GAPS
+-------
+- Perth still has 1 listing, so its page is not live. The stored Perth intro is still accurate.
+- No new hot spot reached two operators, so there is no new-hotspots.json. Nearest: Shark Bay (Shark Bay Charters + Mac
+  Attack), Kalbarri (Reefwalker + Kalbarri Rock Lobster Tours), Dampier (Pelican only).
+- Albany, Esperance, Augusta and Mandurah: searches found no fishing charter with its own current site.
+
+8. OWNER TO CHECK
+-----------------
+- Call Ningaloo Fly Fishing. Decide whether a visitor-centre listing alone is enough (WA Fishing Charters, Broome Sport
+  Fishing). Ask Blue Horizon which price is right. Ask Birchy's for 2027 dates (its site still shows 2025).
+- Tell Blue Lightning its website has been hacked; do not link to it.

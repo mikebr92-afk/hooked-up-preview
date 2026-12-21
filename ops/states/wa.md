@@ -303,28 +303,29 @@ apply_regions can ignore them.
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-21 from data/operators.json: 12 live listings._
+_Generated 2026-12-21 from data/operators.json: 13 live listings._
+
+### Exmouth & Ningaloo (`exmouth`) — 4 listings, page live
+- `all-the-gear-no-idea-sportfishing-exmouth` — All The Gear No Idea Sportfishing · Tantabiddi, Exmouth & Ningaloo · https://allthegearnoideasportfishing.com/ · checked 2026-12-21
+- `blue-horizon-charters-exmouth` — Blue Horizon Charters · Exmouth · https://www.bluehorizoncharters.com.au/ · checked 2026-12-21
+- `evolution-fishing-charters-exmouth` — Evolution Fishing Charters · Exmouth · https://evolutionfishingcharters.com.au/ · checked 2026-12-21
+- `innkeeper-sportfishing-charters-exmouth` — Innkeeper Sport Fishing Charters · Exmouth · https://innkeepersportfishing.com/ · checked 2026-12-21
 
 ### Broome (`broome`) — 3 listings, page live
-- `absolute-ocean-charters-broome` — Absolute Ocean Charters · Broome · https://www.absoluteoceancharters.com.au/ · checked 2026-11-03
-- `akame-sportfishing-broome` — Akame Sportfishing · Broome · https://akamesportfishing.com.au/ · checked 2026-11-03
-- `broome-billfish-charters` — Broome Billfish Charters · Broome · https://broomebillfish.com.au/ · checked 2026-11-03
-
-### Exmouth & Ningaloo (`exmouth`) — 3 listings, page live
-- `all-the-gear-no-idea-sportfishing-exmouth` — All The Gear No Idea Sportfishing · Tantabiddi, Exmouth & Ningaloo · https://allthegearnoideasportfishing.com/ · checked 2026-11-03
-- `blue-horizon-charters-exmouth` — Blue Horizon Charters · Exmouth · https://www.bluehorizoncharters.com.au/ · checked 2026-11-03
-- `innkeeper-sportfishing-charters-exmouth` — Innkeeper Sport Fishing Charters · Exmouth · https://innkeepersportfishing.com/ · checked 2026-11-03
+- `absolute-ocean-charters-broome` — Absolute Ocean Charters · Broome · https://www.absoluteoceancharters.com.au/ · checked 2026-12-21
+- `akame-sportfishing-broome` — Akame Sportfishing · Broome · https://akamesportfishing.com.au/ · checked 2026-12-21
+- `broome-billfish-charters` — Broome Billfish Charters · Broome · https://broomebillfish.com.au/ · checked 2026-12-21
 
 ### Kimberley (`kimberley`) — 3 listings, page live
-- `birchys-fishing-tours` — Birchy's Fishing Tours · Kununurra, Kimberley · https://birchysfishingtours.com.au/ · checked 2026-11-03
-- `kuri-bay-sport-fishing-tours` — Kuri Bay Sport Fishing Tours · Kuri Bay, Kimberley · https://www.kuribaysportfishingtours.com.au/ · checked 2026-11-03
+- `birchys-fishing-tours` — Birchy's Fishing Tours · Kununurra, Kimberley · https://birchysfishingtours.com.au/ · checked 2026-12-21
+- `kuri-bay-sport-fishing-tours` — Kuri Bay Sport Fishing Tours · Kuri Bay, Kimberley · https://www.kuribaysportfishingtours.com.au/ · checked 2026-12-21
 - `reel-teaser-fishing-adventures` — Reel Teaser Fishing Adventures · Broome, Kimberley · https://reelteaserfishingadventures.com/ · checked 2026-11-03
 
 ### Geraldton & the Abrolhos (`geraldton`) — 2 listings, page live
-- `apache-charters-abrolhos` — Apache Charters · Geraldton · https://www.apachecharters.com.au/ · checked 2026-11-03
-- `offshore-charters-wa-geraldton` — Offshore Charters WA · Geraldton · https://www.offshorecharterswa.com.au/ · checked 2026-11-03
+- `apache-charters-abrolhos` — Apache Charters · Geraldton · https://www.apachecharters.com.au/ · checked 2026-12-21
+- `offshore-charters-wa-geraldton` — Offshore Charters WA · Geraldton · https://www.offshorecharterswa.com.au/ · checked 2026-12-21
 
 ### Perth & Rottnest (`perth`) — 1 listing, page NOT live (needs more listings)
-- `game-time-charters-hillarys` — Game Time Charters · Hillarys, Perth & Rottnest · https://www.gametimecharters.com.au/ · checked 2026-11-03
+- `game-time-charters-hillarys` — Game Time Charters · Hillarys, Perth & Rottnest · https://www.gametimecharters.com.au/ · checked 2026-12-21
 
 <!-- AUTO:listings:end -->
