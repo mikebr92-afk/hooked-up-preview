@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:38:56.454Z",
+  "finished_at": "2026-12-21T22:41:45.255Z",
   "summary": [
     {
       "slug": "evolution-fishing-charters-exmouth",
@@ -65,18 +65,20 @@
     },
     {
       "slug": "f7-podcast",
-      "candidates": 0,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "ningaloo-fly-fishing-exmouth",
-      "candidates": 24,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "f7-wkft",
+      "skipped": true
+    },
+    {
+      "slug": "f7-nff-check",
       "candidates": 0,
-      "pages": 12
+      "pages": 5
     },
     {
       "slug": "f7-disc-a",

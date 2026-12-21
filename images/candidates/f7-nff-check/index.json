@@ -1,0 +1,45 @@
+{
+  "slug": "f7-nff-check",
+  "request_hash": "a13254294877",
+  "collected_at": "2026-12-21T22:41:45.253Z",
+  "pages_fetched": [
+    "https://www.yellowdogflyfishing.com/products/ningaloo-fly-fishing",
+    "https://slipstreamangling.com/wp-content/uploads/2026/03/Brochure-2026-new_FINA_op.pdf",
+    "https://slipstreamangling.com/?s=exmouth",
+    "https://fishingwithscotto.com.au/guides-travel/",
+    "https://recfishwest.org.au/news/scotts-species-permit-a-fly-fishers-dream-catch/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.yellowdogflyfishing.com/products/ningaloo-fly-fishing",
+      "status": 200,
+      "final_url": "https://www.yellowdogflyfishing.com/",
+      "bytes": 1135098
+    },
+    {
+      "page": "https://slipstreamangling.com/wp-content/uploads/2026/03/Brochure-2026-new_FINA_op.pdf",
+      "status": 200,
+      "final_url": "https://slipstreamangling.com/wp-content/uploads/2026/03/Brochure-2026-new_FINA_op.pdf",
+      "bytes": 3397450
+    },
+    {
+      "page": "https://slipstreamangling.com/?s=exmouth",
+      "status": 200,
+      "final_url": "https://slipstreamangling.com/?s=exmouth",
+      "bytes": 85430
+    },
+    {
+      "page": "https://fishingwithscotto.com.au/guides-travel/",
+      "status": 200,
+      "final_url": "https://fishingwithscotto.com.au/guides-travel/",
+      "bytes": 222207
+    },
+    {
+      "page": "https://recfishwest.org.au/news/scotts-species-permit-a-fly-fishers-dream-catch/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/news/scotts-species-permit-a-fly-fishers-dream-catch/",
+      "bytes": 110245
+    }
+  ]
+}
