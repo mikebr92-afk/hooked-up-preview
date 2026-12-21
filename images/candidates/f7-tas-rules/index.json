@@ -1,0 +1,183 @@
+{
+  "slug": "f7-tas-rules",
+  "request_hash": "d5aa4e5c9c21",
+  "collected_at": "2026-12-21T22:18:47.898Z",
+  "pages_fetched": [
+    "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+    "https://fishing.tas.gov.au/community/flathead-for-the-future",
+    "https://fishing.tas.gov.au/Documents/Closure%20Notice%20for%20part%20of%20the%20non-commercial%20sand%20flathead%20fishery%20VARIED%202026.pdf",
+    "https://fishing.tas.gov.au/Documents/Sand%20Flathead%20Closures%202026.pdf",
+    "https://fishing.tas.gov.au/Documents/Att%201%20-%20Closure%20Notice%20for%20sand%20flathead%20fishery%20-%20south%20eastern%20zone.pdf",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-st-helens",
+    "https://fishing.tas.gov.au/alerts",
+    "https://fishing.tas.gov.au/",
+    "https://fishing.tas.gov.au/Pages/Recreational-Fishing.aspx",
+    "https://fishing.tas.gov.au/Pages/Recreational-Sea-Fishing-Licences.aspx",
+    "https://fishing.tas.gov.au/Pages/Aboriginal-Fishing.aspx",
+    "https://fishing.tas.gov.au/Pages/Rules.aspx"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-03.png",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-02.png",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-01.png",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 995,
+      "height": 797,
+      "original": "995x797",
+      "source": "https://fishing.tas.gov.au/ContentImages/Commercial%20vs%20Recreational%20Sand%20Flathead%20Catch.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 2000,
+      "height": 2000,
+      "original": "2000x2000",
+      "source": "https://fishing.tas.gov.au/ContentImages/Flathead%20under%20water%20square.JPG",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 2000,
+      "height": 2000,
+      "original": "2000x2000",
+      "source": "https://fishing.tas.gov.au/ContentImages/St%20Helens%20Mixed%20Bag%20Square.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 2000,
+      "height": 2000,
+      "original": "2000x2000",
+      "source": "https://fishing.tas.gov.au/ContentImages/EDITSand%20flathead%20held%20in%20wet%20cloth%20%288%29.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1346,
+      "height": 1346,
+      "original": "1346x1346",
+      "source": "https://fishing.tas.gov.au/ContentImages/Tagging%20Sand%20Flathead%20Square.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery/sand-flathead-frequently-asked-questions",
+      "bytes": 98232
+    },
+    {
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/community/flathead-for-the-future",
+      "bytes": 97783
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Documents/Closure%20Notice%20for%20part%20of%20the%20non-commercial%20sand%20flathead%20fishery%20VARIED%202026.pdf",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/Documents/Closure%20Notice%20for%20part%20of%20the%20non-commercial%20sand%20flathead%20fishery%20VARIED%202026.pdf",
+      "bytes": 123519
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Documents/Sand%20Flathead%20Closures%202026.pdf",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/Documents/Sand%20Flathead%20Closures%202026.pdf",
+      "bytes": 953987
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Documents/Att%201%20-%20Closure%20Notice%20for%20sand%20flathead%20fishery%20-%20south%20eastern%20zone.pdf",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/Documents/Att%201%20-%20Closure%20Notice%20for%20sand%20flathead%20fishery%20-%20south%20eastern%20zone.pdf",
+      "bytes": 128241
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-st-helens",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-st-helens",
+      "bytes": 87880
+    },
+    {
+      "page": "https://fishing.tas.gov.au/alerts",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/alerts",
+      "bytes": 83957
+    },
+    {
+      "page": "https://fishing.tas.gov.au/",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/",
+      "bytes": 163957
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Pages/Recreational-Fishing.aspx",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing",
+      "bytes": 85309
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Pages/Recreational-Sea-Fishing-Licences.aspx",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+      "bytes": 93336
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Pages/Aboriginal-Fishing.aspx",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/community/aboriginal-fishing",
+      "bytes": 87661
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Pages/Rules.aspx",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules",
+      "bytes": 88838
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/website_assets/images/alert.png",
+      "error": "too small 36x34"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/globe.png",
+      "error": "too small 76x74"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/search.png",
+      "error": "too small 38x38"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/translate.png",
+      "error": "too small 38x38"
+    }
+  ]
+}

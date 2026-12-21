@@ -1,0 +1,31 @@
+{
+  "slug": "f7-tas-tff",
+  "request_hash": "3fd8c73727bf",
+  "collected_at": "2026-12-21T22:19:21.241Z",
+  "pages_fetched": [
+    "https://tasmaniaflyfishing.com.au/",
+    "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+    "https://allroundguide.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tasmaniaflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://tasmaniaflyfishing.com.au/",
+      "bytes": 12586
+    },
+    {
+      "page": "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+      "status": 200,
+      "final_url": "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+      "bytes": 12608
+    },
+    {
+      "page": "https://allroundguide.com.au/",
+      "status": 200,
+      "final_url": "https://allroundguide.com.au/",
+      "bytes": 12582
+    }
+  ]
+}

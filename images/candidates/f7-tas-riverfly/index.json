@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tas-riverfly",
+  "request_hash": "abaebb60e448",
+  "collected_at": "2026-12-21T22:19:17.227Z",
+  "pages_fetched": [
+    "https://riverfly.com.au/about/",
+    "https://riverfly.com.au/contact/",
+    "https://riverfly.com.au/blog/",
+    "https://riverfly.com.au/resources/",
+    "https://riverfly.com.au/fly-fishing-tasmania/",
+    "https://riverfly.com.au/about/gallery/",
+    "https://riverfly.com.au/about/media-articles/",
+    "https://riverfly.com.au/about/testimonials-all/",
+    "https://riverfly.com.au/about/newsletter/",
+    "https://riverfly.com.au/about/terms/",
+    "https://riverfly.com.au/our-favourite-fly-fishing-and-outdoor-gear-for-25-26-and-some-hot-tips-to-use-it-better/",
+    "https://riverfly.com.au/fly-fishing-in-tasmania-spring-2025-is-underway/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://riverfly.com.au/about/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/",
+      "bytes": 84508
+    },
+    {
+      "page": "https://riverfly.com.au/contact/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/contact/",
+      "bytes": 87642
+    },
+    {
+      "page": "https://riverfly.com.au/blog/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/blog/",
+      "bytes": 121240
+    },
+    {
+      "page": "https://riverfly.com.au/resources/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/resources/",
+      "bytes": 76746
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania/",
+      "bytes": 82523
+    },
+    {
+      "page": "https://riverfly.com.au/about/gallery/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/gallery/",
+      "bytes": 99842
+    },
+    {
+      "page": "https://riverfly.com.au/about/media-articles/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/media-articles/",
+      "bytes": 76806
+    },
+    {
+      "page": "https://riverfly.com.au/about/testimonials-all/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/testimonials-all/",
+      "bytes": 98362
+    },
+    {
+      "page": "https://riverfly.com.au/about/newsletter/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/newsletter/",
+      "bytes": 68901
+    },
+    {
+      "page": "https://riverfly.com.au/about/terms/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/about/terms/",
+      "bytes": 65971
+    },
+    {
+      "page": "https://riverfly.com.au/our-favourite-fly-fishing-and-outdoor-gear-for-25-26-and-some-hot-tips-to-use-it-better/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/our-favourite-fly-fishing-and-outdoor-gear-for-25-26-and-some-hot-tips-to-use-it-better/",
+      "bytes": 77154
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-in-tasmania-spring-2025-is-underway/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-in-tasmania-spring-2025-is-underway/",
+      "bytes": 74697
+    }
+  ]
+}

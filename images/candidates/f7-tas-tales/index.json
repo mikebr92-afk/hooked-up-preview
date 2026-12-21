@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tas-tales",
+  "request_hash": "d14460146b0f",
+  "collected_at": "2026-12-21T22:19:17.676Z",
+  "pages_fetched": [
+    "https://www.trouttalestasmania.com.au/frequently-asked-questions",
+    "https://www.trouttalestasmania.com.au/workshops",
+    "https://www.trouttalestasmania.com.au/about",
+    "https://www.trouttalestasmania.com.au/packages/two-day-fishing-package-tasmania",
+    "https://www.trouttalestasmania.com.au/packages/four-day-fly-fishing-charter-package-in-tasmania",
+    "https://www.trouttalestasmania.com.au/packages/one-day-currawong-lakes",
+    "https://www.trouttalestasmania.com.au/packages/two-days-currawong-package",
+    "https://www.trouttalestasmania.com.au/packages/currawong-lakes-signature",
+    "https://www.trouttalestasmania.com.au/contact-us",
+    "https://www.trouttalestasmania.com.au/trout-fishing-guide-tasmania",
+    "https://www.trouttalestasmania.com.au/blog/fly-fishing-tasmania",
+    "https://www.trouttalestasmania.com.au/fly-fishing-locations"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.trouttalestasmania.com.au/frequently-asked-questions",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/frequently-asked-questions",
+      "bytes": 60337
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/workshops",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/workshops",
+      "bytes": 31036
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/about",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/about",
+      "bytes": 40789
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/two-day-fishing-package-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/two-day-fishing-package-tasmania",
+      "bytes": 128864
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/four-day-fly-fishing-charter-package-in-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/four-day-fly-fishing-charter-package-in-tasmania",
+      "bytes": 130203
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/one-day-currawong-lakes",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/one-day-currawong-lakes",
+      "bytes": 127477
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/two-days-currawong-package",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/two-days-currawong-package",
+      "bytes": 127654
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/currawong-lakes-signature",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/currawong-lakes-signature",
+      "bytes": 84747
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/contact-us",
+      "bytes": 31700
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/trout-fishing-guide-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/trout-fishing-guide-tasmania",
+      "bytes": 62807
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/blog/fly-fishing-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/blog/fly-fishing-tasmania",
+      "bytes": 85690
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/fly-fishing-locations",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/fly-fishing-locations",
+      "bytes": 40711
+    }
+  ]
+}

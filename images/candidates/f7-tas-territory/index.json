@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tas-territory",
+  "request_hash": "c5d2e78b4fa8",
+  "collected_at": "2026-12-21T22:19:12.054Z",
+  "pages_fetched": [
+    "https://troutterritory.com.au/fly-fishing-tour-rates/",
+    "https://troutterritory.com.au/frequently-asked-questions/",
+    "https://troutterritory.com.au/about/",
+    "https://troutterritory.com.au/trout-fishing-in-tasmania/",
+    "https://troutterritory.com.au/fly-fishing-workshops/",
+    "https://troutterritory.com.au/trout-fishing-in-tasmania-3/",
+    "https://troutterritory.com.au/contact/",
+    "https://troutterritory.com.au/tamar-estuary-fishing-experience/",
+    "https://troutterritory.com.au/launceston-trout-fly-fishing/",
+    "https://troutterritory.com.au/rivers-casting-stream-craft-and-fly-fishing/",
+    "https://troutterritory.com.au/lakes-casting-stream-craft-fly-fishing/",
+    "https://troutterritory.com.au/fishing-safety/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://troutterritory.com.au/fly-fishing-tour-rates/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/fly-fishing-tour-rates/",
+      "bytes": 73597
+    },
+    {
+      "page": "https://troutterritory.com.au/frequently-asked-questions/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/frequently-asked-questions/",
+      "bytes": 91200
+    },
+    {
+      "page": "https://troutterritory.com.au/about/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/about/",
+      "bytes": 74464
+    },
+    {
+      "page": "https://troutterritory.com.au/trout-fishing-in-tasmania/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/trout-fishing-in-tasmania-3/",
+      "bytes": 99887
+    },
+    {
+      "page": "https://troutterritory.com.au/fly-fishing-workshops/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/fly-fishing-workshops/",
+      "bytes": 70515
+    },
+    {
+      "page": "https://troutterritory.com.au/trout-fishing-in-tasmania-3/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/trout-fishing-in-tasmania-3/",
+      "bytes": 99888
+    },
+    {
+      "page": "https://troutterritory.com.au/contact/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/contact/",
+      "bytes": 84883
+    },
+    {
+      "page": "https://troutterritory.com.au/tamar-estuary-fishing-experience/",
+      "status": 404,
+      "final_url": "https://troutterritory.com.au/tamar-estuary-fishing-experience/",
+      "bytes": 60668
+    },
+    {
+      "page": "https://troutterritory.com.au/launceston-trout-fly-fishing/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/launceston-trout-fly-fishing/",
+      "bytes": 80358
+    },
+    {
+      "page": "https://troutterritory.com.au/rivers-casting-stream-craft-and-fly-fishing/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/rivers-casting-stream-craft-and-fly-fishing/",
+      "bytes": 102975
+    },
+    {
+      "page": "https://troutterritory.com.au/lakes-casting-stream-craft-fly-fishing/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/lakes-casting-stream-craft-fly-fishing/",
+      "bytes": 98404
+    },
+    {
+      "page": "https://troutterritory.com.au/fishing-safety/",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/fishing-safety/",
+      "bytes": 97821
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "f7-tas-tfg",
+  "request_hash": "a55fd33c9cec",
+  "collected_at": "2026-12-21T22:18:56.674Z",
+  "pages_fetched": [
+    "https://tassieflyguide.com.au/bookings",
+    "https://tassieflyguide.com.au/about",
+    "https://tassieflyguide.com.au/reviews"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tassieflyguide.com.au/bookings",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/bookings",
+      "bytes": 123517
+    },
+    {
+      "page": "https://tassieflyguide.com.au/about",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/about",
+      "bytes": 109298
+    },
+    {
+      "page": "https://tassieflyguide.com.au/reviews",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/reviews",
+      "bytes": 134876
+    }
+  ]
+}

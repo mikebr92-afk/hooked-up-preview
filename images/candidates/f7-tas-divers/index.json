@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tas-divers",
+  "request_hash": "bbca15897865",
+  "collected_at": "2026-12-21T22:18:55.424Z",
+  "pages_fetched": [
+    "https://www.tasyachttrip.com.au/hobart-fishing-charter-guide",
+    "https://www.tasyachttrip.com.au/what-to-bring-fishing-trip-hobart",
+    "https://www.tasyachttrip.com.au/tasmania-fishing-season-calendar",
+    "https://www.tasyachttrip.com.au/news",
+    "https://www.tasyachttrip.com.au/about",
+    "https://www.tasyachttrip.com.au/",
+    "https://www.tasyachttrip.com.au/products",
+    "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+    "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+    "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+    "https://www.tasyachttrip.com.au/gallery",
+    "https://www.tasyachttrip.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.tasyachttrip.com.au/hobart-fishing-charter-guide",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/hobart-fishing-charter-guide",
+      "bytes": 39160
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/what-to-bring-fishing-trip-hobart",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/what-to-bring-fishing-trip-hobart",
+      "bytes": 39691
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/tasmania-fishing-season-calendar",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/tasmania-fishing-season-calendar",
+      "bytes": 179772
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/news",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/news",
+      "bytes": 33972
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/about",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/about",
+      "bytes": 34098
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/",
+      "bytes": 85800
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/products",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/products",
+      "bytes": 41867
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+      "bytes": 44670
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+      "bytes": 45358
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+      "bytes": 46486
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/gallery",
+      "bytes": 38764
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/contact",
+      "bytes": 31762
+    }
+  ]
+}

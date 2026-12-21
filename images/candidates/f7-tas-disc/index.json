@@ -1,0 +1,90 @@
+{
+  "slug": "f7-tas-disc",
+  "request_hash": "e9917e0538e2",
+  "collected_at": "2026-12-21T22:19:33.334Z",
+  "pages_fetched": [
+    "https://www.troutguidestasmania.com.au/guide/",
+    "https://www.troutguidestasmania.com.au/lodge/",
+    "https://www.visitflindersisland.com.au/things-to-do/fishing/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/flindersislandadventures/",
+    "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/keenanglercharters/",
+    "https://www.redtagtrout.com/",
+    "https://www.redtagtrout.com/about/",
+    "http://www.breamfishing.com.au/",
+    "https://www.southeastcharters.com.au/fishing-charters.html",
+    "https://www.troutguidestasmania.com.au/about-us/",
+    "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.troutguidestasmania.com.au/guide/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/guide/",
+      "bytes": 163530
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/lodge/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/lodge/",
+      "bytes": 152937
+    },
+    {
+      "page": "https://www.visitflindersisland.com.au/things-to-do/fishing/",
+      "status": 403,
+      "final_url": "https://www.visitflindersisland.com.au/things-to-do/fishing/",
+      "bytes": 5479
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/flindersislandadventures/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/flindersislandadventures/",
+      "bytes": 305114
+    },
+    {
+      "page": "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+      "status": 200,
+      "final_url": "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+      "bytes": 96080
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/keenanglercharters/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/keenanglercharters/",
+      "bytes": 289068
+    },
+    {
+      "page": "https://www.redtagtrout.com/",
+      "status": 202,
+      "final_url": "https://www.redtagtrout.com/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.redtagtrout.com/about/",
+      "status": 202,
+      "final_url": "https://www.redtagtrout.com/about/",
+      "bytes": 175
+    },
+    {
+      "page": "http://www.breamfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.southeastcharters.com.au/fishing-charters.html",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/about-us/",
+      "bytes": 155560
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/",
+      "bytes": 140083
+    }
+  ]
+}
