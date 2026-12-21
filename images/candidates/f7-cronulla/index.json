@@ -1,0 +1,20 @@
+{
+  "slug": "f7-cronulla",
+  "request_hash": "132adcd9cae7",
+  "collected_at": "2026-12-21T22:19:53.234Z",
+  "pages_fetched": [
+    "https://cronullareeffishingcharters.com/",
+    "https://cronullareeffishingcharters.com/pricing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://cronullareeffishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://cronullareeffishingcharters.com/pricing/",
+      "error": "fetch failed"
+    }
+  ]
+}

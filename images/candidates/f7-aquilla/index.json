@@ -1,0 +1,87 @@
+{
+  "slug": "f7-aquilla",
+  "request_hash": "e44443736777",
+  "collected_at": "2026-12-21T22:20:51.131Z",
+  "pages_fetched": [
+    "https://www.aquillacharters.com.au/",
+    "https://www.aquillacharters.com.au/per-person-charters",
+    "https://www.aquillacharters.com.au/faq",
+    "https://www.aquillacharters.com.au/search",
+    "https://www.aquillacharters.com.au/private-cruises",
+    "https://www.aquillacharters.com.au/gift-vouchers",
+    "https://www.aquillacharters.com.au/whole-boat-charters",
+    "https://www.aquillacharters.com.au/junior-anglers",
+    "https://www.aquillacharters.com.au/bare-boat",
+    "https://www.aquillacharters.com.au/our-vessel",
+    "https://www.aquillacharters.com.au/welcome-aboard"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.aquillacharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/",
+      "bytes": 221173
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/per-person-charters",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/per-person-charters",
+      "bytes": 146286
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/faq",
+      "bytes": 138122
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/search",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/search",
+      "bytes": 103372
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/private-cruises",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/private-cruises",
+      "bytes": 167922
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/gift-vouchers",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/gift-vouchers",
+      "bytes": 114137
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/whole-boat-charters",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/whole-boat-charters",
+      "bytes": 173771
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/junior-anglers",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/junior-anglers",
+      "bytes": 207752
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/bare-boat",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/bare-boat",
+      "bytes": 143154
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/our-vessel",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/our-vessel",
+      "bytes": 156670
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/welcome-aboard",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/welcome-aboard",
+      "bytes": 140671
+    }
+  ]
+}

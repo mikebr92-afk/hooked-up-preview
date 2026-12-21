@@ -1,0 +1,52 @@
+{
+  "slug": "f7-evans",
+  "request_hash": "de45b7cc2252",
+  "collected_at": "2026-12-21T22:17:23.177Z",
+  "pages_fetched": [
+    "https://www.evansheadfishingcharters.com.au/",
+    "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/",
+    "https://www.evansheadfishingcharters.com.au/about-us/",
+    "https://www.evansheadfishingcharters.com.au/fishing-photos/",
+    "https://www.evansheadfishingcharters.com.au/contact-us/",
+    "https://www.evansheadfishingcharters.com.au/contact-us"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/",
+      "bytes": 60594
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/",
+      "bytes": 72220
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/about-us/",
+      "bytes": 70085
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/fishing-photos/",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/fishing-photos/",
+      "bytes": 97391
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/contact-us/",
+      "bytes": 69545
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.evansheadfishingcharters.com.au/contact-us/",
+      "bytes": 69545
+    }
+  ]
+}

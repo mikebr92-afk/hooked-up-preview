@@ -1,0 +1,73 @@
+{
+  "slug": "f7-tour2",
+  "request_hash": "95ada64e9c4e",
+  "collected_at": "2026-12-21T22:21:59.845Z",
+  "pages_fetched": [
+    "https://www.sydney.com/things-to-do/tours/deep-blue-charters",
+    "https://www.sydney.com/things-to-do/tours/fishabout-tours",
+    "https://www.sydney.com/things-to-do/tours/cronulla-reef-fishing-charters",
+    "https://www.sydney.com/things-to-do/tours/sydney-premium-charters",
+    "https://www.sydney.com/things-to-do/tours/wahoo-fishing-charters",
+    "https://www.sydney.com/things-to-do/tours/ambition-charters",
+    "https://www.sydney.com/things-to-do/tours/shoki-charters",
+    "https://www.sydney.com/things-to-do/tours/sydney-charter-fishing",
+    "https://www.sydney.com/things-to-do/tours/sydney-flyfishing-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/deep-blue-charters",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/deep-blue-charters",
+      "bytes": 175154
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/fishabout-tours",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/fishabout-tours",
+      "bytes": 175145
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/cronulla-reef-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/cronulla-reef-fishing-charters",
+      "bytes": 175190
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/sydney-premium-charters",
+      "status": 200,
+      "final_url": "https://www.sydney.com/things-to-do/tours/sydney-premium-charters-cronulla",
+      "bytes": 264737
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/wahoo-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/wahoo-fishing-charters",
+      "bytes": 175166
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/ambition-charters",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/ambition-charters",
+      "bytes": 175151
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/shoki-charters",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/shoki-charters",
+      "bytes": 175142
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/sydney-charter-fishing",
+      "status": 200,
+      "final_url": "https://www.sydney.com/things-to-do/tours/sydney-charter-fishing",
+      "bytes": 251591
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/sydney-flyfishing-tours",
+      "status": 404,
+      "final_url": "https://www.sydney.com/things-to-do/tours/sydney-flyfishing-tours",
+      "bytes": 175169
+    }
+  ]
+}

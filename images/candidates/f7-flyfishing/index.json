@@ -1,0 +1,80 @@
+{
+  "slug": "f7-flyfishing",
+  "request_hash": "4d45363ba380",
+  "collected_at": "2026-12-21T22:20:25.336Z",
+  "pages_fetched": [
+    "https://www.sydneyflyfishing.com.au/",
+    "https://www.sydneyflyfishing.com.au/general-8",
+    "https://www.sydneyflyfishing.com.au/newsletter",
+    "https://www.sydneyflyfishing.com.au/tours-pricing",
+    "https://www.sydneyflyfishing.com.au/casting-tuition",
+    "https://www.sydneyflyfishing.com.au/gift-voucher",
+    "https://www.sydneyflyfishing.com.au/your-guide",
+    "https://www.sydneyflyfishing.com.au/contact-us",
+    "https://www.sydneyflyfishing.com.au/gallery",
+    "https://www.sydneyflyfishing.com.au/groups"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sydneyflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/",
+      "bytes": 1095157
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/general-8",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/general-8",
+      "bytes": 959648
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/newsletter",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/newsletter",
+      "bytes": 1165779
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/tours-pricing",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/tours-pricing",
+      "bytes": 1227235
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/casting-tuition",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/casting-tuition",
+      "bytes": 1205529
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/gift-voucher",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/gift-voucher",
+      "bytes": 1703552
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/your-guide",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/your-guide",
+      "bytes": 960666
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/contact-us",
+      "bytes": 1019837
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/gallery",
+      "bytes": 1354572
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/groups",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/groups",
+      "bytes": 1666068
+    }
+  ]
+}

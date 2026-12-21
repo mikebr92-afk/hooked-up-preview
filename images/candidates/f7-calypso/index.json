@@ -1,0 +1,80 @@
+{
+  "slug": "f7-calypso",
+  "request_hash": "41c7977d0d3d",
+  "collected_at": "2026-12-21T22:19:09.358Z",
+  "pages_fetched": [
+    "https://www.marlinfishingaustralia.com.au/",
+    "https://www.marlinfishingaustralia.com.au/meet-calypso/",
+    "https://www.marlinfishingaustralia.com.au/capt-tim-dean/",
+    "https://www.marlinfishingaustralia.com.au/cairns-giant-black-marlin-fishing/",
+    "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+    "https://www.marlinfishingaustralia.com.au/cooktown-ribbon-reefs/",
+    "https://www.marlinfishingaustralia.com.au/lizard-island-black-marlin-fishing/",
+    "https://www.marlinfishingaustralia.com.au/giant-black-marlin-fishing/",
+    "https://www.marlinfishingaustralia.com.au/gallery/",
+    "https://www.marlinfishingaustralia.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/",
+      "bytes": 157924
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/meet-calypso/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/meet-calypso/",
+      "bytes": 148786
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/capt-tim-dean/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/capt-tim-dean/",
+      "bytes": 147264
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/cairns-giant-black-marlin-fishing/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/cairns-giant-black-marlin-fishing/",
+      "bytes": 149112
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+      "bytes": 151155
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/cooktown-ribbon-reefs/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/cooktown-ribbon-reefs/",
+      "bytes": 149219
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/lizard-island-black-marlin-fishing/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/lizard-island-black-marlin-fishing/",
+      "bytes": 148771
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/giant-black-marlin-fishing/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/giant-black-marlin-fishing/",
+      "bytes": 143319
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/gallery/",
+      "bytes": 189467
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/contact/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/contact/",
+      "bytes": 139994
+    }
+  ]
+}

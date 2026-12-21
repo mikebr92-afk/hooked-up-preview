@@ -1,0 +1,73 @@
+{
+  "slug": "f7-capns",
+  "request_hash": "1f02650e6252",
+  "collected_at": "2026-12-21T22:18:26.785Z",
+  "pages_fetched": [
+    "https://www.capnschartersnewcastle.com.au/",
+    "https://www.capnschartersnewcastle.com.au/bookings/",
+    "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+    "https://www.capnschartersnewcastle.com.au/half-day-charters/",
+    "https://www.capnschartersnewcastle.com.au/full-day-charters/",
+    "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+    "https://www.capnschartersnewcastle.com.au/about-us/",
+    "https://www.capnschartersnewcastle.com.au/gallery/",
+    "https://www.capnschartersnewcastle.com.au/contactus/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/",
+      "bytes": 188716
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/bookings/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/bookings/",
+      "bytes": 195348
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+      "bytes": 260205
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/half-day-charters/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/half-day-charters/",
+      "bytes": 260778
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/full-day-charters/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/full-day-charters/",
+      "bytes": 261481
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+      "bytes": 262058
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/about-us/",
+      "bytes": 136632
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/gallery/",
+      "bytes": 154102
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/contactus/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/contactus/",
+      "bytes": 169377
+    }
+  ]
+}

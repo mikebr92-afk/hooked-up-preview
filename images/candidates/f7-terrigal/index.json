@@ -1,0 +1,66 @@
+{
+  "slug": "f7-terrigal",
+  "request_hash": "5835fc8ec0b5",
+  "collected_at": "2026-12-21T22:17:51.853Z",
+  "pages_fetched": [
+    "https://terrigalfishingtours.com.au/",
+    "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+    "https://terrigalfishingtours.com.au/fishing-charters-sydney/",
+    "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+    "https://terrigalfishingtours.com.au/lunch-cruises-corporate-charters-central-coast/",
+    "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+    "https://terrigalfishingtours.com.au/contact/",
+    "https://terrigalfishingtours.com.au/about/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://terrigalfishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/",
+      "bytes": 186780
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+      "bytes": 199340
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/fishing-charters-sydney/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/fishing-charters-sydney/",
+      "bytes": 180772
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+      "bytes": 187536
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/lunch-cruises-corporate-charters-central-coast/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/lunch-cruises-corporate-charters-central-coast/",
+      "bytes": 179111
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+      "bytes": 179608
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/contact/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/contact/",
+      "bytes": 166053
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/about/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/about/",
+      "bytes": 189530
+    }
+  ]
+}

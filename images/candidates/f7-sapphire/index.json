@@ -1,0 +1,59 @@
+{
+  "slug": "f7-sapphire",
+  "request_hash": "8247adeea32e",
+  "collected_at": "2026-12-21T22:18:16.118Z",
+  "pages_fetched": [
+    "https://www.sapphirecoastaladventures.com.au/",
+    "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+    "https://www.sapphirecoastaladventures.com.au/about",
+    "https://www.sapphirecoastaladventures.com.au/faqs",
+    "https://www.sapphirecoastaladventures.com.au/contact",
+    "https://www.sapphirecoastaladventures.com.au/merimbula-fishing-charter",
+    "https://www.sapphirecoastaladventures.com.au/booking-terms-and-conditions"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/",
+      "bytes": 232565
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+      "bytes": 231617
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/about",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/about",
+      "bytes": 251637
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/faqs",
+      "bytes": 201766
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/contact",
+      "bytes": 211104
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/merimbula-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/merimbula-fishing-charter",
+      "bytes": 236760
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/booking-terms-and-conditions",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/booking-terms-and-conditions",
+      "bytes": 111672
+    }
+  ]
+}

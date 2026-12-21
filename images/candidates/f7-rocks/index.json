@@ -1,0 +1,80 @@
+{
+  "slug": "f7-rocks",
+  "request_hash": "1f6a44f9aed3",
+  "collected_at": "2026-12-21T22:19:40.291Z",
+  "pages_fetched": [
+    "https://www.southwestrocksfishcharters.com.au/",
+    "https://www.southwestrocksfishcharters.com.au/gift-vouchers/",
+    "https://www.southwestrocksfishcharters.com.au/packages/",
+    "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+    "https://www.southwestrocksfishcharters.com.au/about-us/weather/",
+    "https://www.southwestrocksfishcharters.com.au/charter-what-to-bring/",
+    "https://www.southwestrocksfishcharters.com.au/testimonials/",
+    "https://www.southwestrocksfishcharters.com.au/accommodation/",
+    "https://www.southwestrocksfishcharters.com.au/gallery_fishing_charter_company_south_west_rocks/",
+    "https://www.southwestrocksfishcharters.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/",
+      "bytes": 126458
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/gift-vouchers/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/gift-vouchers/",
+      "bytes": 92990
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/packages/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/packages/",
+      "bytes": 97044
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+      "bytes": 91208
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/about-us/weather/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/about-us/weather/",
+      "bytes": 89347
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/charter-what-to-bring/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/charter-what-to-bring/",
+      "bytes": 96479
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/testimonials/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/testimonials/",
+      "bytes": 112026
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/accommodation/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/accommodation/",
+      "bytes": 146417
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/gallery_fishing_charter_company_south_west_rocks/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/gallery_fishing_charter_company_south_west_rocks/",
+      "bytes": 155131
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/contact/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/contact/",
+      "bytes": 95787
+    }
+  ]
+}

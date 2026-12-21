@@ -1,0 +1,66 @@
+{
+  "slug": "f7-pmq",
+  "request_hash": "cabd0f6271b7",
+  "collected_at": "2026-12-21T22:19:05.823Z",
+  "pages_fetched": [
+    "https://www.portmacquariefishingcharters.com.au/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+    "https://www.portmacquariefishingcharters.com.au/the-crew-on-port-macquarie-fishing-charters-ocean-star/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-charters-video-and-photo-gallery/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-and-website-links/",
+    "https://www.portmacquariefishingcharters.com.au/reviews-for-port-macquarie-fishing-charters-from-tripadvisor-facebook-google/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/",
+      "bytes": 60441
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+      "bytes": 90854
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/the-crew-on-port-macquarie-fishing-charters-ocean-star/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/the-crew-on-port-macquarie-fishing-charters-ocean-star/",
+      "bytes": 52140
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+      "bytes": 67301
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-charters-video-and-photo-gallery/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-charters-video-and-photo-gallery/",
+      "bytes": 86629
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-and-website-links/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-and-website-links/",
+      "bytes": 56273
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/reviews-for-port-macquarie-fishing-charters-from-tripadvisor-facebook-google/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/reviews-for-port-macquarie-fishing-charters-from-tripadvisor-facebook-google/",
+      "bytes": 93017
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/",
+      "bytes": 47293
+    }
+  ]
+}

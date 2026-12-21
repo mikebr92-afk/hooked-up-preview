@@ -1,0 +1,94 @@
+{
+  "slug": "f7-kiama",
+  "request_hash": "f183d9330940",
+  "collected_at": "2026-12-21T22:21:42.933Z",
+  "pages_fetched": [
+    "https://kiamafishing.com.au/",
+    "https://kiama.com.au/listings/tours/kiama-charter-service",
+    "https://kiama.com.au/experience/grand-pacific-drive-other-touring",
+    "https://kiama.com.au/experience/tours",
+    "https://kiama.com.au/listings/tours",
+    "https://kiama.com.au/listings/tours?tax=fullday",
+    "https://kiama.com.au/listings/tours/?tax=fullday",
+    "https://kiama.com.au/listings/tours/?tax=halfday",
+    "https://kiama.com.au/listings/tours/?tax=cstours",
+    "https://kiama.com.au/listings/tours/?tax=cswtours",
+    "https://kiama.com.au/listings/tours/gumaraa-aboriginal-canoeing-tours-on-the-south-coast",
+    "https://kiama.com.au/listings/tours/foodscape-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://kiamafishing.com.au/",
+      "status": 403,
+      "final_url": "https://kiamafishing.com.au/",
+      "bytes": 1242
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/kiama-charter-service",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours/kiama-charter-service",
+      "bytes": 142965
+    },
+    {
+      "page": "https://kiama.com.au/experience/grand-pacific-drive-other-touring",
+      "status": 200,
+      "final_url": "https://kiama.com.au/experience/grand-pacific-drive-other-touring",
+      "bytes": 131533
+    },
+    {
+      "page": "https://kiama.com.au/experience/tours",
+      "status": 200,
+      "final_url": "https://kiama.com.au/experience/tours",
+      "bytes": 127008
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours",
+      "bytes": 141799
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours?tax=fullday",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours?tax=fullday",
+      "bytes": 127015
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/?tax=fullday",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours?tax=fullday",
+      "bytes": 127015
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/?tax=halfday",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours?tax=halfday",
+      "bytes": 134566
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/?tax=cstours",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours?tax=cstours",
+      "bytes": 133244
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/?tax=cswtours",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours?tax=cswtours",
+      "bytes": 138936
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/gumaraa-aboriginal-canoeing-tours-on-the-south-coast",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours/gumaraa-aboriginal-canoeing-tours-on-the-south-coast",
+      "bytes": 151481
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/foodscape-tours",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours/foodscape-tours",
+      "bytes": 146163
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "f7-tour3",
+  "request_hash": "1e77574ff6e9",
+  "collected_at": "2026-12-21T22:22:06.537Z",
+  "pages_fetched": [
+    "https://www.portstephens.com.au/products/hammerhead-fishing-charters",
+    "https://www.portstephens.com.au/products/hammerhead-charters",
+    "https://www.portstephens.com.au/products/calypso-fishing-adventures",
+    "https://www.portstephens.com.au/products/pacific-blue-fishing-charters",
+    "https://www.portstephens.com.au/products/reel-contagious-charters",
+    "https://www.portstephens.com.au/products/reel-contagious-fishing-charters",
+    "https://www.portstephens.com.au/fishing",
+    "https://lordhoweisland.info/experiences/tours/",
+    "https://www.visitnewcastle.com.au/see-do/capns-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.portstephens.com.au/products/hammerhead-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/hammerhead-fishing-charters",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/hammerhead-charters",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/hammerhead-charters",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/calypso-fishing-adventures",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/calypso-fishing-adventures",
+      "bytes": 322704
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/pacific-blue-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/pacific-blue-fishing-charters",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/reel-contagious-charters",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/reel-contagious-charters",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/reel-contagious-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/products/reel-contagious-fishing-charters",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.portstephens.com.au/fishing",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/fishing",
+      "bytes": 325374
+    },
+    {
+      "page": "https://lordhoweisland.info/experiences/tours/",
+      "status": 200,
+      "final_url": "https://lordhoweisland.info/experiences/tours/",
+      "bytes": 153300
+    },
+    {
+      "page": "https://www.visitnewcastle.com.au/see-do/capns-charters",
+      "status": 404,
+      "final_url": "https://visitnewcastle.com.au/see-do/capns-charters",
+      "bytes": 71521
+    }
+  ]
+}

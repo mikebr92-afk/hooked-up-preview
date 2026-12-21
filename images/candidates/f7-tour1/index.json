@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tour1",
+  "request_hash": "b38c0fbb1091",
+  "collected_at": "2026-12-21T22:21:54.906Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/things-to-do/tours/hammerhead-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/pacific-blue-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/reel-contagious-charters",
+    "https://www.visitnsw.com/things-to-do/tours/fish-port-stephens-estuary-charters",
+    "https://www.visitnsw.com/things-to-do/tours/byron-bay-charters",
+    "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle",
+    "https://www.visitnsw.com/things-to-do/tours/wildside-sportfishing",
+    "https://www.visitnsw.com/things-to-do/tours/sea-to-summit-expeditions",
+    "https://www.visitnsw.com/things-to-do/tours/day-trippin-charters",
+    "https://www.visitnsw.com/things-to-do/tours/freedom-charters",
+    "https://www.visitnsw.com/things-to-do/tours/jb-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/five-island-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/hammerhead-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/hammerhead-fishing-charters",
+      "bytes": 185429
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/pacific-blue-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/pacific-blue-fishing-charters",
+      "bytes": 185435
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/reel-contagious-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/reel-contagious-charters",
+      "bytes": 185420
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/fish-port-stephens-estuary-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/fish-port-stephens-estuary-charters",
+      "bytes": 185457
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/byron-bay-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/byron-bay-charters",
+      "bytes": 185402
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle",
+      "bytes": 185420
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/wildside-sportfishing",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/wildside-sportfishing",
+      "bytes": 185414
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/sea-to-summit-expeditions",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours",
+      "bytes": 169555
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/day-trippin-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/day-trippin-charters",
+      "bytes": 234771
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/freedom-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/freedom-charters",
+      "bytes": 185399
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/jb-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/jb-fishing-charters",
+      "bytes": 185405
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/five-island-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/five-island-charters",
+      "bytes": 185408
+    }
+  ]
+}

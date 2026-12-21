@@ -1,0 +1,80 @@
+{
+  "slug": "f7-byron",
+  "request_hash": "ce6142958919",
+  "collected_at": "2026-12-21T22:21:49.000Z",
+  "pages_fetched": [
+    "https://byronbaycharters.com.au/",
+    "https://byronbaycharters.com.au/about/",
+    "https://byronbaycharters.com.au/pricelist/",
+    "https://byronbaycharters.com.au/news/",
+    "https://byronbaycharters.com.au/charters/",
+    "https://byronbaycharters.com.au/fishing-charters/",
+    "https://byronbaycharters.com.au/whale-watching/",
+    "https://byronbaycharters.com.au/humpback-whale-fact-sheet/",
+    "https://byronbaycharters.com.au/snorkelling/",
+    "https://byronbaycharters.com.au/scuba-diving/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://byronbaycharters.com.au/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/",
+      "bytes": 33652
+    },
+    {
+      "page": "https://byronbaycharters.com.au/about/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/about/",
+      "bytes": 34725
+    },
+    {
+      "page": "https://byronbaycharters.com.au/pricelist/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/pricelist/",
+      "bytes": 33024
+    },
+    {
+      "page": "https://byronbaycharters.com.au/news/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/news/",
+      "bytes": 39536
+    },
+    {
+      "page": "https://byronbaycharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/charters/",
+      "bytes": 32165
+    },
+    {
+      "page": "https://byronbaycharters.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/fishing-charters/",
+      "bytes": 40821
+    },
+    {
+      "page": "https://byronbaycharters.com.au/whale-watching/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/whale-watching/",
+      "bytes": 50701
+    },
+    {
+      "page": "https://byronbaycharters.com.au/humpback-whale-fact-sheet/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/humpback-whale-fact-sheet/",
+      "bytes": 38836
+    },
+    {
+      "page": "https://byronbaycharters.com.au/snorkelling/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/snorkelling/",
+      "bytes": 31576
+    },
+    {
+      "page": "https://byronbaycharters.com.au/scuba-diving/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/scuba-diving/",
+      "bytes": 31469
+    }
+  ]
+}

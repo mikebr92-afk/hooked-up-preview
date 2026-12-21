@@ -1,0 +1,80 @@
+{
+  "slug": "f7-local",
+  "request_hash": "04dd11b13e84",
+  "collected_at": "2026-12-21T22:20:53.500Z",
+  "pages_fetched": [
+    "https://fishingwithalocal.com.au/",
+    "https://fishingwithalocal.com.au/contact-us/",
+    "https://fishingwithalocal.com.au/about-us/",
+    "https://fishingwithalocal.com.au/in-the-media/",
+    "https://fishingwithalocal.com.au/faqs/",
+    "https://fishingwithalocal.com.au/indemnity-form/",
+    "https://fishingwithalocal.com.au/terms-conditions/",
+    "https://fishingwithalocal.com.au/gift-vouchers/",
+    "https://fishingwithalocal.com.au/shop/",
+    "https://fishingwithalocal.com.au/cart-2/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishingwithalocal.com.au/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/",
+      "bytes": 134862
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/contact-us/",
+      "bytes": 91155
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/about-us/",
+      "bytes": 113370
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/in-the-media/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/in-the-media/",
+      "bytes": 88019
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/faqs/",
+      "bytes": 94593
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/indemnity-form/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/indemnity-form/",
+      "bytes": 87467
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/terms-conditions/",
+      "bytes": 93382
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/gift-vouchers/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/gift-vouchers/",
+      "bytes": 87736
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/shop/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/shop/",
+      "bytes": 128330
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/cart-2/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/cart-2/",
+      "bytes": 122641
+    }
+  ]
+}

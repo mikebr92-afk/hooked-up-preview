@@ -1,0 +1,52 @@
+{
+  "slug": "f7-seabuoys",
+  "request_hash": "0710c25d1e74",
+  "collected_at": "2026-12-21T22:18:11.353Z",
+  "pages_fetched": [
+    "https://seabuoys.com.au/",
+    "https://seabuoys.com.au/offshore-fishing/",
+    "https://seabuoys.com.au/day-fishing-lord-howe-island/",
+    "https://seabuoys.com.au/about/",
+    "https://seabuoys.com.au/contact/",
+    "https://seabuoys.com.au/faqs/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://seabuoys.com.au/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/",
+      "bytes": 165415
+    },
+    {
+      "page": "https://seabuoys.com.au/offshore-fishing/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/offshore-fishing/",
+      "bytes": 122751
+    },
+    {
+      "page": "https://seabuoys.com.au/day-fishing-lord-howe-island/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/day-fishing-lord-howe-island/",
+      "bytes": 116114
+    },
+    {
+      "page": "https://seabuoys.com.au/about/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/about/",
+      "bytes": 117477
+    },
+    {
+      "page": "https://seabuoys.com.au/contact/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/contact/",
+      "bytes": 141469
+    },
+    {
+      "page": "https://seabuoys.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/faqs/",
+      "bytes": 113110
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "f7-narooma",
+  "request_hash": "00dbed843e8a",
+  "collected_at": "2026-12-21T22:18:19.381Z",
+  "pages_fetched": [
+    "https://naroomacharters.com.au/",
+    "https://naroomacharters.com.au/fishing-charters",
+    "https://naroomacharters.com.au/tours",
+    "https://naroomacharters.com.au/montague-island-tours",
+    "https://naroomacharters.com.au/whale-watching-tours",
+    "https://naroomacharters.com.au/snorkelling-with-seals",
+    "https://naroomacharters.com.au/dive-charters",
+    "https://naroomacharters.com.au/barunguba-montague-island",
+    "https://naroomacharters.com.au/boats",
+    "https://naroomacharters.com.au/contact-us"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://naroomacharters.com.au/",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/",
+      "bytes": 40819
+    },
+    {
+      "page": "https://naroomacharters.com.au/fishing-charters",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/fishing-charters",
+      "bytes": 48128
+    },
+    {
+      "page": "https://naroomacharters.com.au/tours",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/tours",
+      "bytes": 43637
+    },
+    {
+      "page": "https://naroomacharters.com.au/montague-island-tours",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/montague-island-tours",
+      "bytes": 58677
+    },
+    {
+      "page": "https://naroomacharters.com.au/whale-watching-tours",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/whale-watching-tours",
+      "bytes": 49541
+    },
+    {
+      "page": "https://naroomacharters.com.au/snorkelling-with-seals",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/snorkelling-with-seals",
+      "bytes": 57701
+    },
+    {
+      "page": "https://naroomacharters.com.au/dive-charters",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/dive-charters",
+      "bytes": 45986
+    },
+    {
+      "page": "https://naroomacharters.com.au/barunguba-montague-island",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/barunguba-montague-island",
+      "bytes": 42558
+    },
+    {
+      "page": "https://naroomacharters.com.au/boats",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/boats",
+      "bytes": 22822
+    },
+    {
+      "page": "https://naroomacharters.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/contact-us",
+      "bytes": 30340
+    }
+  ]
+}

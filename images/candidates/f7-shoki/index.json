@@ -1,0 +1,80 @@
+{
+  "slug": "f7-shoki",
+  "request_hash": "caf3dd69f80a",
+  "collected_at": "2026-12-21T22:20:10.307Z",
+  "pages_fetched": [
+    "https://www.shokicharters.com/",
+    "https://www.shokicharters.com/reviews",
+    "https://www.shokicharters.com/faqs",
+    "https://www.shokicharters.com/terms-of-service",
+    "https://www.shokicharters.com/book-online",
+    "https://www.shokicharters.com/contact-us",
+    "https://www.shokicharters.com/about-us",
+    "https://www.shokicharters.com/your-crew",
+    "https://www.shokicharters.com/gallery",
+    "https://www.shokicharters.com/cart"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.shokicharters.com/",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/",
+      "bytes": 246215
+    },
+    {
+      "page": "https://www.shokicharters.com/reviews",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/reviews",
+      "bytes": 170110
+    },
+    {
+      "page": "https://www.shokicharters.com/faqs",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/faqs",
+      "bytes": 206727
+    },
+    {
+      "page": "https://www.shokicharters.com/terms-of-service",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/terms-of-service",
+      "bytes": 179932
+    },
+    {
+      "page": "https://www.shokicharters.com/book-online",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/book-online",
+      "bytes": 288392
+    },
+    {
+      "page": "https://www.shokicharters.com/contact-us",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/contact-us",
+      "bytes": 173834
+    },
+    {
+      "page": "https://www.shokicharters.com/about-us",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/about-us",
+      "bytes": 172399
+    },
+    {
+      "page": "https://www.shokicharters.com/your-crew",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/your-crew",
+      "bytes": 165614
+    },
+    {
+      "page": "https://www.shokicharters.com/gallery",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/gallery",
+      "bytes": 250379
+    },
+    {
+      "page": "https://www.shokicharters.com/cart",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/cart",
+      "bytes": 152680
+    }
+  ]
+}

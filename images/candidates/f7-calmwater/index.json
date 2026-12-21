@@ -1,0 +1,31 @@
+{
+  "slug": "f7-calmwater",
+  "request_hash": "4232ccafaa28",
+  "collected_at": "2026-12-21T22:20:35.032Z",
+  "pages_fetched": [
+    "https://calmwaterfishing.com/",
+    "https://www.facebook.com/calmwaterfishing",
+    "https://www.visitnsw.com/things-to-do/tours/calm-water-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://calmwaterfishing.com/",
+      "status": 404,
+      "final_url": "https://calmwaterfishing.com/",
+      "bytes": 2356
+    },
+    {
+      "page": "https://www.facebook.com/calmwaterfishing",
+      "status": 400,
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fcalmwaterfishing",
+      "bytes": 1557
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/calm-water-fishing",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/calm-water-fishing",
+      "bytes": 185402
+    }
+  ]
+}

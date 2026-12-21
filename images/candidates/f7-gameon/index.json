@@ -1,0 +1,87 @@
+{
+  "slug": "f7-gameon",
+  "request_hash": "b19abeafe120",
+  "collected_at": "2026-12-21T22:17:47.523Z",
+  "pages_fetched": [
+    "https://gameoncharters.net.au/",
+    "https://gameoncharters.net.au/charter-info/",
+    "https://gameoncharters.net.au/fishing-charters-batemans-bay-whale-watching-batemans-bay/",
+    "https://gameoncharters.net.au/charters/",
+    "https://gameoncharters.net.au/whale-watching/",
+    "https://gameoncharters.net.au/sunseet-cruiise-clyde-river/",
+    "https://gameoncharters.net.au/tollgate-island-dolphin-cruise/",
+    "https://gameoncharters.net.au/clyde-river-cruise/",
+    "https://gameoncharters.net.au/snorkelling/",
+    "https://gameoncharters.net.au/tollgate-islands-and-surrounds/",
+    "https://gameoncharters.net.au/about-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gameoncharters.net.au/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/",
+      "bytes": 205071
+    },
+    {
+      "page": "https://gameoncharters.net.au/charter-info/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/charter-info/",
+      "bytes": 164417
+    },
+    {
+      "page": "https://gameoncharters.net.au/fishing-charters-batemans-bay-whale-watching-batemans-bay/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/fishing-charters-batemans-bay-whale-watching-batemans-bay/",
+      "bytes": 134248
+    },
+    {
+      "page": "https://gameoncharters.net.au/charters/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/charters/",
+      "bytes": 135536
+    },
+    {
+      "page": "https://gameoncharters.net.au/whale-watching/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/whale-watching/",
+      "bytes": 157173
+    },
+    {
+      "page": "https://gameoncharters.net.au/sunseet-cruiise-clyde-river/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/sunseet-cruiise-clyde-river/",
+      "bytes": 134314
+    },
+    {
+      "page": "https://gameoncharters.net.au/tollgate-island-dolphin-cruise/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/tollgate-island-dolphin-cruise/",
+      "bytes": 134105
+    },
+    {
+      "page": "https://gameoncharters.net.au/clyde-river-cruise/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/clyde-river-cruise/",
+      "bytes": 134831
+    },
+    {
+      "page": "https://gameoncharters.net.au/snorkelling/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/snorkelling/",
+      "bytes": 134206
+    },
+    {
+      "page": "https://gameoncharters.net.au/tollgate-islands-and-surrounds/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/tollgate-islands-and-surrounds/",
+      "bytes": 134811
+    },
+    {
+      "page": "https://gameoncharters.net.au/about-us/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/about-us/",
+      "bytes": 142519
+    }
+  ]
+}

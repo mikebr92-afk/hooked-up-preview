@@ -1,0 +1,80 @@
+{
+  "slug": "f7-hammerhead",
+  "request_hash": "65bf13f91ab3",
+  "collected_at": "2026-12-21T22:19:16.202Z",
+  "pages_fetched": [
+    "https://hammerheadcharters.com.au/",
+    "https://hammerheadcharters.com.au/reef-fishing/",
+    "https://hammerheadcharters.com.au/estuary-fishing/",
+    "https://hammerheadcharters.com.au/gametournament-charter/",
+    "https://hammerheadcharters.com.au/whale-cruses/",
+    "https://hammerheadcharters.com.au/private-charters/",
+    "https://hammerheadcharters.com.au/news-feed/",
+    "https://hammerheadcharters.com.au/galleries/",
+    "https://hammerheadcharters.com.au/contact-us/",
+    "https://hammerheadcharters.com.au/events"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://hammerheadcharters.com.au/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/",
+      "bytes": 53566
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/reef-fishing/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/reef-fishing/",
+      "bytes": 42557
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/estuary-fishing/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/estuary-fishing/",
+      "bytes": 41284
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/gametournament-charter/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/gametournament-charter/",
+      "bytes": 42997
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/whale-cruses/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/whale-cruses/",
+      "bytes": 42865
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/private-charters/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/private-charters/",
+      "bytes": 41583
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/news-feed/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/news-feed/",
+      "bytes": 135158
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/galleries/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/galleries/",
+      "bytes": 76032
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/contact-us/",
+      "bytes": 50847
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/events",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/events/",
+      "bytes": 50804
+    }
+  ]
+}

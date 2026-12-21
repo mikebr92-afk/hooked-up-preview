@@ -1,0 +1,15 @@
+{
+  "slug": "f7-deepblue",
+  "request_hash": "d1b5797933b4",
+  "collected_at": "2026-12-21T22:19:54.152Z",
+  "pages_fetched": [
+    "https://deepbluecharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://deepbluecharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

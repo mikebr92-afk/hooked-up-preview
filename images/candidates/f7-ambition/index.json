@@ -1,0 +1,80 @@
+{
+  "slug": "f7-ambition",
+  "request_hash": "d15dee522654",
+  "collected_at": "2026-12-21T22:19:52.001Z",
+  "pages_fetched": [
+    "https://ambitioncharters.com.au/",
+    "https://ambitioncharters.com.au/fishing/",
+    "https://ambitioncharters.com.au/ambition-charters/summer/",
+    "https://ambitioncharters.com.au/autumn/",
+    "https://ambitioncharters.com.au/winter/",
+    "https://ambitioncharters.com.au/spring/",
+    "https://ambitioncharters.com.au/category/fishing-reports/",
+    "https://ambitioncharters.com.au/links/",
+    "https://ambitioncharters.com.au/game-fishing-charter-sydney/",
+    "https://ambitioncharters.com.au/pricing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://ambitioncharters.com.au/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/",
+      "bytes": 150406
+    },
+    {
+      "page": "https://ambitioncharters.com.au/fishing/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/fishing/",
+      "bytes": 151129
+    },
+    {
+      "page": "https://ambitioncharters.com.au/ambition-charters/summer/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/ambition-charters/summer/",
+      "bytes": 150655
+    },
+    {
+      "page": "https://ambitioncharters.com.au/autumn/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/autumn/",
+      "bytes": 146815
+    },
+    {
+      "page": "https://ambitioncharters.com.au/winter/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/winter/",
+      "bytes": 151553
+    },
+    {
+      "page": "https://ambitioncharters.com.au/spring/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/spring/",
+      "bytes": 147022
+    },
+    {
+      "page": "https://ambitioncharters.com.au/category/fishing-reports/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/category/fishing-reports/",
+      "bytes": 254502
+    },
+    {
+      "page": "https://ambitioncharters.com.au/links/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/links/",
+      "bytes": 143117
+    },
+    {
+      "page": "https://ambitioncharters.com.au/game-fishing-charter-sydney/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/game-fishing-charter-sydney/",
+      "bytes": 163550
+    },
+    {
+      "page": "https://ambitioncharters.com.au/pricing/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/pricing/",
+      "bytes": 146201
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "f7-gofish",
+  "request_hash": "41bdb75d0668",
+  "collected_at": "2026-12-21T22:21:43.511Z",
+  "pages_fetched": [
+    "https://www.gofishyamba.com.au/",
+    "https://www.gofishyamba.com.au/trip-pricings",
+    "https://www.gofishyamba.com.au/about",
+    "https://www.gofishyamba.com.au/our-team",
+    "https://www.gofishyamba.com.au/faqs",
+    "https://www.gofishyamba.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gofishyamba.com.au/",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/",
+      "bytes": 301046
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/trip-pricings",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/trip-pricings",
+      "bytes": 219993
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/about",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/about",
+      "bytes": 157845
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/our-team",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/our-team",
+      "bytes": 160187
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/faqs",
+      "bytes": 152835
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/contact",
+      "bytes": 154634
+    }
+  ]
+}

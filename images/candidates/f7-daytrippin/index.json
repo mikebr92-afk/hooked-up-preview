@@ -1,0 +1,80 @@
+{
+  "slug": "f7-daytrippin",
+  "request_hash": "fa54e4e75082",
+  "collected_at": "2026-12-21T22:18:32.192Z",
+  "pages_fetched": [
+    "https://day-trippin-charters.squarespace.com/",
+    "https://day-trippin-charters.squarespace.com/cart",
+    "https://day-trippin-charters.squarespace.com/the-boat",
+    "https://day-trippin-charters.squarespace.com/faqs",
+    "https://day-trippin-charters.squarespace.com/the-fish",
+    "https://day-trippin-charters.squarespace.com/half-day-fishing",
+    "https://day-trippin-charters.squarespace.com/full-day-fishing",
+    "https://day-trippin-charters.squarespace.com/gallery",
+    "https://day-trippin-charters.squarespace.com/ndis",
+    "https://day-trippin-charters.squarespace.com/open-day"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://day-trippin-charters.squarespace.com/",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/",
+      "bytes": 226340
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/cart",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/cart",
+      "bytes": 120156
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/the-boat",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/the-boat",
+      "bytes": 181080
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/faqs",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/faqs",
+      "bytes": 173889
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/the-fish",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/the-fish",
+      "bytes": 171115
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/half-day-fishing",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/half-day-fishing",
+      "bytes": 232100
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/full-day-fishing",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/full-day-fishing",
+      "bytes": 235516
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/gallery",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/gallery",
+      "bytes": 233241
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/ndis",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/ndis",
+      "bytes": 202590
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/open-day",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/open-day",
+      "bytes": 169169
+    }
+  ]
+}
