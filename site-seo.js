@@ -999,7 +999,8 @@ export function charterImages(op) {
 // shown to people, search engines and AI assistants without extra checking.
 const STYLE_ORDER = ['Game Fishing', 'Reef Fishing', 'Sportfishing', 'Barramundi Fishing', 'Estuary Fishing', 'River Fishing',
   'Fly Fishing', 'Lure Fishing', 'Offshore', 'Deep Sea', 'Bay Fishing', 'Harbour Fishing', 'Light Tackle', 'Great Barrier Reef'];
-const hrs = (h) => (h >= 24 ? `${Math.round(h / 24)} ${Math.round(h / 24) === 1 ? 'day' : 'days'}` : `${h} ${h === 1 ? 'hour' : 'hours'}`);
+// Part days count as days: a 31-hour overnight trip is "2 days".
+export const hrs = (h) => (h >= 24 ? `${Math.ceil(h / 24)} ${Math.ceil(h / 24) === 1 ? 'day' : 'days'}` : `${h} ${h === 1 ? 'hour' : 'hours'}`);
 function durationRange(trips) {
   const h = trips.map((t) => t.duration_hours).filter((x) => x > 0);
   if (!h.length) return '';
@@ -1034,7 +1035,8 @@ function styleWords(op) {
 const MONTHS = /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i;
 // Lower-case a list item's first letter for mid-sentence use, but leave
 // acronyms ("BYO"), proper nouns we can spot and month names alone.
-const lc = (x) => (/^[A-Z][a-z]/.test(x) && !MONTHS.test(x) ? x[0].toLowerCase() + x.slice(1) : x);
+const PLACES = /^(Darwin|Cairns|Broome|Exmouth|Hobart|Launceston|Sydney|Melbourne|Brisbane|Perth|Gove|Jabiru|Daly|Kakadu|Tiwi|Weipa|Starlink|Shimano|Daiwa|Penn|Sage|NSW|Victorian|Tasmanian|Australian|Bimini|Garmin|Lowrance|Christmas|Esky)\b/;
+const lc = (x) => (/^[A-Z][a-z]/.test(x) && !MONTHS.test(x) && !PLACES.test(x) ? x[0].toLowerCase() + x.slice(1) : x);
 function seasonOf(op, name) {
   const s = (op.all_species || []).find((x) => x.name === name);
   return s && s.season ? s.season : '';

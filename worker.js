@@ -434,7 +434,7 @@ function renderCharter(op, cards) {
   const imgs = SEO.charterImages(op);
   const li = (arr) => (arr?.length ? `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
   const trips = (op.trips || []).map((t) => `<h3>${esc(t.name)}</h3><p>${[
-    t.duration_hours && `${t.duration_hours} hours`, t.departure_time && `departs ${t.departure_time}`,
+    t.duration_hours && SEO.hrs(t.duration_hours), t.departure_time && SEO.departs(t.departure_time),
     t.max_group && `up to ${t.max_group} guests`, t.price && `${SEO.money(t.price)} per ${unit(t.price_model)}`,
   ].filter(Boolean).map(esc).join(' · ')}</p>${t.suitability_notes ? `<p>${esc(t.suitability_notes)}</p>` : ''}${li(t.what_included)}`).join('');
   const species = (op.all_species || []).map((s) => `<li><strong>${esc(s.name)}</strong>${s.season ? ` (${esc(s.season)})` : ''}${s.notes ? ` — ${esc(s.notes)}` : ''}</li>`).join('');
@@ -578,7 +578,7 @@ function charterMd(op, cards) {
     for (const t of op.trips) {
       L.push(`### ${mdClean(t.name)}`, '');
       const b = [
-        t.duration_hours && `- Duration: ${t.duration_hours} hours`,
+        t.duration_hours && `- Duration: ${SEO.hrs(t.duration_hours)}`,
         t.departure_time && `- Departs: ${t.departure_time}`,
         t.max_group && `- Group size: up to ${t.max_group}`,
         `- Price: ${t.price ? `${SEO.money(t.price)} per ${unit(t.price_model)}` : 'on enquiry'}`,
