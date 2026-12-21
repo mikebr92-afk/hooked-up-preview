@@ -1,0 +1,67 @@
+{
+  "slug": "f7b-rules",
+  "request_hash": "fe4af08e2c80",
+  "collected_at": "2026-12-21T22:24:46.985Z",
+  "pages_fetched": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+    "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+    "https://www2.gbrmpa.gov.au/news/stunning-fish-spawning-spectacle-set-unfold-great-barrier-reef",
+    "https://statements.qld.gov.au/statements/99116",
+    "https://www.reefauthority.gov.au/access/zoning",
+    "https://www.reefauthority.gov.au/access/environmental-management-charge",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/sips",
+    "https://www.qld.gov.au/environment/coasts-waterways/marine-parks/zoning/moreton-bay"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+      "bytes": 71684
+    },
+    {
+      "page": "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+      "status": 403,
+      "final_url": "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+      "bytes": 5667
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/news/stunning-fish-spawning-spectacle-set-unfold-great-barrier-reef",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://statements.qld.gov.au/statements/99116",
+      "status": 200,
+      "final_url": "https://statements.qld.gov.au/statements/99116",
+      "bytes": 38385
+    },
+    {
+      "page": "https://www.reefauthority.gov.au/access/zoning",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.reefauthority.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+      "bytes": 179040
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/sips",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+      "bytes": 179040
+    },
+    {
+      "page": "https://www.qld.gov.au/environment/coasts-waterways/marine-parks/zoning/moreton-bay",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/environment/coasts-waterways/marine-parks/zoning/moreton-bay",
+      "bytes": 178939
+    }
+  ]
+}

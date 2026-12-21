@@ -1,0 +1,80 @@
+{
+  "slug": "f7b-misc",
+  "request_hash": "af96223429b5",
+  "collected_at": "2026-12-21T22:24:59.722Z",
+  "pages_fetched": [
+    "https://www.fishthedeep.com/fishing-charters-queensland-faq/",
+    "https://www.fishthedeep.com/refund-policy/",
+    "https://herveybaysportfishing.com.au/fishing-guides/",
+    "https://herveybaysportfishing.com.au/about-us/",
+    "https://herveybaysportfishing.com.au/terms-and-conditions/",
+    "https://www.fishmoreton.com.au/general-1",
+    "https://www.fishmoreton.com.au/meet-the-captain",
+    "https://saltyfishingcharters.com.au/booking-tcs/",
+    "https://www.beachcombercharters.com.au/faq/",
+    "https://www.fishostackleworld.com.au/blogs/fishing-reports"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishthedeep.com/fishing-charters-queensland-faq/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/fishing-charters-queensland-faq/",
+      "bytes": 68874
+    },
+    {
+      "page": "https://www.fishthedeep.com/refund-policy/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/refund-policy/",
+      "bytes": 53601
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/fishing-guides/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/fishing-guides/",
+      "bytes": 325977
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/about-us/",
+      "status": 404,
+      "final_url": "https://herveybaysportfishing.com.au/about-us/",
+      "bytes": 181818
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/terms-and-conditions/",
+      "status": 404,
+      "final_url": "https://herveybaysportfishing.com.au/terms-and-conditions/",
+      "bytes": 181842
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/general-1",
+      "status": 404,
+      "final_url": "https://www.fishmoreton.com.au/general-1",
+      "bytes": 2045
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/meet-the-captain",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/meet-the-captain",
+      "bytes": 713960
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/booking-tcs/",
+      "status": 404,
+      "final_url": "https://saltyfishingcharters.com.au/booking-tcs/",
+      "bytes": 252135
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/faq/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/faq/",
+      "bytes": 218306
+    },
+    {
+      "page": "https://www.fishostackleworld.com.au/blogs/fishing-reports",
+      "status": 404,
+      "final_url": "https://www.fishostackleworld.com.au/blogs/fishing-reports",
+      "bytes": 366396
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "f7b-1770leads",
+  "request_hash": "69f6d1bf3bea",
+  "collected_at": "2026-12-21T22:23:28.894Z",
+  "pages_fetched": [
+    "https://www.visitagnes1770.com.au/places/tags/on-water/",
+    "https://www.visitagnes1770.com.au/category/fishing-1/",
+    "https://www.visitagnes1770.com.au/home/fishing/",
+    "https://qica.com.au/town-of-1770-agnes-water/mv-james-cook",
+    "https://qica.com.au/tours/town-of-1770-agnes-water/fishing-offshore-1770",
+    "https://www.barrierreefaustralia.com/things-to-do/tours/1770-charter-boat-snorkelling-fishing-10-hours.895/",
+    "https://playsport.com/reeffishingcharters1770_ag_d2815b29",
+    "https://australiatravelquestions.com/?p=34551",
+    "https://www.boatsonline.com.au/boats-for-sale/used/commercial-vessel/noosa-cat-3100-sports-cruiser/303292",
+    "https://www.visitagnes1770.com.au/home/tour/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitagnes1770.com.au/places/tags/on-water/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/tags/on-water/",
+      "bytes": 509084
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/category/fishing-1/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/category/fishing-1/",
+      "bytes": 437502
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/home/fishing/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/category/fishing-1770/",
+      "bytes": 446302
+    },
+    {
+      "page": "https://qica.com.au/town-of-1770-agnes-water/mv-james-cook",
+      "status": 200,
+      "final_url": "https://www.qica.com.au/town-of-1770-agnes-water/mv-james-cook",
+      "bytes": 37617
+    },
+    {
+      "page": "https://qica.com.au/tours/town-of-1770-agnes-water/fishing-offshore-1770",
+      "status": 200,
+      "final_url": "https://www.qica.com.au/tours/town-of-1770-agnes-water/fishing-offshore-1770",
+      "bytes": 38056
+    },
+    {
+      "page": "https://www.barrierreefaustralia.com/things-to-do/tours/1770-charter-boat-snorkelling-fishing-10-hours.895/",
+      "status": 200,
+      "final_url": "https://www.barrierreefaustralia.com/things-to-do/great-barrier-reef-tours.1/great-barrier-reef-snorkelling.7/",
+      "bytes": 925231
+    },
+    {
+      "page": "https://playsport.com/reeffishingcharters1770_ag_d2815b29",
+      "status": 200,
+      "final_url": "https://playsport.com/reeffishingcharters1770_ag_d2815b29",
+      "bytes": 292509
+    },
+    {
+      "page": "https://australiatravelquestions.com/?p=34551",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.boatsonline.com.au/boats-for-sale/used/commercial-vessel/noosa-cat-3100-sports-cruiser/303292",
+      "status": 403,
+      "final_url": "https://www.boatsonline.com.au/boats-for-sale/used/commercial-vessel/noosa-cat-3100-sports-cruiser/303292",
+      "bytes": 5745
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/home/tour/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/category/tour/",
+      "bytes": 531094
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "f7b-eastern",
+  "request_hash": "da46503adba2",
+  "collected_at": "2026-12-21T22:22:52.668Z",
+  "pages_fetched": [
+    "https://easternvoyager.com.au/",
+    "https://easternvoyager.com.au/trip-types/organised-trip/",
+    "https://easternvoyager.com.au/trip/swain-reefs/",
+    "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+    "https://easternvoyager.com.au/faqs/",
+    "https://www.easternvoyager.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://easternvoyager.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip-types/organised-trip/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip/swain-reefs/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://easternvoyager.com.au/faqs/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.easternvoyager.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

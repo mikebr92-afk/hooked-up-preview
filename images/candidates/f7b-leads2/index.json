@@ -1,0 +1,59 @@
+{
+  "slug": "f7b-leads2",
+  "request_hash": "f78f045ac47f",
+  "collected_at": "2026-12-21T22:24:47.991Z",
+  "pages_fetched": [
+    "https://playsport.com/mvnightcrossing_ag_0e98db1e",
+    "https://playsport.com/kanimblacharters_ag_7018578a/about",
+    "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/fishing-charter-passenger-vessel/286737",
+    "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/striker-flybridge/309738",
+    "https://boatsonline.com.au/boats-for-sale/used/power-boats/reef-fishing-charters-queensland/234689",
+    "https://www.localsearch.com.au/find/fishing-trips-charters/central-queensland-qld",
+    "https://www.yellowpages.com.au/rosslyn-qld/bpp/australiana-charters-581885679"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://playsport.com/mvnightcrossing_ag_0e98db1e",
+      "status": 200,
+      "final_url": "https://playsport.com/mvnightcrossing_ag_0e98db1e",
+      "bytes": 277664
+    },
+    {
+      "page": "https://playsport.com/kanimblacharters_ag_7018578a/about",
+      "status": 200,
+      "final_url": "https://playsport.com/kanimblacharters_ag_7018578a/about",
+      "bytes": 240037
+    },
+    {
+      "page": "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/fishing-charter-passenger-vessel/286737",
+      "status": 403,
+      "final_url": "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/fishing-charter-passenger-vessel/286737",
+      "bytes": 5733
+    },
+    {
+      "page": "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/striker-flybridge/309738",
+      "status": 403,
+      "final_url": "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/striker-flybridge/309738",
+      "bytes": 5672
+    },
+    {
+      "page": "https://boatsonline.com.au/boats-for-sale/used/power-boats/reef-fishing-charters-queensland/234689",
+      "status": 403,
+      "final_url": "https://boatsonline.com.au/boats-for-sale/used/power-boats/reef-fishing-charters-queensland/234689",
+      "bytes": 5715
+    },
+    {
+      "page": "https://www.localsearch.com.au/find/fishing-trips-charters/central-queensland-qld",
+      "status": 405,
+      "final_url": "https://www.localsearch.com.au/find/fishing-trips-charters/central-queensland-qld",
+      "bytes": 2503
+    },
+    {
+      "page": "https://www.yellowpages.com.au/rosslyn-qld/bpp/australiana-charters-581885679",
+      "status": 200,
+      "final_url": "https://www.yellowpages.com.au/rosslyn-qld/bpp/australiana-charters-581885679",
+      "bytes": 77785
+    }
+  ]
+}

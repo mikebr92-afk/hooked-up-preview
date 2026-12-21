@@ -1,0 +1,40 @@
+{
+  "slug": "f7b-bks",
+  "request_hash": "18a38f0187c4",
+  "collected_at": "2026-12-21T22:23:02.168Z",
+  "pages_fetched": [
+    "https://bksfishing.com.au/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+    "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+    "https://bksfishing.com.au/fishing-charter-crew/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://bksfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bksfishing.com.au/half-day-fishing-charter/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bksfishing.com.au/fishing-charter-crew/",
+      "error": "fetch failed"
+    }
+  ]
+}

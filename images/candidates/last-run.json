@@ -1,130 +1,145 @@
 {
-  "finished_at": "2026-12-21T22:21:22.410Z",
+  "finished_at": "2026-12-21T22:24:59.722Z",
   "summary": [
     {
       "slug": "f7-1770",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "f7-1770-photos",
-      "candidates": 0,
-      "pages": 2
+      "skipped": true
     },
     {
       "slug": "f7-agnes",
-      "candidates": 0,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "f7-eastern",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "f7-mikat",
-      "candidates": 0,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "f7-night",
+      "skipped": true
+    },
+    {
+      "slug": "f7-kanimbla",
+      "skipped": true
+    },
+    {
+      "slug": "f7-beachcomber",
+      "skipped": true
+    },
+    {
+      "slug": "f7-bks",
+      "skipped": true
+    },
+    {
+      "slug": "f7-fishthedeep",
+      "skipped": true
+    },
+    {
+      "slug": "f7-hooker1",
+      "skipped": true
+    },
+    {
+      "slug": "f7-paradise",
+      "skipped": true
+    },
+    {
+      "slug": "f7-wildthing",
+      "skipped": true
+    },
+    {
+      "slug": "f7-deepsea",
+      "skipped": true
+    },
+    {
+      "slug": "f7-saltys",
+      "skipped": true
+    },
+    {
+      "slug": "f7-whatacatch",
+      "skipped": true
+    },
+    {
+      "slug": "f7-noosablue",
+      "skipped": true
+    },
+    {
+      "slug": "f7-bundyriver",
+      "skipped": true
+    },
+    {
+      "slug": "f7-fishmoreton",
+      "skipped": true
+    },
+    {
+      "slug": "f7-mifc",
+      "skipped": true
+    },
+    {
+      "slug": "f7-frenzy",
+      "skipped": true
+    },
+    {
+      "slug": "f7-hbfsf",
+      "skipped": true
+    },
+    {
+      "slug": "f7-doublethreat",
+      "skipped": true
+    },
+    {
+      "slug": "f7-official",
+      "skipped": true
+    },
+    {
+      "slug": "f7-tourism",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-eastern",
       "candidates": 0,
       "pages": 6
     },
     {
-      "slug": "f7-kanimbla",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "f7-beachcomber",
-      "candidates": 0,
-      "pages": 10
-    },
-    {
-      "slug": "f7-bks",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "f7-fishthedeep",
-      "candidates": 0,
-      "pages": 9
-    },
-    {
-      "slug": "f7-hooker1",
-      "candidates": 0,
-      "pages": 11
-    },
-    {
-      "slug": "f7-paradise",
+      "slug": "f7b-mikat",
       "candidates": 0,
       "pages": 4
     },
     {
-      "slug": "f7-wildthing",
+      "slug": "f7b-night",
       "candidates": 0,
       "pages": 5
     },
     {
-      "slug": "f7-deepsea",
+      "slug": "f7b-bks",
       "candidates": 0,
-      "pages": 5
+      "pages": 6
     },
     {
-      "slug": "f7-saltys",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "f7-whatacatch",
-      "candidates": 0,
-      "pages": 11
-    },
-    {
-      "slug": "f7-noosablue",
+      "slug": "f7b-1770leads",
       "candidates": 0,
       "pages": 10
     },
     {
-      "slug": "f7-bundyriver",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "f7-fishmoreton",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "f7-mifc",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "f7-frenzy",
+      "slug": "f7b-rules",
       "candidates": 0,
       "pages": 9
     },
     {
-      "slug": "f7-hbfsf",
+      "slug": "f7b-leads2",
       "candidates": 0,
-      "pages": 5
+      "pages": 7
     },
     {
-      "slug": "f7-doublethreat",
+      "slug": "f7b-misc",
       "candidates": 0,
       "pages": 10
-    },
-    {
-      "slug": "f7-official",
-      "candidates": 0,
-      "pages": 10
-    },
-    {
-      "slug": "f7-tourism",
-      "candidates": 0,
-      "pages": 9
     }
   ]
 }
