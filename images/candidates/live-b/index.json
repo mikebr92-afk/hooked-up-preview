@@ -1,0 +1,80 @@
+{
+  "slug": "live-b",
+  "request_hash": "e493ced418e3",
+  "collected_at": "2026-12-21T23:07:08.174Z",
+  "pages_fetched": [
+    "https://hookedtrips.com/",
+    "https://hookedtrips.com/fishing-charters/giant-trevally",
+    "https://hookedtrips.com/fishing-charters/family-fishing",
+    "https://hookedtrips.com/charters/evolution-fishing-charters-exmouth",
+    "https://hookedtrips.com/charters/pauletta-charters",
+    "https://hookedtrips.com/fishing-charters/agnes-water",
+    "https://hookedtrips.com/sitemap.xml",
+    "https://hookedtrips.com/llms.txt",
+    "https://hookedtrips.com/images/operators/pauletta-charters/01-800.webp",
+    "https://hookedtrips.com/fishing-charters/flinders-island"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://hookedtrips.com/",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/",
+      "bytes": 129594
+    },
+    {
+      "page": "https://hookedtrips.com/fishing-charters/giant-trevally",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/fishing-charters/giant-trevally",
+      "bytes": 167516
+    },
+    {
+      "page": "https://hookedtrips.com/fishing-charters/family-fishing",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/fishing-charters/family-fishing",
+      "bytes": 186295
+    },
+    {
+      "page": "https://hookedtrips.com/charters/evolution-fishing-charters-exmouth",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/charters/evolution-fishing-charters-exmouth",
+      "bytes": 150628
+    },
+    {
+      "page": "https://hookedtrips.com/charters/pauletta-charters",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/charters/pauletta-charters",
+      "bytes": 141976
+    },
+    {
+      "page": "https://hookedtrips.com/fishing-charters/agnes-water",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/fishing-charters/agnes-water",
+      "bytes": 156731
+    },
+    {
+      "page": "https://hookedtrips.com/sitemap.xml",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/sitemap.xml",
+      "bytes": 119018
+    },
+    {
+      "page": "https://hookedtrips.com/llms.txt",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/llms.txt",
+      "bytes": 61687
+    },
+    {
+      "page": "https://hookedtrips.com/images/operators/pauletta-charters/01-800.webp",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/images/operators/pauletta-charters/01-800.webp",
+      "bytes": 42837
+    },
+    {
+      "page": "https://hookedtrips.com/fishing-charters/flinders-island",
+      "status": 404,
+      "final_url": "https://hookedtrips.com/fishing-charters/flinders-island",
+      "bytes": 126854
+    }
+  ]
+}
