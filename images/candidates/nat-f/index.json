@@ -1,0 +1,76 @@
+{
+  "slug": "nat-f",
+  "request_hash": "ea199ebae0cc",
+  "collected_at": "2026-12-21T22:30:31.876Z",
+  "pages_fetched": [
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-fish-poisoning",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-poisoning",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/ciguatera-fish-poisoning",
+    "https://www.betterhealth.vic.gov.au/health/healthyliving/ciguatera-fish-poisoning",
+    "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+    "https://www.health.qld.gov.au/news-events/news/ciguatera-fish-poisoning-symptoms-treatment",
+    "https://www.ifs.tas.gov.au/news",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings",
+      "bytes": 186264
+    },
+    {
+      "page": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-fish-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/ciguatera-fish-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.betterhealth.vic.gov.au/health/healthyliving/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.betterhealth.vic.gov.au/health/healthyliving/ciguatera-fish-poisoning",
+      "bytes": 761758
+    },
+    {
+      "page": "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+      "bytes": 91736
+    },
+    {
+      "page": "https://www.health.qld.gov.au/news-events/news/ciguatera-fish-poisoning-symptoms-treatment",
+      "status": 200,
+      "final_url": "https://www.health.qld.gov.au/newsroom",
+      "bytes": 221375
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/news",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/news/",
+      "bytes": 91714
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

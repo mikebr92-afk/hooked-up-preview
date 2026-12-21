@@ -1,20 +1,22 @@
 {
-  "finished_at": "2026-12-21T22:27:07.029Z",
+  "finished_at": "2026-12-21T22:30:31.878Z",
   "summary": [
     {
       "slug": "nat-c",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "nat-d",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "nat-e",
+      "skipped": true
+    },
+    {
+      "slug": "nat-f",
       "candidates": 0,
-      "pages": 11
+      "pages": 10
     },
     {
       "slug": "nat-fed-gen-a",
