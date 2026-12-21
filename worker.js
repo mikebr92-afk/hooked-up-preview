@@ -150,22 +150,44 @@ const preloadCard = (items) => (items[0] && items[0].image ? `<link rel="preload
 const inlineOp = (op) => JSON.stringify(op).replace(/</g, '\\u003c');
 
 // ── page shell ───────────────────────────────────────────────────────────────
-// index.html is ~1.2 MB, almost all of it the inline app bundle. To keep CPU low
-// we split it once per deploy into: the small <head> prefix (everything before
-// the bundle — where all rewritable tags live), the bundle, the rest of <head>
-// (CSS), and the body around <div id="root"></div>. Each request only rewrites
-// the small prefix. The bundle is emitted at the end of <body> so the CSS and
-// server-rendered content can paint before the bundle has downloaded (module
-// scripts are deferred anyway, so execution order is unchanged).
+// index.html is the single source for the app: its inline bundle and styles are
+// what the listing tools patch. Serving all of that inside every page would cost
+// ~200 KB (compressed) per page view, so once per deploy we split it into:
+//   /app/app.<hash>.js, /app/seo.<hash>.js                cached forever
+//   the page shell (<head> tags, styles, page content)    sent every time
+// Styles stay inline (~20 KB): most search visitors land on one page, and a separate
+// stylesheet would hold up their first paint.
+// Page-specific data (one operator record, one guide) travels in a small inline
+// script that the bundle reads from window.
 const ROOT_DIV = '<div id="root"></div>';
-let shellCache = { etag: null, text: null, parts: null };
+let shellCache = { etag: null, text: null, parts: null, files: null };
 
 function splitShell(html) {
-  const s = html.indexOf('<script type="module"');
-  const e = html.indexOf('</script>', s) + '</script>'.length;
+  const cut = (open, close) => {
+    const s = html.indexOf(open);
+    if (s < 0) throw new Error('shell: ' + open + ' not found');
+    const from = html.indexOf('>', s) + 1;
+    const to = html.indexOf(close, from);
+    const text = html.slice(from, to);
+    html = html.slice(0, s) + html.slice(to + close.length);
+    return text;
+  };
+  const js = cut('<script type="module"', '</script>');
+  const css = cut('<style rel="stylesheet"', '</style>');
+  html = html.replace(/\s*<link rel="modulepreload"[^>]*>/, '');
   const h = html.lastIndexOf('</head>');
   const r = html.lastIndexOf(ROOT_DIV);
-  return { pre: html.slice(0, s), script: html.slice(s, e), mid: html.slice(e, h), between: html.slice(h, r), after: html.slice(r + ROOT_DIV.length) };
+  return { js, css, pre: html.slice(0, h), between: html.slice(h, r), after: html.slice(r + ROOT_DIV.length) };
+}
+
+async function hash(text) {
+  const d = new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(text)));
+  return [...d.slice(0, 6)].map((x) => x.toString(16).padStart(2, '0')).join('');
+}
+
+function must(text, from, to) {
+  if (!text.includes(from)) throw new Error('bundle: ' + from + ' not found');
+  return text.replace(from, () => to);
 }
 
 async function getShell(env, origin) {
@@ -176,8 +198,36 @@ async function getShell(env, origin) {
     return shellCache;
   }
   const text = await resp.text();
-  shellCache = { etag, text, parts: splitShell(text) };
+  const { js, css, ...parts } = splitShell(text);
+  const seo = await (await env.ASSETS.fetch(new Request(origin + '/site-seo.js', { method: 'GET' }))).text();
+  const seoPath = `/app/seo.${await hash(seo)}.js`;
+  let app = must(js, 'from"/site-seo.js"', `from"${seoPath}"`);
+  app = must(app, `[${OPS_MARK}]`, '(window.__HK_OPS||[])');
+  app = must(app, `{${GUIDE_MARK}}`, '(window.__HK_GUIDE||{})');
+  const appPath = `/app/app.${await hash(app)}.js`;
+  shellCache = {
+    etag, text, parts,
+    files: { [seoPath]: seo, [appPath]: app },
+    css: `<style>${css}</style>\n`,
+    // At the end of <body>: the server-rendered page paints first, then the app takes over.
+    scripts: `<link rel="modulepreload" href="${seoPath}" fetchpriority="low"/>\n<script type="module" src="${appPath}" fetchpriority="low"></script>\n`,
+  };
   return shellCache;
+}
+
+// /app/* files. A page cached just before a deploy may ask for the previous hash:
+// give it the current file, but only cache that answer briefly.
+function appFile(sh, path) {
+  const m = path.match(/^\/app\/(app|seo)\.[0-9a-f]+\.js$/);
+  if (!m) return null;
+  const exact = sh.files[path];
+  const body = exact ?? sh.files[Object.keys(sh.files).find((k) => k.startsWith(`/app/${m[1]}.`))];
+  if (body == null) return null;
+  return new Response(body, { headers: {
+    'content-type': 'text/javascript;charset=UTF-8',
+    'cache-control': exact ? 'public, max-age=31536000, immutable' : 'public, max-age=60',
+    'x-content-type-options': 'nosniff',
+  } });
 }
 
 // ── <head> ───────────────────────────────────────────────────────────────────
@@ -212,15 +262,14 @@ function writeHead(html, m, extra = '') {
 
 // ── server-rendered page content (replaced by the React app on load) ────────
 const SSR_CSS = `<style>
-.ssr{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#2D2D2D;background:#F5F0E8;line-height:1.6}
+.ssr{font-family:var(--sans);color:#2D2D2D;background:#F5F0E8;line-height:1.6}
 .ssr a{color:#0B3954}
 .ssr-nav{background:#082B3F;display:flex;justify-content:space-between;align-items:center;padding:18px 32px}
-.ssr-nav--over{position:absolute;top:0;left:0;right:0;background:transparent;z-index:2}
 .ssr-nav img{display:block}
 .ssr-navlink{color:#F5F0E8!important;margin-right:18px;font-size:14px;text-decoration:none}
 .ssr-cta{color:#F5F0E8!important;border:1px solid rgba(245,240,232,.5);border-radius:999px;padding:8px 18px;text-decoration:none;font-size:14px}
 .ssr-main{max-width:1180px;margin:0 auto;padding:40px 32px 64px}
-.ssr h1,.ssr h2{font-family:"Familjen Grotesk",Inter,sans-serif;color:#0B3954;line-height:1.12;font-weight:600}
+.ssr h1,.ssr h2{font-family:var(--serif);color:#0B3954;line-height:1.12;font-weight:600}
 .ssr h1{font-size:clamp(32px,4.4vw,48px);margin:0 0 12px}
 .ssr h2{font-size:clamp(22px,2.4vw,28px);margin:40px 0 14px}
 .ssr h3{font-size:17px;margin:0 0 4px;color:#0B3954}
@@ -238,16 +287,13 @@ const SSR_CSS = `<style>
 .ssr-crumbs{font-size:13px;color:#5A5A5A;margin-bottom:12px}
 .ssr-crumbs a{color:#5A5A5A}
 .ssr-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.ssr-grid li{background:#FAF6EE;border:1px solid rgba(11,57,84,.12);border-radius:12px;padding:16px 18px}
-.ssr-grid p{font-size:14px;color:#5A5A5A;margin:0}
+.ssr-grid li{background:#FAF6EE;border:1px solid rgba(11,57,84,.12);border-radius:12px;overflow:hidden}
+.ssr-grid img{display:block;width:100%;height:auto;aspect-ratio:800/550;object-fit:cover}
+.ssr main .ssr-grid h3{margin:16px 18px 4px}
+.ssr .ssr-grid p{margin:0 18px 16px;font-size:14px;color:#5A5A5A}
 .ssr-chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
 .ssr-chips a{display:inline-block;padding:7px 14px;border:1px solid rgba(11,57,84,.2);border-radius:999px;text-decoration:none;font-size:14px}
-.ssr-hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:center;overflow:hidden;background:#082B3F}
-.ssr-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ssr-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,43,63,.75),rgba(8,43,63,.15))}
-.ssr-hero div{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:110px 32px 60px;width:100%}
-.ssr-hero h1{color:#fff;font-size:clamp(40px,6vw,76px);max-width:11ch}
-.ssr-hero p{color:#F5F0E8;font-size:18px;max-width:44ch}
+@media(max-width:720px){.ssr-main{padding:28px 20px 48px}}
 .ssr-photo{width:100%;max-height:460px;object-fit:cover;border-radius:12px;margin:8px 0 16px}
 .ssr-foot{background:#082B3F;color:#F5F0E8;padding:40px 32px}
 .ssr-foot nav{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}
@@ -255,10 +301,10 @@ const SSR_CSS = `<style>
 </style>
 `;
 
-const LOGO = '<img src="/hooked-trips-logo-wordmark-no-tagline-white.png" alt="Hooked Trips" width="67" height="38"/>';
+const LOGO = '<img src="/hooked-trips-logo-nav.webp" alt="Hooked Trips" width="67" height="38"/>';
 
-function nav(over = false) {
-  return `<header class="ssr-nav${over ? ' ssr-nav--over' : ''}"><a href="/">${LOGO}</a><span><a class="ssr-navlink" href="/charters">Find a charter</a><a class="ssr-cta" href="/list-your-charter">Add your charter</a></span></header>`;
+function nav() {
+  return `<header class="ssr-nav"><a href="/">${LOGO}</a><span><a class="ssr-navlink" href="/charters">Find a charter</a><a class="ssr-cta" href="/list-your-charter">Add your charter</a></span></header>`;
 }
 
 let LIVE = new Set(Object.keys(LOCS)); // set per request from the live listing data
@@ -276,8 +322,8 @@ function footer() {
   return `<footer class="ssr-foot"><nav>${links.map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</nav></footer>`;
 }
 
-function page(main, { over = false } = {}) {
-  return `<div class="ssr">${nav(over)}${main}${footer()}</div>`;
+function page(main, { header } = {}) {
+  return `${header || ''}<div class="ssr">${header ? '' : nav()}${main}${footer()}</div>`;
 }
 
 function crumbsHtml(trail) {
@@ -289,7 +335,7 @@ function crumbsHtml(trail) {
 const unit = (u) => (/person/.test(u) ? 'person' : 'group');
 
 function cardList(cards) {
-  return `<ul class="ssr-grid">${cards.map((c) => `<li><h3><a href="/charters/${esc(c.slug)}">${esc(c.name)}</a></h3><p>${esc(c.location)}${
+  return `<ul class="ssr-grid">${cards.map((c, i) => `<li>${c.image ? `<img src="${esc(c.image)}" alt="${esc(SEO.cardAlt(c))}" width="800" height="550" ${i < 1 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}/>` : ''}<h3><a href="/charters/${esc(c.slug)}">${esc(c.name)}</a></h3><p>${esc(c.location)}${
     c.species?.length ? ' · ' + esc(c.species.join(', ')) : ''}${c.price ? ` · From ${SEO.money(c.price)} / ${unit(c.priceUnit)}` : ''}</p></li>`).join('')}</ul>`;
 }
 
@@ -301,13 +347,15 @@ function locationChips(cards) {
 <h2>Browse by species</h2><ul class="ssr-chips">${SPECIES_KEYS.filter(live).map((k) => chip(k, LOCS[k].h1)).join('')}</ul>`;
 }
 
+const ICON = (d) => `<svg viewBox="0 0 24 24" width="16" height="16" stroke-width="1.6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const HOME_HERO = `<header class="nav"><div class="nav-inner"><a class="brand" href="/"><img src="/hooked-trips-logo-nav.webp" alt="Hooked Trips" height="38" style="display:block"/></a><div class="nav-cta"><a class="nav-link-light" href="/charters">Find a charter</a><a class="btn btn-ghost-light" href="/list-your-charter">Add your charter</a></div></div></header>
+<section class="hero"><div class="hero-bg hero-bg--photo"><img src="/images/hero-marlin-1536.webp" srcset="/images/hero-marlin-640.webp 640w, /images/hero-marlin-1024.webp 1024w, /images/hero-marlin-1536.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="Angler hooked up to a breaching marlin at sunrise"/><div class="hero-bg--photo-vignette"></div></div><div class="hero-inner"><div class="hero-text"><h1 class="hero-title"><span>Find </span><span>Australia's </span><span class="accent-word">best </span><span>fishing </span><span>charters</span></h1><p class="hero-sub">Hook a marlin offshore. Watch a trout sip your dry fly. Feel a metre barra engulf your lure. We've got the charter for every session.</p></div><div class="hero-search-wrap"><div class="searchbar searchbar--pill"><div class="sb-field"><div class="sb-input">${ICON('<path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/>')}<input placeholder="Where do you want to fish?" aria-label="Where do you want to fish?"/></div></div><div class="sb-divider"></div><div class="sb-field"><div class="sb-input">${ICON('<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M21 18c0-2.5-1.8-4.5-4-4.5"/>')}<select class="sb-placeholder" aria-label="Number of anglers"><option>How many anglers?</option></select></div></div><a class="btn btn-primary sb-search" href="/charters">${ICON('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')}<span>Search</span></a></div></div></div></section>`;
+
 function renderHome(cards) {
   const act = SEO.activeCards(cards);
   const byState = (st) => act.filter((c) => c.state === st).length;
   return page(
-    `<section class="ssr-hero"><img src="/images/hero-marlin-1536.webp" srcset="/images/hero-marlin-640.webp 640w, /images/hero-marlin-1024.webp 1024w, /images/hero-marlin-1536.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="Angler hooked up to a breaching marlin at sunrise"/>
-<div><h1>Find Australia's best fishing charters</h1><p>Hook a marlin offshore. Watch a trout sip your dry fly. Feel a metre barra engulf your lure. We've got the charter for every session.</p><p><a class="ssr-cta" href="/charters">Browse all ${act.length} charters</a></p></div></section>
-<main class="ssr-main">
+    `<main class="ssr-main">
 <h2>Browse by region</h2><ul class="ssr-grid">${STATE_KEYS.map((k) => live(k) ? `<li><h3><a href="/fishing-charters/${k}">${esc(LOCS[k].n)}</a></h3><p>${byState(LOCS[k].st)} charters</p></li>` : `<li><h3>${esc(LOCS[k].n)}</h3><p>Coming soon</p></li>`).join('')}</ul>
 <h2>Popular destinations &amp; species</h2><h3>Top destinations</h3><ul class="ssr-chips">${CITY_KEYS.filter(live).map((k) => `<li><a href="/fishing-charters/${k}">${esc(LOCS[k].short)} (${SEO.locItems(cards, LOCS[k]).length})</a></li>`).join('')}</ul>
 <h3>Target species &amp; styles</h3><ul class="ssr-chips">${SPECIES_KEYS.filter(live).map((k) => `<li><a href="/fishing-charters/${k}">${esc(LOCS[k].n)} (${SEO.locItems(cards, LOCS[k]).length})</a></li>`).join('')}</ul>
@@ -317,7 +365,7 @@ function renderHome(cards) {
 <h3>3. Book &amp; go fish</h3><p>Send your enquiry — operators typically respond within hours. Confirm directly with the operator and lock in your trip.</p>
 ${(() => { const g = SEO.homeGuide(cards); return `<section><h2>${esc(g.h)}</h2>${g.paras.map((x) => `<p>${esc(x)}</p>`).join('')}<h2>Frequently asked questions</h2>${g.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>`; })()}
 </main>`,
-    { over: true },
+    { header: HOME_HERO },
   );
 }
 
@@ -607,6 +655,8 @@ function htmlResponse(request, html, status, extraHeaders = {}) {
   });
 }
 
+const PAGE_RE = /^\/(?:$|app\/|(?:charters|fishing-charters|about|list-your-charter|contact|terms|privacy|admin)(?:\/|$)|sitemap\.xml$|llms(?:-full)?\.txt$)/;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -619,7 +669,29 @@ export default {
       return Response.redirect(url.origin + path.replace(/\/+$/, '') + url.search, 301);
     }
 
+    // Everything that isn't a page (icons, data files…) is a static asset. Unknown
+    // paths fall through to a real 404 instead of a copy of the homepage.
+    const lower = path.toLowerCase();
+    if (lower !== path && PAGE_RE.test(lower)) return Response.redirect(url.origin + lower + url.search, 301);
+    if (path === '/index.html') return Response.redirect(url.origin + '/', 301);
+    if (!PAGE_RE.test(path)) {
+      const file = await env.ASSETS.fetch(request);
+      if (file.status !== 404) return file;
+      await file.body?.cancel();
+    }
+
     const sh = await getShell(env, url.origin);
+    if (path.startsWith('/app/')) {
+      const f = appFile(sh, path);
+      if (f) return f;
+      // One record at a time for in-app navigation, so nobody downloads the whole directory.
+      const d = path.match(/^\/app\/(op|guide)\/([^/]+)\.json$/);
+      if (d) {
+        const key = decodeURIComponent(d[2]);
+        const rec = d[1] === 'op' ? await operator(env, url.origin, key) : (await loadGuides(env, url.origin))[key];
+        return Response.json(rec ?? null, { status: rec ? 200 : 404, headers: { 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex' } });
+      }
+    }
     const guides = await loadGuides(env, url.origin);
     const shell = sh.text;
     const c = data(shell);
@@ -658,6 +730,7 @@ export default {
     if (path === '/') {
       meta = SEO.pageMeta('/', { count: act.length, cards: act });
       body = renderHome(c.cards);
+      extraHead += '<link rel="preload" as="font" type="font/woff2" href="/fonts/familjen-grotesk-italic.woff2" crossorigin/>\n';
       extraHead += '<link rel="preload" as="image" href="/images/hero-marlin-1536.webp" imagesrcset="/images/hero-marlin-640.webp 640w, /images/hero-marlin-1024.webp 1024w, /images/hero-marlin-1536.webp 1536w" imagesizes="100vw" fetchpriority="high"/>\n';
     } else if (path === '/charters') {
       meta = SEO.pageMeta('/charters', { count: act.length, cards: SEO.photoFirst(act) });
@@ -699,11 +772,10 @@ export default {
       headers['x-robots-tag'] = 'noindex';
     }
 
-    const { pre, script, mid, between, after } = sh.parts;
+    const { pre, between, after } = sh.parts;
     const { head, tail } = writeHead(pre, meta, extraHead);
-    let js = opInline ? script.replace(OPS_MARK, () => opInline) : script;
-    if (guideInline) js = js.replace(GUIDE_MARK, () => guideInline);
-    const html = head + mid + tail + between + `<div id="root">${body || ''}</div>\n` + js + after;
+    const pageData = [opInline && `window.__HK_OPS=[${opInline}]`, guideInline && `window.__HK_GUIDE={${guideInline}}`].filter(Boolean).join(';');
+    const html = head + sh.css + tail + between + `<div id="root">${body || ''}</div>\n` + (pageData ? `<script>${pageData}</script>\n` : '') + sh.scripts + after;
     return htmlResponse(request, html, status, headers);
   },
 };

@@ -278,3 +278,40 @@ listing issues: `no-photos`, `few-photos`, `hero-flagged`), `records.json` (curr
   list them in `photo-report.txt` in your output folder only.
 - `photo-report.txt`: per listing, one line: verdict and why. Plus anything that needs the owner (e.g. a photo you
   suspect is not theirs but can't confirm).
+
+## 10. Full review (every listing, every page)
+
+A deeper pass than the weekly review. Read section 8 first; the deliverables are the same (`seo-patches.json` for every
+record, `guides.json` for every page, `knowledge-updates.txt`, `held.json`), with these additions. Validate with
+`node scripts/listings/validate-seo.mjs <dir> --full`: 0 errors.
+
+**Extra inputs**
+- `issues.json`: what the content check found for each listing (`slug`) and page (`PAGE key`). Fix each one, or say in
+  `_notes` why it stays (for example the operator publishes no cancellation policy).
+- `price-facts.json`: the real price range for each page, from the listing data. Summaries and price sections must agree
+  with it. If you correct a listing's prices, use the corrected range.
+- `links.json`: every external link we publish for your state, checked this round, with the HTTP status. For links that
+  loaded, `text` is the file holding the page text on the branch `operator-images/linkcheck-1221`.
+
+**Every listing**
+- Open the operator's own site (start from `links.json`, then fetch its prices and trips pages). Set `"_rechecked"` to
+  today's date only if you read their own page or tourism listing this round; otherwise `null`. It becomes the public
+  "Listing checked" date, so it must be true.
+- `seo_title` (30–60 characters, brand not included): business name, the place people search for, and what sets the trip
+  apart if it fits. "Gone Fishing Cairns: Trinity Inlet Barramundi Charters" beats "Gone Fishing Cairns, Cairns".
+- `seo_description` (110–158 characters with the price filled in): what a customer would want to read in a search
+  result: where it leaves from, what you catch, who it suits, one specific thing about this operator. Write `{from}`
+  where the price goes; the site fills in the current one. Vary the structure between listings: no fixed template.
+- Fill gaps the site shows and we lack (cancellation policy, what to bring, seasons, skipper, boat) through
+  `corrections`. Never guess.
+
+**Dates**
+- It is late December 2026. Anything dated 2026 (closures, licence and pass prices, trip calendars) must become the
+  official 2027 date or price, or be rewritten so it doesn't expire ("closed for five days in October and again in
+  November; check the current dates"). A 2026 fact may stay only if it is still true in 2027 and the year matters.
+
+**Pages**
+- Name every operator based at that destination at least once, where it helps the reader.
+- Add something a generic article would not have: which ramp suits which trip, what the tide or wind does to a day, how
+  the operators differ. AI assistants quote specifics.
+- No filler, no hype words, no repeated sentences between a page and its region or state page.

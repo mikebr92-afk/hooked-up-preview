@@ -1067,6 +1067,9 @@ function seasonOf(op, name) {
   return s && s.season ? s.season : '';
 }
 
+// Alt text for a listing card photo.
+export const cardAlt = (c) => `${c.name}${/charter|fishing/i.test(c.name) ? '' : ' fishing charter'}, ${c.location}`;
+
 // Descriptive alt text for gallery photos: "Saltwater Playground Co. fishing charter, Hervey Bay — photo 2".
 export function photoAlt(op, i = 0, cards) {
   const p = charterPlace(op, cards);
@@ -1195,7 +1198,11 @@ export function charterMeta(op, cards) {
     .map(([f, k, w]) => mk(f, sn(k), w)).find((d) => d.length <= 160) || mk('', 0, false);
   const tail = ' Compare trips and enquire direct.';
   if ((desc + tail).length <= 160) desc += tail;
-  if (op.seo_description && op.seo_description.length <= 160) desc = op.seo_description;
+  // Hand-written description. "{from}" is filled with the live cheapest price so it can't go stale.
+  if (op.seo_description && (ct || !op.seo_description.includes('{from}'))) {
+    const own = op.seo_description.replace('{from}', ct ? `${money(ct.price)} ${unitText(ct.price_model)}` : '');
+    if (own.length <= 165) desc = own;
+  }
 
   const path = '/charters/' + op.slug;
   const url = SITE + path;

@@ -20,7 +20,7 @@ const cardBySlug = new Map(cards.map((c) => [c.slug, c]));
 
 const log = { patched: [], corrected: {}, flagged: [], missing: [], guides: [] };
 const guides = fs.existsSync(guidesPath) ? JSON.parse(fs.readFileSync(guidesPath, 'utf8')) : {};
-const SEO_FIELDS = ['lead', 'highlights', 'areas_fished', 'same_as', 'search_keywords'];
+const SEO_FIELDS = ['lead', 'highlights', 'areas_fished', 'same_as', 'search_keywords', 'seo_title', 'seo_description'];
 // Fields an agent may correct (anything else is ignored and reported).
 const CORRECTABLE = new Set(['name', 'description', 'primary_location', 'departure_address', 'latitude', 'longitude', 'primary_species', 'all_species',
   'species_tags', 'trip_type_tags', 'experience_tags', 'trips', 'boat_name', 'boat_type', 'boat_length_m', 'max_capacity', 'comfortable_capacity',
@@ -66,6 +66,10 @@ for (const g of fs.readdirSync(DIR).filter((d) => patchFiles(d).length)) {
     if (!op) { log.missing.push(p.slug); continue; }
     if (p._flag) { log.flagged.push(`${p.slug}: ${p._flag} — ${p._notes || ''}`); if (p._flag === 'closed?') continue; }
     for (const k of SEO_FIELDS) if (p[k] != null && !(Array.isArray(p[k]) && !p[k].length)) op[k] = p[k];
+    // an explicit empty same_as clears it (e.g. dropping a booking-platform link)
+    if (Array.isArray(p.same_as) && !p.same_as.length) delete op.same_as;
+    // the "checked" date moves only when the agent opened the operator's own site or tourism listing this round
+    if (/^\d{4}-\d{2}-\d{2}$/.test(p._rechecked || '')) op.verified_at = p._rechecked;
     if (Array.isArray(p.faqs) && p.faqs.length) op.faqs = p.faqs.filter((f) => f.q && f.a).map((f) => ({ q: f.q, a: f.a }));
     const corr = p.corrections || {};
     const applied = [];

@@ -22,6 +22,8 @@ const pp = path.join(dir, 'seo-patches.json');
 const patches = fs.existsSync(pp) ? JSON.parse(fs.readFileSync(pp, 'utf8')) : [];
 if (!Array.isArray(patches)) E('seo-patches.json', 'must be an array');
 const seen = new Set();
+const titles = new Map();
+const FULL = process.argv.includes('--full'); // full review rounds also need seo_title, seo_description and _rechecked
 for (const p of patches) {
   const s = p.slug || '(no slug)';
   if (!recBySlug.has(p.slug)) { E(s, 'slug not in records.json'); continue; }
@@ -61,6 +63,19 @@ for (const p of patches) {
     }
   }
   if (!Array.isArray(p._sources) || !p._sources.length) E(s, '_sources required');
+  if (p.seo_title != null) {
+    if (p.seo_title.length < 30 || p.seo_title.length > 60) E(s, `seo_title is ${p.seo_title.length} characters (30–60, without the brand)`);
+    if (VAGUE.test(p.seo_title)) E(s, 'seo_title has a vague/unprovable word');
+    if (titles.has(p.seo_title)) E(s, `seo_title duplicates ${titles.get(p.seo_title)}`); titles.set(p.seo_title, s);
+  } else if (FULL) E(s, 'seo_title required');
+  if (p.seo_description != null) {
+    const n = p.seo_description.replace('{from}', '$1,000 per person').length;
+    if (n < 110 || n > 158) E(s, `seo_description is ${n} characters with the price filled in (110–158)`);
+    if (/\$\d/.test(p.seo_description)) E(s, 'seo_description: write {from} instead of a price, so it stays current');
+    if (p.seo_description.includes('{from}') && !(p.corrections?.trips || r.trips || []).some((t) => t.price > 0)) E(s, 'seo_description uses {from} but no trip has a price');
+    if (VAGUE.test(p.seo_description)) E(s, 'seo_description has a vague/unprovable word');
+  } else if (FULL) E(s, 'seo_description required');
+  if (FULL && !('_rechecked' in p)) E(s, '_rechecked required: the date you opened the operator\'s own page this round, or null if it would not load');
 }
 for (const r of records) if (!seen.has(r.slug)) E(r.slug, 'missing patch');
 
@@ -88,6 +103,8 @@ for (const h of hotspots) {
   }
   if (g.intro && (!Array.isArray(g.intro) || g.intro.length > 3)) E(h.key, 'intro must be an array of 1–3 paragraphs');
   if (g.season && words(g.season) > 70) E(h.key, 'season too long');
+  if (FULL) for (const t of [...(g.sections || []).flatMap((x) => [...(x.p || []), ...(x.items || []).flat()]), ...(g.faq || []).flat(), ...(g.intro || []), g.season || '', g.summary || ''])
+    if (/\b2026\b/.test(t)) W(h.key, `still mentions 2026: "${t.match(/.{0,50}\b2026\b.{0,30}/)[0]}"`);
   if (!Array.isArray(g.sources) || !g.sources.length) E(h.key, 'sources required');
   else if (g.sources.some((u) => typeof u !== 'string' || !/^https?:\/\//.test(u))) W(h.key, 'sources should be page URLs (non-URLs are dropped when published)');
 }
