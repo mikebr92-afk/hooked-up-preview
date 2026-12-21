@@ -1,0 +1,50 @@
+{
+  "slug": "f7-retry",
+  "request_hash": "7e4193137996",
+  "collected_at": "2026-12-21T22:32:03.706Z",
+  "pages_fetched": [
+    "https://reelteaserfishingadventures.com/charter-prices-3/",
+    "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+    "https://www.bluehorizoncharters.com.au/terms-conditions/",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCzV01nBE0L2cmero4x2utyA",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCYV0-qE8d2W3074xzMCb3ow",
+    "https://www.kuribaysportfishingtours.com.au/photo-gallery/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://reelteaserfishingadventures.com/charter-prices-3/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+      "bytes": 172372
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/terms-conditions/",
+      "bytes": 158882
+    },
+    {
+      "page": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzV01nBE0L2cmero4x2utyA",
+      "status": 200,
+      "final_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzV01nBE0L2cmero4x2utyA",
+      "bytes": 28649
+    },
+    {
+      "page": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYV0-qE8d2W3074xzMCb3ow",
+      "status": 200,
+      "final_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYV0-qE8d2W3074xzMCb3ow",
+      "bytes": 17701
+    },
+    {
+      "page": "https://www.kuribaysportfishingtours.com.au/photo-gallery/",
+      "status": 200,
+      "final_url": "https://www.kuribaysportfishingtours.com.au/photo-gallery/",
+      "bytes": 16780
+    }
+  ]
+}
