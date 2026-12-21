@@ -226,12 +226,12 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `tropical-sportfisher-cairns` — Tropical Sportfisher · Cairns · https://www.tropicalsportfisher.com/ · checked 2026-12-21
 
 ### Gold Coast (`gold-coast`) — 6 listings, page live
-- `beachcomber-charters-gold-coast` — Beachcomber Charters · Runaway Bay, Gold Coast · https://www.beachcombercharters.com.au/ · checked 2026-12-10
+- `beachcomber-charters-gold-coast` — Beachcomber Charters · Runaway Bay, Gold Coast · https://www.beachcombercharters.com.au/ · checked 2026-12-21
 - `bks-gold-coast-fishing-charters` — BKs Gold Coast Fishing Charters · Runaway Bay, Gold Coast · https://bksfishing.com.au/ · checked 2026-10-29
-- `fish-the-deep-charters` — Fish The Deep Charters · Main Beach, Gold Coast · https://www.fishthedeep.com/ · checked 2026-10-29
-- `hooker-1-fishing-charters-gold-coast` — Hooker 1 Fishing Charters · Main Beach, Gold Coast · https://goldcoastfishingtrips.net.au/ · checked 2026-10-29
-- `paradise-fishing-charters-gold-coast` — Paradise Fishing Charters · Main Beach, Gold Coast · https://paradisefishingcharters.com.au/ · checked 2026-12-10
-- `wild-thing-fishing-charters-gold-coast` — Wild Thing Fishing Charters · Southport, Gold Coast · https://wildthingfishingcharters.com.au/ · checked 2026-12-10
+- `fish-the-deep-charters` — Fish The Deep Charters · Main Beach, Gold Coast · https://www.fishthedeep.com/ · checked 2026-12-21
+- `hooker-1-fishing-charters-gold-coast` — Hooker 1 Fishing Charters · Main Beach, Gold Coast · https://goldcoastfishingtrips.net.au/ · checked 2026-12-21
+- `paradise-fishing-charters-gold-coast` — Paradise Fishing Charters · Main Beach, Gold Coast · https://paradisefishingcharters.com.au/ · checked 2026-12-21
+- `wild-thing-fishing-charters-gold-coast` — Wild Thing Fishing Charters · Southport, Gold Coast · https://wildthingfishingcharters.com.au/ · checked 2026-12-21
 
 ### Port Douglas (`port-douglas`) — 5 listings, page live
 - `akula-sportfishing-port-douglas` — Akula Sportfishing · Port Douglas · https://akulasportfishing.com.au/ · checked 2026-12-21
@@ -248,16 +248,16 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `whitsunday-fishing-charters` — Whitsunday Fishing Charters · Airlie Beach, Whitsundays · https://www.whitsundayfishingcharters.com.au/ · checked 2026-12-21
 
 ### Brisbane & Moreton Bay (`brisbane`) — 4 listings, page live
-- `brisbane-fishing-tour` — Brisbane Fishing Tour · Manly, Brisbane & Moreton Bay · https://www.brisbanefishingtour.com.au/ · checked 2026-10-29
-- `fish-moreton` — Fish Moreton · Sandstone Point, Brisbane & Moreton Bay · https://www.fishmoreton.com.au/ · checked 2026-10-29
-- `frenzy-charters-brisbane` — Frenzy Charters · Manly, Brisbane & Moreton Bay · https://www.frenzycharters.com.au/ · checked 2026-10-29
-- `moreton-island-fishing-charters` — Moreton Island Fishing Charters · Manly, Brisbane & Moreton Bay · https://moretonislandfishingcharters.com.au/ · checked 2026-10-29
+- `brisbane-fishing-tour` — Brisbane Fishing Tour · Manly, Brisbane & Moreton Bay · https://www.brisbanefishingtour.com.au/ · checked 2026-12-21
+- `fish-moreton` — Fish Moreton · Sandstone Point, Brisbane & Moreton Bay · https://www.fishmoreton.com.au/ · checked 2026-12-21
+- `frenzy-charters-brisbane` — Frenzy Charters · Manly, Brisbane & Moreton Bay · https://www.frenzycharters.com.au/ · checked 2026-12-21
+- `moreton-island-fishing-charters` — Moreton Island Fishing Charters · Manly, Brisbane & Moreton Bay · https://moretonislandfishingcharters.com.au/ · checked 2026-12-21
 
 ### Sunshine Coast (`sunshine-coast`) — 4 listings, page live
-- `deep-sea-fishing-co-noosa` — Deep Sea Fishing Co. Noosa · Tewantin, Sunshine Coast · https://www.deepseafishingco.com.au/ · checked 2026-10-29
-- `noosa-bluewater-charters` — Noosa Bluewater Charters · Noosaville, Sunshine Coast · https://noosabluefishing.com.au/ · checked 2026-10-29
-- `saltys-fishing-charters-caloundra` — Salty's Fishing Charters · Caloundra, Sunshine Coast · https://saltyfishingcharters.com.au/ · checked 2026-10-29
-- `what-a-catch-deep-sea-fishing` — What A Catch Deep Sea Fishing · Mooloolaba, Sunshine Coast · https://whatacatchfishing.com.au/ · checked 2026-10-29
+- `deep-sea-fishing-co-noosa` — Deep Sea Fishing Co. Noosa · Tewantin, Sunshine Coast · https://www.deepseafishingco.com.au/ · checked 2026-12-21
+- `noosa-bluewater-charters` — Noosa Bluewater Charters · Noosaville, Sunshine Coast · https://noosabluefishing.com.au/ · checked 2026-12-21
+- `saltys-fishing-charters-caloundra` — Salty's Fishing Charters · Caloundra, Sunshine Coast · https://saltyfishingcharters.com.au/ · checked 2026-12-21
+- `what-a-catch-deep-sea-fishing` — What A Catch Deep Sea Fishing · Mooloolaba, Sunshine Coast · https://whatacatchfishing.com.au/ · checked 2026-12-21
 
 ### Gladstone (`gladstone`) — 3 listings, page live
 - `eastern-voyager-gladstone` — Eastern Voyager · Gladstone · https://easternvoyager.com.au/ · checked 2026-10-29
@@ -275,16 +275,16 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `magnetic-island-fishing-charters` — Magnetic Island Fishing Charters · Horseshoe Bay, Townsville · https://www.magneticislandfishingcharters.com.au/ · checked 2026-12-21
 
 ### Bundaberg (`bundaberg`) — 2 listings, page live
-- `bundaberg-river-fishing-charters` — Bundaberg River Fishing Charters · Burnett Heads, Bundaberg · https://bundabergriverfishing.com.au/ · checked 2026-10-29
-- `truansea-charters-bundaberg` — Truansea Charters · Burnett Heads, Bundaberg · https://truansea.com.au/ · checked 2026-10-29
+- `bundaberg-river-fishing-charters` — Bundaberg River Fishing Charters · Burnett Heads, Bundaberg · https://bundabergriverfishing.com.au/ · checked 2026-12-21
+- `truansea-charters-bundaberg` — Truansea Charters · Burnett Heads, Bundaberg · https://truansea.com.au/ · checked 2026-12-21
 
 ### Daintree (`daintree`) — 2 listings, page live
 - `daintree-river-fishing-david-patterson` — Daintree River Fishing and Photography Tours · Lower Daintree, Daintree · https://daintreefishing.com.au/ · checked 2026-12-21
 - `sublime-sportfishing-adventures` — Sublime Sportfishing Adventures · Lower Daintree, Daintree · https://www.sublimesportfishing.com.au/ · checked 2026-12-21
 
 ### Hervey Bay & K'gari (`hervey-bay`) — 2 listings, page live
-- `hervey-bay-fly-and-sportfishing` — Hervey Bay Fly and Sportfishing · Urangan, Hervey Bay & K'gari · https://herveybaysportfishing.com.au/ · checked 2026-10-29
-- `saltwater-playground-hervey-bay` — Saltwater Playground Co. · Urangan, Hervey Bay & K'gari · https://www.saltwaterplayground.com.au/ · checked 2026-10-29
+- `hervey-bay-fly-and-sportfishing` — Hervey Bay Fly and Sportfishing · Urangan, Hervey Bay & K'gari · https://herveybaysportfishing.com.au/ · checked 2026-12-21
+- `saltwater-playground-hervey-bay` — Saltwater Playground Co. · Urangan, Hervey Bay & K'gari · https://www.saltwaterplayground.com.au/ · checked 2026-12-21
 
 ### Karumba & the Gulf (`karumba`) — 2 listings, page live
 - `carpentaria-barra-sport-fishing-charters` — Carpentaria Barra & Sport Fishing Charters · Karumba · https://www.carpentariabarra.com.au/ · checked 2026-12-21
@@ -295,18 +295,18 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `mackay-fly-sportfishing` — Mackay Fly & Sportfishing · Seaforth, Mackay · https://www.mackaysportfishing.com.au/ · checked 2026-12-21
 
 ### Rainbow Beach & Tin Can Bay (`rainbow-beach`) — 2 listings, page live
-- `keely-rose-fishing-charters` — Keely Rose Fishing Charters · Rainbow Beach · https://keelyrosefishingcharters.com.au/ · checked 2026-10-29
-- `rainbow-beach-fishing-charters` — Rainbow Beach Fishing Charters · Tin Can Bay · https://www.rainbowbeachfishing.com/ · checked 2026-10-29
+- `keely-rose-fishing-charters` — Keely Rose Fishing Charters · Rainbow Beach · https://keelyrosefishingcharters.com.au/ · checked 2026-12-21
+- `rainbow-beach-fishing-charters` — Rainbow Beach Fishing Charters · Tin Can Bay · https://www.rainbowbeachfishing.com/ · checked 2026-12-21
 
 ### Weipa & Cape York (`weipa`) — 2 listings, page live
 - `far-north-fishing-weipa` — Far North Fishing Weipa · Weipa · https://www.farnorthfishingweipa.com.au/ · checked 2026-12-21
 - `fishs-fly-sportfishing-weipa` — Flux Fly Fishing · Weipa · https://www.fluxflyfishing.com/ · checked 2026-12-21
 
 ### Yeppoon & Capricorn Coast (`yeppoon`) — 2 listings, page live
-- `double-threat-charters-yeppoon` — Double Threat Charters Yeppoon · Rosslyn Bay, Yeppoon & Capricorn Coast · https://www.doublethreatchartersyeppoon.com.au/ · checked 2026-10-29
-- `kanimbla-charters-yeppoon` — Kanimbla Charters · Rosslyn Bay, Yeppoon & Capricorn Coast · https://www.kanimblacharters.net.au/ · checked 2026-10-29
+- `double-threat-charters-yeppoon` — Double Threat Charters Yeppoon · Rosslyn Bay, Yeppoon & Capricorn Coast · https://www.doublethreatchartersyeppoon.com.au/ · checked 2026-12-21
+- `kanimbla-charters-yeppoon` — Kanimbla Charters · Rosslyn Bay, Yeppoon & Capricorn Coast · https://www.kanimblacharters.net.au/ · checked 2026-12-21
 
 ### Agnes Water & 1770 (`agnes-water`) — 1 listing, page live
-- `hooked-on-1770-agnes-water` — Hooked On 1770 · Town of 1770, Agnes Water & 1770 · https://www.1770tours.com/ · checked 2026-10-29
+- `hooked-on-1770-agnes-water` — Hooked On 1770 · Town of 1770, Agnes Water & 1770 · https://www.1770tours.com/ · checked 2026-12-21
 
 <!-- AUTO:listings:end -->

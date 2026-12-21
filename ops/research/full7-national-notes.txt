@@ -1,0 +1,49 @@
+NATIONAL SPECIES AND TRIP-STYLE PAGES: NOTES FOR THE OWNER
+Checked 21-22 December. Deliverable: species-pages.json (17 pages).
+
+1. LISTING DATA THAT LOOKS WRONG (please check; not changed by me)
+- Offshore Boats (Darwin), "Shady Camp Run-Off Mothership Private Charter (3-5 days)": our data says $1,100 per person for the
+  trip. Its own page says "From $1,100 per person, per day". The new pages don't quote this price.
+- Diver's Fishing Charters Hobart, private charter: the Hobart and Tasmania guides say "advertised from $800". Its site says
+  "$800 per hour (3 hours minimum)", so at least $2,400. The new pages don't quote it, but those guides need correcting.
+- I'm Hooked Fishing Charters: minimum age in the bays is 5 on one page of its site and 6 in its FAQ. I used 6, as our listing does.
+
+2. OFFICIAL SOURCES I COULD NOT RE-READ THIS ROUND
+These sites refused or timed out on the fetch pipeline. I did not try to get around the blocks. Facts from them come from our existing
+guides, which cite the same pages:
+- NSW DPI (all pages), Victorian Fisheries Authority (all pages), NT Government fishing pages, Queensland DPI closed-seasons page:
+  blocked by bot protection.
+- GBRMPA (reef tax, zoning): timed out.
+Re-read and confirmed this round: qld.gov.au size and possession limits, qld.gov.au responsible fishing and dam permits, IFS Tasmania
+seasons and licences, Fishing Tasmania tuna and bag limits, DPIRD WA limits and charter pages, healthdirect, Tuna Champions,
+Australian Museum (Murray cod).
+
+3. DATES TO CHECK BY HAND BEFORE OR SOON AFTER PUBLISHING
+- 2027 coral reef fish closures, 26-30 October and 25-29 November. The southern Queensland guides state them as fixed; the
+  northern ones call them "indicative". Used on reef-fishing and coral-trout.
+- Northern Spanish mackerel closures (north of 22 degrees S): I found no 2027 dates, so the page says two three-week closures in
+  October and November and sends readers to the DPI page. Add the dates when published.
+- Gulf barramundi closure: only the start date (7 October) is in our sources. The end date is not stated on the page.
+- Tasmanian trout: "next season opens 7 August 2027" is worked out from the IFS rule (first Saturday in August). It isn't a
+  published date yet.
+- Reef tax of $9 from 1 April 2027: from our Cairns guide.
+- WA West Coast demersal closure "until spring 2027": from our WA guides. The DPIRD page I read confirms the metro charter closure but
+  gives no end date for charters.
+
+4. DELIBERATE GAPS
+- Ciguatera (a fish-poisoning risk with large tropical reef fish and mackerel) belongs on the coral-trout and spanish-mackerel pages.
+  I couldn't load an official page, so nothing is said. Worth adding with a health department source.
+- Kingfish limits for NSW and Victoria, NT and WA mackerel limits, and Victoria's bluefin limit aren't given. Readers are told to check.
+- Children's lifejacket law isn't covered, because the AMSA, NSW and MSQ pages didn't load. The page uses operators' own rules.
+
+5. THINGS TO KNOW ABOUT THE COPY
+- Prices are ranges across our current listings, or that operator's own listed price. Recheck them when listing prices change.
+- Some advice is our own judgement, not a sourced fact (for example "two to four hours for under-eights", practise casting before a
+  GT trip, what to pack). Change it if you disagree.
+- Pages point to each other in words ("our marlin page"): game-fishing and marlin; deep-sea-fishing, reef-fishing and game-fishing;
+  family-fishing and estuary-fishing; fly-fishing and trout; reef-fishing and multi-day. The site could turn these into links.
+- The Tasmanian trout licence exception (guided clients need one) is in the "What you pay" section, because the automatic licence FAQ is
+  the site's. Check that the automatic answer on trout, fly-fishing and murray-cod doesn't say charter guests never need a licence.
+- murray-cod has only two listings, and they fish differently (lures at Yarrawonga, fly only near Mansfield), so both are described.
+- Operators not named on any page include some with no published prices or thin detail; nobody was left out on purpose.
+- giant-trevally has h1 "Giant Trevally (GT) Fishing Charters" because people search both forms.

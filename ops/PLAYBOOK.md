@@ -315,3 +315,12 @@ record, `guides.json` for every page, `knowledge-updates.txt`, `held.json`), wit
 - Add something a generic article would not have: which ramp suits which trip, what the tide or wind does to a day, how
   the operators differ. AI assistants quote specifics.
 - No filler, no hype words, no repeated sentences between a page and its region or state page.
+
+## 11. National species and trip-style pages
+
+17 pages such as `/fishing-charters/marlin` and `/fishing-charters/family-fishing`.
+
+- The source file is `ops/species-pages.json`. Edit it, then run `node scripts/listings/apply_species.mjs ops/species-pages.json <YYYY-MM-DD>`.
+- `desc` (110–158 characters) and `cost` are hand-written. Prices must be for that kind of trip, not each operator's cheapest trip.
+- After a price change in a state round, check the operators named on these pages.
+- To add a page, add its matching rule to `MATCH` in the script first.

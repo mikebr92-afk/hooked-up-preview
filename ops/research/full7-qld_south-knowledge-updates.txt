@@ -1,0 +1,68 @@
+QLD SOUTH - ROUND 7 FULL REVIEW: KNOWLEDGE UPDATES (checked 2026-12-21)
+For ops/states/qld.md. Research text is on branch operator-images/state-qld-south-full7 under research/f7*/ and on linkcheck-1221.
+
+COULD NOT CHECK THIS ROUND
+- Eastern Voyager, BKs Gold Coast, MV Mikat and Night Crossing: their sites (same type of hosting) refused or bot-challenged every request in
+  three pipeline runs and the link check. _rechecked is null for all four. Eastern Voyager and BKs keep their 8 Nov 2026 facts.
+- BKs prices: search snippets of its Rezdy store show a shared half day "from $160" and whole boat from $1,600 or $2,100. Undated, maybe
+  low-season. We keep $200. OWNER: confirm with BKs [phone redacted]).
+- Rezdy booking stores block the pipeline, so Fish Moreton's shared trip prices are still missing.
+- Salty's and Hervey Bay Fly's cancellation terms are PDFs the pipeline can't read.
+- DPI, MSQ and GBRMPA pages block the pipeline. Closure dates came from the Queensland legislation site and Business Queensland instead;
+  the reef charge (EMC) came from a search result quoting the GBRMPA page, which could not be opened.
+
+PRICE AND TERMS CHANGES (corrected in seo-patches.json)
+- Truansea: full day $400 -> $450, half-day reef $250 -> $275, private $2,400 -> $2,700. CASH ONLY since 1 Oct 2026. River still $700.
+- Saltwater Playground: half day now $1,000/$700/$600 (1/2/3 anglers), full day $1,200/$800/$670; Breaksea unchanged; max 3 anglers (was 5).
+- Deep Sea Fishing Co. Noosa: $245/$295/$345 -> $260/$315/$365.
+- Noosa Bluewater: shared $245/$295/$345 -> $260/$315/$365; private $2,695/$3,245/$3,795 -> $2,860/$3,465/$4,015. Kids 6+.
+- What A Catch: $245/$295/$360 -> $260/$315/$365; the $450 12-hour trip is no longer priced on its trips page.
+- Salty's: 4-hour trip is now "Estuary & Coffee Rock" at $175/$155/$165 (was $109/$69/$89); 7 hours $290 -> $300; child fares up.
+- Rainbow Beach Fishing Charters: private $3,800 -> $4,000; deposits now $50 / $500.
+- Unchanged: Hooked On 1770, Brisbane Fishing Tour, Frenzy, Moreton Island FC, Bundaberg River, Beachcomber, Fish The Deep, Hooker 1,
+  Paradise, Wild Thing, Hervey Bay Fly, Keely Rose, Double Threat.
+- Cancellation terms filled or corrected for: Brisbane Fishing Tour, Fish Moreton, Beachcomber, BKs, Fish The Deep, Hooker 1, Saltwater
+  Playground, Keely Rose, Rainbow Beach FC, Deep Sea Fishing Co., What A Catch.
+- Still no published cancellation policy: Truansea, Wild Thing, Night Crossing, Kanimbla.
+
+HOOKED ON 1770
+- Trading, $450 / $320. The calendar shows NO open day from January to the end of April 2027 ("Not open yet"), and 25-29 Dec 2026
+  "Unavailable". The "requests open to 28 February 2027" line has gone; an old month page says 31 March 2027. The operator's advice is now to
+  register for free trip alerts, so the listing and guide say that. Contacts: Damian and Mel Robeck.
+- The Agnes Water FAQ "Are fishing charters running at 1770 this summer?" carries a dated check. RE-CHECK IN FEBRUARY 2027.
+- Round Hill marine rescue is now Marine Rescue Queensland (unit established 5 Aug 2025); VMR wording and phone removed from the guide.
+
+STALE LIVEABOARDS: FOURTH ROUND, NO 2025-26 EVIDENCE
+- Night Crossing [phone redacted], MV Mikat [phone redacted], Kanimbla [phone redacted]. None shows proof of closure, but all are below the listing
+  standard. RECOMMENDATION: one phone call each, then move to held if unconfirmed. The guides already tell readers to confirm these boats
+  are running. If all three go, Gladstone has 1 listing (Eastern Voyager) and Yeppoon 1 (Double Threat); the Gladstone, Yeppoon, Southern
+  GBR and Queensland guides name them and need a small edit.
+
+NEW LEADS (held.json)
+- MV James Cook (1770 Marina, 45 ft, 10 passengers, bunks). Gladstone Fishing Charters and Eco Tours (11-hour Bunker Group days, 4 anglers).
+  Both known only from undated visitor-centre listings with no phone. The visitor centres are the quickest route to a number.
+
+RULES AND OFFICIAL SOURCES
+- Coral reef fin fish closures are set in law to 2033 (https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189):
+  2027 26-30 Oct, 25-29 Nov; 2028 15-19 Oct, 13-17 Nov; 2029 5-9 Oct, 3-7 Nov; 2030 24-28 Oct, 22-26 Nov. North of latitude 24 50' S.
+- Northern Spanish mackerel (https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170): 2027 26 Oct-16 Nov, 25 Nov-16 Dec;
+  2028 15 Oct-5 Nov, 13 Nov-4 Dec. Useful for the QLD north agent.
+- Southern Spanish mackerel: 1-21 Feb and 1-21 Mar every year, south of latitude 22 S, confirmed on Business Queensland. Spanish mackerel
+  can't be taken in Platypus Bay at all (ciguatera).
+- Spanish mackerel boat limit rose from two to four in January 2026; licensed charters have no boat limit, just one per person.
+- Reef charge (EMC): $8.50 per full day, $9.00 from 1 April 2027.
+- Barramundi: east coast 1 Nov-31 Jan, Gulf 7 Oct-31 Jan (tackle-shop copy of the DPI list; the DPI page itself blocks the pipeline).
+
+LINKS
+- Double Threat's queensland.com listing is a 404: removed from same_as. Tripadvisor links return 403 to bots only.
+- Broken-looking but fine: DPI, MSQ and GBRMPA pages (bot protection).
+
+OWNER CHECKS
+- Frenzy still has no photos and Hooked On 1770 has one; ask both operators for images.
+- Fish The Deep's own pages disagree on game season (Nov-Feb vs 1 Dec-30 Apr); Hooker 1's disagree on cancellation (48 hours vs 7 days).
+- Wild Thing: "Shark Cat" removed from the description because its own site doesn't say it.
+- Kanimbla has a true "checked" date because its site was read; consider whether to show it on a business with no recent evidence.
+- Queensland page price bands include northern operators' prices from data/operators.json, not re-checked by this agent. Re-align them if
+  the north agent changes prices this round.
+
+SEARCH BUDGET: 16 of 25 WebSearches used.

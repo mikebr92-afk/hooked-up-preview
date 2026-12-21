@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Night Crossing Fishing Adventures (currently listed)",
+  "slug": "night-crossing-fishing-adventures-gladstone",
+  "hotspot": "gladstone",
+  "recommendation": "Move to held unless one call confirms trips",
+  "found": "No dated 2025-26 evidence for the fourth round. Its site answered every request this round with a bot challenge, so it could not be read. When last readable (8 Nov 2026) it said 'Fully booked 2023, book 2024 / 2025 now', (c) 2016. Two web searches found only an undated PlaySport directory entry. No sign of a sale or closure either. Its phone is the number Eastern Voyager publishes.",
+  "sources": [
+   "https://nightcrossing.com.au/",
+   "https://playsport.com/mvnightcrossing_ag_0e98db1e",
+   "https://www.smarterfishingcharters.com.au/charters/details/326"
+  ],
+  "next_step": "Ask Eastern Voyager's booking line whether MV Night Crossing still runs Swains trips.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "MV Mikat Charters (currently listed)",
+  "slug": "mv-mikat-charters-gladstone",
+  "hotspot": "gladstone",
+  "recommendation": "Move to held unless one call confirms trips",
+  "found": "No dated 2025-26 evidence for the fourth round. Site blocked by a bot challenge this round; newest dated item in any earlier round is 2024. Two web searches found nothing current. An undated Campendium entry describes 'M.V. Mikat Cruises' as Hervey Bay whale watching, with a different phone ([phone redacted]) and site (mikat.com.au), which may be an earlier business.",
+  "sources": [
+   "https://mikatcharters.com.au/",
+   "https://maps.campendium.com/au/gladstone-qld/sports/m-v-mikat-cruises",
+   "https://www.smarterfishingcharters.com.au/charters/details/97"
+  ],
+  "next_step": "Phone and ask for 2027 trip dates.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "Kanimbla Charters (currently listed)",
+  "slug": "kanimbla-charters-yeppoon",
+  "hotspot": "yeppoon",
+  "recommendation": "Move to held unless one call confirms trips",
+  "found": "Site read in full on 21 Dec 2026. Newest trip report is 14-21 October 2016; the availability page only says to phone; the (c) 2026 footer updates itself. One web search found nothing dated 2025-26.",
+  "sources": [
+   "https://www.kanimblacharters.net.au/trip-reports/",
+   "https://www.kanimblacharters.net.au/availability/"
+  ],
+  "next_step": "Phone and ask for 2027 trip dates.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "Fishing Offshore 1770",
+  "hotspot": "agnes-water",
+  "address": "1770 Marina, 741 Captain Cook Drive, Seventeen Seventy QLD 4677",
+  "found": "Re-read 21 Dec 2026: still only the Queensland Visitor Information Centres (Bookeasy) listing. Half, three-quarter and full days to the Bunker Group on an 8.2 m boat, since 1996, 48-hour cancellation terms. No phone, prices, website or dated content.",
+  "sources": [
+   "https://qica.com.au/tours/town-of-1770-agnes-water/fishing-offshore-1770"
+  ],
+  "next_step": "HIGHEST VALUE: ask the Agnes Water Visitor Information Centre for the operator's number. A second 1770 boat would answer the enquiries Hooked On 1770 can't.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "MV James Cook (Mergard family)",
+  "hotspot": "agnes-water",
+  "address": "1770 Marina, 535 Captain Cook Drive, Seventeen Seventy QLD 4677",
+  "found": "NEW LEAD. Queensland Visitor Information Centres listing: 45 ft steel charter vessel, up to 10 passengers, bunks and meals, fishing, surfing and diving charters in the Bunker Group. Says 'operating for the past 21 years'. Undated, no phone, price or own website found in one search.",
+  "sources": [
+   "https://qica.com.au/town-of-1770-agnes-water/mv-james-cook"
+  ],
+  "next_step": "Ask the same visitor centre whether it still runs fishing charters. It would be 1770's only liveaboard.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "Reef Fishing Charters 1770 (Southern Comfort)",
+  "hotspot": "agnes-water",
+  "address": "1770 Marina",
+  "found": "Unchanged: undated PlaySport directory entry only; boat advertised for sale in 2024. The sale listing blocks the pipeline.",
+  "sources": [
+   "https://playsport.com/reeffishingcharters1770_ag_d2815b29"
+  ],
+  "next_step": "Probably closed. One call would settle it.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "Gladstone Fishing Charters and Eco Tours",
+  "hotspot": "gladstone",
+  "address": "Bryan Jordan Drive, Gladstone QLD 4680",
+  "found": "Page loaded for the first time: 11-hour single-day reef trips to the Capricorn Bunker Group on a Kevlacat 2400 Offshore, four anglers, gear, lunch and drinks supplied. Only the visitor-centre listing; undated, no phone, price or website. Would be Gladstone's only day charter.",
+  "sources": [
+   "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours"
+  ],
+  "next_step": "Ask the Gladstone Visitor Information Centre for contact details and whether it is trading.",
+  "_checked": "2026-12-21"
+ },
+ {
+  "name": "Australiana Charters",
+  "hotspot": "yeppoon",
+  "address": "Rosslyn Bay / Gladstone",
+  "found": "Unchanged: directory listings only for 7-10 day Swains trips, group of up to 14. No working website found.",
+  "sources": [
+   "https://www.yellowpages.com.au/rosslyn-qld/bpp/australiana-charters-581885679"
+  ],
+  "next_step": "Phone; a possible replacement if the stale liveaboards drop out.",
+  "_checked": "2026-12-21"
+ }
+]
