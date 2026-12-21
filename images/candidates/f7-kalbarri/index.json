@@ -1,0 +1,88 @@
+{
+  "slug": "f7-kalbarri",
+  "request_hash": "d3808a27f474",
+  "collected_at": "2026-12-21T22:26:56.014Z",
+  "pages_fetched": [
+    "https://reefwalker.com.au/",
+    "https://www.reefwalker.com.au/",
+    "https://www.kalbarriexplorer.com.au/",
+    "https://kalbarriexplorer.com.au/fishing-charters/",
+    "https://www.kalbarri.org.au/see-do/tours/",
+    "https://www.waholidayguide.com.au/tours-things-to-do-results/reefwalker-ocean-discovery",
+    "https://www.reefwalker.com.au/tours",
+    "https://www.reefwalker.com.au/gallery",
+    "https://www.reefwalker.com.au/faq",
+    "https://www.reefwalker.com.au/contact",
+    "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+    "https://www.waholidayguide.com.au/about-us"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://reefwalker.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.reefwalker.com.au/",
+      "status": 200,
+      "final_url": "https://www.reefwalker.com.au/",
+      "bytes": 238190
+    },
+    {
+      "page": "https://www.kalbarriexplorer.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://kalbarriexplorer.com.au/fishing-charters/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.kalbarri.org.au/see-do/tours/",
+      "status": 404,
+      "final_url": "https://www.kalbarri.org.au/see-do/tours/",
+      "bytes": 66003
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/tours-things-to-do-results/reefwalker-ocean-discovery",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/tours-things-to-do-results/reefwalker-ocean-discovery",
+      "bytes": 445261
+    },
+    {
+      "page": "https://www.reefwalker.com.au/tours",
+      "status": 200,
+      "final_url": "https://www.reefwalker.com.au/tours",
+      "bytes": 219473
+    },
+    {
+      "page": "https://www.reefwalker.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.reefwalker.com.au/gallery",
+      "bytes": 168416
+    },
+    {
+      "page": "https://www.reefwalker.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.reefwalker.com.au/faq",
+      "bytes": 231629
+    },
+    {
+      "page": "https://www.reefwalker.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.reefwalker.com.au/contact",
+      "bytes": 214892
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+      "bytes": 406057
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/about-us",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/about-us",
+      "bytes": 388424
+    }
+  ]
+}

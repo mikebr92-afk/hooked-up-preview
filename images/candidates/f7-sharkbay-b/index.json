@@ -1,0 +1,94 @@
+{
+  "slug": "f7-sharkbay-b",
+  "request_hash": "cf90998f5ccd",
+  "collected_at": "2026-12-21T22:27:10.292Z",
+  "pages_fetched": [
+    "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/",
+    "https://www.facebook.com/people/shark-bay-charters-western-australia/100083553320041",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+    "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+    "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/",
+    "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/trevor@monkeymiahire.com.au",
+    "https://www.dpird.wa.gov.au/about-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/",
+      "bytes": 175463
+    },
+    {
+      "page": "https://www.facebook.com/people/shark-bay-charters-western-australia/100083553320041",
+      "status": 400,
+      "final_url": "https://www.facebook.com/people/shark-bay-charters-western-australia/100083553320041",
+      "bytes": 1557
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "bytes": 134432
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+      "bytes": 166339
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+      "bytes": 175182
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+      "bytes": 178669
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+      "bytes": 164176
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+      "bytes": 174924
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+      "bytes": 212191
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/",
+      "bytes": 163140
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/trevor@monkeymiahire.com.au",
+      "status": 404,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/charters-hire-rent/trevor@monkeymiahire.com.au",
+      "bytes": 153183
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/about-us/",
+      "bytes": 92364
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "f7-demersal",
+  "request_hash": "79701ecc9cd2",
+  "collected_at": "2026-12-21T22:27:20.821Z",
+  "pages_fetched": [
+    "https://www.wa.gov.au/organisation/department-of-primary-industries-and-regional-development/western-australias-demersal-scalefish-reform",
+    "https://www.dpird.wa.gov.au/about-us/demersal-redirect/",
+    "https://recfishwest.org.au/key-issues/state-wide-demersal-scalefish/",
+    "https://recfishwest.org.au/news/demersal-reset-a-more-secure-fishing-future-for-the-fishery-begins-to-take-shape/",
+    "https://www.dpird.wa.gov.au/siteassets/documents/fisheries/demersal/faqs-demersal-management-changes-dec-2025.pdf",
+    "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Committee-to-support-reopening-of-recreational-demersal-fishing--20260217"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.wa.gov.au/organisation/department-of-primary-industries-and-regional-development/western-australias-demersal-scalefish-reform",
+      "status": 200,
+      "final_url": "https://www.wa.gov.au/organisation/department-of-primary-industries-and-regional-development/western-australias-demersal-scalefish-reform",
+      "bytes": 81501
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/about-us/demersal-redirect/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/demersal-scalefish-resources/",
+      "bytes": 100271
+    },
+    {
+      "page": "https://recfishwest.org.au/key-issues/state-wide-demersal-scalefish/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/key-issues/state-wide-demersal-scalefish/",
+      "bytes": 93827
+    },
+    {
+      "page": "https://recfishwest.org.au/news/demersal-reset-a-more-secure-fishing-future-for-the-fishery-begins-to-take-shape/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/news/demersal-reset-a-more-secure-fishing-future-for-the-fishery-begins-to-take-shape/",
+      "bytes": 107603
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/siteassets/documents/fisheries/demersal/faqs-demersal-management-changes-dec-2025.pdf",
+      "status": 404,
+      "final_url": "https://www.dpird.wa.gov.au/siteassets/documents/fisheries/demersal/faqs-demersal-management-changes-dec-2025.pdf",
+      "bytes": 81336
+    },
+    {
+      "page": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Committee-to-support-reopening-of-recreational-demersal-fishing--20260217",
+      "status": 200,
+      "final_url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Committee-to-support-reopening-of-recreational-demersal-fishing--20260217",
+      "bytes": 77305
+    }
+  ]
+}

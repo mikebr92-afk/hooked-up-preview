@@ -1,0 +1,92 @@
+{
+  "slug": "f7-kalbarri2",
+  "request_hash": "8f26d86bc42d",
+  "collected_at": "2026-12-21T22:27:33.326Z",
+  "pages_fetched": [
+    "https://waholidayguide.com.au/kalbarri-rock-lobster-tours-charters",
+    "https://www.kalbarrirocklobstertours.com.au/",
+    "https://recfishwest.org.au/news/new-metro-fads-are-a-go/",
+    "https://www.sharkbayvisit.com.au/operator/blue-horizon-charters/",
+    "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+    "https://www.waholidayguide.com.au/about-us",
+    "https://www.waholidayguide.com.au/wa-info/useful-info/about-wa-holiday-guide",
+    "https://www.waholidayguide.com.au/how-to-book",
+    "https://www.waholidayguide.com.au/western-australia-accommodation/browse-accommodation/western-australia-houseboat",
+    "https://www.waholidayguide.com.au/western-australia-tours-things-to-do",
+    "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/locations-to-see-a-z",
+    "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/wa-gift-card"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://waholidayguide.com.au/kalbarri-rock-lobster-tours-charters",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/coral-coast-tours-things-to-do/kalbarri-tours-things-to-do",
+      "bytes": 417264
+    },
+    {
+      "page": "https://www.kalbarrirocklobstertours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://recfishwest.org.au/news/new-metro-fads-are-a-go/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/news/new-metro-fads-are-a-go/",
+      "bytes": 105826
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/operator/blue-horizon-charters/",
+      "status": 404,
+      "final_url": "https://www.sharkbayvisit.com.au/operator/blue-horizon-charters/",
+      "bytes": 153183
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/wa-info/about-western-australia",
+      "bytes": 406057
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/about-us",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/about-us",
+      "bytes": 388424
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/wa-info/useful-info/about-wa-holiday-guide",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/wa-info/useful-info/about-wa-holiday-guide",
+      "bytes": 405097
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/how-to-book",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/how-to-book",
+      "bytes": 373865
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/western-australia-accommodation/browse-accommodation/western-australia-houseboat",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-accommodation/browse-accommodation/western-australia-houseboat",
+      "bytes": 458660
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do",
+      "bytes": 593576
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/locations-to-see-a-z",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/locations-to-see-a-z",
+      "bytes": 484929
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/wa-gift-card",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/wa-gift-card",
+      "bytes": 374557
+    }
+  ]
+}
