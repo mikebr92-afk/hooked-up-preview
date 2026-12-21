@@ -1,0 +1,200 @@
+{
+  "slug": "f7-tas-fia2",
+  "request_hash": "10a9f8b02d03",
+  "collected_at": "2026-12-21T22:25:49.160Z",
+  "pages_fetched": [
+    "https://www.flindersisland.com.au/flindersislandfishingcharters.html",
+    "https://www.flindersisland.com.au/",
+    "https://www.flindersisland.com.au/flindersislandwalkingtours.html",
+    "https://www.flindersisland.com.au/flindersisland4wdtours.html",
+    "https://www.flindersisland.com.au/aboutflindersisland.html",
+    "https://www.flindersisland.com.au/contact.html"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1920,
+      "height": 900,
+      "original": "1920x900",
+      "source": "https://www.flindersisland.com.au/data1/images/home1.jpg",
+      "page": "https://www.flindersisland.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 1920,
+      "height": 900,
+      "original": "1920x900",
+      "source": "https://www.flindersisland.com.au/data1/images/home2.jpg",
+      "page": "https://www.flindersisland.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1920,
+      "height": 900,
+      "original": "1920x900",
+      "source": "https://www.flindersisland.com.au/data1/images/home3.jpg",
+      "page": "https://www.flindersisland.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1920,
+      "height": 900,
+      "original": "1920x900",
+      "source": "https://www.flindersisland.com.au/data1/images/home4.jpg",
+      "page": "https://www.flindersisland.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1920,
+      "height": 900,
+      "original": "1920x900",
+      "source": "https://www.flindersisland.com.au/data1/images/home5.jpg",
+      "page": "https://www.flindersisland.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1920,
+      "height": 600,
+      "original": "1920x600",
+      "source": "https://www.flindersisland.com.au/images/aboutflinders.jpg",
+      "page": "https://www.flindersisland.com.au/aboutflindersisland.html",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1920,
+      "height": 600,
+      "original": "1920x600",
+      "source": "https://www.flindersisland.com.au/images/contactflinders.jpg",
+      "page": "https://www.flindersisland.com.au/contact.html",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.flindersisland.com.au/flindersislandfishingcharters.html",
+      "status": 200,
+      "final_url": "https://www.flindersisland.com.au/flindersislandfishingcharters.html",
+      "bytes": 8765
+    },
+    {
+      "page": "https://www.flindersisland.com.au/",
+      "status": 200,
+      "final_url": "https://www.flindersisland.com.au/",
+      "bytes": 7967
+    },
+    {
+      "page": "https://www.flindersisland.com.au/flindersislandwalkingtours.html",
+      "status": 404,
+      "final_url": "https://www.flindersisland.com.au/flindersislandwalkingtours.html",
+      "bytes": 355
+    },
+    {
+      "page": "https://www.flindersisland.com.au/flindersisland4wdtours.html",
+      "status": 200,
+      "final_url": "https://www.flindersisland.com.au/flindersisland4wdtours.html",
+      "bytes": 8332
+    },
+    {
+      "page": "https://www.flindersisland.com.au/aboutflindersisland.html",
+      "status": 200,
+      "final_url": "https://www.flindersisland.com.au/aboutflindersisland.html",
+      "bytes": 9182
+    },
+    {
+      "page": "https://www.flindersisland.com.au/contact.html",
+      "status": 200,
+      "final_url": "https://www.flindersisland.com.au/contact.html",
+      "bytes": 8119
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislandfishingcharters.jpg",
+      "error": "too small 1920x250"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislandfishingcharters5.jpg",
+      "error": "too small 400x329"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislandfishingcharters4.jpg",
+      "error": "too small 400x265"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislandfishingcharters3.jpg",
+      "error": "too small 400x265"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislandfishingcharters2.jpg",
+      "error": "too small 400x299"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/contactus.jpg",
+      "error": "too small 200x69"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/fishingcharters.jpg",
+      "error": "too small 400x250"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/walkingtours.jpg",
+      "error": "too small 400x250"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/ecotours.jpg",
+      "error": "too small 400x250"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/qualityassured.jpg",
+      "error": "too small 88x100"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/QTABsmall.jpg",
+      "error": "too small 76x100"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/data1/tooltips/home1.jpg",
+      "error": "too small 102x48"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/data1/tooltips/home2.jpg",
+      "error": "too small 102x48"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/data1/tooltips/home3.jpg",
+      "error": "too small 102x48"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/data1/tooltips/home4.jpg",
+      "error": "too small 102x48"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/data1/tooltips/home5.jpg",
+      "error": "too small 102x48"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/flindersislan4wdtours.jpg",
+      "error": "too small 1920x250"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/4wdtours1.jpg",
+      "error": "too small 400x268"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/4wdflinderstours.jpg",
+      "error": "too small 400x268"
+    },
+    {
+      "image": "https://www.flindersisland.com.au/images/4wdtoursflinders.jpg",
+      "error": "too small 400x299"
+    },
+    {
+      "image": "https://www.snaphost.com/captcha/CaptchaImage.aspx?id=U954PBL5YSED&ImgType=2",
+      "error": "too small 130x41"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "slug": "mayfly-guiding",
+  "request_hash": "a69902d24b7f",
+  "collected_at": "2026-12-21T22:25:22.032Z",
+  "pages_fetched": [
+    "https://www.mayflyguiding.com.au/",
+    "https://www.mayflyguiding.com.au/about",
+    "https://www.mayflyguiding.com.au/packages",
+    "https://www.mayflyguiding.com.au/trip-information",
+    "https://www.mayflyguiding.com.au/contact-us",
+    "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/",
+    "https://www.mayflyguiding.com.au/trip-information-1",
+    "https://www.mayflyguiding.com.au/contactus",
+    "https://www.mayflyguiding.com.au/contact",
+    "https://www.troutguidestasmania.com.au/about-us/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1500,
+      "height": 1500,
+      "original": "1500x1500",
+      "source": "http://static1.squarespace.com/static/672079fbb0f959644b6a02a2/t/672162cd1da9cb08da3691a0/1730241229743/Mayfly+guiding_20241029_093327_0000.png?format=1500w",
+      "page": "https://www.mayflyguiding.com.au/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1333,
+      "height": 2000,
+      "original": "2500x3750",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1333,
+      "height": 2000,
+      "original": "2500x3750",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1600,
+      "height": 2000,
+      "original": "2224x2780",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/about",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1333,
+      "height": 2000,
+      "original": "1365x2048",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/packages",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 2000,
+      "height": 1429,
+      "original": "2560x1829",
+      "source": "https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/1-scaled.jpg",
+      "page": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/",
+      "priority": true
+    },
+    {
+      "file": "c09.webp",
+      "width": 1149,
+      "height": 764,
+      "original": "1149x764",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/trip-information-1",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "2500x1667",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/trip-information-1",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2500x1875",
+      "source": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=2500w",
+      "page": "https://www.mayflyguiding.com.au/contactus",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 689,
+      "height": 517,
+      "original": "689x517",
+      "source": "https://www.troutguidestasmania.com.au/wp-content/uploads/2022/07/Tas-High-Country-2.jpg",
+      "page": "https://www.troutguidestasmania.com.au/about-us/",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.mayflyguiding.com.au/",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/",
+      "bytes": 231084
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/about",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/about",
+      "bytes": 145927
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/packages",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/packages",
+      "bytes": 212037
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/trip-information",
+      "status": 404,
+      "final_url": "https://www.mayflyguiding.com.au/trip-information",
+      "bytes": 182171
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/contact-us",
+      "status": 404,
+      "final_url": "https://www.mayflyguiding.com.au/contact-us",
+      "bytes": 182171
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/",
+      "bytes": 141885
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/trip-information-1",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/trip-information-1",
+      "bytes": 193130
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/contactus",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/contactus",
+      "bytes": 164268
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/contact",
+      "status": 404,
+      "final_url": "https://www.mayflyguiding.com.au/contact",
+      "bytes": 182171
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/about-us/",
+      "bytes": 155560
+    },
+    {
+      "dup": "https://static1.squarespace.com/static/672079fbb0f959644b6a02a2/t/672162cd1da9cb08da3691a0/1730877018226/"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/856e4f60-5d1c-472b-8caf-f0a471b3f419/Mayfly+guiding_20241029_093327_0000.png?format=2500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=2500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/856e4f60-5d1c-472b-8caf-f0a471b3f419/Mayfly+guiding_20241029_093327_0000.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/03ecaf30-78ae-4625-bacb-c5bd5479500a/IMG_3705.JPG?format=1500w"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=100w",
+      "error": "too small 100x100"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=300w",
+      "error": "too small 300x300"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=500w",
+      "error": "too small 500x500"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/3874915e-6e12-48af-8b09-9e94be728577/Mayfly+guiding_20241029_093327_0000.png?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=100w",
+      "error": "too small 100x150"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=300w",
+      "error": "too small 300x450"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=500w",
+      "error": "too small 500x750"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e550cb72-3820-4dc3-9dd1-75a01377db52/IMG_3749.JPG?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/14ec73db-296e-48ad-8df5-4fa850bd9227/IMG_3748.JPG?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=100w",
+      "error": "too small 100x150"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=300w",
+      "error": "too small 300x450"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=500w",
+      "error": "too small 500x750"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/0cc7186b-402e-4e54-8d42-c03653eaf852/IMG_3747.JPG?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=100w",
+      "error": "too small 100x125"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=300w",
+      "error": "too small 300x375"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=500w",
+      "error": "too small 500x625"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/a8e705cb-72f8-452d-98b0-cd9949a36784/IMG_3703.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=100w",
+      "error": "too small 100x151"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=300w",
+      "error": "too small 300x450"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=500w",
+      "error": "too small 500x750"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/c4e260eb-e4a4-4d93-a83d-0c49b0645163/IMG_3704.JPG?format=1500w"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_2560/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/Cropped-Banner-Mayfly-Guiding-1-scaled.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_1563/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/Mayfly-guiding_green.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_1344/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/7.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_2049/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/3-scaled.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_1364/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/4.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_2047/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/5-scaled.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/listing/mayfly-guiding/w_1227/https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/6.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/wp-content/uploads/2022/02/cropped-rect931.png",
+      "error": "too small 512x512"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/wp-content/uploads/2022/02/cropped-rect931-270x270.png",
+      "error": "too small 270x270"
+    },
+    {
+      "dup": "https://www.troutguidestasmania.com.au/wp-content/uploads/2025/08/1.jpg"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=2500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=500w",
+      "error": "too small 500x332"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/d7ba02cf-47e8-4b1e-86be-4b5faad2c4ab/image001.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=100w",
+      "error": "too small 100x56"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=300w",
+      "error": "too small 300x169"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=500w",
+      "error": "too small 500x282"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/e8cecb9a-cfdb-47cb-a158-488dcb056c24/20240218_153541.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=100w",
+      "error": "too small 100x67"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=300w",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=500w",
+      "error": "too small 500x333"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/7573a193-6448-4d53-8d3a-7bf8288c30b1/Untitled-183.jpg?format=1500w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=100w",
+      "error": "too small 100x75"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=300w",
+      "error": "too small 300x225"
+    },
+    {
+      "image": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=500w",
+      "error": "too small 500x375"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=750w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=1000w"
+    },
+    {
+      "dup": "https://images.squarespace-cdn.com/content/v1/672079fbb0f959644b6a02a2/304720dd-a4a1-442b-b7ab-475f52fd149e/20240217_205354.jpg?format=1500w"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/about-us/w_2560/https://www.troutguidestasmania.com.au/wp-content/uploads/2022/03/Currawong-Lakes-Samuel-Shelley-scaled.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/about-us/w_571/https://www.troutguidestasmania.com.au/wp-content/uploads/2022/03/AU1-Noel-Jetson.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/about-us/w_482/https://www.troutguidestasmania.com.au/wp-content/uploads/2022/03/AU2-Ken-Orr.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.troutguidestasmania.com.au/about-us/w_900/https://www.troutguidestasmania.com.au/wp-content/uploads/2022/03/AU-3-Roger-Butler.jpg",
+      "error": "HTTP 404"
+    }
+  ]
+}

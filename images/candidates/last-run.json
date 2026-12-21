@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:22:16.508Z",
+  "finished_at": "2026-12-21T22:26:31.622Z",
   "summary": [
     {
       "slug": "f7-tas-rules",
@@ -43,38 +43,61 @@
     },
     {
       "slug": "f7-tas-zone",
-      "candidates": 13,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "f7-tas-flinders",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "flinders-island-adventures",
-      "candidates": 16,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "rockjaw-tours",
-      "candidates": 16,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "f7-tas-leads2",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-retry",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-flathead2",
-      "candidates": 0,
-      "pages": 5
+      "skipped": true
+    },
+    {
+      "slug": "pauletta-charters",
+      "candidates": 21,
+      "pages": 7
+    },
+    {
+      "slug": "red-tag-trout-tours",
+      "candidates": 16,
+      "pages": 9
+    },
+    {
+      "slug": "mayfly-guiding",
+      "candidates": 12,
+      "pages": 10
+    },
+    {
+      "slug": "f7-tas-rockjaw2",
+      "candidates": 16,
+      "pages": 12
+    },
+    {
+      "slug": "f7-tas-fia2",
+      "candidates": 7,
+      "pages": 6
+    },
+    {
+      "slug": "f7-tas-latitude",
+      "candidates": 12,
+      "pages": 10
     }
   ]
 }

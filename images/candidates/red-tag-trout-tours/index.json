@@ -1,0 +1,222 @@
+{
+  "slug": "red-tag-trout-tours",
+  "request_hash": "33dc4d5ad3bb",
+  "collected_at": "2026-12-21T22:24:43.009Z",
+  "pages_fetched": [
+    "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+    "https://www.redtagtrout.com/",
+    "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/",
+    "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/",
+    "https://www.discovertasmania.com.au/not-really-for-tourists/",
+    "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+    "https://www.discovertasmania.com.au/contact/",
+    "https://www.troutguidestasmania.com.au/about-us/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 800,
+      "height": 600,
+      "original": "800x600",
+      "source": "https://assets.atdw-online.com.au/images/8eb9c36f6bbb1721e17d376bf725af8b.jpeg?rect=577%2C0%2C3456%2C2592&w=800&h=600&q=eyJ0eXBlIjoibGlzdGluZyIsImxpc3RpbmdJZCI6IjU2YjI3NTA1N2I5MzVmYmU3MzBmM2YwNSIsImRpc3RyaWJ1dG9ySWQiOiI1NmIxZWI5MzQ0ZmVjYTNkZjJlMzIwY2MiLCJhcGlrZXlJZCI6IjU2YjFmNjNmMGNmMjEzYWQyMGRlZGZkZiJ9",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1108,
+      "height": 745,
+      "original": "1108x745",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/hobart-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 1180,
+      "height": 794,
+      "original": "1180x794",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/launceston-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1194,
+      "height": 798,
+      "original": "1194x798",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/east-coast-nav-2.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1178,
+      "height": 795,
+      "original": "1178x795",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/north-west-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 1174,
+      "height": 790,
+      "original": "1174x790",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/west-coast-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1106,
+      "height": 746,
+      "original": "1106x746",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/flinders-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1106,
+      "height": 746,
+      "original": "1106x746",
+      "source": "https://www.discovertasmania.com.au/siteassets/regional-nav-images/king-island-nav.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "3330x2221",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/hobart-and-south/136474-2.jpg?resize=_tyIA_PHFkTQc0Gn-LZKjh8aWmNhh2enzRbNNG3YH7Fenurt68LB7cJF7wCLj1SR77GEstDZekpr9q8QS4jXhw",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1109,
+      "original": "3000x1663",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/launceston-and-north/launceston/riverbend-park-and-seaport---ideas-banq.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 2000,
+      "height": 1323,
+      "original": "4183x2767",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/north-west/132412-hero.jpg?resize=Ewv1hj1j6v2vNiidAn587Z2-YT54y4sh3G_HHP4C8ni4wDJastt6hifPrDMvKOC8NE7uYL-6osFlWpKTwnQIYQ",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1125,
+      "original": "3627x2040",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/west-coast/129986-2.jpg?resize=b_9pZkeIafq_pT_XmB8PWsZYcA0TymG1kz9P9LwMYpFjNeeC8flBNeEzqEkceDz1",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 2000,
+      "height": 1335,
+      "original": "3329x2222",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/north-west/128804-2.jpg?resize=YZ7VNjoBU3aCfSSLjvzEG3pxcijpFy9juSehfLWCInzHFfh1E4_OOHfZUWQjFFG6ROzQmWpOx47ctHSTexeSzQ",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "3331x2221",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/west-coast/136118-2.jpg?resize=KatIrl9qP0cNTMFY9Tz2dw9Rbxs2SzdWTnOytkqwTOwZjJ3S_yT4ff868qGMEEWeS6XKGgukMDzhaXQa0_j_xw",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 1334,
+      "original": "3331x2221",
+      "source": "https://www.discovertasmania.com.au/siteassets/experiences-unordinary-stories/wilderness-world-heritage/136566-2.jpg?resize=x2Tx5fSyavfz4GEIIYj41w_iUIsUz4giysJhQSmaNCw3_vLQe_GyyIIcSN2pkfDj-eURCWvd-rBnXpDz_gSVuQ",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "3332x2220",
+      "source": "https://www.discovertasmania.com.au/siteassets/places-to-go/national-parks/maria-island/134289-2.jpg?resize=NW-zePQ9q7fPx1uMUTujss8B_fJsCFZko_FJqICunDzFEt0wl4_7lgY2ecZquJo1jmARQwvi3H-oyh8eLl-tRw",
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "bytes": 318535
+    },
+    {
+      "page": "https://www.redtagtrout.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/red-tag-trout-tours/",
+      "bytes": 140083
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "bytes": 311985
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "bytes": 316725
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "bytes": 294634
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "bytes": 289139
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/contact/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/contact/",
+      "bytes": 292467
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/about-us/",
+      "bytes": 155560
+    },
+    {
+      "dup": "https://assets.atdw-online.com.au/images/8eb9c36f6bbb1721e17d376bf725af8b.jpeg?rect=577%2C0%2C3456%2C2592\\u0026w=800\\u0026h=600\\u0026q=eyJ0eXBlIjoibGlzdGluZyIsImxpc3RpbmdJZCI6IjU2YjI3NTA1N2I5MzVmYmU3MzBmM2YwNSIsImRpc3RyaWJ1dG9ySWQiOiI1NmIxZWI5MzQ0ZmVjYTNkZjJlMzIwY2MiLCJhcGlrZXlJZCI6IjU2YjFmNjNmMGNmMjEzYWQyMGRlZGZkZiJ9"
+    },
+    {
+      "dup": "https://www.discovertasmania.com.au/siteassets/nature-and-wildlife/13-natural-wonders/145658-2.jpg?resize=VN4QVPpVi4eVcq84yg1owVI_q5-57BNyjqKxYrA9xVU7XMP9ZE6stuDtZCIjvZmYMw_KQsUHjZefO3KPdkjJpQ"
+    }
+  ]
+}
