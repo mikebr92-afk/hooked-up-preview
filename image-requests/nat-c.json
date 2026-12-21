@@ -1,0 +1,23 @@
+{
+ "requests": [
+  {
+   "slug": "nat-c",
+   "pages": [
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closures",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/responsible-fishing",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/tinaroo-falls",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations",
+    "https://www.safefood.qld.gov.au/newsroom/avoid-getting-sick-with-ciguatera-fish-poisoning/",
+    "https://www.health.nsw.gov.au/environment/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+    "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+    "https://www.qld.gov.au/health/condition/child-health/poisons/ciguatera-fish-poisoning",
+    "https://conditions.health.qld.gov.au/HealthCondition/condition/14/33/20/ciguatera-fish-poisoning",
+    "https://conditions.health.qld.gov.au/HealthCondition/condition/14/217/20/ciguatera-poisoning"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

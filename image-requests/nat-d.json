@@ -1,0 +1,23 @@
+{
+ "requests": [
+  {
+   "slug": "nat-d",
+   "pages": [
+    "https://tunachampions.com.au/about-tuna/bluefin",
+    "https://tunachampions.com.au/caring-for-your-catch",
+    "https://tunachampions.com.au/ambassador-type/golden-tuna-charter",
+    "https://tunachampions.com.au/about-tuna/longtail",
+    "https://www.amsa.gov.au/safety-navigation/safety-equipment/lifejackets",
+    "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejackets-domestic-commercial-vessels",
+    "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejacket-requirements-domestic-commercial-vessels",
+    "https://www.msq.qld.gov.au/safety/life-jackets",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/lifejackets",
+    "https://rules.fish.wa.gov.au/",
+    "https://www.gbrmpa.gov.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

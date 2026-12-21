@@ -1,0 +1,23 @@
+{
+ "requests": [
+  {
+   "slug": "nat-e",
+   "pages": [
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/access/zoning",
+    "https://www.foodstandards.gov.au/consumer/chemicals/ciguatera",
+    "https://www.foodstandards.gov.au/publications/Pages/Ciguatera.aspx",
+    "https://www.sa.gov.au/topics/boating-and-marine",
+    "https://topwatersportfishing.com.au/",
+    "https://saltwaterplayground.com.au/",
+    "https://www.saltwaterplaygroundco.com.au/",
+    "https://parks.dbca.wa.gov.au/",
+    "https://www.queensland.com/au/en/things-to-do/adventure/fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
