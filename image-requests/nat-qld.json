@@ -1,0 +1,33 @@
+{
+ "requests": [
+  {
+   "slug": "nat-qld-a",
+   "pages": [
+    "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www.gbrmpa.gov.au/know-your-zones",
+    "https://www.gbrmpa.gov.au/access/zoning/interpreting-zones",
+    "https://www2.gbrmpa.gov.au/access/zoning/interpreting-zones"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "nat-qld-b",
+   "pages": [
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+    "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety/ciguatera-fish-poisoning",
+    "https://www.health.qld.gov.au/disease-control/conditions/ciguatera",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/no-take-fish",
+    "https://www.dpi.qld.gov.au/business-priorities/fisheries/sustainable/harvest-strategies",
+    "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "requests": [
+  {
+   "slug": "nat-vic-tas-a",
+   "pages": [
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/snapper",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/yellowtail-kingfish",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons/types-of-fish/marine-and-estuarine-scale-fish/tuna-southern-bluefin",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/catch-limits-and-closed-seasons",
+    "https://vfa.vic.gov.au/murraycod",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+    "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "nat-vic-tas-b",
+   "pages": [
+    "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+    "https://www.ifs.tas.gov.au/the-rules/bag-and-size-limits",
+    "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+    "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

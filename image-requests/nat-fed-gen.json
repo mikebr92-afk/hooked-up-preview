@@ -1,0 +1,33 @@
+{
+ "requests": [
+  {
+   "slug": "nat-fed-gen-a",
+   "pages": [
+    "https://www.healthdirect.gov.au/motion-sickness",
+    "https://www.afma.gov.au/species/southern-bluefin-tuna",
+    "https://www.afma.gov.au/fisheries-services/recreational-fishing",
+    "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+    "https://recfishingresearch.org/",
+    "https://www.tunachampions.com.au/",
+    "https://fishesofaustralia.net.au/home/species/3224"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "nat-fed-gen-b",
+   "pages": [
+    "https://australian.museum/learn/animals/fishes/giant-trevally-caranx-ignobilis/",
+    "https://australian.museum/learn/animals/fishes/murray-cod-maccullochella-peelii/",
+    "https://australian.museum/learn/animals/fishes/black-marlin-istiompax-indica/",
+    "https://australian.museum/learn/animals/fishes/barramundi-lates-calcarifer/",
+    "https://www.marlintagging.com.au/",
+    "https://www.fish.gov.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

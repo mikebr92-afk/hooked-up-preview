@@ -1,0 +1,33 @@
+{
+ "requests": [
+  {
+   "slug": "nat-nsw-a",
+   "pages": [
+    "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/saltwater-bag-and-size-limits",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/freshwater-bag-and-size-limits",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-tagging/game-fish-tagging",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/yellowtail-kingfish",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/snapper"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "nat-nsw-b",
+   "pages": [
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/dusky-flathead",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/black-marlin",
+    "https://www.dpi.nsw.gov.au/fishing/fish-species/species-list/murray-cod",
+    "https://www.foodauthority.nsw.gov.au/consumer/special-care-foods/fish-and-seafood/ciguatera-poisoning",
+    "https://www.foodauthority.nsw.gov.au/consumer/food-poisoning/fish-ciguatera-poisoning",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/fish-aggregating-devices"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}

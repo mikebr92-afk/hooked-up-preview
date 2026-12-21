@@ -1,0 +1,33 @@
+{
+ "requests": [
+  {
+   "slug": "nat-nt-wa-a",
+   "pages": [
+    "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+    "https://nt.gov.au/marine/recreational-fishing/rules/possession-and-size-limits",
+    "https://nt.gov.au/marine/recreational-fishing/possession-and-vessel-limits",
+    "https://nt.gov.au/marine/recreational-fishing/rules/possession-size-and-vessel-limits",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "nat-nt-wa-b",
+   "pages": [
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/north-coast-bioregion/",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/gascoyne-coast-bioregion/",
+    "https://www.dpird.wa.gov.au/businesses/charter-boat-fishing/",
+    "https://www.dpird.wa.gov.au/businesses/charter-boat-fishing/west-coast-demersal-scalefish--information-for-charter-operators/",
+    "https://northernterritory.com/articles/barra-fishing-seasons",
+    "https://northernterritory.com/things-to-do/experiences/fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
