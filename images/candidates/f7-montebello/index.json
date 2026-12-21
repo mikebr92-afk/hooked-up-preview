@@ -1,0 +1,27 @@
+{
+  "slug": "f7-montebello",
+  "request_hash": "2ff96b5a8642",
+  "collected_at": "2026-12-21T22:35:11.973Z",
+  "pages_fetched": [
+    "https://www.montebello.com.au/",
+    "https://montebello.com.au/",
+    "https://www.australias.guide/wa/attraction-tour/montebello-island-safaris/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.montebello.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://montebello.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.australias.guide/wa/attraction-tour/montebello-island-safaris/",
+      "status": 403,
+      "final_url": "https://australiasguide.com/",
+      "bytes": 5440
+    }
+  ]
+}

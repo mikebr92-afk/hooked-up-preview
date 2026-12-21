@@ -1,0 +1,90 @@
+{
+  "slug": "f7-flyfish",
+  "request_hash": "afe69223c86f",
+  "collected_at": "2026-12-21T22:35:10.120Z",
+  "pages_fetched": [
+    "https://www.ningalooflyfishing.com/",
+    "https://ningalooflyfishing.com.au/",
+    "https://www.truebluebonefish.com.au/",
+    "https://www.westernaustralia.com/au/attraction/ningaloo-fly-fishing/5b2a212a2c6c252255c27c60",
+    "https://yellowdogflyfishing.com/destinations/ningaloo-fly-fishing",
+    "https://www.ningalooflyfishing.com.au/",
+    "https://www.ningalooflyfishing.com.au/the-fishing",
+    "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+    "https://www.ningalooflyfishing.com.au/sport-fishing",
+    "https://www.ningalooflyfishing.com.au/gallery",
+    "https://www.ningalooflyfishing.com.au/your-guide",
+    "https://www.ningalooflyfishing.com.au/plan-your-trip"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.ningalooflyfishing.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://ningalooflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/",
+      "bytes": 390569
+    },
+    {
+      "page": "https://www.truebluebonefish.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.westernaustralia.com/au/attraction/ningaloo-fly-fishing/5b2a212a2c6c252255c27c60",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/au/attraction/ningaloo-fly-fishing/5b2a212a2c6c252255c27c60",
+      "bytes": 1384949
+    },
+    {
+      "page": "https://yellowdogflyfishing.com/destinations/ningaloo-fly-fishing",
+      "status": 200,
+      "final_url": "https://www.yellowdogflyfishing.com/",
+      "bytes": 1135098
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/",
+      "bytes": 390569
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "bytes": 422638
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "bytes": 374600
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "bytes": 374235
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/gallery",
+      "bytes": 364243
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/your-guide",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/your-guide",
+      "bytes": 377039
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "bytes": 406728
+    }
+  ]
+}

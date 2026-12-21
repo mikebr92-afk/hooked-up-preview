@@ -1,0 +1,36 @@
+{
+  "slug": "f7-broomeleads",
+  "request_hash": "81c56904d31b",
+  "collected_at": "2026-12-21T22:35:32.908Z",
+  "pages_fetched": [
+    "https://www.visitbroome.com.au/members/wa-fishing-charters",
+    "https://www.visitbroome.com.au/see-and-do/fishing",
+    "https://www.wafishingcharters.com.au/",
+    "https://www.kimberleycoastalcamp.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitbroome.com.au/members/wa-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/members/wa-fishing-charters",
+      "bytes": 55125
+    },
+    {
+      "page": "https://www.visitbroome.com.au/see-and-do/fishing",
+      "status": 404,
+      "final_url": "https://www.visitbroome.com.au/see-and-do/fishing",
+      "bytes": 69142
+    },
+    {
+      "page": "https://www.wafishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.kimberleycoastalcamp.com.au/",
+      "status": 200,
+      "final_url": "https://www.kimberleycoastalcamp.com.au/",
+      "bytes": 1639010
+    }
+  ]
+}

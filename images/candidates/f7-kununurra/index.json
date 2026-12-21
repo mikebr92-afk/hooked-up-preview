@@ -1,0 +1,39 @@
+{
+  "slug": "f7-kununurra",
+  "request_hash": "05e6541c4259",
+  "collected_at": "2026-12-21T22:35:26.386Z",
+  "pages_fetched": [
+    "https://www.mackasbarracamp.com.au/",
+    "https://mackasbarra.com.au/",
+    "https://visitkununurra.com/bd-fishing-safaris",
+    "https://eastkimberleycharters.com.au/",
+    "https://www.eastkimberleycharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mackasbarracamp.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://mackasbarra.com.au/",
+      "status": 200,
+      "final_url": "https://www.mackasbarra.com.au/",
+      "bytes": 24921
+    },
+    {
+      "page": "https://visitkununurra.com/bd-fishing-safaris",
+      "status": 404,
+      "final_url": "https://www.visitkununurra.com/bd-fishing-safaris",
+      "bytes": 2933
+    },
+    {
+      "page": "https://eastkimberleycharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.eastkimberleycharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}
