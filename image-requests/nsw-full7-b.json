@@ -1,0 +1,104 @@
+{
+ "requests": [
+  {
+   "slug": "f8-bars1",
+   "pages": [
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/tweed-heads-entrance",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/brunswick-heads",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/ballina",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/evans-head",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/iluka/yamba",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/coffs-harbour",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/south-west-rocks-and-macleay-river",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/port-macquarie",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/swansea",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/shoal-bay-port-stephens",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/narooma",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/merimbula"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f8-bars2",
+   "pages": [
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/bermagui",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/sussex-inlet",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/tweed-heads",
+    "https://www.nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law",
+    "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/boating-safety-rules-and-regulations/lifejackets",
+    "https://www.lhib.nsw.gov.au/environment/lord-howe-island-marine-park",
+    "https://lordhoweisland.info/natural-attractions/marine-park/",
+    "https://www.visitnsw.com/destinations/north-coast/the-tweed-area/attractions/calm-water-fishing",
+    "https://www.australias.guide/nsw/attraction-tour/tweed/pottsville/calm-water-fishing/",
+    "https://lordhoweisland.info/experiences/tours/mv-belle-chase/",
+    "https://lordhoweisland.info/experiences/tours/sea-lord-howe/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f8-terms1",
+   "pages": [
+    "https://www.evansheadfishingcharters.com.au/ts-cs/",
+    "https://ambitioncharters.com.au/faq/",
+    "https://coffsharbourfishing.com.au/terms-conditions/",
+    "https://coffsharbourfishing.com.au/types-of-fishing/",
+    "https://coffsharbourfishing.com.au/news/",
+    "https://coffsharbourfishing.com.au/our-news/book-your-coffs-harbour-fishing-charter/",
+    "https://day-trippin-charters.squarespace.com/blog",
+    "https://gameoncharters.net.au/policies/",
+    "https://gameoncharters.net.au/terms-conditions/",
+    "https://gameoncharters.net.au/game-fishing/",
+    "https://www.wildsidesportfishing.com/terms-conditions/",
+    "https://www.gofishyamba.com.au/terms"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f8-terms2",
+   "pages": [
+    "https://sydneycharterfishing.com.au/charters/game-fishing-trips/",
+    "https://sydneycharterfishing.com.au/game-fishing-trips/",
+    "https://sydneycharterfishing.com.au/ts-cs/",
+    "https://wahoocharters.com.au/faqs/",
+    "https://wahoocharters.com.au/price-list/",
+    "https://wahoocharters.com.au/pickup-locations/",
+    "https://wahoocharters.com.au/terms-and-conditions/",
+    "https://www.sydneypremiumcharters.com.au/cancellation-damage-policy/",
+    "https://www.sydneypremiumcharters.com.au/our-team/",
+    "https://www.aquillacharters.com.au/terms-conditions",
+    "https://www.southwestrocksfishcharters.com.au/about-us/",
+    "https://www.castawayfishing.com.au/terms-and-conditions"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f8-misc",
+   "pages": [
+    "https://cronullareeffishingcharters.com/",
+    "https://deepbluecharters.com.au/",
+    "https://fishportstephensestuarycharters.com/",
+    "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle-0",
+    "https://www.coffscoast.com/article/fishing-on-the-coffs-coast/",
+    "https://www.coffscoast.com/fishing/",
+    "https://www.discoverballina.com.au/fishing",
+    "https://www.visiteden.com.au/experience/fishing/",
+    "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+    "https://www.lakemac.com.au/",
+    "https://www.portstephens.com.au/see-do/",
+    "https://www.eurobodalla.com.au/visit/things-to-do/fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
