@@ -1,0 +1,55 @@
+{
+ "requests": [
+  {
+   "slug": "f7d-fishmoreton",
+   "pages": [
+    "https://fishmoreton.rezdy.com/catalog/636777/smooth-water-fishing",
+    "https://fishmoreton.rezdy.com/catalog/633981/bay-fishing-tours",
+    "https://fishmoreton.rezdy.com/catalog/630292/offshore-fishing-tours",
+    "https://fishmoreton.rezdy.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7d-whatacatch",
+   "pages": [
+    "https://whatacatch.rezdy.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7d-saltys",
+   "pages": [
+    "https://saltyfishingcharters.rezdy.com/",
+    "https://saltyfishingcharters.rezdy.com/707153/4-hour-inshore-fishing-pumicestone-passage",
+    "https://saltyfishingcharters.rezdy.com/705546/7-hour-offshore-fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7d-bks",
+   "pages": [
+    "https://bksgoldcoastfishingcharters.rezdy.com/",
+    "https://bksgoldcoastfishingcharters.rezdy.com/421994/private-whole-boat-half-day-5hr-ocean-reef-fishing-charter"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7d-hbfsf",
+   "pages": [
+    "https://herveybaysportfishing.rezdy.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
