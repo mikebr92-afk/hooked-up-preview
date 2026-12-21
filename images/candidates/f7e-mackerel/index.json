@@ -1,0 +1,66 @@
+{
+  "slug": "f7e-mackerel",
+  "request_hash": "dd1d9e9387fc",
+  "collected_at": "2026-12-21T22:29:06.115Z",
+  "pages_fetched": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+    "https://statements.qld.gov.au/statements/103271",
+    "https://statements.qld.gov.au/statements/104371",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+    "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2019-0179",
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0179",
+    "https://www.dpi.qld.gov.au/business-priorities/fisheries/monitor/stock/species/spanish-mackerel",
+    "https://www.business.qld.gov.au/industries/farms-fishing-forestry/fisheries/commercial/profile/line/spanish-mackerel"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+      "bytes": 29068
+    },
+    {
+      "page": "https://statements.qld.gov.au/statements/103271",
+      "status": 200,
+      "final_url": "https://statements.qld.gov.au/statements/103271",
+      "bytes": 61431
+    },
+    {
+      "page": "https://statements.qld.gov.au/statements/104371",
+      "status": 200,
+      "final_url": "https://statements.qld.gov.au/statements/104371",
+      "bytes": 36042
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+      "bytes": 30698
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2019-0179",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2019-0179",
+      "bytes": 22567
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0179",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0179",
+      "bytes": 939702
+    },
+    {
+      "page": "https://www.dpi.qld.gov.au/business-priorities/fisheries/monitor/stock/species/spanish-mackerel",
+      "status": 403,
+      "final_url": "https://www.dpi.qld.gov.au/business-priorities/fisheries/monitor/stock/species/spanish-mackerel",
+      "bytes": 5745
+    },
+    {
+      "page": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/fisheries/commercial/profile/line/spanish-mackerel",
+      "status": 200,
+      "final_url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/fisheries/commercial/profile/line/spanish-mackerel",
+      "bytes": 194034
+    }
+  ]
+}

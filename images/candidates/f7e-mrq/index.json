@@ -1,0 +1,57 @@
+{
+  "slug": "f7e-mrq",
+  "request_hash": "385df64c981d",
+  "collected_at": "2026-12-21T22:29:37.112Z",
+  "pages_fetched": [
+    "https://www.mrq.qld.gov.au/rescue-units/mrq-round-hill",
+    "https://msq.qld.gov.au/Safety/Crossing-a-bar",
+    "https://www.gladstone.qld.gov.au/downloads/file/2575/round-hill-creek-factsheet",
+    "https://www.mrq.qld.gov.au/safety-information",
+    "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+    "https://maps.campendium.com/au/gladstone-qld/sports/m-v-mikat-cruises",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mrq.qld.gov.au/rescue-units/mrq-round-hill",
+      "status": 200,
+      "final_url": "https://www.mrq.qld.gov.au/rescue-units/mrq-round-hill",
+      "bytes": 45343
+    },
+    {
+      "page": "https://msq.qld.gov.au/Safety/Crossing-a-bar",
+      "status": 403,
+      "final_url": "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+      "bytes": 5537
+    },
+    {
+      "page": "https://www.gladstone.qld.gov.au/downloads/file/2575/round-hill-creek-factsheet",
+      "status": 403,
+      "final_url": "https://www.gladstone.qld.gov.au/downloads/file/2575/round-hill-creek-factsheet",
+      "bytes": 456
+    },
+    {
+      "page": "https://www.mrq.qld.gov.au/safety-information",
+      "status": 200,
+      "final_url": "https://www.mrq.qld.gov.au/safety-information",
+      "bytes": 51073
+    },
+    {
+      "page": "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+      "status": 200,
+      "final_url": "https://www.qica.com.au/tours/gladstone/gladstone-fishing-charters-and-eco-tours",
+      "bytes": 36840
+    },
+    {
+      "page": "https://maps.campendium.com/au/gladstone-qld/sports/m-v-mikat-cruises",
+      "status": 200,
+      "final_url": "https://maps.campendium.com/au/gladstone-qld/sports/m-v-mikat-cruises",
+      "bytes": 354214
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}
