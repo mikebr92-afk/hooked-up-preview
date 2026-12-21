@@ -1,0 +1,45 @@
+{
+  "slug": "v7-shark",
+  "request_hash": "32f546ac4fff",
+  "collected_at": "2026-12-21T22:18:42.855Z",
+  "pages_fetched": [
+    "https://sharkmen.com.au/",
+    "https://sharkmen.com.au/corporate/",
+    "https://sharkmen.com.au/faq/",
+    "https://sharkmen.com.au/pre-charter-breifing/",
+    "https://sharkmen.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sharkmen.com.au/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/",
+      "bytes": 295847
+    },
+    {
+      "page": "https://sharkmen.com.au/corporate/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/corporate/",
+      "bytes": 302924
+    },
+    {
+      "page": "https://sharkmen.com.au/faq/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/faq/",
+      "bytes": 261200
+    },
+    {
+      "page": "https://sharkmen.com.au/pre-charter-breifing/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/pre-charter-breifing/",
+      "bytes": 279153
+    },
+    {
+      "page": "https://sharkmen.com.au/contact/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/contact/",
+      "bytes": 250365
+    }
+  ]
+}

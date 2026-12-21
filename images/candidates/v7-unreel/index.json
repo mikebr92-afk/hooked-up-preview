@@ -1,0 +1,73 @@
+{
+  "slug": "v7-unreel",
+  "request_hash": "4bb5f8901284",
+  "collected_at": "2026-12-21T22:18:48.644Z",
+  "pages_fetched": [
+    "https://www.unreelfishingcharters.com.au/king-fish-1-2",
+    "https://www.unreelfishingcharters.com.au/king-george-whiting-1",
+    "https://www.unreelfishingcharters.com.au/reef",
+    "https://www.unreelfishingcharters.com.au/shark-1",
+    "https://www.unreelfishingcharters.com.au/squid-1",
+    "https://www.unreelfishingcharters.com.au/tuition-charters-1",
+    "https://www.unreelfishingcharters.com.au/contact-us",
+    "https://www.unreelfishingcharters.com.au/home-2",
+    "https://www.unreelfishingcharters.com.au/testimonials"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.unreelfishingcharters.com.au/king-fish-1-2",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/king-fish-1-2",
+      "bytes": 286893
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/king-george-whiting-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/king-george-whiting-1",
+      "bytes": 296732
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/reef",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/reef",
+      "bytes": 173762
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/shark-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/shark-1",
+      "bytes": 239322
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/squid-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/squid-1",
+      "bytes": 240706
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/tuition-charters-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/tuition-charters-1",
+      "bytes": 156302
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/contact-us",
+      "bytes": 133686
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/home-2",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/home-2",
+      "bytes": 193531
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/testimonials",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/testimonials",
+      "bytes": 175923
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "v7-salty",
+  "request_hash": "7804e68f6d6b",
+  "collected_at": "2026-12-21T22:18:49.778Z",
+  "pages_fetched": [
+    "https://www.saltydogcharters.com.au/charters",
+    "https://www.saltydogcharters.com.au/contact",
+    "https://www.saltydogcharters.com.au/gallery"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.saltydogcharters.com.au/charters",
+      "status": 200,
+      "final_url": "https://www.saltydogcharters.com.au/charters",
+      "bytes": 102372
+    },
+    {
+      "page": "https://www.saltydogcharters.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.saltydogcharters.com.au/contact",
+      "bytes": 107924
+    },
+    {
+      "page": "https://www.saltydogcharters.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.saltydogcharters.com.au/gallery",
+      "bytes": 282466
+    }
+  ]
+}

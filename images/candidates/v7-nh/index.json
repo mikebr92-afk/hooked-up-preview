@@ -1,0 +1,87 @@
+{
+  "slug": "v7-nh",
+  "request_hash": "8cd2fa5b94a6",
+  "collected_at": "2026-12-21T22:18:04.853Z",
+  "pages_fetched": [
+    "https://www.newhavenfishingcharters.com.au/about",
+    "https://www.newhavenfishingcharters.com.au/terms",
+    "https://www.newhavenfishingcharters.com.au/location",
+    "https://www.newhavenfishingcharters.com.au/reports",
+    "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/western-port-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/melbourne-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/fish-species",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/?full-items=yes",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/773771/?full-items=yes&flow=1740863",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/775946/?full-items=yes&flow=1740863"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/about",
+      "bytes": 268465
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/terms",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/terms",
+      "bytes": 183891
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/location",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/location",
+      "bytes": 267126
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/reports",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/reports",
+      "bytes": 196557
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+      "bytes": 357572
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/western-port-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/western-port-fishing-charters",
+      "bytes": 244325
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/melbourne-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/melbourne-fishing-charters",
+      "bytes": 291005
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/fish-species",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/fish-species",
+      "bytes": 250532
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/newhavenfishingcharters/?full-items=yes",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/newhavenfishingcharters/?full-items=yes",
+      "bytes": 2033832
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/773771/?full-items=yes&flow=1740863",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/773771/?full-items=yes&flow=1740863",
+      "bytes": 2033888
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/775946/?full-items=yes&flow=1740863",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/775946/?full-items=yes&flow=1740863",
+      "bytes": 2033888
+    }
+  ]
+}

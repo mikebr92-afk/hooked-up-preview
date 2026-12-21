@@ -1,0 +1,59 @@
+{
+  "slug": "v7-rip",
+  "request_hash": "22bbd708ffcc",
+  "collected_at": "2026-12-21T22:18:41.192Z",
+  "pages_fetched": [
+    "https://ripcharters.fishing/deep-sea-fishing/",
+    "https://ripcharters.fishing/snapper-reef-fishing/",
+    "https://ripcharters.fishing/bucks-day-charters/",
+    "https://ripcharters.fishing/fun-fishing-trips/",
+    "https://ripcharters.fishing/about-us/",
+    "https://ripcharters.fishing/fishing-trips/",
+    "https://ripcharters.fishing/book-fishing-charter-sorrento/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://ripcharters.fishing/deep-sea-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/deep-sea-fishing/",
+      "bytes": 102575
+    },
+    {
+      "page": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/snapper-reef-fishing/",
+      "bytes": 103235
+    },
+    {
+      "page": "https://ripcharters.fishing/bucks-day-charters/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/bucks-day-charters/",
+      "bytes": 105166
+    },
+    {
+      "page": "https://ripcharters.fishing/fun-fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fun-fishing-trips/",
+      "bytes": 101584
+    },
+    {
+      "page": "https://ripcharters.fishing/about-us/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/about-us/",
+      "bytes": 145829
+    },
+    {
+      "page": "https://ripcharters.fishing/fishing-trips/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/fishing-trips/",
+      "bytes": 117520
+    },
+    {
+      "page": "https://ripcharters.fishing/book-fishing-charter-sorrento/",
+      "status": 200,
+      "final_url": "https://secure.netbookings.com.au/tourism/1016/viewtours",
+      "bytes": 172899
+    }
+  ]
+}

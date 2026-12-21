@@ -1,0 +1,80 @@
+{
+  "slug": "v7-sorr",
+  "request_hash": "961c6902883d",
+  "collected_at": "2026-12-21T22:18:44.957Z",
+  "pages_fetched": [
+    "https://www.sorrentofishing.com.au/pages/faq",
+    "https://www.sorrentofishing.com.au/pages/policies",
+    "https://www.sorrentofishing.com.au/pages/pricing-discount-policy",
+    "https://www.sorrentofishing.com.au/pages/behind-sfc",
+    "https://www.sorrentofishing.com.au/pages/what-we-catch",
+    "https://www.sorrentofishing.com.au/pages/where-we-fish",
+    "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+    "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/tuna-fishing-charter"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/faq",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/faq",
+      "bytes": 563647
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/policies",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/policies",
+      "bytes": 559199
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/pricing-discount-policy",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/pricing-discount-policy",
+      "bytes": 557122
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/behind-sfc",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/behind-sfc",
+      "bytes": 557946
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/what-we-catch",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/what-we-catch",
+      "bytes": 563460
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/where-we-fish",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/where-we-fish",
+      "bytes": 559738
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+      "bytes": 683094
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+      "bytes": 697342
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+      "bytes": 668077
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/products/tuna-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/products/tuna-fishing-charter",
+      "bytes": 626563
+    }
+  ]
+}

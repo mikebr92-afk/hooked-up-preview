@@ -1,0 +1,73 @@
+{
+  "slug": "v7-gone",
+  "request_hash": "ec0d9f3318d9",
+  "collected_at": "2026-12-21T22:18:23.101Z",
+  "pages_fetched": [
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-8-hour-charter-offshore/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-evening-snapper-charter/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+    "https://www.gonefishing.com.au/the-boat-skipper/",
+    "https://www.gonefishing.com.au/useful-info/faqs/",
+    "https://www.gonefishing.com.au/charter-terms-conditions/",
+    "https://www.gonefishing.com.au/useful-info/whats-biting/",
+    "https://www.gonefishing.com.au/charter-locations/portsea/",
+    "https://www.gonefishing.com.au/useful-info/fishing-licence/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-8-hour-charter-offshore/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-8-hour-charter-offshore/",
+      "bytes": 105898
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-evening-snapper-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-evening-snapper-charter/",
+      "bytes": 106480
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+      "bytes": 108017
+    },
+    {
+      "page": "https://www.gonefishing.com.au/the-boat-skipper/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/the-boat-skipper/",
+      "bytes": 87915
+    },
+    {
+      "page": "https://www.gonefishing.com.au/useful-info/faqs/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/useful-info/faqs/",
+      "bytes": 54178
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-terms-conditions/",
+      "bytes": 55462
+    },
+    {
+      "page": "https://www.gonefishing.com.au/useful-info/whats-biting/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/useful-info/whats-biting/",
+      "bytes": 65147
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/portsea/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/portsea/",
+      "bytes": 48574
+    },
+    {
+      "page": "https://www.gonefishing.com.au/useful-info/fishing-licence/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/useful-info/fishing-licence/",
+      "bytes": 65407
+    }
+  ]
+}

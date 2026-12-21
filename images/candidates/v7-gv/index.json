@@ -1,0 +1,31 @@
+{
+  "slug": "v7-gv",
+  "request_hash": "2ad97253a472",
+  "collected_at": "2026-12-21T22:19:01.206Z",
+  "pages_fetched": [
+    "https://gvflyfishing.com/",
+    "https://gvflyfishing.com/prices/",
+    "https://gvflyfishing.com/beginner-fly-fishing-workshops/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gvflyfishing.com/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/",
+      "bytes": 102729
+    },
+    {
+      "page": "https://gvflyfishing.com/prices/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/prices/",
+      "bytes": 109319
+    },
+    {
+      "page": "https://gvflyfishing.com/beginner-fly-fishing-workshops/",
+      "status": 404,
+      "final_url": "https://gvflyfishing.com/beginner-fly-fishing-workshops/",
+      "bytes": 89579
+    }
+  ]
+}

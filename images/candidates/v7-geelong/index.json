@@ -1,0 +1,45 @@
+{
+  "slug": "v7-geelong",
+  "request_hash": "f66a4ec8067c",
+  "collected_at": "2026-12-21T22:18:18.535Z",
+  "pages_fetched": [
+    "https://www.geelongfishingcharter.com.au/private-charters/",
+    "https://www.geelongfishingcharter.com.au/about/",
+    "https://www.geelongfishingcharter.com.au/contact-us/",
+    "https://www.geelongfishingcharter.com.au/vip-membership/",
+    "https://www.geelongfishingcharter.com.au/gift-vouchers/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.geelongfishingcharter.com.au/private-charters/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/private-charters/",
+      "bytes": 52273
+    },
+    {
+      "page": "https://www.geelongfishingcharter.com.au/about/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/about/",
+      "bytes": 51476
+    },
+    {
+      "page": "https://www.geelongfishingcharter.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/contact-us/",
+      "bytes": 57036
+    },
+    {
+      "page": "https://www.geelongfishingcharter.com.au/vip-membership/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/vip-membership/",
+      "bytes": 61449
+    },
+    {
+      "page": "https://www.geelongfishingcharter.com.au/gift-vouchers/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/gift-vouchers/",
+      "bytes": 50644
+    }
+  ]
+}

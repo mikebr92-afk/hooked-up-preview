@@ -1,0 +1,80 @@
+{
+  "slug": "v7-hooked",
+  "request_hash": "590f07f04ff9",
+  "collected_at": "2026-12-21T22:18:07.072Z",
+  "pages_fetched": [
+    "https://imhookedfishingcharters.com.au/fishing-charter-policies",
+    "https://imhookedfishingcharters.com.au/bookings",
+    "https://imhookedfishingcharters.com.au/fishing-charter-bookings",
+    "https://imhookedfishingcharters.com.au/the-fishing-charters-victoria-boat",
+    "https://imhookedfishingcharters.com.au/offshore-fishing",
+    "https://imhookedfishingcharters.com.au/charters/bay",
+    "https://imhookedfishingcharters.com.au/fishing-charter-specials",
+    "https://imhookedfishingcharters.com.au/kingfish-charters",
+    "https://imhookedfishingcharters.com.au/about",
+    "https://imhookedfishingcharters.com.au/whiting-fishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-policies",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-policies",
+      "bytes": 61500
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/bookings",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/bookings",
+      "bytes": 3177
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-bookings",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-bookings",
+      "bytes": 92536
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/the-fishing-charters-victoria-boat",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/the-fishing-charters-victoria-boat",
+      "bytes": 104491
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/offshore-fishing",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/offshore-fishing",
+      "bytes": 74459
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/charters/bay",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/charters/bay",
+      "bytes": 66550
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-specials",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-specials",
+      "bytes": 97543
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/kingfish-charters",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/kingfish-charters",
+      "bytes": 99553
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/about",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/about",
+      "bytes": 68284
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/whiting-fishing-charters",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/whiting-fishing-charters",
+      "bytes": 100880
+    }
+  ]
+}

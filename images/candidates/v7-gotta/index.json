@@ -1,0 +1,59 @@
+{
+  "slug": "v7-gotta",
+  "request_hash": "6ad9b6fe82e5",
+  "collected_at": "2026-12-21T22:18:24.535Z",
+  "pages_fetched": [
+    "https://gottalovefishingvic.com.au/charters",
+    "https://gottalovefishingvic.com.au/boat-and-crew",
+    "https://gottalovefishingvic.com.au/faqs",
+    "https://gottalovefishingvic.com.au/terms-and-conditions",
+    "https://gottalovefishingvic.com.au/charters/gummy-shark-charter",
+    "https://gottalovefishingvic.com.au/charters/snapper",
+    "https://gottalovefishingvic.com.au/charters/king-george-whiting"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gottalovefishingvic.com.au/charters",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters",
+      "bytes": 123997
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/boat-and-crew",
+      "bytes": 119144
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/faqs",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/faqs",
+      "bytes": 102348
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/terms-and-conditions",
+      "bytes": 68943
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/gummy-shark-charter",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/gummy-shark-charter",
+      "bytes": 124469
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/snapper",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/snapper",
+      "bytes": 125667
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/charters/king-george-whiting",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/charters/king-george-whiting",
+      "bytes": 126648
+    }
+  ]
+}

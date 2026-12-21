@@ -1,0 +1,52 @@
+{
+  "slug": "v7-wpfc",
+  "request_hash": "938aef383b88",
+  "collected_at": "2026-12-21T22:18:11.111Z",
+  "pages_fetched": [
+    "https://www.westernportfishingcharters.com.au/private",
+    "https://www.westernportfishingcharters.com.au/booking",
+    "https://www.westernportfishingcharters.com.au/giftandlicence",
+    "https://westernportfishingcharters.com.au/terms-conditions",
+    "https://westernportfishingcharters.com.au/feature",
+    "https://westernportfishingcharters.com.au/fishing-trip-price"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.westernportfishingcharters.com.au/private",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/private",
+      "bytes": 12481
+    },
+    {
+      "page": "https://www.westernportfishingcharters.com.au/booking",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/booking",
+      "bytes": 12913
+    },
+    {
+      "page": "https://www.westernportfishingcharters.com.au/giftandlicence",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/giftandlicence",
+      "bytes": 10852
+    },
+    {
+      "page": "https://westernportfishingcharters.com.au/terms-conditions",
+      "status": 200,
+      "final_url": "https://westernportfishingcharters.com.au/terms-conditions",
+      "bytes": 28295
+    },
+    {
+      "page": "https://westernportfishingcharters.com.au/feature",
+      "status": 200,
+      "final_url": "https://westernportfishingcharters.com.au/feature",
+      "bytes": 10311
+    },
+    {
+      "page": "https://westernportfishingcharters.com.au/fishing-trip-price",
+      "status": 200,
+      "final_url": "https://westernportfishingcharters.com.au/fishing-trip-price",
+      "bytes": 12819
+    }
+  ]
+}

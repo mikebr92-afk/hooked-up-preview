@@ -1,0 +1,45 @@
+{
+  "slug": "v7-far",
+  "request_hash": "40cb1f14fda3",
+  "collected_at": "2026-12-21T22:18:55.584Z",
+  "pages_fetched": [
+    "https://faroutcharters.com.au/",
+    "https://faroutcharters.com.au/charter-faq/",
+    "https://faroutcharters.com.au/bookings-enquiry/",
+    "https://faroutcharters.com.au/snapper-gummies/",
+    "https://faroutcharters.com.au/about/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://faroutcharters.com.au/",
+      "status": 200,
+      "final_url": "https://faroutcharters.com.au/",
+      "bytes": 139840
+    },
+    {
+      "page": "https://faroutcharters.com.au/charter-faq/",
+      "status": 200,
+      "final_url": "https://faroutcharters.com.au/charter-faq/",
+      "bytes": 125658
+    },
+    {
+      "page": "https://faroutcharters.com.au/bookings-enquiry/",
+      "status": 200,
+      "final_url": "https://faroutcharters.com.au/bookings-enquiry/",
+      "bytes": 123743
+    },
+    {
+      "page": "https://faroutcharters.com.au/snapper-gummies/",
+      "status": 200,
+      "final_url": "https://faroutcharters.com.au/snapper-gummies/",
+      "bytes": 114433
+    },
+    {
+      "page": "https://faroutcharters.com.au/about/",
+      "status": 200,
+      "final_url": "https://faroutcharters.com.au/about-us/",
+      "bytes": 117829
+    }
+  ]
+}
