@@ -1,0 +1,24 @@
+{
+  "slug": "q7-x-hookup",
+  "request_hash": "549eaccdcbf8",
+  "collected_at": "2026-12-21T22:27:54.117Z",
+  "pages_fetched": [
+    "https://www.queensland.com/au/en/things-to-do/tours/p-5eb8d90cb3235cda613eb6e1-hook-up-fishing-charters",
+    "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-5eb8d90cb3235cda613eb6e1-hook-up-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-5eb8d90cb3235cda613eb6e1-hook-up-fishing-charters",
+      "bytes": 16261
+    },
+    {
+      "page": "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas",
+      "status": 200,
+      "final_url": "https://tourismportdouglas.com.au/hook-up-fishing-charters-port-douglas",
+      "bytes": 102690
+    }
+  ]
+}

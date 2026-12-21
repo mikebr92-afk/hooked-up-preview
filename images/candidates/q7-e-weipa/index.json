@@ -1,0 +1,38 @@
+{
+  "slug": "q7-e-weipa",
+  "request_hash": "85a9ece5ec55",
+  "collected_at": "2026-12-21T22:28:01.561Z",
+  "pages_fetched": [
+    "https://www.farnorthfishingweipa.com.au/best-time-to-fish-in-weipa",
+    "https://www.farnorthfishingweipa.com.au/boats",
+    "https://www.farnorthfishingweipa.com.au/our-team",
+    "https://www.farnorthfishingweipa.com.au/bookings"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/best-time-to-fish-in-weipa",
+      "status": 404,
+      "final_url": "https://www.farnorthfishingweipa.com.au/best-time-to-fish-in-weipa",
+      "bytes": 25374
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/boats",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/boats",
+      "bytes": 38008
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/our-team",
+      "status": 404,
+      "final_url": "https://www.farnorthfishingweipa.com.au/our-team",
+      "bytes": 25374
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/bookings",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/bookings",
+      "bytes": 30196
+    }
+  ]
+}

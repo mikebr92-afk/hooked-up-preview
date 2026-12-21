@@ -1,0 +1,24 @@
+{
+  "slug": "q7-x-crf",
+  "request_hash": "6d33869d96d2",
+  "collected_at": "2026-12-21T22:27:47.080Z",
+  "pages_fetched": [
+    "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+    "https://cairnsreeffishing.com.au/booking-terms-conditions/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+      "bytes": 137734
+    },
+    {
+      "page": "https://cairnsreeffishing.com.au/booking-terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+      "bytes": 137734
+    }
+  ]
+}

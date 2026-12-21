@@ -1,0 +1,24 @@
+{
+  "slug": "q7-x-topnotch",
+  "request_hash": "92118ae54af8",
+  "collected_at": "2026-12-21T22:27:50.385Z",
+  "pages_fetched": [
+    "https://www.hamiltonisland.com.au/tours-and-cruises/topnotch-game-fishing",
+    "https://www.topnotchgamefishing.com.au/coral-reef-fin-spanish-mackerel-closures/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.hamiltonisland.com.au/tours-and-cruises/topnotch-game-fishing",
+      "status": 200,
+      "final_url": "https://www.hamiltonisland.com.au/tours-and-cruises/topnotch-game-fishing",
+      "bytes": 187983
+    },
+    {
+      "page": "https://www.topnotchgamefishing.com.au/coral-reef-fin-spanish-mackerel-closures/",
+      "status": 200,
+      "final_url": "https://www.topnotchgamefishing.com.au/coral-reef-fin-spanish-mackerel-closures/",
+      "bytes": 97583
+    }
+  ]
+}

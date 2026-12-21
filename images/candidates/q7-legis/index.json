@@ -1,0 +1,76 @@
+{
+  "slug": "q7-legis",
+  "request_hash": "0461cbc9e10e",
+  "collected_at": "2026-12-21T22:27:42.983Z",
+  "pages_fetched": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0143",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0076",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+    "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+    "https://www.legislation.qld.gov.au/view/pdf/asmade/sl-2025-0170",
+    "https://www2.gbrmpa.gov.au/node/289",
+    "https://burke.qld.gov.au/our-region/about-burke-shire/fishing-size-possession-limits"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0143",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0143",
+      "bytes": 40745
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+      "bytes": 71685
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+      "bytes": 29069
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+      "bytes": 30698
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0076",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0076",
+      "bytes": 1441703
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+      "status": 403,
+      "final_url": "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+      "bytes": 5685
+    },
+    {
+      "page": "https://www.legislation.qld.gov.au/view/pdf/asmade/sl-2025-0170",
+      "status": 200,
+      "final_url": "https://www.legislation.qld.gov.au/view/pdf/asmade/sl-2025-0170",
+      "bytes": 164649
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/node/289",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://burke.qld.gov.au/our-region/about-burke-shire/fishing-size-possession-limits",
+      "status": 403,
+      "final_url": "https://www.burke.qld.gov.au/our-region/about-burke-shire/fishing-size-possession-limits",
+      "bytes": 473
+    }
+  ]
+}
