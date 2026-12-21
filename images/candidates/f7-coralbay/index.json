@@ -1,0 +1,92 @@
+{
+  "slug": "f7-coralbay",
+  "request_hash": "025fe00658e4",
+  "collected_at": "2026-12-21T22:23:44.256Z",
+  "pages_fetched": [
+    "https://www.australiascoralcoast.com/products/mahi-mahi-fishing-charters",
+    "https://www.mahimahifishingcharters.com.au/",
+    "https://mahimahicoralbay.rezdy.com/",
+    "https://coralbaytours.rezdy.com/164177/full-day-light-game-and-bottom-fishing-st",
+    "https://www.seaforcecharters.com.au/",
+    "https://www.waholidayguide.com.au/seaforce-charters",
+    "https://www.coralbaytours.com.au/",
+    "https://www.coralbaywa.com.au/",
+    "https://www.seaforcecharters.com.au/charters",
+    "https://www.seaforcecharters.com.au/about",
+    "https://www.seaforcecharters.com.au/bookings",
+    "https://www.seaforcecharters.com.au/shop"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.australiascoralcoast.com/products/mahi-mahi-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.australiascoralcoast.com/products/mahi-mahi-fishing-charters",
+      "bytes": 222891
+    },
+    {
+      "page": "https://www.mahimahifishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.mahimahifishingcharters.com.au/",
+      "bytes": 27750
+    },
+    {
+      "page": "https://mahimahicoralbay.rezdy.com/",
+      "status": 403,
+      "final_url": "https://mahimahicoralbay.rezdy.com/",
+      "bytes": 5212
+    },
+    {
+      "page": "https://coralbaytours.rezdy.com/164177/full-day-light-game-and-bottom-fishing-st",
+      "status": 403,
+      "final_url": "https://coralbaytours.rezdy.com/164177/full-day-light-game-and-bottom-fishing-st",
+      "bytes": 5212
+    },
+    {
+      "page": "https://www.seaforcecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.seaforcecharters.com.au/",
+      "bytes": 918767
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/seaforce-charters",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/coral-coast-tours-things-to-do/exmouth-tours-things-to-do",
+      "bytes": 417265
+    },
+    {
+      "page": "https://www.coralbaytours.com.au/",
+      "status": 200,
+      "final_url": "https://coralbaytours.com.au/",
+      "bytes": 192770
+    },
+    {
+      "page": "https://www.coralbaywa.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.seaforcecharters.com.au/charters",
+      "status": 200,
+      "final_url": "https://www.seaforcecharters.com.au/charters",
+      "bytes": 813834
+    },
+    {
+      "page": "https://www.seaforcecharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.seaforcecharters.com.au/about",
+      "bytes": 861318
+    },
+    {
+      "page": "https://www.seaforcecharters.com.au/bookings",
+      "status": 200,
+      "final_url": "https://www.seaforcecharters.com.au/bookings",
+      "bytes": 778350
+    },
+    {
+      "page": "https://www.seaforcecharters.com.au/shop",
+      "status": 200,
+      "final_url": "https://www.seaforcecharters.com.au/shop",
+      "bytes": 1245311
+    }
+  ]
+}

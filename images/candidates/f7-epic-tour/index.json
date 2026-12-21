@@ -1,0 +1,45 @@
+{
+  "slug": "f7-epic-tour",
+  "request_hash": "48afb0a69316",
+  "collected_at": "2026-12-21T22:23:52.871Z",
+  "pages_fetched": [
+    "https://www.westernaustralia.com/en/tour/epic-marine-charters/659cb5e0b95a790739762d54",
+    "https://waholidayguide.com.au/epic-marine-charters",
+    "https://australiassouthwest.com/listings/all-sea-charters/",
+    "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/fishing",
+    "https://www.australiascoralcoast.com/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.westernaustralia.com/en/tour/epic-marine-charters/659cb5e0b95a790739762d54",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/tour/epic-marine-charters/659cb5e0b95a790739762d54",
+      "bytes": 1263008
+    },
+    {
+      "page": "https://waholidayguide.com.au/epic-marine-charters",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/south-west-tours-things-to-do/busselton-tours-things-to-do",
+      "bytes": 421414
+    },
+    {
+      "page": "https://australiassouthwest.com/listings/all-sea-charters/",
+      "status": 403,
+      "final_url": "https://australiassouthwest.com/listings/all-sea-charters/",
+      "bytes": 103
+    },
+    {
+      "page": "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/fishing",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/fishing",
+      "bytes": 1256892
+    },
+    {
+      "page": "https://www.australiascoralcoast.com/fishing",
+      "status": 404,
+      "final_url": "https://www.australiascoralcoast.com/fishing",
+      "bytes": 222891
+    }
+  ]
+}

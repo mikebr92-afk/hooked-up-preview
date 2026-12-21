@@ -1,0 +1,55 @@
+{
+  "slug": "f7-sharkbaycharters",
+  "request_hash": "dca68ab851aa",
+  "collected_at": "2026-12-21T22:23:11.406Z",
+  "pages_fetched": [
+    "https://www.sharkbaycharters.com.au/",
+    "https://sharkbaycharters.com/",
+    "https://www.unrealfishingcharters.com.au/",
+    "https://www.sharkbaycharters.com/",
+    "https://www.sharkbaycharters.com/gallery",
+    "https://www.sharkbaycharters.com/tours",
+    "https://www.sharkbaycharters.com/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sharkbaycharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://sharkbaycharters.com/",
+      "status": 200,
+      "final_url": "https://www.sharkbaycharters.com/",
+      "bytes": 692414
+    },
+    {
+      "page": "https://www.unrealfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.sharkbaycharters.com/",
+      "status": 200,
+      "final_url": "https://www.sharkbaycharters.com/",
+      "bytes": 692414
+    },
+    {
+      "page": "https://www.sharkbaycharters.com/gallery",
+      "status": 200,
+      "final_url": "https://www.sharkbaycharters.com/gallery",
+      "bytes": 909676
+    },
+    {
+      "page": "https://www.sharkbaycharters.com/tours",
+      "status": 200,
+      "final_url": "https://www.sharkbaycharters.com/tours",
+      "bytes": 729745
+    },
+    {
+      "page": "https://www.sharkbaycharters.com/contact",
+      "status": 200,
+      "final_url": "https://www.sharkbaycharters.com/contact",
+      "bytes": 705313
+    }
+  ]
+}

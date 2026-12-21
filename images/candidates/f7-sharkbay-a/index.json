@@ -1,0 +1,94 @@
+{
+  "slug": "f7-sharkbay-a",
+  "request_hash": "c9c5e852b5b1",
+  "collected_at": "2026-12-21T22:23:10.290Z",
+  "pages_fetched": [
+    "https://sharkbayvisit.com.au/fishing",
+    "https://www.sharkbayvisit.com.au/shark-bay-charters",
+    "https://www.sharkbayvisit.com.au/mac-attack-fishing-charters",
+    "https://waholidayguide.com.au/mac-attack-fishing-charters-shark-bay",
+    "https://www.waholidayguide.com.au/shark-bay-charters",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+    "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+    "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+    "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sharkbayvisit.com.au/fishing",
+      "status": 200,
+      "final_url": "https://images.impartmedia.com/sharkbayvisit.com.au/banners/fishing.jpg",
+      "bytes": 362286
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/shark-bay-charters",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+      "bytes": 212191
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/mac-attack-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.sharkbayvisit.com.au/mac-attack-fishing-charters",
+      "bytes": 153183
+    },
+    {
+      "page": "https://waholidayguide.com.au/mac-attack-fishing-charters-shark-bay",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/coral-coast-tours-things-to-do/shark-bay-tours-things-to-do",
+      "bytes": 418004
+    },
+    {
+      "page": "https://www.waholidayguide.com.au/shark-bay-charters",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do/western-australia-locations-to-see/coral-coast-tours-things-to-do/shark-bay-tours-things-to-do",
+      "bytes": 418004
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/",
+      "bytes": 166339
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-region-western-australia/",
+      "bytes": 175182
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/top-10-things-to-see-and-do/",
+      "bytes": 178669
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-discovery-visitor-centre-denham/",
+      "bytes": 164176
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/about-shark-bay-western-australia/shark-bay-history-western-australia/",
+      "bytes": 174924
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/tours-activities/",
+      "bytes": 212191
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/",
+      "status": 200,
+      "final_url": "https://www.sharkbayvisit.com.au/plan/faqs-accessibility/",
+      "bytes": 163140
+    }
+  ]
+}

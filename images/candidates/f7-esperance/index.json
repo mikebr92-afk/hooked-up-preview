@@ -1,0 +1,92 @@
+{
+  "slug": "f7-esperance",
+  "request_hash": "34841905f986",
+  "collected_at": "2026-12-21T22:23:33.801Z",
+  "pages_fetched": [
+    "https://www.visitesperance.com/tours/black-jack-charters",
+    "https://visitesperance.com/esperance-diving-and-fishing",
+    "https://www.esperancedivingandfishing.com.au/",
+    "https://app.advcollective.com/local-experts/ultimate-full-day-offshore-fishing-in-esperance-aboard-jaws",
+    "https://www.visitesperance.com/about/seasons/",
+    "https://www.visitesperance.com/about/the-promise/",
+    "https://www.visitesperance.com/about/",
+    "https://www.visitesperance.com/about/esperance/",
+    "https://www.visitesperance.com/about/north-of-esperance/",
+    "https://www.visitesperance.com/about/east-of-esperance/",
+    "https://www.visitesperance.com/about/west-of-esperance/",
+    "https://www.visitesperance.com/about/elemental-adventure/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitesperance.com/tours/black-jack-charters",
+      "status": 404,
+      "final_url": "https://www.visitesperance.com/tours/black-jack-charters",
+      "bytes": 385718
+    },
+    {
+      "page": "https://visitesperance.com/esperance-diving-and-fishing",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/explore",
+      "bytes": 721243
+    },
+    {
+      "page": "https://www.esperancedivingandfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://app.advcollective.com/local-experts/ultimate-full-day-offshore-fishing-in-esperance-aboard-jaws",
+      "status": 403,
+      "final_url": "https://app.advcollective.com/local-experts/ultimate-full-day-offshore-fishing-in-esperance-aboard-jaws",
+      "bytes": 5690
+    },
+    {
+      "page": "https://www.visitesperance.com/about/seasons/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/seasons/",
+      "bytes": 403544
+    },
+    {
+      "page": "https://www.visitesperance.com/about/the-promise/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/the-promise/",
+      "bytes": 401277
+    },
+    {
+      "page": "https://www.visitesperance.com/about/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/",
+      "bytes": 444361
+    },
+    {
+      "page": "https://www.visitesperance.com/about/esperance/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/esperance/",
+      "bytes": 746100
+    },
+    {
+      "page": "https://www.visitesperance.com/about/north-of-esperance/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/north-of-esperance/",
+      "bytes": 485929
+    },
+    {
+      "page": "https://www.visitesperance.com/about/east-of-esperance/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/east-of-esperance/",
+      "bytes": 534963
+    },
+    {
+      "page": "https://www.visitesperance.com/about/west-of-esperance/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/west-of-esperance/",
+      "bytes": 529308
+    },
+    {
+      "page": "https://www.visitesperance.com/about/elemental-adventure/",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/about/elemental-adventure/",
+      "bytes": 429417
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "f7-macattack",
+  "request_hash": "bd60841910a0",
+  "collected_at": "2026-12-21T22:23:10.410Z",
+  "pages_fetched": [
+    "https://www.mac-attack.com.au/",
+    "https://www.macattackfishingcharters.com.au/",
+    "https://macattackfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mac-attack.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.macattackfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://macattackfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

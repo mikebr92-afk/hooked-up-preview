@@ -1,0 +1,92 @@
+{
+  "slug": "f7-southwest",
+  "request_hash": "f248b990072c",
+  "collected_at": "2026-12-21T22:23:16.590Z",
+  "pages_fetched": [
+    "https://www.margaretriver.com/?p=1899469",
+    "https://www.margaretriver.com/members/all-sea-charters-whale-watching-deep-sea-fishing/",
+    "https://www.margaretriver.com/?p=1849732",
+    "https://www.epicmarinecharters.com.au/",
+    "https://epicmarinecharters.com.au/",
+    "https://www.allseacharters.com.au/",
+    "https://watravel.com.au/south-west/activities/fishing-charters/",
+    "https://watravel.com.au/albany/albany-fishing-charters/",
+    "https://www.epicmarinecharters.com.au/?swcfpc=1",
+    "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Waiver-Forms.pdf?swcfpc=1",
+    "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/11/Epic-Marine-Charters-Waiver-Form-Groups.pdf?swcfpc=1",
+    "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Terms-Conditions-Privacy-Policy.pdf?swcfpc=1"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.margaretriver.com/?p=1899469",
+      "status": 403,
+      "final_url": "https://www.margaretriver.com/?p=1899469",
+      "bytes": 5505
+    },
+    {
+      "page": "https://www.margaretriver.com/members/all-sea-charters-whale-watching-deep-sea-fishing/",
+      "status": 403,
+      "final_url": "https://www.margaretriver.com/members/all-sea-charters-whale-watching-deep-sea-fishing/",
+      "bytes": 5682
+    },
+    {
+      "page": "https://www.margaretriver.com/?p=1849732",
+      "status": 403,
+      "final_url": "https://www.margaretriver.com/?p=1849732",
+      "bytes": 5504
+    },
+    {
+      "page": "https://www.epicmarinecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/",
+      "bytes": 314894
+    },
+    {
+      "page": "https://epicmarinecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/",
+      "bytes": 314894
+    },
+    {
+      "page": "https://www.allseacharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://watravel.com.au/south-west/activities/fishing-charters/",
+      "status": 403,
+      "final_url": "https://watravel.com.au/south-west/activities/fishing-charters/",
+      "bytes": 5710
+    },
+    {
+      "page": "https://watravel.com.au/albany/albany-fishing-charters/",
+      "status": 403,
+      "final_url": "https://watravel.com.au/albany/albany-fishing-charters/",
+      "bytes": 5671
+    },
+    {
+      "page": "https://www.epicmarinecharters.com.au/?swcfpc=1",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/?swcfpc=1",
+      "bytes": 314186
+    },
+    {
+      "page": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Waiver-Forms.pdf?swcfpc=1",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Waiver-Forms.pdf?swcfpc=1",
+      "bytes": 151350
+    },
+    {
+      "page": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/11/Epic-Marine-Charters-Waiver-Form-Groups.pdf?swcfpc=1",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/11/Epic-Marine-Charters-Waiver-Form-Groups.pdf?swcfpc=1",
+      "bytes": 175587
+    },
+    {
+      "page": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Terms-Conditions-Privacy-Policy.pdf?swcfpc=1",
+      "status": 200,
+      "final_url": "https://www.epicmarinecharters.com.au/wp-content/uploads/2023/09/Epic-Marine-Charters-Terms-Conditions-Privacy-Policy.pdf?swcfpc=1",
+      "bytes": 105693
+    }
+  ]
+}
