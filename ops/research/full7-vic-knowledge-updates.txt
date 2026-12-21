@@ -1,0 +1,89 @@
+VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, full review round 7, checked 2026-12-21)
+======================================================================================================
+
+0. DELIVERABLES
+---------------
+  seo-patches.json 19/19, guides.json 8/8, held.json (4 records), guides-thin.json (murray-river, page not live).
+  validate-seo.mjs --full: 0 errors. 4 warnings, all deliberate (2026-27 licence prices; Lake Hume notice date).
+  All 19 operators' own sites were opened this round, so every _rechecked is 2026-12-21. No listing looks closed.
+  listings.json not produced: Freetime and Kraken still publish no price (or skipper).
+  Pipeline: operator-images/state-vic-full7, requests vic-full7-r1..r4.json (text only). WebSearch used: 16 of 25.
+
+1. NEWHAVEN FISHING CHARTERS (PARTNER)
+--------------------------------------
+  - Online booking is LIVE through FareHarbor (links on every trip on the home page). 6% fee online; none by phone (7am-7pm).
+  - Private rates unchanged at $300/h (up to 10) and $385/h (11-15). OUR record was wrong: it used $380/h.
+    Now $1,540 (4 h) and $1,925 (5 h) for 11-15; Bass Strait 8 h $2,400 (up to 10) / $3,080 (11-15), was one trip at $3,000.
+  - Private tuna trip added: $300 pp, minimum 8 ($2,400), up to 12.
+  - Cancellation terms rewritten: private 7 days (inside 5 days may lose money), shared 48 hours.
+  - Season Sept-April; tuna Feb-March. January 2027 Kids Learn to Fish dates were "to be announced shortly" - check in January.
+  - Kids trip ($85 a rod) kept out of the trip list so the headline price stays "from $160".
+  - Newhaven Pier (nothing to do with the charter, which uses Rhyll Jetty) is closed; repairs due to start early 2027.
+  - Its site has very good tide/ground articles (Hastings vs Phillip Island, whiting reports): used and cited in the guide.
+
+2. CHANGES FOUND ON OTHER OPERATORS' SITES
+------------------------------------------
+  Lake Mulwala Sportfishing  full day $1,100 -> $1,200; half day is about 4 h, not 5.
+  Back of Beyond             Murray cod drift $900 -> $990. Lake Eildon houseboat cod package (3 days, May-Aug, by quote).
+  Sharkmen                   $200 whiting and squid charters are gone; one Oct-April bay charter, price only in Checkfront.
+                             Lowest published price now $300. Portland weekday seats from $300 (had $350). Portland shark boat $2,800.
+                             Skipper gap filled: Marco (owner/operator), Luke "Goldy" Goldstein (deck).
+  Fin Chaser                 Prices read from the booking calendar: Martha Cove snapper/whiting/squid $220, tuna/kingfish 7 h $350;
+                             whole boat $200-$220 pp (bay) or $300-$350 pp (tuna) for 8-10 people. Portland 2027 not on sale yet.
+  Westernport FC             Also runs private 5 h and 8 h group trips from Rhyll Jetty. Closed 25, 26 Dec and 1 Jan. Policies added.
+  I'm Hooked                 Offshore now January-August from Rye or Hastings. 50% refund with >48 h notice.
+  Gone Fishing               PORTSEA PIER CLOSED since 17 Aug 2026 until further notice (Parks Victoria), so its pick-up may not run.
+                             Swan Bay removed from areas fished (it was never sourced to the operator). Full T&Cs and boat details added.
+  Geelong FC                 Private cancellation now 7 days. Schedule updated the day we checked; January largely booked.
+                             Online booking system still "coming". Still 0 photos.
+  Goulburn Valley FFC        Guide is Anthony Boliancu (joined 1996). Cancellation policy added; workshop dates to May 2027.
+  Pro Red                    14-day no-refund, no-move rule added. Boat length differs on its site (10.4 m vs 9.5 m).
+  Sorrento FC                Real cancellation policy and month-by-month seasons added.
+  Unreel, Rip, Cassar, Gotta Love, Salty Dog, Far Out, East Gippsland Sportfishing: prices unchanged.
+
+3. GAPS THAT STAY (not published by the operator)
+-------------------------------------------------
+  Cancellation policy: Back of Beyond, Cassar, Far Out, Lake Mulwala, Salty Dog.
+  Skipper name: Geelong FC (owners Tracy and Brian only), Gotta Love, Westernport FC (contacts Robin and Michelle only).
+  Boat details: Unreel. Departure ramp: East Gippsland Sportfishing. Species seasons: Salty Dog.
+  Photos: Geelong FC has none.
+
+4. RULES (use these)
+--------------------
+  Snapper 28 cm, 10 a day, max 3 of 40 cm+ (VFA snapper page, via search).
+  King George whiting 27 cm, 20 a day (VRFish page, fetched).
+  Gummy + school shark 2 a day combined, 45 cm gill slit to tail base (VRFish, fetched).
+  Yellowtail kingfish 2 a day, 60 cm - cut from 5 in October 2025 (VFA/VRFish, via search).
+  Southern bluefin tuna 2 a day (VFA, via search; repeated on Newhaven's site).
+  MULLOWAY: from 1 JAN 2027 70 cm minimum and 2 a day, was 60 cm and 5 (VRFish, 17 Dec 2026, fetched).
+  Murray cod 55-75 cm; 1 in rivers, 2 in listed lakes - Lake Eildon IS on the VFA list (via search). Resolves the round-5 question.
+  River trout: rule is closed after King's Birthday Monday to the first Friday in September. By that rule 2027 would be
+    15 June to 3 September, reopening 4 September, but the VFA had not published 2027 dates: guides give the rule, not dates.
+  Goulburn from below Eildon Pondage to Trawool Bridge: closed to all line fishing during the trout closure (VFA, via search).
+  Lake Hume notice lasts 12 months from April 2026: CHECK FOR A NEW NOTICE IN APRIL 2027.
+  Licence prices 2026-27 re-read on Service Victoria: unchanged ($10 / $24.70 / $43.30 / $117.40). Re-check in July 2027.
+  Life jackets at Port Phillip Heads: compulsory on vessels up to 12 m (VRFish/VPCM). Older guide text said "everyone".
+  Western Port has THREE marine national parks: Yaringa, French Island and Churchill Island (just south of Rhyll).
+  Gippsland Lakes seafood: Health Victoria page explains algae bloom advice. A search extract said the last advisory was lifted on
+    30 November 2026, but that page blocked the fetch, so the guide only says to check.
+
+5. ACCESS AND RAMPS (VRFish update, 15 Dec 2026)
+------------------------------------------------
+  Werribee South public ramp closed, due back late January 2027 (Gotta Love uses the Wyndham Harbour marina there).
+  Schnapper Point ramp, Mornington: rebuilt and open. Tooradin ramp reopened October. St Leonards Pier rebuild from February 2027.
+  Howqua Inlet ramp on Lake Eildon opened October 2026. Tarago Reservoir boating due early 2027.
+
+6. WATCHLIST AND LEADS
+----------------------
+  Westernport FC: sale ads still indexed; no report of a sale. PHONE to confirm the owner.
+  Salty Dog and Far Out: sites current but undated; no 2026 reviews found by search. A quick call is worthwhile.
+  Kraken: "Kraken Sportfishing" is a San Diego business, so there was no rename. Only price, skipper and photos are missing.
+  Bagout Fishing Charters (Carrum): ready to list next coverage round - details in held.json.
+  Murray River page is not live. Its guide has the old $1,100 price: apply guides-thin.json (validate-seo rejects the key).
+
+7. TOOLING
+----------
+  Loaded this time: proredfishingcharters.com.au, gvflyfishing.com, sharkmen.com.au, faroutcharters.com.au, finchaser (all pages).
+  Readable booking calendars: Fin Chaser (/fishing-charters/join-group/join-group.php?s=2|49|59), Rip (NetBookings 1016).
+  Script-only: FareHarbor, Checkfront. Blocked: vfa.vic.gov.au, dpi.nsw.gov.au, water.vic.gov.au, visitvictoria.com, Rezdy.
+  VRFish fish-species pages are a good fetchable source for limits. visitgeelongbellarine.com.au was not requested.

@@ -282,38 +282,38 @@ VICTORIA - KNOWLEDGE UPDATES FOR ops/states/vic.md  (state-vic, round 4 SEO/GEO 
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-11 from data/operators.json: 19 live listings._
+_Generated 2026-12-21 from data/operators.json: 19 live listings._
 
 ### Melbourne & Port Phillip (`port-phillip`) — 9 listings, page live
-- `fin-chaser-fishing-charters` — Fin Chaser Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.finchaserfishingcharters.com.au/ · checked 2026-12-10
-- `geelong-fishing-charters` — Geelong Fishing Charters · Geelong, Melbourne & Port Phillip · https://www.geelongfishingcharter.com.au/ · checked 2026-11-03
-- `gone-fishing-charters` — Gone Fishing Charters · Queenscliff, Melbourne & Port Phillip · https://www.gonefishing.com.au/ · checked 2026-11-03
-- `gotta-love-fishing` — Gotta Love Fishing · St Kilda, Melbourne & Port Phillip · https://gottalovefishingvic.com.au/ · checked 2026-12-10
-- `pro-red-fishing-charters` — Pro Red Fishing Charters · Carrum, Melbourne & Port Phillip · https://proredfishingcharters.com.au/ · checked 2026-11-03
-- `rip-charters` — Rip Charters · Sorrento, Melbourne & Port Phillip · https://ripcharters.fishing/ · checked 2026-12-10
-- `sharkmen-fishing-charters` — Sharkmen Fishing Charters · Carrum, Melbourne & Port Phillip · https://sharkmen.com.au/ · checked 2026-11-03
-- `sorrento-fishing-charters` — Sorrento Fishing Charters · Sorrento, Melbourne & Port Phillip · https://www.sorrentofishing.com.au/ · checked 2026-12-10
-- `unreel-fishing-charters` — Unreel Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.unreelfishingcharters.com.au/ · checked 2026-11-03
+- `fin-chaser-fishing-charters` — Fin Chaser Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.finchaserfishingcharters.com.au/ · checked 2026-12-21
+- `geelong-fishing-charters` — Geelong Fishing Charters · Geelong, Melbourne & Port Phillip · https://www.geelongfishingcharter.com.au/ · checked 2026-12-21
+- `gone-fishing-charters` — Gone Fishing Charters · Queenscliff, Melbourne & Port Phillip · https://www.gonefishing.com.au/ · checked 2026-12-21
+- `gotta-love-fishing` — Gotta Love Fishing · St Kilda, Melbourne & Port Phillip · https://gottalovefishingvic.com.au/ · checked 2026-12-21
+- `pro-red-fishing-charters` — Pro Red Fishing Charters · Carrum, Melbourne & Port Phillip · https://proredfishingcharters.com.au/ · checked 2026-12-21
+- `rip-charters` — Rip Charters · Sorrento, Melbourne & Port Phillip · https://ripcharters.fishing/ · checked 2026-12-21
+- `sharkmen-fishing-charters` — Sharkmen Fishing Charters · Carrum, Melbourne & Port Phillip · https://sharkmen.com.au/ · checked 2026-12-21
+- `sorrento-fishing-charters` — Sorrento Fishing Charters · Sorrento, Melbourne & Port Phillip · https://www.sorrentofishing.com.au/ · checked 2026-12-21
+- `unreel-fishing-charters` — Unreel Fishing Charters · Carrum, Melbourne & Port Phillip · https://www.unreelfishingcharters.com.au/ · checked 2026-12-21
 
 ### Western Port & Phillip Island (`western-port`) — 4 listings, page live
-- `newhaven-fishing-charters` — Newhaven Fishing Charters · Rhyll, Phillip Island · https://www.newhavenfishingcharters.com.au · checked 2026-12-02
-- `cassar-fishing-charters` — Cassar Fishing Charters · Hastings, Western Port & Phillip Island · https://www.cassarfishingcharters.com.au/ · checked 2026-11-03
-- `im-hooked-fishing-charters` — I'm Hooked Fishing Charters · Hastings, Western Port & Phillip Island · https://imhookedfishingcharters.com.au/ · checked 2026-11-03
-- `westernport-fishing-charters` — Westernport Fishing Charters · Hastings, Western Port & Phillip Island · https://www.westernportfishingcharters.com.au/ · checked 2026-11-03
+- `newhaven-fishing-charters` — Newhaven Fishing Charters · Rhyll, Phillip Island · https://www.newhavenfishingcharters.com.au · checked 2026-12-21
+- `cassar-fishing-charters` — Cassar Fishing Charters · Hastings, Western Port & Phillip Island · https://www.cassarfishingcharters.com.au/ · checked 2026-12-21
+- `im-hooked-fishing-charters` — I'm Hooked Fishing Charters · Hastings, Western Port & Phillip Island · https://imhookedfishingcharters.com.au/ · checked 2026-12-21
+- `westernport-fishing-charters` — Westernport Fishing Charters · Hastings, Western Port & Phillip Island · https://www.westernportfishingcharters.com.au/ · checked 2026-12-21
 
 ### Gippsland Lakes & Lakes Entrance (`gippsland`) — 2 listings, page live
-- `east-gippsland-sportfishing` — East Gippsland Sportfishing · Lake Tyers, Gippsland Lakes & Lakes Entrance · https://www.egsportfishing.com.au/ · checked 2026-11-04
-- `far-out-charters` — Far Out Charters · Lakes Entrance · https://faroutcharters.com.au/ · checked 2026-11-03
+- `east-gippsland-sportfishing` — East Gippsland Sportfishing · Lake Tyers, Gippsland Lakes & Lakes Entrance · https://www.egsportfishing.com.au/ · checked 2026-12-21
+- `far-out-charters` — Far Out Charters · Lakes Entrance · https://faroutcharters.com.au/ · checked 2026-12-21
 
 ### Lake Eildon & the High Country (`eildon`) — 2 listings, page live
-- `back-of-beyond-fly-fishing` — Back of Beyond Fly Fishing · Mansfield, Lake Eildon & the High Country · https://backofbeyondflyfishing.com/ · checked 2026-11-03
-- `goulburn-valley-fly-fishing-centre` — Goulburn Valley Fly Fishing Centre · Thornton, Lake Eildon & the High Country · https://gvflyfishing.com/ · checked 2026-11-04
+- `back-of-beyond-fly-fishing` — Back of Beyond Fly Fishing · Mansfield, Lake Eildon & the High Country · https://backofbeyondflyfishing.com/ · checked 2026-12-21
+- `goulburn-valley-fly-fishing-centre` — Goulburn Valley Fly Fishing Centre · Thornton, Lake Eildon & the High Country · https://gvflyfishing.com/ · checked 2026-12-21
 
 ### Murray River (`murray-river`) — 1 listing, page NOT live (needs more listings)
-- `lake-mulwala-sportfishing` — Lake Mulwala Sportfishing · Yarrawonga, Murray River · https://www.lakemulwalasportfishing.com.au/ · checked 2026-11-03
+- `lake-mulwala-sportfishing` — Lake Mulwala Sportfishing · Yarrawonga, Murray River · https://www.lakemulwalasportfishing.com.au/ · checked 2026-12-21
 
 ### Portland & the South West (`portland`) — 1 listing, page live
-- `salty-dog-charters` — Salty Dog Charters · Port Fairy, Portland & the South West · https://www.saltydogcharters.com.au/ · checked 2026-11-03
+- `salty-dog-charters` — Salty Dog Charters · Port Fairy, Portland & the South West · https://www.saltydogcharters.com.au/ · checked 2026-12-21
 
 ### Also listed on other destination pages ("also serves")
 - `fin-chaser-fishing-charters` → portland
