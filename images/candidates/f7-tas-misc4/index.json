@@ -1,0 +1,94 @@
+{
+  "slug": "f7-tas-misc4",
+  "request_hash": "f7d4113c0e6c",
+  "collected_at": "2026-12-21T22:28:12.203Z",
+  "pages_fetched": [
+    "https://www.tourismtasmania.com.au/siteassets/2.-resources-for-industry/2.3-marketing/2.3.4-telling-your-story/2.3.4.3-experiences/2.3.4.3.4-fishing/fly-fishing-fact-sheet-2026/",
+    "https://www.discovertasmania.com.au/regions/flinders-island/",
+    "https://www.sharpairlines.com.au/",
+    "https://australianairsafaris.com.au/news/best-fishing-on-flinders-island/",
+    "https://tasfish.com/all-about-fishing/tassies-hot-spots/23-flinders-island",
+    "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide/fly-fishing-tours-for-trout/",
+    "https://www.trouttalestasmania.com.au/tours/fly-fishing-tours-hobart",
+    "https://www.trouttalestasmania.com.au/blog/tasmania-fly-fishing-hatch-calendar",
+    "https://riverfly.com.au/fly-fishing-tasmania-season-2026-2027-opening-report/",
+    "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/",
+    "https://www.discovertasmania.com.au/not-really-for-tourists/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.tourismtasmania.com.au/siteassets/2.-resources-for-industry/2.3-marketing/2.3.4-telling-your-story/2.3.4.3-experiences/2.3.4.3.4-fishing/fly-fishing-fact-sheet-2026/",
+      "status": 200,
+      "final_url": "https://www.tourismtasmania.com.au/siteassets/2.-resources-for-industry/2.3-marketing/2.3.4-telling-your-story/2.3.4.3-experiences/2.3.4.3.4-fishing/fly-fishing-fact-sheet-2026/",
+      "bytes": 601171
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/regions/flinders-island/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/regions/flinders-island/",
+      "bytes": 297103
+    },
+    {
+      "page": "https://www.sharpairlines.com.au/",
+      "status": 200,
+      "final_url": "https://www.sharpairlines.com.au/",
+      "bytes": 47377
+    },
+    {
+      "page": "https://australianairsafaris.com.au/news/best-fishing-on-flinders-island/",
+      "status": 200,
+      "final_url": "https://australianairsafaris.com.au/news/best-fishing-on-flinders-island/",
+      "bytes": 655154
+    },
+    {
+      "page": "https://tasfish.com/all-about-fishing/tassies-hot-spots/23-flinders-island",
+      "status": 200,
+      "final_url": "https://tasfish.com/all-about-fishing/tassies-hot-spots/23-flinders-island",
+      "bytes": 37732
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide/fly-fishing-tours-for-trout/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide/fly-fishing-tours-for-trout/",
+      "bytes": 337905
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/tours/fly-fishing-tours-hobart",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/tours/fly-fishing-tours-hobart",
+      "bytes": 38682
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/blog/tasmania-fly-fishing-hatch-calendar",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/blog/tasmania-fly-fishing-hatch-calendar",
+      "bytes": 58880
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania-season-2026-2027-opening-report/",
+      "status": 404,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania-season-2026-2027-opening-report/",
+      "bytes": 61899
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "bytes": 312005
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "bytes": 314554
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "bytes": 294654
+    }
+  ]
+}

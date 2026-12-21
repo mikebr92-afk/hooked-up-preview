@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:26:31.622Z",
+  "finished_at": "2026-12-21T22:28:22.949Z",
   "summary": [
     {
       "slug": "f7-tas-rules",
@@ -71,33 +71,42 @@
     },
     {
       "slug": "pauletta-charters",
-      "candidates": 21,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "red-tag-trout-tours",
-      "candidates": 16,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "mayfly-guiding",
-      "candidates": 12,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "f7-tas-rockjaw2",
-      "candidates": 16,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-fia2",
-      "candidates": 7,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "f7-tas-latitude",
-      "candidates": 12,
-      "pages": 10
+      "skipped": true
+    },
+    {
+      "slug": "f7-tas-dates",
+      "candidates": 0,
+      "pages": 8
+    },
+    {
+      "slug": "f7-tas-misc4",
+      "candidates": 0,
+      "pages": 12
+    },
+    {
+      "slug": "f7-tas-misc5",
+      "candidates": 0,
+      "pages": 12
     }
   ]
 }

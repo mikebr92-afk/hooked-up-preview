@@ -1,0 +1,66 @@
+{
+  "slug": "f7-tas-dates",
+  "request_hash": "ee88cb07239b",
+  "collected_at": "2026-12-21T22:27:57.334Z",
+  "pages_fetched": [
+    "https://www.latitudecharters.com.au/sitemap.xml",
+    "https://www.latitudecharters.com.au/charters?format=json",
+    "https://www.mayflyguiding.com.au/sitemap.xml",
+    "https://www.mayflyguiding.com.au/packages?format=json",
+    "https://paulettacharters.squarespace.com/sitemap.xml",
+    "https://paulettacharters.squarespace.com/info?format=json",
+    "https://www.mrflathead.com.au/sitemap.xml",
+    "https://www.mrflathead.com.au/pages-sitemap.xml"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.latitudecharters.com.au/sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.latitudecharters.com.au/sitemap.xml",
+      "bytes": 3959
+    },
+    {
+      "page": "https://www.latitudecharters.com.au/charters?format=json",
+      "status": 200,
+      "final_url": "https://www.latitudecharters.com.au/charters?format=json",
+      "bytes": 19794
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/sitemap.xml",
+      "bytes": 3308
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/packages?format=json",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/packages?format=json",
+      "bytes": 19931
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/sitemap.xml",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/sitemap.xml",
+      "bytes": 4088
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/info?format=json",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/info?format=json",
+      "bytes": 19331
+    },
+    {
+      "page": "https://www.mrflathead.com.au/sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/sitemap.xml",
+      "bytes": 249
+    },
+    {
+      "page": "https://www.mrflathead.com.au/pages-sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/pages-sitemap.xml",
+      "bytes": 742
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "f7-tas-misc5",
+  "request_hash": "ae09bd50c884",
+  "collected_at": "2026-12-21T22:28:22.948Z",
+  "pages_fetched": [
+    "https://www.ifs.tas.gov.au/news/2026/dec/16/low-and-warm-water-what-tasmanian-freshwater-anglers-can-expect-this-summer",
+    "https://www.ifs.tas.gov.au/news/2026/dec/17/anglers-access-improvements-along-the-lower-derwent-river",
+    "https://mast.tas.gov.au/",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-hobart",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots",
+    "https://mienavillage.com.au/",
+    "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+    "https://mienaguidingtasmania.com.au/contact/",
+    "https://www.ifs.tas.gov.au/going-fishing",
+    "https://www.ifs.tas.gov.au/fishing-near-me",
+    "https://www.ifs.tas.gov.au/fishing-from-a-boat",
+    "https://www.ifs.tas.gov.au/tasmanian-inland-fishing-code"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.ifs.tas.gov.au/news/2026/dec/16/low-and-warm-water-what-tasmanian-freshwater-anglers-can-expect-this-summer",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/news/2026/dec/16/low-and-warm-water-what-tasmanian-freshwater-anglers-can-expect-this-summer",
+      "bytes": 42255
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/news/2026/dec/17/anglers-access-improvements-along-the-lower-derwent-river",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/news/2026/dec/17/anglers-access-improvements-along-the-lower-derwent-river",
+      "bytes": 36386
+    },
+    {
+      "page": "https://mast.tas.gov.au/",
+      "status": 200,
+      "final_url": "https://mast.tas.gov.au/",
+      "bytes": 160203
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-hobart",
+      "status": 404,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-hobart",
+      "bytes": 732
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots",
+      "bytes": 94711
+    },
+    {
+      "page": "https://mienavillage.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+      "status": 200,
+      "final_url": "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+      "bytes": 474701
+    },
+    {
+      "page": "https://mienaguidingtasmania.com.au/contact/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/going-fishing",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/going-fishing",
+      "bytes": 38307
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/fishing-near-me",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/fishing-near-me",
+      "bytes": 43330
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/fishing-from-a-boat",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/fishing-from-a-boat",
+      "bytes": 42676
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/tasmanian-inland-fishing-code",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/tasmanian-inland-fishing-code",
+      "bytes": 37821
+    }
+  ]
+}
