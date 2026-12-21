@@ -1,0 +1,71 @@
+{
+  "slug": "f7e-policies",
+  "request_hash": "698eebf6e6ee",
+  "collected_at": "2026-12-21T22:40:10.692Z",
+  "pages_fetched": [
+    "https://www.pointstuart.com.au/things-to-know",
+    "https://www.pointstuart.com.au/cancellation-policy",
+    "https://www.ntfish4x4.com/information",
+    "https://barraprivatetours.com.au/waiver/",
+    "https://barraprivatetours.com.au/booking-terms/",
+    "https://www.nlc.org.au/recreationalfishing",
+    "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+    "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+    "https://australiansportfishingcharters.com/arnhem-land-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.pointstuart.com.au/things-to-know",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/things-to-know",
+      "bytes": 125598
+    },
+    {
+      "page": "https://www.pointstuart.com.au/cancellation-policy",
+      "status": 404,
+      "final_url": "https://www.pointstuart.com.au/cancellation-policy",
+      "bytes": 101231
+    },
+    {
+      "page": "https://www.ntfish4x4.com/information",
+      "status": 200,
+      "final_url": "https://www.ntfish4x4.com/information",
+      "bytes": 684509
+    },
+    {
+      "page": "https://barraprivatetours.com.au/waiver/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/waiver/",
+      "bytes": 62104
+    },
+    {
+      "page": "https://barraprivatetours.com.au/booking-terms/",
+      "status": 404,
+      "final_url": "https://barraprivatetours.com.au/booking-terms/",
+      "bytes": 54280
+    },
+    {
+      "page": "https://www.nlc.org.au/recreationalfishing",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/permits",
+      "bytes": 659405
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+      "bytes": 548746
+    },
+    {
+      "page": "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+      "status": 520,
+      "final_url": "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+      "bytes": 7400
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "error": "fetch failed"
+    }
+  ]
+}
