@@ -1,0 +1,59 @@
+{
+  "slug": "f7-extra",
+  "request_hash": "c8c697b189d4",
+  "collected_at": "2026-12-21T22:26:01.381Z",
+  "pages_fetched": [
+    "https://innkeepersportfishing.com/t-cs/",
+    "https://www.bluehorizoncharters.com.au/terms-conditions/",
+    "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+    "https://www.bluehorizoncharters.com.au/latest-news/best-time-to-fish-the-montebello-islands/",
+    "https://www.gametimecharters.com.au/booking-terms",
+    "https://www.westernaustralia.com/en/tour/evolution-fishing-charters/",
+    "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://innkeepersportfishing.com/t-cs/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/t-cs/",
+      "bytes": 77262
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/terms-conditions/",
+      "bytes": 12539
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/latest-news/multi-day-fishing-tour-exmouth/",
+      "bytes": 12567
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/latest-news/best-time-to-fish-the-montebello-islands/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/latest-news/best-time-to-fish-the-montebello-islands/",
+      "bytes": 12628
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/booking-terms",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/booking-terms",
+      "bytes": 53170
+    },
+    {
+      "page": "https://www.westernaustralia.com/en/tour/evolution-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/tour/evolution-fishing-charters/",
+      "bytes": 1256882
+    },
+    {
+      "page": "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa",
+      "status": 200,
+      "final_url": "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa",
+      "bytes": 82287
+    }
+  ]
+}

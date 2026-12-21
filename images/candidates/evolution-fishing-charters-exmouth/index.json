@@ -1,0 +1,59 @@
+{
+  "slug": "evolution-fishing-charters-exmouth",
+  "request_hash": "4abcbdc72baf",
+  "collected_at": "2026-12-21T22:25:55.529Z",
+  "pages_fetched": [
+    "https://evolutionfishingcharters.com.au/",
+    "https://evolutionfishingcharters.com.au/?page_id=2208",
+    "https://evolutionfishingcharters.com.au/?page_id=2178",
+    "https://evolutionfishingcharters.com.au/?page_id=16",
+    "https://evolutionfishingcharters.com.au/?page_id=1221",
+    "https://evolutionfishingcharters.com.au/?page_id=1225",
+    "https://evolutionfishingcharters.com.au/?page_id=340"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://evolutionfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/",
+      "bytes": 12082
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=2208",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=2208",
+      "bytes": 12051
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=2178",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=2178",
+      "bytes": 12051
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=16",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=16",
+      "bytes": 12049
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=1221",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=1221",
+      "bytes": 12057
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=1225",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=1225",
+      "bytes": 12057
+    },
+    {
+      "page": "https://evolutionfishingcharters.com.au/?page_id=340",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/?page_id=340",
+      "bytes": 12056
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "f7-reelteaser2",
+  "request_hash": "fd11cc963e22",
+  "collected_at": "2026-12-21T22:26:02.626Z",
+  "pages_fetched": [
+    "https://reelteaserfishingadventures.com/charter-prices-3/",
+    "https://reelteaserfishingadventures.com/charter-dates/",
+    "https://reelteaserfishingadventures.com/charter-prices/",
+    "https://reelteaserfishingadventures.com/kimberley-barramundi-safari-2/",
+    "https://reelteaserfishingadventures.com/rowley-shoals-2/",
+    "https://reelteaserfishingadventures.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://reelteaserfishingadventures.com/charter-prices-3/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/charter-dates/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/charter-prices/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/kimberley-barramundi-safari-2/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/rowley-shoals-2/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/",
+      "error": "fetch failed"
+    }
+  ]
+}
