@@ -1,0 +1,80 @@
+{
+  "slug": "live-1221",
+  "request_hash": "f24938c493b7",
+  "collected_at": "2026-12-21T22:31:51.949Z",
+  "pages_fetched": [
+    "https://hookedtrips.com/",
+    "https://hookedtrips.com/charters/gone-fishing-cairns",
+    "https://hookedtrips.com/nope",
+    "https://hookedtrips.com/ops/README.md",
+    "https://hookedtrips.com/robots.txt",
+    "https://hookedtrips.com/list-your-charter",
+    "https://hookedtrips.com/fonts/inter.woff2",
+    "https://hookedtrips.com/app/op/gone-fishing-cairns.json",
+    "https://hookedtrips.com/images/operators/gone-fishing-cairns/card.webp",
+    "https://hookedtrips.com/Charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://hookedtrips.com/",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/",
+      "bytes": 128227
+    },
+    {
+      "page": "https://hookedtrips.com/charters/gone-fishing-cairns",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/charters/gone-fishing-cairns",
+      "bytes": 145873
+    },
+    {
+      "page": "https://hookedtrips.com/nope",
+      "status": 404,
+      "final_url": "https://hookedtrips.com/nope",
+      "bytes": 125409
+    },
+    {
+      "page": "https://hookedtrips.com/ops/README.md",
+      "status": 404,
+      "final_url": "https://hookedtrips.com/ops/README.md",
+      "bytes": 125409
+    },
+    {
+      "page": "https://hookedtrips.com/robots.txt",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/robots.txt",
+      "bytes": 2762
+    },
+    {
+      "page": "https://hookedtrips.com/list-your-charter",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/list-your-charter",
+      "bytes": 125919
+    },
+    {
+      "page": "https://hookedtrips.com/fonts/inter.woff2",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/fonts/inter.woff2",
+      "bytes": 45943
+    },
+    {
+      "page": "https://hookedtrips.com/app/op/gone-fishing-cairns.json",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/app/op/gone-fishing-cairns.json",
+      "bytes": 7451
+    },
+    {
+      "page": "https://hookedtrips.com/images/operators/gone-fishing-cairns/card.webp",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/images/operators/gone-fishing-cairns/card.webp",
+      "bytes": 47001
+    },
+    {
+      "page": "https://hookedtrips.com/Charters",
+      "status": 200,
+      "final_url": "https://hookedtrips.com/charters",
+      "bytes": 211589
+    }
+  ]
+}
