@@ -1,0 +1,67 @@
+{
+ "requests": [
+  {
+   "slug": "q7-d-policies",
+   "pages": [
+    "https://alltacklesportfishing.com/cancelpolicy.php",
+    "https://alltacklesportfishing.com/qa.php",
+    "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+    "https://mvnorseman.com.au/terms-and-conditions/",
+    "https://www.outnaboutfishing.com.au/terms-and-conditions/",
+    "https://www.outnaboutfishing.com.au/faq/",
+    "https://www.outnaboutfishing.com.au/about-us/",
+    "https://www.tropicbarraadventures.com.au/family-and-beginners",
+    "https://www.tropicbarraadventures.com.au/tinaroo-giant-barramundi",
+    "https://www.cairnssportfishing.com.au/pdf/cancellation-policy.pdf"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "q7-d-rules",
+   "pages": [
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closures",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/tinaroo",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/eungella",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "q7-d-fairdinkum",
+   "pages": [
+    "https://www.fairdinkumfishing.com.au/",
+    "https://www.fairdinkumfishing.com.au/fishing-charters/",
+    "https://www.fairdinkumfishing.com.au/contact/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "q7-d-audacity",
+   "pages": [
+    "https://audacitymarine.com.au/",
+    "https://audacitymarine.com.au/fishing-charters/",
+    "https://audacitymarine.com.au/our-fleet/",
+    "https://audacitymarine.com.au/faqs/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "q7-d-flux",
+   "pages": [
+    "https://www.fluxflyfishing.com/blog",
+    "https://www.fluxflyfishing.com/west-cape-mothership"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
