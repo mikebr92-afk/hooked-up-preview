@@ -1,0 +1,125 @@
+{
+ "requests": [
+  {
+   "slug": "f7b-eastern",
+   "pages": [
+    "https://easternvoyager.com.au/",
+    "https://easternvoyager.com.au/trip-types/organised-trip/",
+    "https://easternvoyager.com.au/trip/swain-reefs/",
+    "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+    "https://easternvoyager.com.au/faqs/",
+    "https://www.easternvoyager.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-mikat",
+   "pages": [
+    "https://mikatcharters.com.au/",
+    "https://mikatcharters.com.au/about-us/",
+    "https://mikatcharters.com.au/trip-reports-gallery/",
+    "http://www.mikatcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-night",
+   "pages": [
+    "https://nightcrossing.com.au/",
+    "https://nightcrossing.com.au/fishing-trips/",
+    "https://nightcrossing.com.au/fyi/",
+    "https://nightcrossing.com.au/articles/",
+    "http://www.nightcrossing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-bks",
+   "pages": [
+    "https://bksfishing.com.au/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+    "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+    "https://bksfishing.com.au/fishing-charter-crew/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-1770leads",
+   "pages": [
+    "https://www.visitagnes1770.com.au/places/tags/on-water/",
+    "https://www.visitagnes1770.com.au/category/fishing-1/",
+    "https://www.visitagnes1770.com.au/home/fishing/",
+    "https://qica.com.au/town-of-1770-agnes-water/mv-james-cook",
+    "https://qica.com.au/tours/town-of-1770-agnes-water/fishing-offshore-1770",
+    "https://www.barrierreefaustralia.com/things-to-do/tours/1770-charter-boat-snorkelling-fishing-10-hours.895/",
+    "https://playsport.com/reeffishingcharters1770_ag_d2815b29",
+    "https://australiatravelquestions.com/?p=34551",
+    "https://www.boatsonline.com.au/boats-for-sale/used/commercial-vessel/noosa-cat-3100-sports-cruiser/303292",
+    "https://www.visitagnes1770.com.au/home/tour/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-rules",
+   "pages": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+    "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+    "https://www2.gbrmpa.gov.au/news/stunning-fish-spawning-spectacle-set-unfold-great-barrier-reef",
+    "https://statements.qld.gov.au/statements/99116",
+    "https://www.reefauthority.gov.au/access/zoning",
+    "https://www.reefauthority.gov.au/access/environmental-management-charge",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/sips",
+    "https://www.qld.gov.au/environment/coasts-waterways/marine-parks/zoning/moreton-bay"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-leads2",
+   "pages": [
+    "https://playsport.com/mvnightcrossing_ag_0e98db1e",
+    "https://playsport.com/kanimblacharters_ag_7018578a/about",
+    "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/fishing-charter-passenger-vessel/286737",
+    "https://boatsonline.com.au/boats-for-sale/used/commercial-vessel/striker-flybridge/309738",
+    "https://boatsonline.com.au/boats-for-sale/used/power-boats/reef-fishing-charters-queensland/234689",
+    "https://www.localsearch.com.au/find/fishing-trips-charters/central-queensland-qld",
+    "https://www.yellowpages.com.au/rosslyn-qld/bpp/australiana-charters-581885679"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-misc",
+   "pages": [
+    "https://www.fishthedeep.com/fishing-charters-queensland-faq/",
+    "https://www.fishthedeep.com/refund-policy/",
+    "https://herveybaysportfishing.com.au/fishing-guides/",
+    "https://herveybaysportfishing.com.au/about-us/",
+    "https://herveybaysportfishing.com.au/terms-and-conditions/",
+    "https://www.fishmoreton.com.au/general-1",
+    "https://www.fishmoreton.com.au/meet-the-captain",
+    "https://saltyfishingcharters.com.au/booking-tcs/",
+    "https://www.beachcombercharters.com.au/faq/",
+    "https://www.fishostackleworld.com.au/blogs/fishing-reports"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
