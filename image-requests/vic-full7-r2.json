@@ -1,0 +1,186 @@
+{
+ "requests": [
+  {
+   "slug": "v8-shark",
+   "pages": [
+    "https://sharkmen.com.au/snapper-whiting-squid/",
+    "https://sharkmen.com.au/kingfish-tuna/",
+    "https://sharkmen.com.au/barrels/",
+    "https://sharkmen.com.au/sharks-portland/",
+    "https://sharkmen.com.au/our-vessles/",
+    "https://sharkmen.com.au/next-departures/",
+    "https://sharkmen.com.au/tandcs/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-kraken",
+   "pages": [
+    "https://krakenfishingcharters.com.au/ola/services/portland-8-hour-weekday-tuna-charter-minimum-5-to-run",
+    "https://krakenfishingcharters.com.au/ola/services/tuna-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/private-tuna-or-deep-sea-bottom-bouncing-charter-max-10-people-book-entire-boat",
+    "https://krakenfishingcharters.com.au/ola/services/8-hour-mixed-fishing-charter-up-to-10-people",
+    "https://krakenfishingcharters.com.au/ola/services/portland-inshore-4-hour-mixed-fishing-charter",
+    "https://krakenfishingcharters.com.au/ola/services/portland-private-inshore-5-hour-mixed-fishing-charter-max-10-people"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-free",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+    "https://www.freetimeadventurecharters.com.au/s/shop",
+    "https://www.freetimeadventurecharters.com.au/about",
+    "https://www.freetimeadventurecharters.com.au/s/gift-cards",
+    "https://www.freetimeadventurecharters.com.au/s/appointments"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-bagout",
+   "pages": [
+    "https://bagoutfishingcharters.com/prices/",
+    "https://bagoutfishingcharters.com/boat/",
+    "https://bagoutfishingcharters.com/about/",
+    "https://bagoutfishingcharters.com/news/",
+    "https://bagoutfishingcharters.com/snapper-fishing-charter-port-phillip-bay/",
+    "https://bagoutfishingcharters.com/portland-bluefin-tuna-fishing-charter/",
+    "https://bagoutfishingcharters.com/gummy-fishing-charter-westernport/",
+    "https://bagoutfishingcharters.com/terms-and-conditions/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-gv",
+   "pages": [
+    "https://gvflyfishing.com/cancellation-policy/",
+    "https://gvflyfishing.com/beginner-fly-fishing-workshop/",
+    "https://gvflyfishing.com/goulburn-river-levels-faq/",
+    "https://gvflyfishing.com/goulburn-river-fly-fishing-drift-boat-trips/",
+    "https://gvflyfishing.com/faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-bob",
+   "pages": [
+    "https://backofbeyondflyfishing.com/delatite-river",
+    "https://backofbeyondflyfishing.com/howqua-river",
+    "https://backofbeyondflyfishing.com/king-river"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-fin",
+   "pages": [
+    "https://www.finchaserfishingcharters.com.au/content/kingfish-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/content/squid-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/",
+    "https://finchaserfishingcharters.com.au/content/whiting-fishing-charters.php"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-hooked",
+   "pages": [
+    "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+    "https://imhookedfishingcharters.com.au/kingfish-charters",
+    "https://imhookedfishingcharters.com.au/fishing-charter-port-phillip-bay",
+    "https://imhookedfishingcharters.com.au/fishing-charter-western-port-bay"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-vrf",
+   "pages": [
+    "https://vrfish.com.au/2026/12/15/boating-updates-across-victoria/",
+    "https://vrfish.com.au/2026/12/11/buy-an-rfl-2026/",
+    "https://vrfish.com.au/2026/12/17/new-mulloway-limits-to-be-introduced-in-2027/",
+    "https://vrfish.com.au/2026/12/01/trout-in-hot-water-2026/",
+    "https://vrfish.com.au/2026/12/01/care-for-murray-cod-2026/",
+    "https://vrfish.com.au/fish-species/snapper/",
+    "https://vrfish.com.au/fish-species/gummy-shark/",
+    "https://vrfish.com.au/fish-species/tuna/",
+    "https://vrfish.com.au/fish-species/yellowtail-kingfish/",
+    "https://vrfish.com.au/fish-species/king-george-whiting/",
+    "https://vrfish.com.au/fish-species/murray-cod/",
+    "https://vrfish.com.au/education/campaigns/steer-clear-in-the-rip/",
+    "https://vrfish.com.au/education/gippsland-lakes-faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-local",
+   "pages": [
+    "https://visitphillipisland.com.au/see-and-do/fishing",
+    "https://www.visitphillipisland.com.au/things-to-do/fishing",
+    "https://www.visitportland.com.au/fishing",
+    "https://www.parks.vic.gov.au/places-to-see/parks/yaringa-marine-national-park",
+    "https://www.parks.vic.gov.au/places-to-see/parks/lake-eildon-national-park",
+    "https://www.gippslandports.vic.gov.au/boating/lakes-entrance-bar/",
+    "https://www.vicports.vic.gov.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-lms",
+   "pages": [
+    "https://www.lakemulwalasportfishing.com.au/charter-information",
+    "https://www.lakemulwalasportfishing.com.au/aboutus"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-gone",
+   "pages": [
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+    "https://www.gonefishing.com.au/terms-and-conditions/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-sorr",
+   "pages": [
+    "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v8-unreel",
+   "pages": [
+    "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+    "https://www.unreelfishingcharters.com.au/charter-prices-1"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
