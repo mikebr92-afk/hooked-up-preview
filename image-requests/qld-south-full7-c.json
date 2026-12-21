@@ -1,0 +1,62 @@
+{
+ "requests": [
+  {
+   "slug": "f7c-1770",
+   "pages": [
+    "https://www.visitagnes1770.com.au/places/dive-spear-and-sport-1770/",
+    "https://www.visitagnes1770.com.au/places/local-adventures/",
+    "https://www.visitagnes1770.com.au/places/1770reef-great-barrier-reef-eco-tours/",
+    "https://www.visitagnes1770.com.au/places/salty-life-1770-luxury-pontoon-boat-hire/",
+    "https://www.visitagnes1770.com.au/places/category/boating/",
+    "https://www.visitagnes1770.com.au/places/agnes-water-visitor-information-centre/",
+    "https://www.qica.com.au/town-of-1770-agnes-water"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7c-night",
+   "pages": [
+    "https://nightcrossing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7c-mikat",
+   "pages": [
+    "https://mikatcharters.com.au/",
+    "https://mikatcharters.com.au/trip-reports-gallery/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7c-eastern",
+   "pages": [
+    "https://easternvoyager.com.au/",
+    "https://easternvoyager.com.au/trip-types/organised-trip/",
+    "https://easternvoyager.com.au/trip/swain-reefs/",
+    "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7c-bks",
+   "pages": [
+    "https://bksfishing.com.au/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/terms-conditions-cancellation-policy/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
