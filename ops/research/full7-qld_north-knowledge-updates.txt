@@ -1,0 +1,64 @@
+QLD NORTH - FULL REVIEW (ROUND 7) - KNOWLEDGE UPDATES (checked 2026-12-21)
+For ops/states/qld.md. Pipeline branch: operator-images/state-qld-north-full7 (research/q7-*).
+
+COVERAGE OF THIS REVIEW
+- 31 of 33 listings re-read on the operator's own site or official tourism listing (_rechecked 2026-12-21).
+- NOT re-checked (_rechecked null, facts carried over):
+  - Audacity (Townsville): site returned an empty holding page on every attempt; prices last checked Nov 2026.
+  - Fair Dinkum (Townsville): only the home page loaded ((c) 2026); price pages hit a bot check. Last full check 10 Dec 2026.
+- Cairns Sportfishing: the site LOADS NOW, all pages. Every price matches the listing.
+
+LISTINGS THAT LOOK CLOSED OR STALE
+- Far North Fishing Weipa -> _flag "closed?". Its Bookings page has said since about 2023 that it is not taking bookings.
+- Mackay Fly & Sportfishing -> _flag "stale?" (2024 season headings; nothing dated since).
+- Carpentaria Barra -> _flag "stale?" (home page only; all inner pages 404).
+- Ian Moody: evidence improved (October 2025 review, seen in a search summary). No flag.
+- Hook Up: evidence improved (site footer to 2027; January and April 2026 reviews, seen in a search summary). Drop from the watchlist; still no prices.
+- Daintree River Fishing: RESOLVED. New website with working pages, 2026-27 prices and a July 2026 review. Drop from the watchlist.
+- If Far North, Mackay Fly and Carpentaria all go, Weipa, Mackay and Karumba have one listing each.
+
+PRICE AND DETAIL CORRECTIONS (seo-patches.json)
+- Daintree River Fishing: share $150 pp (was $120); private $500 half / $1,000 full; reef half day $150 pp.
+- Out n About: $211 / $844 / $1,318 / $1,951 (was $200 / $800 / $1,250 / $1,750). Online prices are $210.91, $843.64, $1,318.18, $1,950.91.
+- Akula: prices added for the first time, from Tourism Port Douglas: shared $220 (4 h) and $300 (6 h); private $800 / $1,250 / $1,750 for up to five. Max eight guests. Owner-skipper Jason Knack.
+- Tropical Sportfisher: added jungle perch wade trips ($650 / $1,090) and island camp (from $3,800 pp). Cheapest trip now $650.
+- Cairns Reef Fishing: check-in 7:30 am (was 6:00 am); minimum 10 guests; Aqua Cat 14; cancellation policy added.
+- Aquis: half days do NOT include lunch or tea.
+- Whitsunday Fishing Charters: morning trip ends 12 pm; full day includes lunch, 7 am-4:30 pm; courtesy pick-up; $3,850 private full day is now its own trip.
+- Razorfish: boat is named Knot Guilty; shared trips need five guests; skippers Kris and Amanda.
+- Topnotch: 48-hour cancellation policy; six tickets needed on shared trips.
+- Norseman: cancellation policy; private charters to 21 anglers. FAQ page still shows an old $300 fare.
+- Fish Tales: lunch included on shared river and reef days.
+- FNQ Fishing Adventures: its barramundi trips are operated by Tropic Barra Adventures. Tropic Barra's own reef page still says "coming October 2026".
+- Flux Fly Fishing: history page now says "100% fly fishing"; tackle is hired, not included.
+- Full On Fish'n: over 20 years of guiding (was 18+).
+- Removed a phone number that was sitting in a public Daintree FAQ.
+
+RULES (from the Fisheries Declaration 2019, current version, which the pipeline CAN read)
+- URL: https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0076 (use this; the DPI/DAF pages still return 403)
+- Coral reef fin fish: 26-30 Oct and 25-29 Nov 2027; 15-19 Oct and 13-17 Nov 2028; 5-9 Oct and 3-7 Nov 2029; dates set to 2033.
+- Spanish mackerel, east coast north of 22S: 26 Oct-16 Nov and 25 Nov-16 Dec 2027; 15 Oct-5 Nov and 13 Nov-4 Dec 2028; 5-26 Oct and 3-24 Nov 2029.
+- Barramundi: east coast 1 Nov-31 Jan. Gulf 7 Oct-31 Jan (end date now confirmed), and no barramundi on a boat in Gulf waters 17 Oct-31 Jan.
+- NEW: black jewfish closed 1 Nov-31 Jan in all Queensland waters except the Gulf (SL 2026 No. 143, published 25 Sep 2026). Limit 2 per person outside the Gulf, 1 in the Gulf. QLD SOUTH should check its pages for this too.
+- Some operators still say barramundi reopens "1 February midday"; the law gives 31 January as the last closed day.
+- Reef tax (EMC): $9 full day and $4.50 part day from 1 April 2027 ($8.50 / $4.25 before). The authority's page would not load in the pipeline; figures come from a web search summary of it and match Fish Tales' page.
+- Stocked Impoundment Permits: Eungella Dam IS in the scheme (now confirmed). Fees at 1 July 2026: $13.60 a week, $64.58 a year.
+
+GUIDES (guides.json, 13/13)
+- Each destination now has a "how the operators differ" section naming every operator, plus ramp, tide and wind detail.
+- Expired 2026 closure dates replaced with the 2027 dates in law.
+- Karumba: the old $6,450 package price was removed; the current page shows no price (a 2027 brochure PDF exists on Tropical Sportfisher's site).
+- The Weipa and Cape York guides tell readers to ring Far North before planning; edit those lines once the owner has called.
+
+OWNER ACTIONS (phone numbers are in held.json)
+1. Call Far North Fishing Weipa, Mackay Fly and Carpentaria Barra; unpublish any that are not running.
+2. Get a phone number for Ian Moody.
+3. Confirm Akula's rates and ask Hook Up for current prices.
+4. Confirm Audacity's full-boat prices ($4,500 / $6,800).
+5. Ask Airlie Beach Fishing Adventures and Aquis where guests board.
+6. Decide whether Cairns Sportfishing should also show on the Port Douglas page (it has a Port Douglas sister site).
+
+PIPELINE NOTE
+- Overlapping pushes on one branch make the collect job fail on images/candidates/last-run.json. Push once, wait, then push again.
+
+SEARCH BUDGET: 17 of 30 WebSearches used.

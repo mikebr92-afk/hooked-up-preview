@@ -215,15 +215,15 @@ RESEARCH
 _Generated 2026-12-21 from data/operators.json: 59 live listings._
 
 ### Cairns (`cairns`) — 9 listings, page live
-- `all-tackle-sportfishing-cairns` — All Tackle Sportfishing · Cairns City (hotel pick-up), Cairns · https://alltacklesportfishing.com/ · checked 2026-12-10
-- `cairns-reef-fishing` — Cairns Reef Fishing · Marlin Marina, Cairns · https://www.cairnsreeffishing.com.au/ · checked 2026-10-29
-- `cairns-sportfishing` — Cairns Sportfishing · Portsmith, Cairns · https://www.cairnssportfishing.com.au/ · checked 2026-10-29
-- `fish-tales-charters-cairns` — Fish Tales Charters · Marlin Marina, Cairns · https://fishtales.com.au/ · checked 2026-10-29
-- `fnq-fishing-adventures-cairns` — FNQ Fishing Adventures · Cairns · https://www.fnqfishingadventures.com.au/ · checked 2026-10-29
-- `gone-fishing-cairns` — Gone Fishing Cairns · Marlin Marina, Cairns · https://gonefishingcairns.com.au/ · checked 2026-12-10
-- `topwater-sportfishing-cairns` — Topwater Sportfishing Charters · Cairns · https://www.topwatersportfishing.com.au/ · checked 2026-12-10
-- `tropic-barra-adventures-cairns` — Tropic Barra Adventures · Cairns · https://www.tropicbarraadventures.com.au/ · checked 2026-10-29
-- `tropical-sportfisher-cairns` — Tropical Sportfisher · Cairns · https://www.tropicalsportfisher.com/ · checked 2026-10-29
+- `all-tackle-sportfishing-cairns` — All Tackle Sportfishing · Cairns City (hotel pick-up), Cairns · https://alltacklesportfishing.com/ · checked 2026-12-21
+- `cairns-reef-fishing` — Cairns Reef Fishing · Marlin Marina, Cairns · https://www.cairnsreeffishing.com.au/ · checked 2026-12-21
+- `cairns-sportfishing` — Cairns Sportfishing · Portsmith, Cairns · https://www.cairnssportfishing.com.au/ · checked 2026-12-21
+- `fish-tales-charters-cairns` — Fish Tales Charters · Marlin Marina, Cairns · https://fishtales.com.au/ · checked 2026-12-21
+- `fnq-fishing-adventures-cairns` — FNQ Fishing Adventures · Cairns · https://www.fnqfishingadventures.com.au/ · checked 2026-12-21
+- `gone-fishing-cairns` — Gone Fishing Cairns · Marlin Marina, Cairns · https://gonefishingcairns.com.au/ · checked 2026-12-21
+- `topwater-sportfishing-cairns` — Topwater Sportfishing Charters · Cairns · https://www.topwatersportfishing.com.au/ · checked 2026-12-21
+- `tropic-barra-adventures-cairns` — Tropic Barra Adventures · Cairns · https://www.tropicbarraadventures.com.au/ · checked 2026-12-21
+- `tropical-sportfisher-cairns` — Tropical Sportfisher · Cairns · https://www.tropicalsportfisher.com/ · checked 2026-12-21
 
 ### Gold Coast (`gold-coast`) — 6 listings, page live
 - `beachcomber-charters-gold-coast` — Beachcomber Charters · Runaway Bay, Gold Coast · https://www.beachcombercharters.com.au/ · checked 2026-12-10
@@ -234,18 +234,18 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `wild-thing-fishing-charters-gold-coast` — Wild Thing Fishing Charters · Southport, Gold Coast · https://wildthingfishingcharters.com.au/ · checked 2026-12-10
 
 ### Port Douglas (`port-douglas`) — 5 listings, page live
-- `akula-sportfishing-port-douglas` — Akula Sportfishing · Port Douglas · https://akulasportfishing.com.au/ · checked 2026-10-29
-- `aquis-reef-charters-port-douglas` — Aquis Fishing Charters · Port Douglas · https://aquisreefcharters.com.au/ · checked 2026-12-10
-- `hook-up-fishing-charters-port-douglas` — Hook Up Fishing Charters · Ashford Avenue, Port Douglas · https://www.hookupfishing.com.au/ · checked 2026-12-10
-- `norseman-reef-fishing-port-douglas` — Norseman Reef Fishing · Port Douglas · https://mvnorseman.com.au/ · checked 2026-10-29
-- `out-n-about-sportfishing-port-douglas` — Out n About Sportfishing · Port Douglas · https://www.outnaboutfishing.com.au/ · checked 2026-10-29
+- `akula-sportfishing-port-douglas` — Akula Sportfishing · Port Douglas · https://akulasportfishing.com.au/ · checked 2026-12-21
+- `aquis-reef-charters-port-douglas` — Aquis Fishing Charters · Port Douglas · https://aquisreefcharters.com.au/ · checked 2026-12-21
+- `hook-up-fishing-charters-port-douglas` — Hook Up Fishing Charters · Ashford Avenue, Port Douglas · https://www.hookupfishing.com.au/ · checked 2026-12-21
+- `norseman-reef-fishing-port-douglas` — Norseman Reef Fishing · Port Douglas · https://mvnorseman.com.au/ · checked 2026-12-21
+- `out-n-about-sportfishing-port-douglas` — Out n About Sportfishing · Port Douglas · https://www.outnaboutfishing.com.au/ · checked 2026-12-21
 
 ### Whitsundays (`whitsundays`) — 5 listings, page live
-- `airlie-beach-fishing-adventures` — Airlie Beach Fishing Adventures · Airlie Beach, Whitsundays · https://www.airliebeachfishingadventures.com.au/ · checked 2026-12-10
-- `airlie-beach-fishing-charters` — Airlie Beach Fishing Charters · Airlie Beach, Whitsundays · https://airliebeachfishingcharters.com.au/ · checked 2026-10-29
-- `razorfish-whitsundays-fishing-charters` — Razorfish Whitsundays Fishing Charters · Cape Gloucester, Whitsundays · https://www.razorfishcharters.com.au/ · checked 2026-10-29
-- `topnotch-game-fishing-hamilton-island` — Topnotch Game Fishing · Hamilton Island, Whitsundays · https://www.topnotchgamefishing.com.au/ · checked 2026-10-29
-- `whitsunday-fishing-charters` — Whitsunday Fishing Charters · Airlie Beach, Whitsundays · https://www.whitsundayfishingcharters.com.au/ · checked 2026-10-29
+- `airlie-beach-fishing-adventures` — Airlie Beach Fishing Adventures · Airlie Beach, Whitsundays · https://www.airliebeachfishingadventures.com.au/ · checked 2026-12-21
+- `airlie-beach-fishing-charters` — Airlie Beach Fishing Charters · Airlie Beach, Whitsundays · https://airliebeachfishingcharters.com.au/ · checked 2026-12-21
+- `razorfish-whitsundays-fishing-charters` — Razorfish Whitsundays Fishing Charters · Cape Gloucester, Whitsundays · https://www.razorfishcharters.com.au/ · checked 2026-12-21
+- `topnotch-game-fishing-hamilton-island` — Topnotch Game Fishing · Hamilton Island, Whitsundays · https://www.topnotchgamefishing.com.au/ · checked 2026-12-21
+- `whitsunday-fishing-charters` — Whitsunday Fishing Charters · Airlie Beach, Whitsundays · https://www.whitsundayfishingcharters.com.au/ · checked 2026-12-21
 
 ### Brisbane & Moreton Bay (`brisbane`) — 4 listings, page live
 - `brisbane-fishing-tour` — Brisbane Fishing Tour · Manly, Brisbane & Moreton Bay · https://www.brisbanefishingtour.com.au/ · checked 2026-10-29
@@ -265,42 +265,42 @@ _Generated 2026-12-21 from data/operators.json: 59 live listings._
 - `night-crossing-fishing-adventures-gladstone` — Night Crossing Fishing Adventures · Gladstone · https://nightcrossing.com.au/ · checked 2026-10-29
 
 ### Hinchinbrook & Lucinda (`hinchinbrook`) — 3 listings, page live
-- `ian-moody-sportfishing-charters` — Ian Moody Sportfishing Charters · Cardwell, Hinchinbrook & Lucinda · https://www.facebook.com/Ian-Moody-Sportfishing-Charters-1906230329651429/ · checked 2026-10-29
-- `crackajack-sportfishing-adventures` — Crackajack Sportfishing Adventures · Lucinda · https://crackfish.com/ · checked 2026-10-29
-- `full-on-fishn-charters` — Full On Fish'n Charters · Lucinda · https://fullonfishn.com.au/ · checked 2026-10-29
+- `ian-moody-sportfishing-charters` — Ian Moody Sportfishing Charters · Cardwell, Hinchinbrook & Lucinda · https://www.facebook.com/Ian-Moody-Sportfishing-Charters-1906230329651429/ · checked 2026-12-21
+- `crackajack-sportfishing-adventures` — Crackajack Sportfishing Adventures · Lucinda · https://crackfish.com/ · checked 2026-12-21
+- `full-on-fishn-charters` — Full On Fish'n Charters · Lucinda · https://fullonfishn.com.au/ · checked 2026-12-21
 
 ### Townsville (`townsville`) — 3 listings, page live
 - `audacity-charters-townsville` — Audacity Charters · Breakwater Marina, Townsville · https://audacitymarine.com.au/ · checked 2026-10-29
 - `fair-dinkum-fishing-charters-townsville` — Fair Dinkum Fishing Charters · Townsville estuaries, Townsville · https://www.fairdinkumfishing.com.au/ · checked 2026-12-10
-- `magnetic-island-fishing-charters` — Magnetic Island Fishing Charters · Horseshoe Bay, Townsville · https://www.magneticislandfishingcharters.com.au/ · checked 2026-10-29
+- `magnetic-island-fishing-charters` — Magnetic Island Fishing Charters · Horseshoe Bay, Townsville · https://www.magneticislandfishingcharters.com.au/ · checked 2026-12-21
 
 ### Bundaberg (`bundaberg`) — 2 listings, page live
 - `bundaberg-river-fishing-charters` — Bundaberg River Fishing Charters · Burnett Heads, Bundaberg · https://bundabergriverfishing.com.au/ · checked 2026-10-29
 - `truansea-charters-bundaberg` — Truansea Charters · Burnett Heads, Bundaberg · https://truansea.com.au/ · checked 2026-10-29
 
 ### Daintree (`daintree`) — 2 listings, page live
-- `daintree-river-fishing-david-patterson` — Daintree River Fishing and Photography Tours · Lower Daintree, Daintree · https://daintreefishing.com.au/ · checked 2026-10-29
-- `sublime-sportfishing-adventures` — Sublime Sportfishing Adventures · Lower Daintree, Daintree · https://www.sublimesportfishing.com.au/ · checked 2026-10-29
+- `daintree-river-fishing-david-patterson` — Daintree River Fishing and Photography Tours · Lower Daintree, Daintree · https://daintreefishing.com.au/ · checked 2026-12-21
+- `sublime-sportfishing-adventures` — Sublime Sportfishing Adventures · Lower Daintree, Daintree · https://www.sublimesportfishing.com.au/ · checked 2026-12-21
 
 ### Hervey Bay & K'gari (`hervey-bay`) — 2 listings, page live
 - `hervey-bay-fly-and-sportfishing` — Hervey Bay Fly and Sportfishing · Urangan, Hervey Bay & K'gari · https://herveybaysportfishing.com.au/ · checked 2026-10-29
 - `saltwater-playground-hervey-bay` — Saltwater Playground Co. · Urangan, Hervey Bay & K'gari · https://www.saltwaterplayground.com.au/ · checked 2026-10-29
 
 ### Karumba & the Gulf (`karumba`) — 2 listings, page live
-- `carpentaria-barra-sport-fishing-charters` — Carpentaria Barra & Sport Fishing Charters · Karumba · https://www.carpentariabarra.com.au/ · checked 2026-10-29
-- `kerry-d-fishing-charters-karumba` — Kerry D Fishing Charters · Karumba · https://kerrydfishing.com.au/ · checked 2026-10-29
+- `carpentaria-barra-sport-fishing-charters` — Carpentaria Barra & Sport Fishing Charters · Karumba · https://www.carpentariabarra.com.au/ · checked 2026-12-21
+- `kerry-d-fishing-charters-karumba` — Kerry D Fishing Charters · Karumba · https://kerrydfishing.com.au/ · checked 2026-12-21
 
 ### Mackay (`mackay`) — 2 listings, page live
-- `cast-and-catch-fishing-charters` — Cast and Catch Fishing Charters · Hay Point, Mackay · https://castandcatch.com.au/ · checked 2026-10-29
-- `mackay-fly-sportfishing` — Mackay Fly & Sportfishing · Seaforth, Mackay · https://www.mackaysportfishing.com.au/ · checked 2026-10-29
+- `cast-and-catch-fishing-charters` — Cast and Catch Fishing Charters · Hay Point, Mackay · https://castandcatch.com.au/ · checked 2026-12-21
+- `mackay-fly-sportfishing` — Mackay Fly & Sportfishing · Seaforth, Mackay · https://www.mackaysportfishing.com.au/ · checked 2026-12-21
 
 ### Rainbow Beach & Tin Can Bay (`rainbow-beach`) — 2 listings, page live
 - `keely-rose-fishing-charters` — Keely Rose Fishing Charters · Rainbow Beach · https://keelyrosefishingcharters.com.au/ · checked 2026-10-29
 - `rainbow-beach-fishing-charters` — Rainbow Beach Fishing Charters · Tin Can Bay · https://www.rainbowbeachfishing.com/ · checked 2026-10-29
 
 ### Weipa & Cape York (`weipa`) — 2 listings, page live
-- `far-north-fishing-weipa` — Far North Fishing Weipa · Weipa · https://www.farnorthfishingweipa.com.au/ · checked 2026-10-29
-- `fishs-fly-sportfishing-weipa` — Flux Fly Fishing · Weipa · https://www.fluxflyfishing.com/ · checked 2026-10-29
+- `far-north-fishing-weipa` — Far North Fishing Weipa · Weipa · https://www.farnorthfishingweipa.com.au/ · checked 2026-12-21
+- `fishs-fly-sportfishing-weipa` — Flux Fly Fishing · Weipa · https://www.fluxflyfishing.com/ · checked 2026-12-21
 
 ### Yeppoon & Capricorn Coast (`yeppoon`) — 2 listings, page live
 - `double-threat-charters-yeppoon` — Double Threat Charters Yeppoon · Rosslyn Bay, Yeppoon & Capricorn Coast · https://www.doublethreatchartersyeppoon.com.au/ · checked 2026-10-29
