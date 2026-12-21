@@ -1,0 +1,50 @@
+{
+  "slug": "nat-cig",
+  "request_hash": "bec1358cdea0",
+  "collected_at": "2026-12-21T22:43:47.185Z",
+  "pages_fetched": [
+    "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety-for-consumers/potentially-hazardous-foods-processes/ciguatera-fish-poisoning",
+    "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera.aspx",
+    "https://www.foodauthority.nsw.gov.au/consumer/special-care-foods/ciguatera",
+    "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+    "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+    "https://conditions.health.qld.gov.au/HealthCondition/condition/14/33/24/ciguatera-fish-poisoning"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety-for-consumers/potentially-hazardous-foods-processes/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety-for-consumers/potentially-hazardous-foods-processes/ciguatera-fish-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera.aspx",
+      "status": 404,
+      "final_url": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera.aspx",
+      "bytes": 709
+    },
+    {
+      "page": "https://www.foodauthority.nsw.gov.au/consumer/special-care-foods/ciguatera",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+      "bytes": 91736
+    },
+    {
+      "page": "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+      "status": 404,
+      "final_url": "https://www.foodstandards.gov.au/consumer/safety/ciguatera",
+      "bytes": 142713
+    },
+    {
+      "page": "https://conditions.health.qld.gov.au/HealthCondition/condition/14/33/24/ciguatera-fish-poisoning",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/health/condition",
+      "bytes": 184684
+    }
+  ]
+}
