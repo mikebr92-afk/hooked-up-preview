@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:24:59.722Z",
+  "finished_at": "2026-12-21T22:26:42.051Z",
   "summary": [
     {
       "slug": "f7-1770",
@@ -103,43 +103,60 @@
     },
     {
       "slug": "f7b-eastern",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "f7b-mikat",
-      "candidates": 0,
-      "pages": 4
+      "skipped": true
     },
     {
       "slug": "f7b-night",
-      "candidates": 0,
-      "pages": 5
+      "skipped": true
     },
     {
       "slug": "f7b-bks",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "f7b-1770leads",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "f7b-rules",
-      "candidates": 0,
-      "pages": 9
+      "skipped": true
     },
     {
       "slug": "f7b-leads2",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-misc",
+      "skipped": true
+    },
+    {
+      "slug": "f7c-1770",
       "candidates": 0,
       "pages": 7
     },
     {
-      "slug": "f7b-misc",
+      "slug": "f7c-night",
       "candidates": 0,
-      "pages": 10
+      "pages": 1
+    },
+    {
+      "slug": "f7c-mikat",
+      "candidates": 0,
+      "pages": 2
+    },
+    {
+      "slug": "f7c-eastern",
+      "candidates": 0,
+      "pages": 4
+    },
+    {
+      "slug": "f7c-bks",
+      "candidates": 0,
+      "pages": 4
     }
   ]
 }

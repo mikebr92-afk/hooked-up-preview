@@ -1,0 +1,59 @@
+{
+  "slug": "f7c-1770",
+  "request_hash": "b73c678a9fe5",
+  "collected_at": "2026-12-21T22:26:37.813Z",
+  "pages_fetched": [
+    "https://www.visitagnes1770.com.au/places/dive-spear-and-sport-1770/",
+    "https://www.visitagnes1770.com.au/places/local-adventures/",
+    "https://www.visitagnes1770.com.au/places/1770reef-great-barrier-reef-eco-tours/",
+    "https://www.visitagnes1770.com.au/places/salty-life-1770-luxury-pontoon-boat-hire/",
+    "https://www.visitagnes1770.com.au/places/category/boating/",
+    "https://www.visitagnes1770.com.au/places/agnes-water-visitor-information-centre/",
+    "https://www.qica.com.au/town-of-1770-agnes-water"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitagnes1770.com.au/places/dive-spear-and-sport-1770/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/dive-spear-and-sport-1770/",
+      "bytes": 12156
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/places/local-adventures/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/local-adventures/",
+      "bytes": 12147
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/places/1770reef-great-barrier-reef-eco-tours/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/1770reef-great-barrier-reef-eco-tours/",
+      "bytes": 12168
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/places/salty-life-1770-luxury-pontoon-boat-hire/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/salty-life-1770-luxury-pontoon-boat-hire/",
+      "bytes": 12243
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/places/category/boating/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/category/boating/",
+      "bytes": 12221
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/places/agnes-water-visitor-information-centre/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/places/agnes-water-visitor-information-centre/",
+      "bytes": 12241
+    },
+    {
+      "page": "https://www.qica.com.au/town-of-1770-agnes-water",
+      "status": 404,
+      "final_url": "https://www.qica.com.au/town-of-1770-agnes-water",
+      "bytes": 2565
+    }
+  ]
+}

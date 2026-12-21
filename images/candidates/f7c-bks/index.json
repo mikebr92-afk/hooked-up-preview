@@ -1,0 +1,38 @@
+{
+  "slug": "f7c-bks",
+  "request_hash": "ec2927ab55d4",
+  "collected_at": "2026-12-21T22:26:42.051Z",
+  "pages_fetched": [
+    "https://bksfishing.com.au/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/terms-conditions-cancellation-policy/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://bksfishing.com.au/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/",
+      "bytes": 166
+    },
+    {
+      "page": "https://bksfishing.com.au/half-day-fishing-charter/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/half-day-fishing-charter/",
+      "bytes": 193
+    },
+    {
+      "page": "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+      "bytes": 199
+    },
+    {
+      "page": "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+      "bytes": 205
+    }
+  ]
+}

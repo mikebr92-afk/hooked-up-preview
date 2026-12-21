@@ -1,0 +1,24 @@
+{
+  "slug": "f7c-mikat",
+  "request_hash": "0e558aeb9952",
+  "collected_at": "2026-12-21T22:26:39.390Z",
+  "pages_fetched": [
+    "https://mikatcharters.com.au/",
+    "https://mikatcharters.com.au/trip-reports-gallery/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://mikatcharters.com.au/",
+      "status": 202,
+      "final_url": "https://mikatcharters.com.au/",
+      "bytes": 166
+    },
+    {
+      "page": "https://mikatcharters.com.au/trip-reports-gallery/",
+      "status": 202,
+      "final_url": "https://mikatcharters.com.au/trip-reports-gallery/",
+      "bytes": 189
+    }
+  ]
+}
