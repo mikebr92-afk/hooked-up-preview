@@ -1,0 +1,78 @@
+{
+  "slug": "q7-d-policies",
+  "request_hash": "94110e613b33",
+  "collected_at": "2026-12-21T22:23:10.006Z",
+  "pages_fetched": [
+    "https://alltacklesportfishing.com/cancelpolicy.php",
+    "https://alltacklesportfishing.com/qa.php",
+    "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+    "https://mvnorseman.com.au/terms-and-conditions/",
+    "https://www.outnaboutfishing.com.au/terms-and-conditions/",
+    "https://www.outnaboutfishing.com.au/faq/",
+    "https://www.outnaboutfishing.com.au/about-us/",
+    "https://www.tropicbarraadventures.com.au/family-and-beginners",
+    "https://www.tropicbarraadventures.com.au/tinaroo-giant-barramundi",
+    "https://www.cairnssportfishing.com.au/pdf/cancellation-policy.pdf"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://alltacklesportfishing.com/cancelpolicy.php",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/cancelpolicy.php",
+      "bytes": 14449
+    },
+    {
+      "page": "https://alltacklesportfishing.com/qa.php",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/qa.php",
+      "bytes": 23565
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/booking-terms-conditions/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://mvnorseman.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://mvnorseman.com.au/terms-and-conditions/",
+      "bytes": 119330
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/terms-and-conditions/",
+      "bytes": 121806
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/faq/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/faq/",
+      "bytes": 133809
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/about-us/",
+      "bytes": 121836
+    },
+    {
+      "page": "https://www.tropicbarraadventures.com.au/family-and-beginners",
+      "status": 200,
+      "final_url": "https://www.tropicbarraadventures.com.au/family-and-beginners",
+      "bytes": 302793
+    },
+    {
+      "page": "https://www.tropicbarraadventures.com.au/tinaroo-giant-barramundi",
+      "status": 200,
+      "final_url": "https://www.tropicbarraadventures.com.au/tinaroo-giant-barramundi",
+      "bytes": 379056
+    },
+    {
+      "page": "https://www.cairnssportfishing.com.au/pdf/cancellation-policy.pdf",
+      "status": 200,
+      "final_url": "https://www.cairnssportfishing.com.au/pdf/cancellation-policy.pdf",
+      "bytes": 12280
+    }
+  ]
+}

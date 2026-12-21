@@ -1,0 +1,38 @@
+{
+  "slug": "q7-d-audacity",
+  "request_hash": "1d05dbb9ef24",
+  "collected_at": "2026-12-21T22:23:17.845Z",
+  "pages_fetched": [
+    "https://audacitymarine.com.au/",
+    "https://audacitymarine.com.au/fishing-charters/",
+    "https://audacitymarine.com.au/our-fleet/",
+    "https://audacitymarine.com.au/faqs/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://audacitymarine.com.au/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/",
+      "bytes": 166
+    },
+    {
+      "page": "https://audacitymarine.com.au/fishing-charters/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/fishing-charters/",
+      "bytes": 185
+    },
+    {
+      "page": "https://audacitymarine.com.au/our-fleet/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/our-fleet/",
+      "bytes": 178
+    },
+    {
+      "page": "https://audacitymarine.com.au/faqs/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/faqs/",
+      "bytes": 173
+    }
+  ]
+}

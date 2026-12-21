@@ -1,0 +1,31 @@
+{
+  "slug": "q7-d-fairdinkum",
+  "request_hash": "55b8744532de",
+  "collected_at": "2026-12-21T22:23:16.411Z",
+  "pages_fetched": [
+    "https://www.fairdinkumfishing.com.au/",
+    "https://www.fairdinkumfishing.com.au/fishing-charters/",
+    "https://www.fairdinkumfishing.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fairdinkumfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/",
+      "bytes": 11970
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/fishing-charters/",
+      "bytes": 11992
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/contact/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/contact/",
+      "bytes": 12034
+    }
+  ]
+}
