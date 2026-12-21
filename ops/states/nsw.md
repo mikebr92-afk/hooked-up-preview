@@ -143,78 +143,78 @@ WebSearch used: 18 of 25.
 _Generated 2026-12-21 from data/operators.json: 45 live listings._
 
 ### Sydney (`sydney`) — 10 listings, page live
-- `ambition-charters-sydney` — Ambition Game Fishing Charters · Watsons Bay, Sydney · https://ambitioncharters.com.au/ · checked 2026-10-29
+- `ambition-charters-sydney` — Ambition Game Fishing Charters · Watsons Bay, Sydney · https://ambitioncharters.com.au/ · checked 2026-12-21
 - `cronulla-reef-fishing-charters` — Cronulla Reef Fishing Charters · Cronulla, Sydney · https://cronullareeffishingcharters.com/ · checked 2026-10-29
 - `deep-blue-charters-sydney` — Deep Blue Charters · Rose Bay, Sydney · https://deepbluecharters.com.au/ · checked 2026-10-29
-- `fishabout-tours-sydney` — Fishabout Tours · The Spit, Sydney · https://www.fishaboutsydney.com.au/ · checked 2026-10-29
-- `reel-adventure-fishing-sydney` — Reel Adventure Fishing · Port Botany, Sydney · https://www.fishsydney.com.au/ · checked 2026-10-29
-- `shoki-charters` — Shoki Charters · Double Bay, Sydney · https://www.shokicharters.com/ · checked 2026-12-10
-- `sydney-charter-fishing-manly` — Sydney Charter Fishing · Manly, Sydney · https://sydneycharterfishing.com.au/ · checked 2026-10-29
-- `sydney-fly-fishing` — Sydney Flyfishing Tours · The Spit, Sydney · https://www.sydneyflyfishing.com.au/ · checked 2026-10-29
-- `sydney-premium-charters-cronulla` — Sydney Premium Charters · Cronulla, Sydney · https://www.sydneypremiumcharters.com.au/ · checked 2026-10-29
-- `wahoo-fishing-charters-sydney` — Wahoo Fishing Charters · Sydney Harbour, Sydney · https://wahoocharters.com.au/ · checked 2026-10-29
+- `fishabout-tours-sydney` — Fishabout Tours · The Spit, Sydney · https://www.fishaboutsydney.com.au/ · checked 2026-12-21
+- `reel-adventure-fishing-sydney` — Reel Adventure Fishing · Port Botany, Sydney · https://www.fishsydney.com.au/ · checked 2026-12-21
+- `shoki-charters` — Shoki Charters · Double Bay, Sydney · https://www.shokicharters.com/ · checked 2026-12-21
+- `sydney-charter-fishing-manly` — Sydney Charter Fishing · Manly, Sydney · https://sydneycharterfishing.com.au/ · checked 2026-12-21
+- `sydney-fly-fishing` — Sydney Flyfishing Tours · The Spit, Sydney · https://www.sydneyflyfishing.com.au/ · checked 2026-12-21
+- `sydney-premium-charters-cronulla` — Sydney Premium Charters · Cronulla, Sydney · https://www.sydneypremiumcharters.com.au/ · checked 2026-12-21
+- `wahoo-fishing-charters-sydney` — Wahoo Fishing Charters · Sydney Harbour, Sydney · https://wahoocharters.com.au/ · checked 2026-12-21
 
 ### Port Stephens (`port-stephens`) — 5 listings, page live
-- `calypso-fishing-adventures` — Calypso Fishing Adventures · Corlette, Port Stephens · https://www.marlinfishingaustralia.com.au/ · checked 2026-10-29
-- `fish-port-stephens-estuary-charters` — Fish Port Stephens Estuary Charters · Nelson Bay, Port Stephens · https://fishportstephensestuarycharters.com/ · checked 2026-10-29
-- `hammerhead-charters-nelson-bay` — Hammerhead Fishing Charters · Nelson Bay, Port Stephens · https://hammerheadcharters.com.au/ · checked 2026-10-29
-- `pacific-blue-fishing-charters-nelson-bay` — Pacific Blue Fishing Charters · Nelson Bay, Port Stephens · https://pacificbluecharters.com.au/ · checked 2026-10-29
-- `reel-contagious-charters-port-stephens` — Reel Contagious Charters · Soldiers Point, Port Stephens · https://www.reelcontagiouscharters.com.au/ · checked 2026-10-29
+- `calypso-fishing-adventures` — Calypso Fishing Adventures · Corlette, Port Stephens · https://www.marlinfishingaustralia.com.au/ · checked 2026-12-21
+- `fish-port-stephens-estuary-charters` — Fish Port Stephens Estuary Charters · Nelson Bay, Port Stephens · https://fishportstephensestuarycharters.com/ · checked 2026-12-21
+- `hammerhead-charters-nelson-bay` — Hammerhead Fishing Charters · Nelson Bay, Port Stephens · https://hammerheadcharters.com.au/ · checked 2026-12-21
+- `pacific-blue-fishing-charters-nelson-bay` — Pacific Blue Fishing Charters · Nelson Bay, Port Stephens · https://pacificbluecharters.com.au/ · checked 2026-12-21
+- `reel-contagious-charters-port-stephens` — Reel Contagious Charters · Soldiers Point, Port Stephens · https://www.reelcontagiouscharters.com.au/ · checked 2026-12-21
 
 ### Batemans Bay & Narooma (`batemans-bay`) — 4 listings, page live
-- `fishbermi-charters` — FishBermi Bermagui Fishing Charters · Bermagui, Batemans Bay & Narooma · https://www.fishbermicharters.com.au/ · checked 2026-10-29
-- `game-on-charters-batemans-bay` — Game On Charters Batemans Bay · Batemans Bay · https://gameoncharters.net.au/ · checked 2026-10-29
-- `montague-island-game-sport-fishing-charters` — Montague Island Game and Sport Fishing Charters · Narooma · https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters · checked 2026-12-10
-- `narooma-charters` — Narooma Charters · Narooma · https://naroomacharters.com.au/ · checked 2026-10-29
+- `fishbermi-charters` — FishBermi Bermagui Fishing Charters · Bermagui, Batemans Bay & Narooma · https://www.fishbermicharters.com.au/ · checked 2026-12-21
+- `game-on-charters-batemans-bay` — Game On Charters Batemans Bay · Batemans Bay · https://gameoncharters.net.au/ · checked 2026-12-21
+- `montague-island-game-sport-fishing-charters` — Montague Island Game and Sport Fishing Charters · Narooma · https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters · checked 2026-12-21
+- `narooma-charters` — Narooma Charters · Narooma · https://naroomacharters.com.au/ · checked 2026-12-21
 
 ### Wollongong (`wollongong`) — 4 listings, page live
-- `aquilla-fishing-charters-wollongong` — Aquilla Fishing Charters · Wollongong · https://www.aquillacharters.com.au/ · checked 2026-10-29
-- `fishing-with-a-local` — Fishing with a Local · Gerroa, Wollongong · https://fishingwithalocal.com.au/ · checked 2026-12-10
-- `five-island-charters-wollongong` — Five Island Charters · Wollongong · https://www.fiveislandcharters.com.au/ · checked 2026-10-29
-- `kiama-charter-service` — Kiama Charter Service · Kiama, Wollongong · https://kiamafishing.com.au/ · checked 2026-10-29
+- `aquilla-fishing-charters-wollongong` — Aquilla Fishing Charters · Wollongong · https://www.aquillacharters.com.au/ · checked 2026-12-21
+- `fishing-with-a-local` — Fishing with a Local · Gerroa, Wollongong · https://fishingwithalocal.com.au/ · checked 2026-12-21
+- `five-island-charters-wollongong` — Five Island Charters · Wollongong · https://www.fiveislandcharters.com.au/ · checked 2026-12-21
+- `kiama-charter-service` — Kiama Charter Service · Kiama, Wollongong · https://kiamafishing.com.au/ · checked 2026-12-21
 
 ### Merimbula & Eden (`eden`) — 3 listings, page live
-- `freedom-charters-eden` — Freedom Charters · Eden · https://freedomcharters.com.au/ · checked 2026-10-29
-- `fishpen-charters-merimbula` — Fishpen Charters · Merimbula · https://fishpen-charters.squarespace.com/ · checked 2026-10-29
-- `sapphire-coastal-adventures-merimbula` — Sapphire Coastal Adventures · Merimbula · https://www.sapphirecoastaladventures.com.au/ · checked 2026-10-29
+- `freedom-charters-eden` — Freedom Charters · Eden · https://freedomcharters.com.au/ · checked 2026-12-21
+- `fishpen-charters-merimbula` — Fishpen Charters · Merimbula · https://fishpen-charters.squarespace.com/ · checked 2026-12-21
+- `sapphire-coastal-adventures-merimbula` — Sapphire Coastal Adventures · Merimbula · https://www.sapphirecoastaladventures.com.au/ · checked 2026-12-21
 
 ### Ballina & Byron Bay (`ballina-byron`) — 2 listings, page live
-- `byron-bay-charters` — Byron Bay Charters · Brunswick Heads, Ballina & Byron Bay · https://byronbaycharters.com.au/ · checked 2026-10-29
-- `evans-head-deep-sea-fishing-charters` — Evans Head Deep Sea Fishing Charters · Evans Head, Ballina & Byron Bay · https://www.evansheadfishingcharters.com.au/ · checked 2026-10-29
+- `byron-bay-charters` — Byron Bay Charters · Brunswick Heads, Ballina & Byron Bay · https://byronbaycharters.com.au/ · checked 2026-12-21
+- `evans-head-deep-sea-fishing-charters` — Evans Head Deep Sea Fishing Charters · Evans Head, Ballina & Byron Bay · https://www.evansheadfishingcharters.com.au/ · checked 2026-12-21
 
 ### Central Coast (`central-coast`) — 2 listings, page live
-- `central-coast-reef-and-game-fishing-charters` — Central Coast Reef & Game Fishing Charters · Terrigal, Central Coast · http://www.reefandgamefishing.com/ · checked 2026-10-29
-- `terrigal-fishing-tours` — Terrigal Fishing Tours · Hardys Bay, Central Coast · https://terrigalfishingtours.com.au/ · checked 2026-10-29
+- `central-coast-reef-and-game-fishing-charters` — Central Coast Reef & Game Fishing Charters · Terrigal, Central Coast · http://www.reefandgamefishing.com/ · checked 2026-12-21
+- `terrigal-fishing-tours` — Terrigal Fishing Tours · Hardys Bay, Central Coast · https://terrigalfishingtours.com.au/ · checked 2026-12-21
 
 ### Jervis Bay & Shoalhaven (`jervis-bay`) — 2 listings, page live
-- `escape-fishing-charters-greenwell-point` — Escape Fishing Charters · Greenwell Point, Jervis Bay & Shoalhaven · https://www.escapefishingcharters.com.au/ · checked 2026-10-29
-- `jervis-bay-fishing-charters-huskisson` — JB Fishing Charters · Huskisson, Jervis Bay & Shoalhaven · https://jbfishingcharters.com.au/ · checked 2026-10-29
+- `escape-fishing-charters-greenwell-point` — Escape Fishing Charters · Greenwell Point, Jervis Bay & Shoalhaven · https://www.escapefishingcharters.com.au/ · checked 2026-12-21
+- `jervis-bay-fishing-charters-huskisson` — JB Fishing Charters · Huskisson, Jervis Bay & Shoalhaven · https://jbfishingcharters.com.au/ · checked 2026-12-21
 
 ### Lord Howe Island (`lord-howe-island`) — 2 listings, page live
-- `sea-buoys-ocean-charters` — Sea Buoys Ocean Charters · Lord Howe Island · https://seabuoys.com.au/ · checked 2026-10-29
-- `sea-to-summit-lord-howe-fishing` — Sea to Summit Expeditions · Lord Howe Island · https://www.lordhoweislandtours.net/charter-fishing · checked 2026-10-29
+- `sea-buoys-ocean-charters` — Sea Buoys Ocean Charters · Lord Howe Island · https://seabuoys.com.au/ · checked 2026-12-21
+- `sea-to-summit-lord-howe-fishing` — Sea to Summit Expeditions · Lord Howe Island · https://www.lordhoweislandtours.net/charter-fishing · checked 2026-12-21
 
 ### Newcastle & Lake Macquarie (`newcastle`) — 2 listings, page live
-- `capns-charters-newcastle` — Capn's Charters Newcastle · Tomago, Newcastle & Lake Macquarie · https://www.capnschartersnewcastle.com.au/ · checked 2026-10-29
-- `day-trippin-charters` — Day Trippin Charters · Kilaben Bay, Newcastle · https://day-trippin-charters.squarespace.com/ · checked 2026-10-29
+- `capns-charters-newcastle` — Capn's Charters Newcastle · Tomago, Newcastle & Lake Macquarie · https://www.capnschartersnewcastle.com.au/ · checked 2026-12-21
+- `day-trippin-charters` — Day Trippin Charters · Kilaben Bay, Newcastle · https://day-trippin-charters.squarespace.com/ · checked 2026-12-21
 
 ### Port Macquarie (`port-macquarie`) — 2 listings, page live
-- `castaway-estuary-fishing-charters` — Castaway Estuary Fishing Charters · Port Macquarie · https://www.castawayfishing.com.au/ · checked 2026-10-29
-- `port-macquarie-fishing-charters` — Port Macquarie Fishing Charters · Port Macquarie · https://www.portmacquariefishingcharters.com.au/ · checked 2026-10-29
+- `castaway-estuary-fishing-charters` — Castaway Estuary Fishing Charters · Port Macquarie · https://www.castawayfishing.com.au/ · checked 2026-12-21
+- `port-macquarie-fishing-charters` — Port Macquarie Fishing Charters · Port Macquarie · https://www.portmacquariefishingcharters.com.au/ · checked 2026-12-21
 
 ### South West Rocks (`south-west-rocks`) — 2 listings, page live
-- `south-west-rocks-fishing-charters` — The Rocks Fishing Charters · South West Rocks · https://www.southwestrocksfishcharters.com.au/ · checked 2026-10-29
-- `wildside-sportfishing` — Wildside Sportfishing · South West Rocks · https://www.wildsidesportfishing.com/ · checked 2026-10-29
+- `south-west-rocks-fishing-charters` — The Rocks Fishing Charters · South West Rocks · https://www.southwestrocksfishcharters.com.au/ · checked 2026-12-21
+- `wildside-sportfishing` — Wildside Sportfishing · South West Rocks · https://www.wildsidesportfishing.com/ · checked 2026-12-21
 
 ### Tweed Coast (`tweed`) — 2 listings, page live
 - `calm-water-fishing-tweed` — Calm Water Fishing · Pottsville, Tweed Coast · https://www.calmwaterfishing.com/ · checked 2026-11-04
-- `cushy-fishing-charters` — Cushy Fishing Charters · Tweed Heads · https://cushyfishingcharters.com.au/ · checked 2026-10-29
+- `cushy-fishing-charters` — Cushy Fishing Charters · Tweed Heads · https://cushyfishingcharters.com.au/ · checked 2026-12-21
 
 ### Yamba & Iluka (`yamba`) — 2 listings, page live
-- `go-fish-yamba-charters` — Go Fish Yamba Charters · Yamba · https://www.gofishyamba.com.au/ · checked 2026-10-29
-- `yamba-fishing-and-charters` — Yamba Fishing and Charters · Yamba · https://www.yambafishingandcharters.com.au/ · checked 2026-10-29
+- `go-fish-yamba-charters` — Go Fish Yamba Charters · Yamba · https://www.gofishyamba.com.au/ · checked 2026-12-21
+- `yamba-fishing-and-charters` — Yamba Fishing and Charters · Yamba · https://www.yambafishingandcharters.com.au/ · checked 2026-12-21
 
 ### Coffs Harbour (`coffs-harbour`) — 1 listing, page NOT live (needs more listings)
-- `coffs-harbour-fishing-charters` — Coffs Harbour Fishing Charters · Coffs Harbour · https://coffsharbourfishing.com.au/ · checked 2026-10-29
+- `coffs-harbour-fishing-charters` — Coffs Harbour Fishing Charters · Coffs Harbour · https://coffsharbourfishing.com.au/ · checked 2026-12-21
 
 <!-- AUTO:listings:end -->

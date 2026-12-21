@@ -1,0 +1,73 @@
+NSW full review (full7) - knowledge updates for ops/states/nsw.md
+Checked 2026-12-21. Pipeline branch: operator-images/state-nsw-full7 (research/f7-*, f8-*, f9-*).
+WebSearch used: 10 of 30. No phone numbers in this file; held leads' numbers are in held.json, call list in phone-check.txt.
+
+== Looks closed ==
+- Calm Water Fishing (Tweed): _flag "closed?". Whole site 404 twice on 21 Dec 2026 (Wix "ConnectYourDomain Error" = domain no longer
+  attached to a site). Both Visit NSW addresses 404. Two searches: no new site, no rebrand, nothing dated 2026. Facebook/Instagram
+  can't be opened by the pipeline. Not proof of closure (a lapsed site looks the same): phone before deleting.
+- If it goes, Tweed drops to 1 listing (needs 2). The Tweed, North Coast and state guides were written WITHOUT Calm Water, so they
+  stay correct either way. If it proves to be trading, add it back to the Tweed and North Coast guides.
+
+== Prices corrected ==
+- Evans Head: seat $200 -> $250; 6 h boat $1,900 -> $2,300; 8 h wide $2,300 -> $2,800; packages $670/$1,030 -> $790/$1,180
+  (home page still shows the old package prices; the price page is newer).
+- Yamba Fishing and Charters: seat $220 -> $240; 6 h private $1,650 -> $1,800; 8 h $1,980 -> $2,200.
+- Sydney Charter Fishing (Manly): 7 h $280 -> $295; 4 h $240 -> $250; sports $395 -> $495. Full-day game trip added (no price).
+- Narooma Charters: private boats now priced ($1,500 5 h, $1,700 6 h Sea Eagle up to 8; $1,800 other 5 h). 9-hour days no longer listed.
+- The Rocks (South West Rocks): midweek package $600 -> $625; summer afternoon trip added.
+- Aquilla: Junior Anglers trip added ($160 per child incl. adult), so its cheapest price is now the kids' trip.
+- price-facts.json ranges change for: sydney, wollongong, yamba, ballina-byron, batemans-bay, tweed, nsw-north-coast, nsw-south-coast.
+  Summaries in guides.json already use the corrected figures.
+
+== Other corrections ==
+- Game On: berth is Pier B19 (we had D1; Visit NSW still says D1). Cancellation policy, skipper, seasons filled.
+- Fishpen boat name: Garawa. Wildside boat name: Wildside; Suzuki (not Yamaha) outboards.
+- Cronulla Reef: boat is Trifecta Specs (renamed); old name removed from the description.
+- The Rocks: 4 New Entrance Rd; beach house sleeps nine (we said 11).
+- Coffs, Yamba F&C, Narooma, Game On, Shoki, Reel Adventure: cancellation policies filled from their terms.
+- Dead Castaway links (Visit NSW, YouTube) dropped; no replacements exist.
+- Operator phone numbers were showing in public text on 8 listings (FishBermi, Coffs, Freedom, Escape, Narooma, Pacific Blue,
+  Fishabout, Reel Adventure) and in the Jervis Bay guide. All removed.
+- Hammerhead: took a break in mid-2026, then resumed; offering December dates. Trading.
+
+== Watchlist (nothing dated 2025-26 found: phone check needed; _flag "check-trading") ==
+- Fish Port Stephens Estuary Charters, Cushy (footer 2023), Escape (2019), Five Island (2020), Central Coast Reef & Game (no dates),
+  JB Fishing Charters (2024, template filler text), Byron Bay Charters (NEW: newest dated item on its site is August 2014).
+
+== Could not re-check this round (_rechecked null) ==
+- Cronulla Reef and Deep Blue: sites served a bot check, then refused the connection. Prices are from October/November.
+  Undated Rezdy search snippets disagree: Deep Blue Mystery Bay half day $2,400-$3,400 (we say $2,000-$2,800), Mahi Mahi II from $1,800
+  (we say $2,000); Cronulla Reef afternoon $1,140 (we say $1,050).
+- Dated from tourism listings only (own sites blocked, prices not re-seen): Kiama Charter Service, Fish Port Stephens.
+- Prices only on booking widgets (not readable): Coffs Harbour, Game On, Terrigal Fishing Tours, Fishing with a Local.
+- NSW DPI / DPIRD pages still block the pipeline. Marine park, artificial reef and Lake Macquarie facts rest on earlier sourced
+  research plus search summaries; no bag limits or closure dates are quoted.
+
+== Gaps that stay because the operator publishes nothing ==
+- No price: Byron Bay Charters, FishBermi, Escape, Montague Island (Sheriff), Calypso, Fishabout, Fishing with a Local.
+- No cancellation policy found: Evans Head (terms page blocked), Wildside (terms page blocked), Sydney Charter Fishing (unreadable PDF),
+  Ambition, Fishabout, Calypso, Fish Port Stephens, Pacific Blue, Reel Contagious (emailed), Fishpen, FishBermi, Sheriff, Escape, JB,
+  Capn's, Day Trippin, Port Macquarie, Sea to Summit, Go Fish Yamba, Fishing with a Local, Cronulla Reef, Deep Blue.
+- No boat details: Freedom, JB, Reel Adventure, Sydney Flyfishing. Central Coast Reef & Game has only 1 photo.
+
+== Owner to confirm ==
+- Capn's: trip pages say "+ GST", bookings page doesn't (is a half day $475 or $522.50?).
+- Castaway: licensed for "two anglers + skipper" per its FAQ, but sells three-angler trips.
+- Port Macquarie: child fare $180 or $190. Five Island: game charter $2,250 or $2,000. Shoki: other wharves $40 or $50.
+- Sapphire: season ends June or July. Aquilla: minimum 7 or 8. JB: departure point (site doesn't say Huskisson).
+- Game On: a guest review says its booking system was hacked; ask which booking link is current.
+- Day Trippin uses daytrippincharters.com.au on its own site; consider switching our website link to it.
+
+== New leads ==
+- Lord Howe: Sea Lord Howe (strong, current site) and MV Belle Chase. Tweed: Kingscliff Fishing Charters. See held.json.
+
+== Official sources that load, useful next time ==
+- Coastal bar pages (one per port): nsw.gov.au .../conditions-weather-and-tides/webcams/<port>
+- Rock fishing lifejacket law and the ten declared areas: nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law
+  (Kiama IS now declared.)
+- Licence fees: service.nsw.gov.au "apply for a recreational fishing licence": $35 one year, $85 three years (page dated 21 Dec 2026).
+- Interclub 2027: nswgfa.com.au/interclub: 25-28 February 2027 (another page on the same site starts it on the 24th). In the Port
+  Stephens guide: update after the event.
+- Lord Howe: no fish may be taken off the island (stated by Sea Lord Howe; official wording not seen, DPI page blocked).
+- A second new artificial reef was announced for Coffs Harbour (ministerial release, March 2026); not used, deployment not confirmed.
