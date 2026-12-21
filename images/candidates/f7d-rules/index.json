@@ -1,0 +1,73 @@
+{
+  "slug": "f7d-rules",
+  "request_hash": "87971a0df404",
+  "collected_at": "2026-12-21T22:38:29.679Z",
+  "pages_fetched": [
+    "https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618",
+    "https://afant.com.au/golden-snapper-submission-2026/",
+    "https://afant.com.au/darwin-reef-fish/",
+    "https://afant.com.au/news/",
+    "https://www.miragenews.com/action-taken-to-protect-fishing-lifestyle-1584651/",
+    "https://au.news.yahoo.com/aussies-warned-as-strict-fishing-rules-enforced-with-patrols-and-new-surveillance-tactics-224806038.html",
+    "https://kakadu.gov.au/news/reduced-park-pass-pricing-announced-visitors-kakadu/",
+    "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river-national-park",
+    "https://nt.gov.au/marine/reef-fishing-management/golden-snapper-recovery"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618",
+      "status": 200,
+      "final_url": "https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618",
+      "bytes": 440777
+    },
+    {
+      "page": "https://afant.com.au/golden-snapper-submission-2026/",
+      "status": 200,
+      "final_url": "https://afant.com.au/golden-snapper-submission-2026/",
+      "bytes": 42701
+    },
+    {
+      "page": "https://afant.com.au/darwin-reef-fish/",
+      "status": 200,
+      "final_url": "https://afant.com.au/darwin-reef-fish/",
+      "bytes": 52755
+    },
+    {
+      "page": "https://afant.com.au/news/",
+      "status": 200,
+      "final_url": "https://afant.com.au/news/",
+      "bytes": 43778
+    },
+    {
+      "page": "https://www.miragenews.com/action-taken-to-protect-fishing-lifestyle-1584651/",
+      "status": 403,
+      "final_url": "https://www.miragenews.com/action-taken-to-protect-fishing-lifestyle-1584651/",
+      "bytes": 5614
+    },
+    {
+      "page": "https://au.news.yahoo.com/aussies-warned-as-strict-fishing-rules-enforced-with-patrols-and-new-surveillance-tactics-224806038.html",
+      "status": 200,
+      "final_url": "https://au.news.yahoo.com/aussies-warned-as-strict-fishing-rules-enforced-with-patrols-and-new-surveillance-tactics-224806038.html",
+      "bytes": 360589
+    },
+    {
+      "page": "https://kakadu.gov.au/news/reduced-park-pass-pricing-announced-visitors-kakadu/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/news/reduced-park-pass-pricing-announced-visitors-kakadu/",
+      "bytes": 826582
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river-national-park",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river",
+      "bytes": 586711
+    },
+    {
+      "page": "https://nt.gov.au/marine/reef-fishing-management/golden-snapper-recovery",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/reef-fishing-management/golden-snapper-recovery",
+      "bytes": 5628
+    }
+  ]
+}
