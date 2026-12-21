@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:26:42.051Z",
+  "finished_at": "2026-12-21T22:27:59.660Z",
   "summary": [
     {
       "slug": "f7-1770",
@@ -135,28 +135,48 @@
     },
     {
       "slug": "f7c-1770",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "f7c-night",
+      "skipped": true
+    },
+    {
+      "slug": "f7c-mikat",
+      "skipped": true
+    },
+    {
+      "slug": "f7c-eastern",
+      "skipped": true
+    },
+    {
+      "slug": "f7c-bks",
+      "skipped": true
+    },
+    {
+      "slug": "f7d-fishmoreton",
+      "candidates": 0,
+      "pages": 4
+    },
+    {
+      "slug": "f7d-whatacatch",
       "candidates": 0,
       "pages": 1
     },
     {
-      "slug": "f7c-mikat",
+      "slug": "f7d-saltys",
+      "candidates": 0,
+      "pages": 3
+    },
+    {
+      "slug": "f7d-bks",
       "candidates": 0,
       "pages": 2
     },
     {
-      "slug": "f7c-eastern",
+      "slug": "f7d-hbfsf",
       "candidates": 0,
-      "pages": 4
-    },
-    {
-      "slug": "f7c-bks",
-      "candidates": 0,
-      "pages": 4
+      "pages": 1
     }
   ]
 }

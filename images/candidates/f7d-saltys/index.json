@@ -1,0 +1,31 @@
+{
+  "slug": "f7d-saltys",
+  "request_hash": "3a104a2e2651",
+  "collected_at": "2026-12-21T22:27:59.565Z",
+  "pages_fetched": [
+    "https://saltyfishingcharters.rezdy.com/",
+    "https://saltyfishingcharters.rezdy.com/707153/4-hour-inshore-fishing-pumicestone-passage",
+    "https://saltyfishingcharters.rezdy.com/705546/7-hour-offshore-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://saltyfishingcharters.rezdy.com/",
+      "status": 403,
+      "final_url": "https://saltyfishingcharters.rezdy.com/",
+      "bytes": 5209
+    },
+    {
+      "page": "https://saltyfishingcharters.rezdy.com/707153/4-hour-inshore-fishing-pumicestone-passage",
+      "status": 403,
+      "final_url": "https://saltyfishingcharters.rezdy.com/707153/4-hour-inshore-fishing-pumicestone-passage",
+      "bytes": 5209
+    },
+    {
+      "page": "https://saltyfishingcharters.rezdy.com/705546/7-hour-offshore-fishing",
+      "status": 403,
+      "final_url": "https://saltyfishingcharters.rezdy.com/705546/7-hour-offshore-fishing",
+      "bytes": 5209
+    }
+  ]
+}

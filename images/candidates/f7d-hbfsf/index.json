@@ -1,0 +1,17 @@
+{
+  "slug": "f7d-hbfsf",
+  "request_hash": "6c4b7579ceeb",
+  "collected_at": "2026-12-21T22:27:59.660Z",
+  "pages_fetched": [
+    "https://herveybaysportfishing.rezdy.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://herveybaysportfishing.rezdy.com/",
+      "status": 403,
+      "final_url": "https://herveybaysportfishing.rezdy.com/",
+      "bytes": 5209
+    }
+  ]
+}
