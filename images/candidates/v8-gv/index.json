@@ -1,0 +1,45 @@
+{
+  "slug": "v8-gv",
+  "request_hash": "cbc1132ae92b",
+  "collected_at": "2026-12-21T22:21:36.410Z",
+  "pages_fetched": [
+    "https://gvflyfishing.com/cancellation-policy/",
+    "https://gvflyfishing.com/beginner-fly-fishing-workshop/",
+    "https://gvflyfishing.com/goulburn-river-levels-faq/",
+    "https://gvflyfishing.com/goulburn-river-fly-fishing-drift-boat-trips/",
+    "https://gvflyfishing.com/faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gvflyfishing.com/cancellation-policy/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/cancellation-policy/",
+      "bytes": 111518
+    },
+    {
+      "page": "https://gvflyfishing.com/beginner-fly-fishing-workshop/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/beginner-fly-fishing-workshop/",
+      "bytes": 117586
+    },
+    {
+      "page": "https://gvflyfishing.com/goulburn-river-levels-faq/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/goulburn-river-levels-faq/",
+      "bytes": 140568
+    },
+    {
+      "page": "https://gvflyfishing.com/goulburn-river-fly-fishing-drift-boat-trips/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/goulburn-river-fly-fishing-drift-boat-trips/",
+      "bytes": 127276
+    },
+    {
+      "page": "https://gvflyfishing.com/faq/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/faq/",
+      "bytes": 115059
+    }
+  ]
+}

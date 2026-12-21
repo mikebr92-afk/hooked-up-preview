@@ -1,0 +1,24 @@
+{
+  "slug": "v8-unreel",
+  "request_hash": "75e220b1be3c",
+  "collected_at": "2026-12-21T22:22:11.114Z",
+  "pages_fetched": [
+    "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+    "https://www.unreelfishingcharters.com.au/charter-prices-1"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+      "bytes": 265511
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/charter-prices-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/charter-prices-1",
+      "bytes": 333539
+    }
+  ]
+}

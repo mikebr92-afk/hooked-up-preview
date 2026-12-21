@@ -1,0 +1,45 @@
+{
+  "slug": "v8-free",
+  "request_hash": "027e1d2a71da",
+  "collected_at": "2026-12-21T22:21:18.199Z",
+  "pages_fetched": [
+    "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+    "https://www.freetimeadventurecharters.com.au/s/shop",
+    "https://www.freetimeadventurecharters.com.au/about",
+    "https://www.freetimeadventurecharters.com.au/s/gift-cards",
+    "https://www.freetimeadventurecharters.com.au/s/appointments"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/sitemap.xml",
+      "bytes": 4098
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/s/shop",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/s/shop",
+      "bytes": 52501
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/about",
+      "status": 404,
+      "final_url": "https://www.freetimeadventurecharters.com.au/about",
+      "bytes": 1547
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/s/gift-cards",
+      "status": 404,
+      "final_url": "https://www.freetimeadventurecharters.com.au/s/gift-cards",
+      "bytes": 1547
+    },
+    {
+      "page": "https://www.freetimeadventurecharters.com.au/s/appointments",
+      "status": 200,
+      "final_url": "https://www.freetimeadventurecharters.com.au/s/appointments",
+      "bytes": 55415
+    }
+  ]
+}

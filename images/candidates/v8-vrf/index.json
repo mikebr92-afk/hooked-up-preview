@@ -1,0 +1,94 @@
+{
+  "slug": "v8-vrf",
+  "request_hash": "fdaa6718952d",
+  "collected_at": "2026-12-21T22:21:47.267Z",
+  "pages_fetched": [
+    "https://vrfish.com.au/2026/12/15/boating-updates-across-victoria/",
+    "https://vrfish.com.au/2026/12/11/buy-an-rfl-2026/",
+    "https://vrfish.com.au/2026/12/17/new-mulloway-limits-to-be-introduced-in-2027/",
+    "https://vrfish.com.au/2026/12/01/trout-in-hot-water-2026/",
+    "https://vrfish.com.au/2026/12/01/care-for-murray-cod-2026/",
+    "https://vrfish.com.au/fish-species/snapper/",
+    "https://vrfish.com.au/fish-species/gummy-shark/",
+    "https://vrfish.com.au/fish-species/tuna/",
+    "https://vrfish.com.au/fish-species/yellowtail-kingfish/",
+    "https://vrfish.com.au/fish-species/king-george-whiting/",
+    "https://vrfish.com.au/fish-species/murray-cod/",
+    "https://vrfish.com.au/education/campaigns/steer-clear-in-the-rip/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://vrfish.com.au/2026/12/15/boating-updates-across-victoria/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/12/15/boating-updates-across-victoria/",
+      "bytes": 152618
+    },
+    {
+      "page": "https://vrfish.com.au/2026/12/11/buy-an-rfl-2026/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/12/11/buy-an-rfl-2026/",
+      "bytes": 147943
+    },
+    {
+      "page": "https://vrfish.com.au/2026/12/17/new-mulloway-limits-to-be-introduced-in-2027/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/12/17/new-mulloway-limits-to-be-introduced-in-2027/",
+      "bytes": 145222
+    },
+    {
+      "page": "https://vrfish.com.au/2026/12/01/trout-in-hot-water-2026/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/12/01/trout-in-hot-water-2026/",
+      "bytes": 158739
+    },
+    {
+      "page": "https://vrfish.com.au/2026/12/01/care-for-murray-cod-2026/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/12/01/care-for-murray-cod-2026/",
+      "bytes": 157117
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/snapper/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/snapper/",
+      "bytes": 186936
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/gummy-shark/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/gummy-shark/",
+      "bytes": 180235
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/tuna/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/tuna/",
+      "bytes": 182995
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/yellowtail-kingfish/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/yellowtail-kingfish/",
+      "bytes": 183500
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/king-george-whiting/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/king-george-whiting/",
+      "bytes": 181739
+    },
+    {
+      "page": "https://vrfish.com.au/fish-species/murray-cod/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/fish-species/murray-cod/",
+      "bytes": 179334
+    },
+    {
+      "page": "https://vrfish.com.au/education/campaigns/steer-clear-in-the-rip/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/education/campaigns/steer-clear-in-the-rip/",
+      "bytes": 183950
+    }
+  ]
+}

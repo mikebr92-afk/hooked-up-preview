@@ -1,0 +1,45 @@
+{
+  "slug": "v8-fin",
+  "request_hash": "645907e06db3",
+  "collected_at": "2026-12-21T22:21:39.806Z",
+  "pages_fetched": [
+    "https://www.finchaserfishingcharters.com.au/content/kingfish-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/content/squid-fishing-charters-melbourne.php",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/",
+    "https://finchaserfishingcharters.com.au/content/whiting-fishing-charters.php"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/content/kingfish-fishing-charters-melbourne.php",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/content/kingfish-fishing-charters-melbourne.php",
+      "bytes": 14612
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/content/squid-fishing-charters-melbourne.php",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/content/squid-fishing-charters-melbourne.php",
+      "bytes": 13805
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/",
+      "bytes": 14440
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/",
+      "bytes": 14430
+    },
+    {
+      "page": "https://finchaserfishingcharters.com.au/content/whiting-fishing-charters.php",
+      "status": 200,
+      "final_url": "https://finchaserfishingcharters.com.au/content/whiting-fishing-charters.php",
+      "bytes": 15421
+    }
+  ]
+}

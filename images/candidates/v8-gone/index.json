@@ -1,0 +1,24 @@
+{
+  "slug": "v8-gone",
+  "request_hash": "1e8bd1e34951",
+  "collected_at": "2026-12-21T22:22:09.892Z",
+  "pages_fetched": [
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+    "https://www.gonefishing.com.au/terms-and-conditions/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+      "bytes": 108017
+    },
+    {
+      "page": "https://www.gonefishing.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/terms-and-conditions/",
+      "bytes": 55368
+    }
+  ]
+}

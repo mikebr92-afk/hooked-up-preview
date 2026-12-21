@@ -1,0 +1,38 @@
+{
+  "slug": "v8-hooked",
+  "request_hash": "55be3d7348f7",
+  "collected_at": "2026-12-21T22:21:40.635Z",
+  "pages_fetched": [
+    "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+    "https://imhookedfishingcharters.com.au/kingfish-charters",
+    "https://imhookedfishingcharters.com.au/fishing-charter-port-phillip-bay",
+    "https://imhookedfishingcharters.com.au/fishing-charter-western-port-bay"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+      "bytes": 74068
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/kingfish-charters",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/kingfish-charters",
+      "bytes": 99553
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-port-phillip-bay",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-port-phillip-bay",
+      "bytes": 112775
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-western-port-bay",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-western-port-bay",
+      "bytes": 123487
+    }
+  ]
+}

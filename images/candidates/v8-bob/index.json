@@ -1,0 +1,31 @@
+{
+  "slug": "v8-bob",
+  "request_hash": "f30506979689",
+  "collected_at": "2026-12-21T22:21:36.883Z",
+  "pages_fetched": [
+    "https://backofbeyondflyfishing.com/delatite-river",
+    "https://backofbeyondflyfishing.com/howqua-river",
+    "https://backofbeyondflyfishing.com/king-river"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://backofbeyondflyfishing.com/delatite-river",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/delatite-river",
+      "bytes": 131061
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/howqua-river",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/howqua-river",
+      "bytes": 131421
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/king-river",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/king-river",
+      "bytes": 132332
+    }
+  ]
+}

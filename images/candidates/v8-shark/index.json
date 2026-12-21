@@ -1,0 +1,59 @@
+{
+  "slug": "v8-shark",
+  "request_hash": "708d4ce14e0b",
+  "collected_at": "2026-12-21T22:21:15.683Z",
+  "pages_fetched": [
+    "https://sharkmen.com.au/snapper-whiting-squid/",
+    "https://sharkmen.com.au/kingfish-tuna/",
+    "https://sharkmen.com.au/barrels/",
+    "https://sharkmen.com.au/sharks-portland/",
+    "https://sharkmen.com.au/our-vessles/",
+    "https://sharkmen.com.au/next-departures/",
+    "https://sharkmen.com.au/tandcs/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sharkmen.com.au/snapper-whiting-squid/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/snapper-whiting-squid/",
+      "bytes": 259087
+    },
+    {
+      "page": "https://sharkmen.com.au/kingfish-tuna/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/kingfish-tuna/",
+      "bytes": 264356
+    },
+    {
+      "page": "https://sharkmen.com.au/barrels/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/barrels/",
+      "bytes": 275758
+    },
+    {
+      "page": "https://sharkmen.com.au/sharks-portland/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/sharks-portland/",
+      "bytes": 275801
+    },
+    {
+      "page": "https://sharkmen.com.au/our-vessles/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/our-vessles/",
+      "bytes": 253999
+    },
+    {
+      "page": "https://sharkmen.com.au/next-departures/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/next-departures/",
+      "bytes": 274791
+    },
+    {
+      "page": "https://sharkmen.com.au/tandcs/",
+      "status": 200,
+      "final_url": "https://sharkmen.com.au/tandcs/",
+      "bytes": 251164
+    }
+  ]
+}

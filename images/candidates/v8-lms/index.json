@@ -1,0 +1,24 @@
+{
+  "slug": "v8-lms",
+  "request_hash": "14164f4ec590",
+  "collected_at": "2026-12-21T22:22:08.605Z",
+  "pages_fetched": [
+    "https://www.lakemulwalasportfishing.com.au/charter-information",
+    "https://www.lakemulwalasportfishing.com.au/aboutus"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.lakemulwalasportfishing.com.au/charter-information",
+      "status": 200,
+      "final_url": "https://www.lakemulwalasportfishing.com.au/charter-information",
+      "bytes": 177887
+    },
+    {
+      "page": "https://www.lakemulwalasportfishing.com.au/aboutus",
+      "status": 200,
+      "final_url": "https://www.lakemulwalasportfishing.com.au/aboutus",
+      "bytes": 163305
+    }
+  ]
+}

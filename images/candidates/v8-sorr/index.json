@@ -1,0 +1,17 @@
+{
+  "slug": "v8-sorr",
+  "request_hash": "d0f8884a39ab",
+  "collected_at": "2026-12-21T22:22:10.590Z",
+  "pages_fetched": [
+    "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/pages/official-sorrento-fishing-charters",
+      "bytes": 558405
+    }
+  ]
+}

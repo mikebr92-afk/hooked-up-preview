@@ -1,0 +1,57 @@
+{
+  "slug": "v8-local",
+  "request_hash": "48667429b16a",
+  "collected_at": "2026-12-21T22:22:08.032Z",
+  "pages_fetched": [
+    "https://visitphillipisland.com.au/see-and-do/fishing",
+    "https://www.visitphillipisland.com.au/things-to-do/fishing",
+    "https://www.visitportland.com.au/fishing",
+    "https://www.parks.vic.gov.au/places-to-see/parks/yaringa-marine-national-park",
+    "https://www.parks.vic.gov.au/places-to-see/parks/lake-eildon-national-park",
+    "https://www.gippslandports.vic.gov.au/boating/lakes-entrance-bar/",
+    "https://www.vicports.vic.gov.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visitphillipisland.com.au/see-and-do/fishing",
+      "status": 404,
+      "final_url": "https://www.visitphillipisland.com.au/see-and-do/fishing",
+      "bytes": 188737
+    },
+    {
+      "page": "https://www.visitphillipisland.com.au/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://www.visitphillipisland.com.au/things-to-do/fishing",
+      "bytes": 188737
+    },
+    {
+      "page": "https://www.visitportland.com.au/fishing",
+      "status": 200,
+      "final_url": "https://www.visitportland.com.au/fishing/",
+      "bytes": 152348
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/parks/yaringa-marine-national-park",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/parks/yaringa-marine-national-park",
+      "bytes": 78571
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/parks/lake-eildon-national-park",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/parks/lake-eildon-national-park",
+      "bytes": 96265
+    },
+    {
+      "page": "https://www.gippslandports.vic.gov.au/boating/lakes-entrance-bar/",
+      "status": 200,
+      "final_url": "https://gippslandports.vic.gov.au/mariners-notice/lakes-entrance-bar-report-2-copy/",
+      "bytes": 239949
+    },
+    {
+      "page": "https://www.vicports.vic.gov.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

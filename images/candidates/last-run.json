@@ -1,110 +1,159 @@
 {
-  "finished_at": "2026-12-21T22:19:15.262Z",
+  "finished_at": "2026-12-21T22:22:11.114Z",
   "summary": [
     {
       "slug": "v7-nh",
-      "candidates": 0,
-      "pages": 11
+      "skipped": true
     },
     {
       "slug": "v7-cassar",
-      "candidates": 0,
-      "pages": 5
+      "skipped": true
     },
     {
       "slug": "v7-hooked",
-      "candidates": 0,
-      "pages": 10
+      "skipped": true
     },
     {
       "slug": "v7-wpfc",
+      "skipped": true
+    },
+    {
+      "slug": "v7-fin",
+      "skipped": true
+    },
+    {
+      "slug": "v7-geelong",
+      "skipped": true
+    },
+    {
+      "slug": "v7-gone",
+      "skipped": true
+    },
+    {
+      "slug": "v7-gotta",
+      "skipped": true
+    },
+    {
+      "slug": "v7-pro",
+      "skipped": true
+    },
+    {
+      "slug": "v7-rip",
+      "skipped": true
+    },
+    {
+      "slug": "v7-shark",
+      "skipped": true
+    },
+    {
+      "slug": "v7-sorr",
+      "skipped": true
+    },
+    {
+      "slug": "v7-unreel",
+      "skipped": true
+    },
+    {
+      "slug": "v7-salty",
+      "skipped": true
+    },
+    {
+      "slug": "v7-far",
+      "skipped": true
+    },
+    {
+      "slug": "v7-egs",
+      "skipped": true
+    },
+    {
+      "slug": "v7-bob",
+      "skipped": true
+    },
+    {
+      "slug": "v7-gv",
+      "skipped": true
+    },
+    {
+      "slug": "v7-lms",
+      "skipped": true
+    },
+    {
+      "slug": "v7-held",
+      "skipped": true
+    },
+    {
+      "slug": "v7-gov",
+      "skipped": true
+    },
+    {
+      "slug": "v8-shark",
+      "candidates": 0,
+      "pages": 7
+    },
+    {
+      "slug": "v8-kraken",
       "candidates": 0,
       "pages": 6
     },
     {
-      "slug": "v7-fin",
-      "candidates": 0,
-      "pages": 10
-    },
-    {
-      "slug": "v7-geelong",
+      "slug": "v8-free",
       "candidates": 0,
       "pages": 5
     },
     {
-      "slug": "v7-gone",
+      "slug": "v8-bagout",
       "candidates": 0,
-      "pages": 9
+      "pages": 8
     },
     {
-      "slug": "v7-gotta",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "v7-pro",
-      "candidates": 0,
-      "pages": 11
-    },
-    {
-      "slug": "v7-rip",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "v7-shark",
+      "slug": "v8-gv",
       "candidates": 0,
       "pages": 5
     },
     {
-      "slug": "v7-sorr",
-      "candidates": 0,
-      "pages": 10
-    },
-    {
-      "slug": "v7-unreel",
-      "candidates": 0,
-      "pages": 9
-    },
-    {
-      "slug": "v7-salty",
+      "slug": "v8-bob",
       "candidates": 0,
       "pages": 3
     },
     {
-      "slug": "v7-far",
+      "slug": "v8-fin",
       "candidates": 0,
       "pages": 5
     },
     {
-      "slug": "v7-egs",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "v7-bob",
+      "slug": "v8-hooked",
       "candidates": 0,
       "pages": 4
     },
     {
-      "slug": "v7-gv",
+      "slug": "v8-vrf",
       "candidates": 0,
-      "pages": 3
+      "pages": 12
     },
     {
-      "slug": "v7-lms",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "v7-held",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "v7-gov",
+      "slug": "v8-local",
       "candidates": 0,
       "pages": 7
+    },
+    {
+      "slug": "v8-lms",
+      "candidates": 0,
+      "pages": 2
+    },
+    {
+      "slug": "v8-gone",
+      "candidates": 0,
+      "pages": 2
+    },
+    {
+      "slug": "v8-sorr",
+      "candidates": 0,
+      "pages": 1
+    },
+    {
+      "slug": "v8-unreel",
+      "candidates": 0,
+      "pages": 2
     }
   ]
 }
