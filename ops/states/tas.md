@@ -269,23 +269,28 @@ THINGS THE OWNER SHOULD CHECK
 
 <!-- AUTO:listings:start -->
 
-_Generated 2026-12-21 from data/operators.json: 9 live listings._
+_Generated 2026-12-21 from data/operators.json: 12 live listings._
+
+### Central Highlands (`central-highlands`) — 3 listings, page live
+- `mayfly-guiding` — Mayfly Guiding · Miena, Central Highlands · https://www.mayflyguiding.com.au · checked 2026-12-21
+- `miena-guiding-tasmania` — Miena Guiding Tasmania · Miena, Central Highlands · https://mienaguidingtasmania.com.au · checked 2026-11-03
+- `trout-tales-tasmania` — Trout Tales Tasmania · Miena, Central Highlands · https://www.trouttalestasmania.com.au · checked 2026-12-21
 
 ### Launceston & the North (`launceston`) — 3 listings, page live
-- `trout-territory` — Trout Territory · Cressy, Launceston & the North · https://troutterritory.com.au · checked 2026-11-03
-- `riverfly-1864` — RiverFly 1864 · Launceston · https://riverfly.com.au · checked 2026-11-03
-- `tasmania-fly-fishing` — Tasmania Fly Fishing · Launceston · https://tasmaniaflyfishing.com.au · checked 2026-11-03
+- `trout-territory` — Trout Territory · Cressy, Launceston & the North · https://troutterritory.com.au · checked 2026-12-21
+- `riverfly-1864` — RiverFly 1864 · Launceston · https://riverfly.com.au · checked 2026-12-21
+- `tasmania-fly-fishing` — Tasmania Fly Fishing · Launceston · https://tasmaniaflyfishing.com.au · checked 2026-12-21
 
-### Central Highlands (`central-highlands`) — 2 listings, page live
-- `miena-guiding-tasmania` — Miena Guiding Tasmania · Miena, Central Highlands · https://mienaguidingtasmania.com.au · checked 2026-11-03
-- `trout-tales-tasmania` — Trout Tales Tasmania · Miena, Central Highlands · https://www.trouttalestasmania.com.au · checked 2026-11-03
+### Tasman Peninsula (`tasman-peninsula`) — 3 listings, page live
+- `mr-flathead` — Mr Flathead · Eaglehawk Neck, Tasman Peninsula · https://www.mrflathead.com.au · checked 2026-12-21
+- `pauletta-charters` — Pauletta Charters · Eaglehawk Neck, Tasman Peninsula · https://paulettacharters.squarespace.com · checked 2026-12-21
+- `tasman-spirit-charters` — Tasman Spirit Charters · Port Arthur, Tasman Peninsula · https://tasmanspiritcharters.com · checked 2026-12-21
 
 ### Hobart & Storm Bay (`hobart`) — 2 listings, page live
-- `divers-fishing-charters-hobart` — Diver's Fishing Charters Hobart · Margate Marina, Hobart & Storm Bay · https://www.tasyachttrip.com.au · checked 2026-11-03
-- `tassie-fly-guide` — Tassie Fly Guide · Montrose, Hobart & Storm Bay · https://tassieflyguide.com.au · checked 2026-11-03
+- `divers-fishing-charters-hobart` — Diver's Fishing Charters Hobart · Margate Marina, Hobart & Storm Bay · https://www.tasyachttrip.com.au · checked 2026-12-21
+- `tassie-fly-guide` — Tassie Fly Guide · Montrose, Hobart & Storm Bay · https://tassieflyguide.com.au · checked 2026-12-21
 
-### Tasman Peninsula (`tasman-peninsula`) — 2 listings, page live
-- `mr-flathead` — Mr Flathead · Eaglehawk Neck, Tasman Peninsula · https://www.mrflathead.com.au · checked 2026-11-03
-- `tasman-spirit-charters` — Tasman Spirit Charters · Port Arthur, Tasman Peninsula · https://tasmanspiritcharters.com · checked 2026-11-03
+### Flinders Island (`flinders-island`) — 1 listing, page NOT live (needs more listings)
+- `flinders-island-adventures` — Flinders Island Adventures · Lady Barron, Flinders Island · https://www.flindersisland.com.au · checked 2026-12-21
 
 <!-- AUTO:listings:end -->

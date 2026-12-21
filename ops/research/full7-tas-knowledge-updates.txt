@@ -1,0 +1,83 @@
+TASMANIA - knowledge updates for ops/states/tas.md (state-tas, full review "full7", checked 2026-12-21)
+=====================================================================================================
+WebSearch used: 17 of 25. Pipeline branch: operator-images/state-tas-full7 (4 request batches, research/f7-*).
+
+SAND FLATHEAD CLOSURE: PIRATES BAY IS *NOT* IN IT  *** corrects the round 5 note, the p6 photo report and this round's brief ***
+------------------------------------------------------------------------------------------------------------------------------
+- NRE Tas publishes a map with the rule. Its eastern line starts at Cape Pillar and runs SOUTH. Shaded closed: Port Arthur, Eaglehawk Bay,
+  Norfolk Bay, Frederick Henry Bay, Storm Bay, Derwent, D'Entrecasteaux Channel. Left unshaded: the whole ocean side of the Tasman
+  Peninsula, including Pirates Bay (Eaglehawk Neck ramp) and Fortescue Bay. That side is the eastern zone: bag 5, slot 35-40 cm.
+- Why it was misread: the text says "all water between a north-south line at Whale Head (146 52'15") and ... Cape Pillar (148 00'41")".
+  By longitude alone Pirates Bay (about 147.94 E) falls between the lines; the map shows it does not.
+- Maps: https://fishing.tas.gov.au/ContentImages/Flathead%20South-Eastern%20Zone%20Janaury%202026%20V2.jpg (saved at
+  images/candidates/f7-tas-zone/c02.webp on the branch) and the statewide zone map (c05.webp), which agrees.
+- NOT read: the gazetted closure notice (PDF, our fetcher can't decode it). Worth one email to [email redacted] to confirm.
+- 2027: no change announced. NRE's FAQ says the zone reopens "when data indicate" the stock can support it; no date.
+- On-water possession is 0 in the closed zone wherever the fish was caught, so a boat can't bring sand flathead round to Port Arthur.
+- King and Flinders islands: bag 10, minimum 35 cm, no maximum.
+
+OTHER RULES (official pages read 2026-12-21)
+--------------------------------------------
+- Squid, south-east: NRE lists only 2025 and 2026 dates (15 Oct - 14 Nov). No 2027 date yet, so guides now say "about a month from
+  mid-October, check". Garfish closures likewise only have 2026 dates. RE-CHECK in mid-2027.
+- Rock lobster 2027: east closes 1 May; west females 1 May, males 1 Sep. Scallops 20 Mar - 31 Jul 2027.
+- Trout: Canal Bay closes 28 Mar 2027; most waters 2 May; rainbow waters and lower rivers 30 May. By the IFS rule the next season opens
+  Saturday 7 August 2027 (rainbow waters 2 October 2027): not yet published, so the guides state the rule, not the date.
+- Licence prices unchanged. IFS season licence to 31 Jul 2027; sea licence to 31 Oct 2027.
+- IFS (16 Dec 2026): hotter, drier summer and autumn forecast; warm water harms released trout.
+- IFS boating rules (Brumbys weirs, Penstock, Little Pine, Western Lakes motors): https://www.ifs.tas.gov.au/fishing-from-a-boat
+
+LISTING CORRECTIONS
+-------------------
+- divers-fishing-charters-hobart: private charter is $800 PER HOUR, three-hour minimum ($2,400). We showed "from $800". Settled by its own page.
+- tassie-fly-guide: cancellation policy replaced (25% deposit, non-refundable within 7 days; weather = refund or new date). "No half days"
+  FAQ dropped: no longer on the site.
+- trout-territory: TGALT membership claim removed (not in the directory). Tamar species added. "2026 rates" wording removed.
+- trout-tales-tasmania: solo rates added (four days $4,950; one-day Currawong $1,050); expired spring 2026 workshops removed.
+- riverfly-1864: dead Discover Tasmania link dropped.
+- mr-flathead: flathead wording fixed (see above). First dated evidence: site pages modified 13 May 2026.
+- tasman-spirit-charters: skipper's phone number was in a published FAQ; removed.
+- miena-guiding-tasmania: dated note removed from boat_type.
+
+NEW LISTINGS (listings.json)
+----------------------------
+- pauletta-charters (tasman-peninsula) [phone redacted]: $2,200 whole boat in 2027, up to 12. The first priced boat on the peninsula.
+- flinders-island-adventures (flinders-island) [phone redacted]: packages $975 / $1,500 pp, current to 30 Jun 2027.
+- latitude-charters-flinders-island (flinders-island) [phone redacted]: thinnest evidence (latest site edit March 2025). Phone first if possible.
+- mayfly-guiding (central-highlands) [phone redacted]: was held; site edited 9 Jun 2026.
+- NEW HOT SPOT flinders-island: new-hotspots.json. The entry also carries its guide (summary, sections, faq, sources), because
+  validate-seo.mjs rejects guides.json keys that are not live yet. Copy those four fields into data/guides.json when the page goes live.
+- DEPENDENCY: guides.json names the new operators and their prices (tasman-peninsula, central-highlands, south-east-tasmania,
+  tasmania-trout-country, tasmania). Apply listings.json and new-hotspots.json in the same release, or cut those mentions.
+
+PRICE RANGES after the changes (price-facts.json is out of date)
+----------------------------------------------------------------
+- hobart: shared $198-$299; private $2,400 (3 h). tasman-peninsula: private $2,200. central-highlands: $850 solo / $1,100 pair (Mayfly),
+  $650 each / $980 solo (Trout Tales). flinders-island: $975-$1,500 pp packages.
+
+COULD NOT CHECK
+---------------
+- mienaguidingtasmania.com.au and redtagtrout.com: HTTP 202, empty page. tasmaniaflyfishing.com.au: bot check. So Miena _rechecked is null,
+  and Tasmania Fly Fishing's PRICES were not re-read (its Discover Tasmania listing was).
+- Spirit of Tasmania pages (202), Tripadvisor (403), visitflindersisland.com.au (403): links kept, contents not confirmed.
+- Trout Territory's cancellation terms (downloadable document).
+
+DISCOVERY TIPS
+--------------
+- Squarespace and Wix sites publish last-edited dates in /sitemap.xml: good dated evidence for sites with no (c) year.
+
+LEADS
+-----
+- See held.json. Red Tag Trout Tours is ready to list. North Tasmania Fishing Charters (Kelso) would be the first saltwater boat in the north.
+- For the VIC agent: Pelagics Charters (Simon Andrew), Port Fairy and Hastings, bluefin; found on FishingBooker only.
+- Still zero verified operators at St Helens, Strahan and the north-west.
+
+FOR THE OWNER
+-------------
+1. NRE Tas: confirm Pirates Bay is in the eastern sand flathead zone.
+2. RiverFly Western Lakes: $2,250 or $1,950? And is 21 Galvin Street still the base?
+3. Trout Tales: is the angling licence included (its FAQ) or not (its packages page)?
+4. Miena Guiding: Orvis shows AUD 2,420 (two days, one angler) and AUD 5,080 (three days, two anglers). Current?
+5. Trout Territory: any new rates from 1 January 2027?
+6. Phone Latitude Charters, Keen Angler, Gone Fishing, South East Charters, Tasman Spirit and Red Tag.
+7. Photos wanted: Flinders Island Adventures (no catch photos), Tasman Spirit (two photos), Red Tag (one).

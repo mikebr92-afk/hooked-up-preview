@@ -1,0 +1,363 @@
+{
+ "why": "Trading evidence too thin on 2026-12-21 (newest site edit March 2025). Publish after the owner confirms by phone; the Flinders Island page needs two listings.",
+ "listing": {
+  "status": "active",
+  "state": "TAS",
+  "survey_certification": "Licensed by AMSA for 8 passengers and 2 crew",
+  "boat_features": [
+   "Rear deck with swim platform",
+   "Enclosed cabin",
+   "Children's life vests"
+  ],
+  "weather_policy": "Weather is assessed two days ahead; if the skipper cancels you can reschedule or take a refund.",
+  "cancellation_policy": "30% deposit. Cancel at least 7 days out for a deposit refund less a $30 fee; the deposit is lost within 7 days, and the full price applies within 24 hours.",
+  "years_in_business": 2,
+  "accreditations": [],
+  "facebook": "https://www.facebook.com/flinders.island.latitude.charters/",
+  "instagram": "https://www.instagram.com/latitude_charters_/",
+  "boat_name": "Vanora",
+  "boat_type": "10 m catamaran",
+  "boat_length_m": 10,
+  "max_capacity": 8,
+  "comfortable_capacity": 8,
+  "_checked": "2026-12",
+  "_verification": "verified",
+  "same_as": [],
+  "slug": "latitude-charters-flinders-island",
+  "name": "Latitude Charters",
+  "description": "Latitude Charters is a Flinders Island boat charter set up in 2024 by skipper Aronn Daw, who has a commercial fishing background, more than two decades on these waters and family ties to the islands going back to 1885. Trips run aboard Vanora, a 10-metre catamaran licensed for eight passengers and two crew, and can be private or shared. A four-hour half day fishes inshore for squid and flathead. Longer inshore days add whiting and snapper around the Furneaux Islands, with a run into Bass Strait if the weather allows. Offshore days of eight to ten hours head into the Tasman Sea for striped trumpeter, blue-eye trevalla and game fish. Rods, lures, bait and safety gear are supplied. Aronn also runs cruises, wildlife trips and island transport, and can help arrange meals, transfers and accommodation.",
+  "primary_location": "Furneaux Islands, Flinders Island",
+  "location_tags": [
+   "Flinders Island",
+   "Furneaux Islands",
+   "Bass Strait"
+  ],
+  "region_tags": [
+   "Flinders Island",
+   "Bass Strait"
+  ],
+  "departure_address": "Flinders Island TAS 7255 (departure point confirmed when you book)",
+  "latitude": -40,
+  "longitude": 148.1,
+  "primary_species": [
+   "Flathead",
+   "Squid",
+   "King George Whiting",
+   "Snapper",
+   "Striped Trumpeter"
+  ],
+  "all_species": [
+   {
+    "name": "Flathead",
+    "season": "Year-round",
+    "notes": "Inshore half and full days."
+   },
+   {
+    "name": "Squid",
+    "season": "",
+    "notes": "Inshore half and full days."
+   },
+   {
+    "name": "Whiting",
+    "season": "",
+    "notes": "Full inshore days."
+   },
+   {
+    "name": "Snapper",
+    "season": "",
+    "notes": "Full inshore days."
+   },
+   {
+    "name": "Striped Trumpeter",
+    "season": "Closed 1 Sep-31 Oct (state rule)",
+    "notes": "Offshore days in the Tasman Sea, with blue-eye trevalla."
+   }
+  ],
+  "species_tags": [
+   "Flathead",
+   "Squid",
+   "Whiting",
+   "Snapper",
+   "Striped Trumpeter"
+  ],
+  "trip_type_tags": [
+   "Private Charter",
+   "Shared Charter",
+   "Bay Fishing",
+   "Offshore",
+   "Deep Sea",
+   "Half Day",
+   "Full Day"
+  ],
+  "experience_tags": [
+   "Beginner Friendly",
+   "Families",
+   "Kids Welcome",
+   "Experienced Anglers"
+  ],
+  "trips": [
+   {
+    "name": "Half-Day Fishing",
+    "duration_hours": 4,
+    "departure_time": "",
+    "max_group": 8,
+    "price": null,
+    "price_model": "per_group",
+    "what_included": [
+     "Rods, lures and bait",
+     "Safety equipment"
+    ],
+    "target_species": [
+     "Squid",
+     "Flathead"
+    ],
+    "suitability_notes": "Inshore; private or shared. Price on enquiry."
+   },
+   {
+    "name": "Full-Day Inshore Fishing",
+    "duration_hours": 7,
+    "departure_time": "",
+    "max_group": 8,
+    "price": null,
+    "price_model": "per_group",
+    "what_included": [
+     "Rods, lures and bait",
+     "Safety equipment"
+    ],
+    "target_species": [
+     "Squid",
+     "Whiting",
+     "Flathead",
+     "Snapper"
+    ],
+    "suitability_notes": "Sheltered inshore grounds, with Bass Strait if the weather suits. Price on enquiry."
+   },
+   {
+    "name": "Offshore Fishing",
+    "duration_hours": 9,
+    "departure_time": "",
+    "max_group": 8,
+    "price": null,
+    "price_model": "per_group",
+    "what_included": [
+     "Rods, lures and bait",
+     "Safety equipment"
+    ],
+    "target_species": [
+     "Striped Trumpeter"
+    ],
+    "suitability_notes": "Eight to ten hours in the Tasman Sea for striped trumpeter and blue-eye trevalla; needs settled weather. Price on enquiry."
+   }
+  ],
+  "captains": [
+   {
+    "name": "Aronn Daw",
+    "bio": "Owner-skipper with a commercial fishing background and more than two decades on Furneaux waters.",
+    "years_experience": 20
+   }
+  ],
+  "whats_included": [
+   "Rods, lures and bait",
+   "AMSA safety equipment",
+   "Extra sunscreen and drinking water"
+  ],
+  "what_to_bring": [
+   "Wet-weather clothing",
+   "Hat and sunscreen",
+   "Seasickness tablets",
+   "Drinking water",
+   "Towel",
+   "Bag or esky for your catch"
+  ],
+  "website": "https://www.latitudecharters.com.au",
+  "search_keywords": [
+   "Flinders Island fishing charter",
+   "Furneaux Islands boat charter",
+   "Flinders Island half day fishing",
+   "blue-eye trevalla charter Tasmania",
+   "Bass Strait fishing charter",
+   "Flinders Island family fishing"
+  ],
+  "lead": "Latitude Charters runs private and shared fishing trips for up to eight around Flinders Island and the Furneaux Islands with skipper Aronn Daw, from four-hour squid and flathead sessions suited to families to offshore days for striped trumpeter; prices on enquiry.",
+  "highlights": [
+   "10-metre catamaran Vanora takes eight passengers",
+   "Four-hour inshore trips or eight to ten hours offshore",
+   "Skipper Aronn Daw's island roots go back to 1885",
+   "Private or shared bookings",
+   "Meals, transfers and accommodation arranged on request"
+  ],
+  "areas_fished": [
+   "Furneaux Islands",
+   "Flinders Island inshore bays",
+   "Bass Strait",
+   "Tasman Sea"
+  ],
+  "faqs": [
+   {
+    "q": "What happens to my deposit if Latitude Charters cancels for weather?",
+    "a": "The skipper assesses conditions two days before departure. If the trip is called off for weather you can move your deposit to another date or have it refunded, less a $30 cancellation fee.",
+    "source": "https://www.latitudecharters.com.au/faqs"
+   },
+   {
+    "q": "Can children fish with Latitude Charters?",
+    "a": "Yes. The boat carries children's life vests, and anyone under 18 must be with a parent or guardian. The four-hour inshore trip is the shortest option.",
+    "source": "https://www.latitudecharters.com.au/faqs-1"
+   },
+   {
+    "q": "Can I bring alcohol on a Latitude Charters trip?",
+    "a": "Yes, in moderation. You can bring your own, but the skipper can refuse alcohol or passengers, or end the trip without a refund, if it becomes unsafe.",
+    "source": "https://www.latitudecharters.com.au/faqs"
+   }
+  ],
+  "seo_title": "Latitude Charters: Flinders Island Fishing on Vanora",
+  "seo_description": "Skipper Aronn Daw takes up to eight anglers around the Furneaux Islands on a 10-metre catamaran: four-hour squid and flathead trips or long days offshore.",
+  "_hotspot": "flinders-island",
+  "_sources": [
+   "https://www.latitudecharters.com.au/",
+   "https://www.latitudecharters.com.au/about",
+   "https://www.latitudecharters.com.au/charters",
+   "https://www.latitudecharters.com.au/faqs",
+   "https://www.latitudecharters.com.au/faqs-1",
+   "https://www.latitudecharters.com.au/sitemap.xml"
+  ],
+  "_photos": {
+   "hero": {
+    "file": "images/candidates/f7-tas-latitude/c10.webp",
+    "source_url": "https://images.squarespace-cdn.com/content/v1/66d94f17e0e6b33923ad256a/dad215b8-56bd-48e0-aff9-3a399b2eab52/4I0A9904.jpg?format=2500w",
+    "reason": "Vanora under way with rods racked, sharp and well lit"
+   },
+   "extras": [
+    {
+     "file": "images/candidates/f7-tas-latitude/c02.webp",
+     "source_url": "https://images.squarespace-cdn.com/content/v1/66d94f17e0e6b33923ad256a/9ff983bb-f4fd-46b3-8b10-5cd3e3e903d8/4I0A9897.jpg?format=2500w",
+     "reason": "Vanora beside the granite shore"
+    },
+    {
+     "file": "images/candidates/f7-tas-latitude/c09.webp",
+     "source_url": "https://images.squarespace-cdn.com/content/v1/66d94f17e0e6b33923ad256a/2bd872f4-7308-4e01-8282-e2239288a707/4I0A0374.jpg?format=2500w",
+     "reason": "Skipper Aronn Daw on board"
+    },
+    {
+     "file": "images/candidates/f7-tas-latitude/c06.webp",
+     "source_url": "https://images.squarespace-cdn.com/content/v1/66d94f17e0e6b33923ad256a/542f273f-7d6c-4231-9d78-256c04dec7e0/4I0A0489.jpg?format=2500w",
+     "reason": "Aronn Daw holding two rock lobsters on deck"
+    }
+   ]
+  },
+  "_notes": "Trading evidence is the thinnest of the four: established 2024, site content dated December 2024, terms page last modified 11 March 2025 (its sitemap), and named as a current operator by Visit Flinders Island in search results (that site blocks our fetcher). A quick call before publishing is worthwhile. Departure point is not published, so coordinates are the middle of the island. Full inshore day is given as 7 hours on the home page and 8 on the charters page. The two pages also differ on whether the $30 fee applies to weather cancellations. Photos with children as the subject were not used."
+ },
+ "hotspot": [
+  {
+   "key": "flinders-island",
+   "n": "Flinders Island",
+   "short": "Flinders Island",
+   "in": "on Flinders Island",
+   "parent": "tasmania",
+   "c": [
+    "flinders island",
+    "lady barron",
+    "whitemark",
+    "furneaux"
+   ],
+   "summary": "Fishing charters on Flinders Island work the Furneaux Group for flathead, squid, whiting, kingfish and gummy shark, with day runs to the continental shelf for striped trumpeter, tuna and striped marlin. Trips run four to ten hours. Two-day packages with lodging start at $975 a head in a group of six, and flights leave Launceston and Melbourne.",
+   "intro": [
+    "Flinders Island is the largest of the 52 islands of the Furneaux Group, about 60 km off Tasmania's north-east tip in Bass Strait. The two charter businesses listed here are Flinders Island Adventures, with skipper James Luddington and a 10-metre powercat, and Latitude Charters, where Aronn Daw runs the 10-metre catamaran Vanora for up to eight passengers.",
+    "The variety is the draw. Boats fish sheltered bays for squid, whiting and flathead, drift the reefs for gummy shark and snapper, or run about an hour and a half from Lady Barron to the edge of the continental shelf for striped trumpeter, blue-eye trevalla and game fish."
+   ],
+   "season": "Flathead and squid are caught all year. Kingfish, snapper and gummy shark fishing picks up as the water warms from October, and marlin and tuna come onto the shelf in season. March to May usually brings the calmest weather, which matters for offshore days. The state's striped trumpeter closure, 1 September to 31 October, applies here too.",
+   "sections": [
+    {
+     "h": "Where the charters fish",
+     "p": [],
+     "items": [
+      [
+       "Inshore bays and outer islands",
+       "Squid, King George whiting, flathead and snapper in sheltered spots reached only by boat"
+      ],
+      [
+       "Reefs around the Furneaux Group",
+       "Gummy shark, kingfish, Australian salmon and the large flathead the island is known for"
+      ],
+      [
+       "The continental shelf",
+       "About 1.5 hours from Lady Barron: striped trumpeter, blue-eye trevalla and mako, with striped marlin, yellowfin and albacore in season"
+      ],
+      [
+       "Surf beaches",
+       "Flinders Island Adventures also takes anglers surf fishing by four-wheel drive, with a barbecue lunch"
+      ],
+      [
+       "From the shore",
+       "NRE Tas lists Whitemark Wharf, Lady Barron Wharf, Settlement Point, Palana and North East River"
+      ]
+     ]
+    },
+    {
+     "h": "How the operators differ",
+     "p": [],
+     "items": [
+      [
+       "Flinders Island Adventures",
+       "Packages for groups: two days' fishing with two nights' lodging at $975 each, or three days and four nights at $1,500 each, based on six people. Half and full days too"
+      ],
+      [
+       "Latitude Charters",
+       "Private or shared days by quote: four hours inshore, about seven to eight hours around the islands, or eight to ten hours offshore. Skipper Aronn Daw has a commercial fishing background"
+      ]
+     ]
+    },
+    {
+     "h": "Getting there",
+     "p": [
+      "Sharp Airlines flies from Launceston and from Melbourne's Essendon Fields, and Flinders Island Aviation from Bridport. Package prices don't include flights, but Flinders Island Adventures meets you at the airport. Both boats supply rods, tackle and bait, so you can travel light; ask your airline about baggage limits and carrying fillets home."
+     ],
+     "items": []
+    },
+    {
+     "h": "Weather, rules and what to pack",
+     "p": [
+      "Offshore trips need settled conditions. Latitude Charters assesses the forecast two days out and refunds the deposit, less a $30 fee, or moves the date if weather stops the trip. Allow a spare day if the shelf is your goal.",
+      "Island limits are kinder than the mainland's: sand flathead have a bag limit of 10 and a 35 cm minimum with no maximum size, while the south-east of the state is closed to them. Rod-and-line fishing needs no licence; rock lobster and abalone do. Bring wet-weather gear, sun protection, your own water and a bag for your catch."
+     ],
+     "items": []
+    }
+   ],
+   "faq": [
+    [
+     "Are meals and flights included in Flinders Island fishing packages?",
+     "Breakfasts and lunches are, flights and dinners aren't. Flinders Island Adventures' packages cost $975 each for two days' fishing and two nights, or $1,500 each for three days and four nights, based on six people and valid to 30 June 2027. Gear and airport transfers are included. Latitude Charters quotes on request."
+    ],
+    [
+     "Can I book just a day's fishing on Flinders Island?",
+     "Yes. Both operators run half and full days. Latitude Charters' options are four hours inshore, a full day around the islands, and eight to ten hours offshore in the Tasman Sea."
+    ],
+    [
+     "How do I get to Flinders Island for a fishing charter?",
+     "Fly with Sharp Airlines from Launceston or Melbourne's Essendon Fields, or with Flinders Island Aviation from Bridport. Check the baggage allowance before packing your own tackle."
+    ],
+    [
+     "Can I catch marlin or tuna off Flinders Island?",
+     "Yes, in season. Flinders Island Adventures targets striped marlin, yellowfin and albacore on the continental shelf, about an hour and a half from Lady Barron. These trips depend on calm weather."
+    ],
+    [
+     "Can you keep flathead on Flinders Island?",
+     "Yes. NRE Tas allows 10 sand flathead a day of at least 35 cm around King and Flinders islands. They must be landed whole or as fillets with the frame attached."
+    ],
+    [
+     "Is Flinders Island fishing suitable for families?",
+     "The inshore trips are: short runs, sheltered water and easy fish such as squid and flathead. Latitude Charters carries children's life vests, and under-18s must be with a parent or guardian. Offshore days are long and better for experienced anglers."
+    ]
+   ],
+   "sources": [
+    "https://www.flindersisland.com.au/flindersislandfishingcharters.html",
+    "https://www.latitudecharters.com.au/charters",
+    "https://www.latitudecharters.com.au/faqs",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-north-east-coast-and-flinders-island",
+    "https://fishing.tas.gov.au/species/flathead-sand",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+    "https://www.flindersisland.com.au/aboutflindersisland.html",
+    "https://australianairsafaris.com.au/news/best-fishing-on-flinders-island/"
+   ]
+  }
+ ]
+}
