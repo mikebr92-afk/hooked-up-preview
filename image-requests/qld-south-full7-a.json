@@ -1,0 +1,342 @@
+{
+ "requests": [
+  {
+   "slug": "f7-1770",
+   "pages": [
+    "https://www.1770tours.com/index.php",
+    "https://www.1770tours.com/hooked/calendar.php?month=11&year=2026",
+    "https://www.1770tours.com/hooked/calendar.php?month=1&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=2&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=3&year=2027",
+    "https://www.1770tours.com/hooked/calendar.php?month=4&year=2027",
+    "https://www.1770tours.com/our%20vessel.html",
+    "https://www.1770tours.com/contact%20us.html",
+    "https://www.1770tours.com/Pricing.html",
+    "https://www.1770tours.com/av.php"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-1770-photos",
+   "pages": [
+    "https://www.1770tours.com/Photo%20Album.html",
+    "https://www.1770tours.com/our%20vessel.html"
+   ],
+   "text": true,
+   "max": 16,
+   "follow": false
+  },
+  {
+   "slug": "f7-agnes",
+   "pages": [
+    "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+    "https://www.visitagnes1770.com.au/how-to-get-here/",
+    "https://www.gladstoneregion.info/destinations/agnes-water-1770/",
+    "https://www.discover1770.com.au/fishing/",
+    "https://1770reef.com.au/",
+    "https://www.1770marina.com.au/",
+    "https://parks.desi.qld.gov.au/parks/eurimbula",
+    "https://www.southerngreatbarrierreef.com.au/destinations/agnes-water-and-1770/",
+    "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-eastern",
+   "pages": [
+    "https://easternvoyager.com.au/",
+    "https://easternvoyager.com.au/trip-types/organised-trip/",
+    "https://easternvoyager.com.au/trip/swain-reefs/",
+    "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+    "https://easternvoyager.com.au/faqs/",
+    "https://easternvoyager.com.au/about-us/",
+    "https://easternvoyager.com.au/trip-types/group-charter/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-mikat",
+   "pages": [
+    "https://mikatcharters.com.au/",
+    "https://mikatcharters.com.au/about-us/",
+    "https://mikatcharters.com.au/trip-reports-gallery/",
+    "https://mikatcharters.com.au/contact/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-night",
+   "pages": [
+    "https://nightcrossing.com.au/",
+    "https://nightcrossing.com.au/fishing-trips/",
+    "https://nightcrossing.com.au/fyi/",
+    "https://nightcrossing.com.au/articles/",
+    "https://nightcrossing.com.au/testimonials/",
+    "https://nightcrossing.com.au/contact/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-kanimbla",
+   "pages": [
+    "https://www.kanimblacharters.net.au/availability/",
+    "https://www.kanimblacharters.net.au/trip-reports/",
+    "https://www.kanimblacharters.net.au/useful-information/",
+    "https://www.kanimblacharters.net.au/useful-info/",
+    "https://www.kanimblacharters.net.au/contact-us/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-beachcomber",
+   "pages": [
+    "https://www.beachcombercharters.com.au/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/",
+    "https://www.beachcombercharters.com.au/shared-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-broadwater-fishing/",
+    "https://www.beachcombercharters.com.au/private-offshore-fishing/",
+    "https://www.beachcombercharters.com.au/fishing-charters-gold-coast/shared-off-shore-fishing-charter-gold-coast/",
+    "https://www.beachcombercharters.com.au/about-us/",
+    "https://www.beachcombercharters.com.au/terms-and-conditions/",
+    "https://www.beachcombercharters.com.au/terms-conditions/",
+    "https://www.beachcombercharters.com.au/faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-bks",
+   "pages": [
+    "https://bksfishing.com.au/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+    "https://bksfishing.com.au/terms-conditions-cancellation-policy/",
+    "https://bksfishing.com.au/fishing-charter-crew/",
+    "https://bksfishing.com.au/fishing-on-the-gold-coast/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-fishthedeep",
+   "pages": [
+    "https://www.fishthedeep.com/",
+    "https://www.fishthedeep.com/tour/full-day/",
+    "https://www.fishthedeep.com/tour/half-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-half-day-scotts-8-angler-special/",
+    "https://www.fishthedeep.com/tour/private-reef-and-game-fishing-full-day-10-angler/",
+    "https://www.fishthedeep.com/deep-sea-fishing-gold-coast-vessel-crew/",
+    "https://www.fishthedeep.com/contact/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-hooker1",
+   "pages": [
+    "https://goldcoastfishingtrips.net.au/about-us/",
+    "https://goldcoastfishingtrips.net.au/terms-conditions/",
+    "https://goldcoastfishingtrips.net.au/blog/",
+    "https://goldcoastfishingtrips.net.au/contact-us/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-paradise",
+   "pages": [
+    "https://paradisefishingcharters.com.au/",
+    "https://paradisefishingcharters.com.au/prices/",
+    "https://paradisefishingcharters.com.au/terms-conditions/",
+    "https://paradisefishingcharters.com.au/blog/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-wildthing",
+   "pages": [
+    "https://wildthingfishingcharters.com.au/charters/mixed-charters/",
+    "https://wildthingfishingcharters.com.au/charters/7-hour-charters/",
+    "https://wildthingfishingcharters.com.au/about-us/",
+    "https://wildthingfishingcharters.com.au/blog/",
+    "https://wildthingfishingcharters.com.au/contacts-us/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-deepsea",
+   "pages": [
+    "https://www.deepseafishingco.com.au/",
+    "https://www.deepseafishingco.com.au/fishing-charters/",
+    "https://www.deepseafishingco.com.au/booking-and-refund-policy/",
+    "https://www.deepseafishingco.com.au/about-us/",
+    "https://www.deepseafishingco.com.au/blog/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-saltys",
+   "pages": [
+    "https://saltyfishingcharters.com.au/",
+    "https://saltyfishingcharters.com.au/charters/",
+    "https://saltyfishingcharters.com.au/vessels/",
+    "https://saltyfishingcharters.com.au/contact-us/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-whatacatch",
+   "pages": [
+    "https://whatacatchfishing.com.au/pages/faqs",
+    "https://whatacatchfishing.com.au/pages/about-us",
+    "https://whatacatchfishing.com.au/pages/our-boat",
+    "https://whatacatchfishing.com.au/pages/contact"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-noosablue",
+   "pages": [
+    "https://noosabluefishing.com.au/",
+    "https://noosabluefishing.com.au/about-us/",
+    "https://noosabluefishing.com.au/blog/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-bundyriver",
+   "pages": [
+    "https://bundabergriverfishing.com.au/",
+    "https://bundabergriverfishing.com.au/charters",
+    "https://bundabergriverfishing.com.au/about",
+    "https://bundabergriverfishing.com.au/contact",
+    "https://bundabergriverfishing.com.au/recent-catches"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-fishmoreton",
+   "pages": [
+    "https://www.fishmoreton.com.au/",
+    "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+    "https://www.fishmoreton.com.au/the-fine-print"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-mifc",
+   "pages": [
+    "https://moretonislandfishingcharters.com.au/policies/",
+    "https://moretonislandfishingcharters.com.au/about-us/",
+    "https://moretonislandfishingcharters.com.au/the-vessel/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-frenzy",
+   "pages": [
+    "https://www.frenzycharters.com.au/conditions",
+    "https://www.frenzycharters.com.au/our_vessel",
+    "https://www.frenzycharters.com.au/fishing_report"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-hbfsf",
+   "pages": [
+    "https://herveybaysportfishing.com.au/your-guides/",
+    "https://herveybaysportfishing.com.au/our-vessels/",
+    "https://herveybaysportfishing.com.au/trip-reports/",
+    "https://herveybaysportfishing.com.au/fishing-news/",
+    "https://herveybaysportfishing.com.au/fraser-island-black-marlin/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-doublethreat",
+   "pages": [
+    "https://www.doublethreatchartersyeppoon.com.au/about-us",
+    "https://www.doublethreatchartersyeppoon.com.au/book-now"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-official",
+   "pages": [
+    "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-waters",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closed-seasons-and-waters",
+    "https://www.gbrmpa.gov.au/know-your-zones",
+    "https://www2.gbrmpa.gov.au/access/zoning",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www.msq.qld.gov.au/safety/preparing-for-a-boating-trip/bar-crossings",
+    "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams",
+    "https://www.marinerescue.qld.gov.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-tourism",
+   "pages": [
+    "https://yeppooncapricorncoast.com.au/fishing/",
+    "https://www.visitcapricorncoast.com.au/things-to-do/fishing/",
+    "https://www.visitfrasercoast.com/things-to-do/fishing",
+    "https://www.bundabergregion.org/things-to-do/fishing",
+    "https://www.queensland.com/au/en/things-to-do/nature-and-wildlife/fishing-in-queensland",
+    "https://www.fishostackleworld.com.au/pages/fishing-report",
+    "https://www.gladstoneregion.info/things-to-do/fishing/",
+    "https://visit.brisbane.qld.au/things-to-do/moreton-bay-region",
+    "https://parks.desi.qld.gov.au/parks/moreton-bay/zoning"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
