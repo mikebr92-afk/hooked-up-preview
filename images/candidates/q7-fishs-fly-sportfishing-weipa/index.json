@@ -1,0 +1,80 @@
+{
+  "slug": "q7-fishs-fly-sportfishing-weipa",
+  "request_hash": "75899bed3c94",
+  "collected_at": "2026-12-21T22:18:52.729Z",
+  "pages_fetched": [
+    "https://www.fluxflyfishing.com/",
+    "https://www.fluxflyfishing.com/cart",
+    "https://www.fluxflyfishing.com/about-us",
+    "https://www.fluxflyfishing.com/tripoverview",
+    "https://www.fluxflyfishing.com/our-guides",
+    "https://www.fluxflyfishing.com/vessels",
+    "https://www.fluxflyfishing.com/the-fishing",
+    "https://www.fluxflyfishing.com/our-history",
+    "https://www.fluxflyfishing.com/faq",
+    "https://www.fluxflyfishing.com/weipa-lodge-based"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fluxflyfishing.com/",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/",
+      "bytes": 522110
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/cart",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/cart",
+      "bytes": 185852
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/about-us",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/about-us",
+      "bytes": 269323
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/tripoverview",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/tripoverview",
+      "bytes": 401105
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/our-guides",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/our-guides",
+      "bytes": 438318
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/vessels",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/vessels",
+      "bytes": 282876
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/the-fishing",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/the-fishing",
+      "bytes": 362032
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/our-history",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/our-history",
+      "bytes": 236751
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/faq",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/faq",
+      "bytes": 386509
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/weipa-lodge-based",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/weipa-lodge-based",
+      "bytes": 260742
+    }
+  ]
+}

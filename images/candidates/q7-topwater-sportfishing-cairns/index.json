@@ -1,0 +1,45 @@
+{
+  "slug": "q7-topwater-sportfishing-cairns",
+  "request_hash": "895d4880ebd8",
+  "collected_at": "2026-12-21T22:17:23.713Z",
+  "pages_fetched": [
+    "https://www.topwatersportfishing.com.au/",
+    "https://www.topwatersportfishing.com.au/heavy-tackle",
+    "https://www.topwatersportfishing.com.au/topwater",
+    "https://www.topwatersportfishing.com.au/mother-shipping",
+    "https://www.topwatersportfishing.com.au/day-trips"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.topwatersportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/",
+      "bytes": 946290
+    },
+    {
+      "page": "https://www.topwatersportfishing.com.au/heavy-tackle",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/heavy-tackle",
+      "bytes": 670597
+    },
+    {
+      "page": "https://www.topwatersportfishing.com.au/topwater",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/topwater",
+      "bytes": 559083
+    },
+    {
+      "page": "https://www.topwatersportfishing.com.au/mother-shipping",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/mother-shipping",
+      "bytes": 532016
+    },
+    {
+      "page": "https://www.topwatersportfishing.com.au/day-trips",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/day-trips",
+      "bytes": 516217
+    }
+  ]
+}

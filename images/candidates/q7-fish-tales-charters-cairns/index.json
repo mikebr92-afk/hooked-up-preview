@@ -1,0 +1,73 @@
+{
+  "slug": "q7-fish-tales-charters-cairns",
+  "request_hash": "02a097c654da",
+  "collected_at": "2026-12-21T22:17:17.240Z",
+  "pages_fetched": [
+    "https://fishtales.com.au/",
+    "https://fishtales.com.au/about-us/",
+    "https://fishtales.com.au/cairns-estuary-fishing/",
+    "https://fishtales.com.au/cairns-river-fishing/",
+    "https://fishtales.com.au/cairns-reef-fishing/",
+    "https://fishtales.com.au/cairns-private-fishing-charters/",
+    "https://fishtales.com.au/cairns-barramundi-fishing/",
+    "https://fishtales.com.au/contact-details/",
+    "https://fishtales.com.au/gt-popper-fishing-on-the-reef/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishtales.com.au/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/",
+      "bytes": 196946
+    },
+    {
+      "page": "https://fishtales.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/about-us/",
+      "bytes": 172522
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-estuary-fishing/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/cairns-estuary-fishing/",
+      "bytes": 409636
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-river-fishing/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/cairns-river-fishing/",
+      "bytes": 410258
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-reef-fishing/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/cairns-reef-fishing/",
+      "bytes": 382755
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-private-fishing-charters/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/cairns-private-fishing-charters/",
+      "bytes": 183947
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-barramundi-fishing/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/cairns-barramundi-fishing/",
+      "bytes": 239207
+    },
+    {
+      "page": "https://fishtales.com.au/contact-details/",
+      "status": 200,
+      "final_url": "https://fishtales.com.au/contact-details/",
+      "bytes": 221190
+    },
+    {
+      "page": "https://fishtales.com.au/gt-popper-fishing-on-the-reef/",
+      "status": 404,
+      "final_url": "https://fishtales.com.au/gt-popper-fishing-on-the-reef/",
+      "bytes": 70172
+    }
+  ]
+}

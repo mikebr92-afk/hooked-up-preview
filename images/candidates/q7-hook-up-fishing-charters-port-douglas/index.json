@@ -1,0 +1,31 @@
+{
+  "slug": "q7-hook-up-fishing-charters-port-douglas",
+  "request_hash": "698a4b515f01",
+  "collected_at": "2026-12-21T22:18:33.234Z",
+  "pages_fetched": [
+    "https://www.hookupfishing.com.au/",
+    "https://www.hookupfishing.com.au/contact-us",
+    "https://www.hookupfishing.com.au/articles"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.hookupfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/",
+      "bytes": 488345
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/contact-us",
+      "bytes": 471296
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/articles",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/articles",
+      "bytes": 423024
+    }
+  ]
+}

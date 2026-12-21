@@ -1,0 +1,17 @@
+{
+  "slug": "q7-crackajack-sportfishing-adventures",
+  "request_hash": "810391ebe854",
+  "collected_at": "2026-12-21T22:18:06.661Z",
+  "pages_fetched": [
+    "https://crackfish.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://crackfish.com/",
+      "status": 200,
+      "final_url": "https://crackfish.com/",
+      "bytes": 136850
+    }
+  ]
+}

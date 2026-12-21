@@ -1,0 +1,80 @@
+{
+  "slug": "q7-kerry-d-fishing-charters-karumba",
+  "request_hash": "4f4e0ac6bd8a",
+  "collected_at": "2026-12-21T22:18:06.089Z",
+  "pages_fetched": [
+    "https://kerrydfishing.com.au/",
+    "https://kerrydfishing.com.au/bookings/",
+    "https://kerrydfishing.com.au/fishing-charters/",
+    "https://kerrydfishing.com.au/boats/",
+    "https://kerrydfishing.com.au/species-of-fish-we-catch/",
+    "https://kerrydfishing.com.au/gallery/",
+    "https://kerrydfishing.com.au/frequently-asked-questions/",
+    "https://kerrydfishing.com.au/about/",
+    "https://kerrydfishing.com.au/what-to-bring/",
+    "https://kerrydfishing.com.au/praise/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://kerrydfishing.com.au/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/",
+      "bytes": 32901
+    },
+    {
+      "page": "https://kerrydfishing.com.au/bookings/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/bookings/",
+      "bytes": 20982
+    },
+    {
+      "page": "https://kerrydfishing.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/fishing-charters/",
+      "bytes": 28837
+    },
+    {
+      "page": "https://kerrydfishing.com.au/boats/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/boats/",
+      "bytes": 23221
+    },
+    {
+      "page": "https://kerrydfishing.com.au/species-of-fish-we-catch/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/species-of-fish-we-catch/",
+      "bytes": 28584
+    },
+    {
+      "page": "https://kerrydfishing.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/gallery/",
+      "bytes": 28618
+    },
+    {
+      "page": "https://kerrydfishing.com.au/frequently-asked-questions/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/frequently-asked-questions/",
+      "bytes": 22655
+    },
+    {
+      "page": "https://kerrydfishing.com.au/about/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/about/",
+      "bytes": 23264
+    },
+    {
+      "page": "https://kerrydfishing.com.au/what-to-bring/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/what-to-bring/",
+      "bytes": 20920
+    },
+    {
+      "page": "https://kerrydfishing.com.au/praise/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/praise/",
+      "bytes": 28238
+    }
+  ]
+}

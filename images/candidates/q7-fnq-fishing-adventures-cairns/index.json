@@ -1,0 +1,80 @@
+{
+  "slug": "q7-fnq-fishing-adventures-cairns",
+  "request_hash": "e39f4610710c",
+  "collected_at": "2026-12-21T22:17:20.072Z",
+  "pages_fetched": [
+    "https://www.fnqfishingadventures.com.au/",
+    "https://www.fnqfishingadventures.com.au/cart",
+    "https://www.fnqfishingadventures.com.au/charters",
+    "https://www.fnqfishingadventures.com.au/cairns",
+    "https://www.fnqfishingadventures.com.au/port-douglas",
+    "https://www.fnqfishingadventures.com.au/lake-tinaroo",
+    "https://www.fnqfishingadventures.com.au/river-barramundi",
+    "https://www.fnqfishingadventures.com.au/about",
+    "https://www.fnqfishingadventures.com.au/merch",
+    "https://www.fnqfishingadventures.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fnqfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/",
+      "bytes": 528684
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/cart",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/cart",
+      "bytes": 162745
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/charters",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/charters",
+      "bytes": 294087
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/cairns",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/cairns",
+      "bytes": 463685
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/port-douglas",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/port-douglas",
+      "bytes": 299960
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/lake-tinaroo",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/lake-tinaroo",
+      "bytes": 264363
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/river-barramundi",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/river-barramundi",
+      "bytes": 264898
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/about",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/about",
+      "bytes": 324958
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/merch",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/merch",
+      "bytes": 167095
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/contact",
+      "bytes": 214735
+    }
+  ]
+}

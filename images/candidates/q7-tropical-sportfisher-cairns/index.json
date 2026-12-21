@@ -1,0 +1,87 @@
+{
+  "slug": "q7-tropical-sportfisher-cairns",
+  "request_hash": "000419c9b5a4",
+  "collected_at": "2026-12-21T22:17:47.849Z",
+  "pages_fetched": [
+    "https://www.tropicalsportfisher.com/",
+    "https://www.tropicalsportfisher.com/contact-us/",
+    "https://www.tropicalsportfisher.com/river-and-estuary-day-trips/",
+    "https://www.tropicalsportfisher.com/inshore-bluewater-day-trips/",
+    "https://www.tropicalsportfisher.com/tropical-backcountry-day-trips/",
+    "https://www.tropicalsportfisher.com/fly-fishing-day-trips/",
+    "https://www.tropicalsportfisher.com/environment/croc-and-bird-watching-day-trips-2/",
+    "https://www.tropicalsportfisher.com/tropical-island-day-trips/",
+    "https://www.tropicalsportfisher.com/multi-day-trips/cassowary-coast-multi-day-trip/",
+    "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+    "https://www.tropicalsportfisher.com/multi-day-trips/tropical-island-camp/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.tropicalsportfisher.com/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/",
+      "bytes": 300222
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/contact-us/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/contact-us/",
+      "bytes": 212985
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/river-and-estuary-day-trips/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/river-and-estuary-day-trips/",
+      "bytes": 243137
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/inshore-bluewater-day-trips/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/inshore-bluewater-day-trips/",
+      "bytes": 230509
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/tropical-backcountry-day-trips/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/tropical-backcountry-day-trips/",
+      "bytes": 240255
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/fly-fishing-day-trips/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/fly-fishing-day-trips/",
+      "bytes": 236075
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/environment/croc-and-bird-watching-day-trips-2/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/environment/croc-and-bird-watching-day-trips-2/",
+      "bytes": 234579
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/tropical-island-day-trips/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/tropical-island-day-trips/",
+      "bytes": 239595
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/multi-day-trips/cassowary-coast-multi-day-trip/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/multi-day-trips/cassowary-coast-multi-day-trip/",
+      "bytes": 218727
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+      "bytes": 237322
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/multi-day-trips/tropical-island-camp/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/multi-day-trips/tropical-island-camp/",
+      "bytes": 236128
+    }
+  ]
+}

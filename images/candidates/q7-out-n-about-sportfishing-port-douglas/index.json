@@ -1,0 +1,80 @@
+{
+  "slug": "q7-out-n-about-sportfishing-port-douglas",
+  "request_hash": "562d9f9db265",
+  "collected_at": "2026-12-21T22:18:42.563Z",
+  "pages_fetched": [
+    "https://www.outnaboutfishing.com.au/",
+    "https://www.outnaboutfishing.com.au/private-half-day-charter/",
+    "https://www.outnaboutfishing.com.au/private-6-hour-charter-port-douglas/",
+    "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+    "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+    "https://www.outnaboutfishing.com.au/port-douglas-charters/",
+    "https://www.outnaboutfishing.com.au/cairns-charters/full-day-charter/",
+    "https://www.outnaboutfishing.com.au/cairns-charters/private-6-hour-cairns-fishing-charter/",
+    "https://www.outnaboutfishing.com.au/cairns-charters/",
+    "https://www.outnaboutfishing.com.au/gift-voucher/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.outnaboutfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/",
+      "bytes": 190877
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/private-half-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/private-half-day-charter/",
+      "bytes": 163126
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/private-6-hour-charter-port-douglas/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/private-6-hour-charter-port-douglas/",
+      "bytes": 159760
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+      "bytes": 164873
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+      "bytes": 162700
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/port-douglas-charters/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/port-douglas-charters/",
+      "bytes": 154535
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/cairns-charters/full-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/cairns-charters/full-day-charter/",
+      "bytes": 144490
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/cairns-charters/private-6-hour-cairns-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/cairns-charters/private-6-hour-cairns-fishing-charter/",
+      "bytes": 144507
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/cairns-charters/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/cairns-charters/",
+      "bytes": 137859
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/gift-voucher/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/gift-voucher/",
+      "bytes": 140537
+    }
+  ]
+}

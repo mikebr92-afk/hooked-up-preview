@@ -1,0 +1,80 @@
+{
+  "slug": "q7-whitsunday-fishing-charters",
+  "request_hash": "44f0ac0e9bef",
+  "collected_at": "2026-12-21T22:19:34.211Z",
+  "pages_fetched": [
+    "https://www.whitsundayfishingcharters.com.au/",
+    "https://www.whitsundayfishingcharters.com.au/our-crew",
+    "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+    "https://www.whitsundayfishingcharters.com.au/half-day-fishing",
+    "https://www.whitsundayfishingcharters.com.au/full-day-fishing",
+    "https://www.whitsundayfishingcharters.com.au/whale-watching-tours",
+    "https://www.whitsundayfishingcharters.com.au/snorkelling",
+    "https://www.whitsundayfishingcharters.com.au/private-charters",
+    "https://www.whitsundayfishingcharters.com.au/terms-conditions",
+    "https://www.whitsundayfishingcharters.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/",
+      "bytes": 252344
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/our-crew",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/our-crew",
+      "bytes": 79331
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+      "bytes": 172768
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/half-day-fishing",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/half-day-fishing",
+      "bytes": 176182
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/full-day-fishing",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/full-day-fishing",
+      "bytes": 168838
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/whale-watching-tours",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/whale-watching-tours",
+      "bytes": 162073
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/snorkelling",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/snorkelling",
+      "bytes": 147110
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/private-charters",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/private-charters",
+      "bytes": 305610
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/terms-conditions",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/terms-conditions",
+      "bytes": 106786
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/contact",
+      "bytes": 153377
+    }
+  ]
+}

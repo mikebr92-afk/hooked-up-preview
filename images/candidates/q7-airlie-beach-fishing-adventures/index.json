@@ -1,0 +1,80 @@
+{
+  "slug": "q7-airlie-beach-fishing-adventures",
+  "request_hash": "792c3bfaab86",
+  "collected_at": "2026-12-21T22:19:00.324Z",
+  "pages_fetched": [
+    "https://www.airliebeachfishingadventures.com.au/",
+    "https://www.airliebeachfishingadventures.com.au/blog",
+    "https://www.airliebeachfishingadventures.com.au/category/all-products",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+    "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/",
+      "bytes": 2011008
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/blog",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/blog",
+      "bytes": 1091001
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/category/all-products",
+      "bytes": 1564135
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-4",
+      "bytes": 1370675
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-3-4-day-fishing-charter-up-to-4",
+      "bytes": 1373956
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-half-day-fishing-charter-up-to-4",
+      "bytes": 1371746
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-full-day-fishing-charter",
+      "bytes": 1373324
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-3-4-day-fishing-charter",
+      "bytes": 1373116
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/shared-booking-half-day-fishing-charter",
+      "bytes": 1374306
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/booking-calendar/private-full-day-fishing-charter-up-to-8",
+      "bytes": 1371208
+    }
+  ]
+}

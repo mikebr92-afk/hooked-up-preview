@@ -1,0 +1,80 @@
+{
+  "slug": "q7-airlie-beach-fishing-charters",
+  "request_hash": "1992ae70787e",
+  "collected_at": "2026-12-21T22:19:06.512Z",
+  "pages_fetched": [
+    "https://airliebeachfishingcharters.com.au/",
+    "https://airliebeachfishingcharters.com.au/half-day-fishing-charter/",
+    "https://airliebeachfishingcharters.com.au/early-bird-fishing-charter/",
+    "https://airliebeachfishingcharters.com.au/full-day-fishing-charter/",
+    "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+    "https://airliebeachfishingcharters.com.au/about/",
+    "https://airliebeachfishingcharters.com.au/gallery/",
+    "https://airliebeachfishingcharters.com.au/contact/",
+    "https://airliebeachfishingcharters.com.au/4-hour-private-fishing-charter/",
+    "https://airliebeachfishingcharters.com.au/6-hour-private-fishing-charter/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://airliebeachfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/",
+      "bytes": 185750
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/half-day-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/half-day-fishing-charter/",
+      "bytes": 153935
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/early-bird-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/early-bird-fishing-charter/",
+      "bytes": 153740
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/full-day-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/full-day-fishing-charter/",
+      "bytes": 152730
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+      "bytes": 154100
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/about/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/about/",
+      "bytes": 123287
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/gallery/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/gallery/",
+      "bytes": 142379
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/contact/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/contact/",
+      "bytes": 155005
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/4-hour-private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/4-hour-private-fishing-charter/",
+      "bytes": 141070
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/6-hour-private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/6-hour-private-fishing-charter/",
+      "bytes": 137179
+    }
+  ]
+}
