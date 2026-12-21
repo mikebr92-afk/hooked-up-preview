@@ -1,0 +1,289 @@
+{
+ "requests": [
+  {
+   "slug": "v7-nh",
+   "pages": [
+    "https://www.newhavenfishingcharters.com.au/about",
+    "https://www.newhavenfishingcharters.com.au/terms",
+    "https://www.newhavenfishingcharters.com.au/location",
+    "https://www.newhavenfishingcharters.com.au/reports",
+    "https://www.newhavenfishingcharters.com.au/snapper-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/western-port-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/melbourne-fishing-charters",
+    "https://www.newhavenfishingcharters.com.au/fish-species",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/?full-items=yes",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/773771/?full-items=yes&flow=1740863",
+    "https://fareharbor.com/embeds/book/newhavenfishingcharters/items/775946/?full-items=yes&flow=1740863"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-cassar",
+   "pages": [
+    "https://www.cassarfishingcharters.com.au/Squid-whiting",
+    "https://www.cassarfishingcharters.com.au/kingfish-fishing-charters-melbourne",
+    "https://www.cassarfishingcharters.com.au/offshore-fishing-Melbourne",
+    "https://www.cassarfishingcharters.com.au/private-events",
+    "https://www.cassarfishingcharters.com.au/snapper-fishing-charters-melbourne"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-hooked",
+   "pages": [
+    "https://imhookedfishingcharters.com.au/fishing-charter-policies",
+    "https://imhookedfishingcharters.com.au/bookings",
+    "https://imhookedfishingcharters.com.au/fishing-charter-bookings",
+    "https://imhookedfishingcharters.com.au/the-fishing-charters-victoria-boat",
+    "https://imhookedfishingcharters.com.au/offshore-fishing",
+    "https://imhookedfishingcharters.com.au/charters/bay",
+    "https://imhookedfishingcharters.com.au/fishing-charter-specials",
+    "https://imhookedfishingcharters.com.au/kingfish-charters",
+    "https://imhookedfishingcharters.com.au/about",
+    "https://imhookedfishingcharters.com.au/whiting-fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-wpfc",
+   "pages": [
+    "https://www.westernportfishingcharters.com.au/private",
+    "https://www.westernportfishingcharters.com.au/booking",
+    "https://www.westernportfishingcharters.com.au/giftandlicence",
+    "https://westernportfishingcharters.com.au/terms-conditions",
+    "https://westernportfishingcharters.com.au/feature",
+    "https://westernportfishingcharters.com.au/fishing-trip-price"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-fin",
+   "pages": [
+    "https://www.finchaserfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "v7-geelong",
+   "pages": [
+    "https://www.geelongfishingcharter.com.au/private-charters/",
+    "https://www.geelongfishingcharter.com.au/about/",
+    "https://www.geelongfishingcharter.com.au/contact-us/",
+    "https://www.geelongfishingcharter.com.au/vip-membership/",
+    "https://www.geelongfishingcharter.com.au/gift-vouchers/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-gone",
+   "pages": [
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-8-hour-charter-offshore/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-evening-snapper-charter/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-4-hour-summer-evening-fishing-charter/",
+    "https://www.gonefishing.com.au/the-boat-skipper/",
+    "https://www.gonefishing.com.au/useful-info/faqs/",
+    "https://www.gonefishing.com.au/charter-terms-conditions/",
+    "https://www.gonefishing.com.au/useful-info/whats-biting/",
+    "https://www.gonefishing.com.au/charter-locations/portsea/",
+    "https://www.gonefishing.com.au/useful-info/fishing-licence/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-gotta",
+   "pages": [
+    "https://gottalovefishingvic.com.au/charters",
+    "https://gottalovefishingvic.com.au/boat-and-crew",
+    "https://gottalovefishingvic.com.au/faqs",
+    "https://gottalovefishingvic.com.au/terms-and-conditions",
+    "https://gottalovefishingvic.com.au/charters/gummy-shark-charter",
+    "https://gottalovefishingvic.com.au/charters/snapper",
+    "https://gottalovefishingvic.com.au/charters/king-george-whiting"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-pro",
+   "pages": [
+    "https://proredfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "v7-rip",
+   "pages": [
+    "https://ripcharters.fishing/deep-sea-fishing/",
+    "https://ripcharters.fishing/snapper-reef-fishing/",
+    "https://ripcharters.fishing/bucks-day-charters/",
+    "https://ripcharters.fishing/fun-fishing-trips/",
+    "https://ripcharters.fishing/about-us/",
+    "https://ripcharters.fishing/fishing-trips/",
+    "https://ripcharters.fishing/book-fishing-charter-sorrento/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-shark",
+   "pages": [
+    "https://sharkmen.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "v7-sorr",
+   "pages": [
+    "https://www.sorrentofishing.com.au/pages/faq",
+    "https://www.sorrentofishing.com.au/pages/policies",
+    "https://www.sorrentofishing.com.au/pages/pricing-discount-policy",
+    "https://www.sorrentofishing.com.au/pages/behind-sfc",
+    "https://www.sorrentofishing.com.au/pages/what-we-catch",
+    "https://www.sorrentofishing.com.au/pages/where-we-fish",
+    "https://www.sorrentofishing.com.au/products/shared-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/private-fishing-charters",
+    "https://www.sorrentofishing.com.au/products/shared-kids-fishing-charter",
+    "https://www.sorrentofishing.com.au/products/tuna-fishing-charter"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-unreel",
+   "pages": [
+    "https://www.unreelfishingcharters.com.au/king-fish-1-2",
+    "https://www.unreelfishingcharters.com.au/king-george-whiting-1",
+    "https://www.unreelfishingcharters.com.au/reef",
+    "https://www.unreelfishingcharters.com.au/shark-1",
+    "https://www.unreelfishingcharters.com.au/squid-1",
+    "https://www.unreelfishingcharters.com.au/tuition-charters-1",
+    "https://www.unreelfishingcharters.com.au/contact-us",
+    "https://www.unreelfishingcharters.com.au/home-2",
+    "https://www.unreelfishingcharters.com.au/testimonials"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-salty",
+   "pages": [
+    "https://www.saltydogcharters.com.au/charters",
+    "https://www.saltydogcharters.com.au/contact",
+    "https://www.saltydogcharters.com.au/gallery"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-far",
+   "pages": [
+    "https://faroutcharters.com.au/",
+    "https://faroutcharters.com.au/charter-faq/",
+    "https://faroutcharters.com.au/bookings-enquiry/",
+    "https://faroutcharters.com.au/snapper-gummies/",
+    "https://faroutcharters.com.au/about/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-egs",
+   "pages": [
+    "https://www.egsportfishing.com.au/faq",
+    "https://www.egsportfishing.com.au/charter-locations/mallacoota-charter-fishing",
+    "https://www.egsportfishing.com.au/charter-locations/gippsland-lakes-charter-fishing",
+    "https://www.egsportfishing.com.au/blog",
+    "https://www.egsportfishing.com.au/termsandconditions"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-bob",
+   "pages": [
+    "https://backofbeyondflyfishing.com/your-guides",
+    "https://backofbeyondflyfishing.com/goulburn-river-upper",
+    "https://backofbeyondflyfishing.com/blog",
+    "https://backofbeyondflyfishing.com/redeem-a-voucher"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-gv",
+   "pages": [
+    "https://gvflyfishing.com/",
+    "https://gvflyfishing.com/prices/",
+    "https://gvflyfishing.com/beginner-fly-fishing-workshops/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-lms",
+   "pages": [
+    "https://www.lakemulwalasportfishing.com.au/online-courses-and-masterclasses",
+    "https://www.lakemulwalasportfishing.com.au/contact-us",
+    "https://www.lakemulwalasportfishing.com.au/store-gift-voucher-apparel-lures"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-held",
+   "pages": [
+    "https://www.freetimeadventurecharters.com.au/",
+    "https://bagoutfishingcharters.com/",
+    "https://krakenfishingcharters.com.au/",
+ "https://krakenfishingcharters.com.au/sitemap.ola.xml",
+ "https://twilightfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v7-gov",
+   "pages": [
+    "https://www.vic.gov.au/fisheries-management-lake-hume-notice-2026",
+    "https://www.parks.vic.gov.au/places-to-see/parks/french-island-marine-national-park",
+    "https://www.parks.vic.gov.au/places-to-see/parks/churchill-island-marine-national-park",
+    "https://www.parks.vic.gov.au/places-to-see/parks/port-phillip-heads-marine-national-park",
+    "https://vrfish.com.au/",
+    "https://www.vic.gov.au/victorian-fisheries-authority",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-licence-fee"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
