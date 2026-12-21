@@ -1,0 +1,94 @@
+{
+  "slug": "f8-terms1",
+  "request_hash": "2de2c3f7b437",
+  "collected_at": "2026-12-21T22:24:47.405Z",
+  "pages_fetched": [
+    "https://www.evansheadfishingcharters.com.au/ts-cs/",
+    "https://ambitioncharters.com.au/faq/",
+    "https://coffsharbourfishing.com.au/terms-conditions/",
+    "https://coffsharbourfishing.com.au/types-of-fishing/",
+    "https://coffsharbourfishing.com.au/news/",
+    "https://coffsharbourfishing.com.au/our-news/book-your-coffs-harbour-fishing-charter/",
+    "https://day-trippin-charters.squarespace.com/blog",
+    "https://gameoncharters.net.au/policies/",
+    "https://gameoncharters.net.au/terms-conditions/",
+    "https://gameoncharters.net.au/game-fishing/",
+    "https://www.wildsidesportfishing.com/terms-conditions/",
+    "https://www.gofishyamba.com.au/terms"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/ts-cs/",
+      "status": 403,
+      "final_url": "https://www.evansheadfishingcharters.com.au/ts-cs/",
+      "bytes": 10435
+    },
+    {
+      "page": "https://ambitioncharters.com.au/faq/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/faq/",
+      "bytes": 162370
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/terms-conditions/",
+      "bytes": 32654
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/types-of-fishing/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/types-of-fishing/",
+      "bytes": 25880
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/news/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/news/",
+      "bytes": 28778
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/our-news/book-your-coffs-harbour-fishing-charter/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/our-news/book-your-coffs-harbour-fishing-charter/",
+      "bytes": 26592
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/blog",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/blog",
+      "bytes": 151632
+    },
+    {
+      "page": "https://gameoncharters.net.au/policies/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/policies/",
+      "bytes": 121185
+    },
+    {
+      "page": "https://gameoncharters.net.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/terms-conditions/",
+      "bytes": 157568
+    },
+    {
+      "page": "https://gameoncharters.net.au/game-fishing/",
+      "status": 200,
+      "final_url": "https://gameoncharters.net.au/game-fishing-full-day-private-charter/",
+      "bytes": 134091
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/terms-conditions/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/terms-conditions/",
+      "bytes": 7117
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/terms",
+      "status": 404,
+      "final_url": "https://www.gofishyamba.com.au/terms",
+      "bytes": 111136
+    }
+  ]
+}

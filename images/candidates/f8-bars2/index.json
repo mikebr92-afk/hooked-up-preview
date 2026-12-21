@@ -1,0 +1,94 @@
+{
+  "slug": "f8-bars2",
+  "request_hash": "d421a5be10a1",
+  "collected_at": "2026-12-21T22:24:33.403Z",
+  "pages_fetched": [
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/bermagui",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/sussex-inlet",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/tweed-heads",
+    "https://www.nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law",
+    "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/boating-safety-rules-and-regulations/lifejackets",
+    "https://www.lhib.nsw.gov.au/environment/lord-howe-island-marine-park",
+    "https://lordhoweisland.info/natural-attractions/marine-park/",
+    "https://www.visitnsw.com/destinations/north-coast/the-tweed-area/attractions/calm-water-fishing",
+    "https://www.australias.guide/nsw/attraction-tour/tweed/pottsville/calm-water-fishing/",
+    "https://lordhoweisland.info/experiences/tours/mv-belle-chase/",
+    "https://lordhoweisland.info/experiences/tours/sea-lord-howe/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/bermagui",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/bermagui",
+      "bytes": 148455
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+      "bytes": 147980
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/sussex-inlet",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/sussex-inlet",
+      "bytes": 148247
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/tweed-heads",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/tweed-heads",
+      "bytes": 148388
+    },
+    {
+      "page": "https://www.nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/environment-land-and-water/coasts-waterways-and-marine/rock-fishing-lifejacket-law",
+      "bytes": 151057
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/boating-safety-rules-and-regulations/lifejackets",
+      "status": 404,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/boating-safety-rules-and-regulations/lifejackets",
+      "bytes": 124000
+    },
+    {
+      "page": "https://www.lhib.nsw.gov.au/environment/lord-howe-island-marine-park",
+      "status": 200,
+      "final_url": "https://www.lhib.nsw.gov.au/environment/lord-howe-island-marine-park",
+      "bytes": 113456
+    },
+    {
+      "page": "https://lordhoweisland.info/natural-attractions/marine-park/",
+      "status": 200,
+      "final_url": "https://lordhoweisland.info/natural-attractions/marine-park/",
+      "bytes": 123497
+    },
+    {
+      "page": "https://www.visitnsw.com/destinations/north-coast/the-tweed-area/attractions/calm-water-fishing",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/destinations/north-coast/the-tweed-area/attractions/calm-water-fishing",
+      "bytes": 185724
+    },
+    {
+      "page": "https://www.australias.guide/nsw/attraction-tour/tweed/pottsville/calm-water-fishing/",
+      "status": 200,
+      "final_url": "https://www.australias.guide/nsw/attraction-tour/tweed/pottsville/calm-water-fishing/",
+      "bytes": 12274
+    },
+    {
+      "page": "https://lordhoweisland.info/experiences/tours/mv-belle-chase/",
+      "status": 404,
+      "final_url": "https://lordhoweisland.info/experiences/tours/mv-belle-chase/",
+      "bytes": 112597
+    },
+    {
+      "page": "https://lordhoweisland.info/experiences/tours/sea-lord-howe/",
+      "status": 200,
+      "final_url": "https://lordhoweisland.info/experiences/tours/sea-lord-howe/",
+      "bytes": 122262
+    }
+  ]
+}

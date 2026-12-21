@@ -1,0 +1,94 @@
+{
+  "slug": "f8-terms2",
+  "request_hash": "1e81d948269d",
+  "collected_at": "2026-12-21T22:24:59.950Z",
+  "pages_fetched": [
+    "https://sydneycharterfishing.com.au/charters/game-fishing-trips/",
+    "https://sydneycharterfishing.com.au/game-fishing-trips/",
+    "https://sydneycharterfishing.com.au/ts-cs/",
+    "https://wahoocharters.com.au/faqs/",
+    "https://wahoocharters.com.au/price-list/",
+    "https://wahoocharters.com.au/pickup-locations/",
+    "https://wahoocharters.com.au/terms-and-conditions/",
+    "https://www.sydneypremiumcharters.com.au/cancellation-damage-policy/",
+    "https://www.sydneypremiumcharters.com.au/our-team/",
+    "https://www.aquillacharters.com.au/terms-conditions",
+    "https://www.southwestrocksfishcharters.com.au/about-us/",
+    "https://www.castawayfishing.com.au/terms-and-conditions"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sydneycharterfishing.com.au/charters/game-fishing-trips/",
+      "status": 200,
+      "final_url": "https://sydneycharterfishing.com.au/charters/game-fishing-trips/",
+      "bytes": 112906
+    },
+    {
+      "page": "https://sydneycharterfishing.com.au/game-fishing-trips/",
+      "status": 200,
+      "final_url": "https://sydneycharterfishing.com.au/charters/game-fishing-trips/",
+      "bytes": 112906
+    },
+    {
+      "page": "https://sydneycharterfishing.com.au/ts-cs/",
+      "status": 200,
+      "final_url": "https://sydneycharterfishing.com.au/wp-content/uploads/2026/02/Ts-Cs.pdf",
+      "bytes": 3283820
+    },
+    {
+      "page": "https://wahoocharters.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/faqs/",
+      "bytes": 489409
+    },
+    {
+      "page": "https://wahoocharters.com.au/price-list/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/price-list/",
+      "bytes": 493068
+    },
+    {
+      "page": "https://wahoocharters.com.au/pickup-locations/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/pickup-locations/",
+      "bytes": 508846
+    },
+    {
+      "page": "https://wahoocharters.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/terms-and-conditions/",
+      "bytes": 486149
+    },
+    {
+      "page": "https://www.sydneypremiumcharters.com.au/cancellation-damage-policy/",
+      "status": 200,
+      "final_url": "https://www.sydneypremiumcharters.com.au/cancellation-damage-policy/",
+      "bytes": 12089
+    },
+    {
+      "page": "https://www.sydneypremiumcharters.com.au/our-team/",
+      "status": 200,
+      "final_url": "https://www.sydneypremiumcharters.com.au/our-team/",
+      "bytes": 12021
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/terms-conditions",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/terms-conditions",
+      "bytes": 140295
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/about-us/",
+      "bytes": 104231
+    },
+    {
+      "page": "https://www.castawayfishing.com.au/terms-and-conditions",
+      "status": 404,
+      "final_url": "https://www.castawayfishing.com.au/terms-and-conditions",
+      "bytes": 55037
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "f8-misc",
+  "request_hash": "6e8d2d46c877",
+  "collected_at": "2026-12-21T22:25:33.780Z",
+  "pages_fetched": [
+    "https://cronullareeffishingcharters.com/",
+    "https://deepbluecharters.com.au/",
+    "https://fishportstephensestuarycharters.com/",
+    "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle-0",
+    "https://www.coffscoast.com/article/fishing-on-the-coffs-coast/",
+    "https://www.coffscoast.com/fishing/",
+    "https://www.discoverballina.com.au/fishing",
+    "https://www.visiteden.com.au/experience/fishing/",
+    "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+    "https://www.lakemac.com.au/",
+    "https://www.portstephens.com.au/see-do/",
+    "https://www.eurobodalla.com.au/visit/things-to-do/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://cronullareeffishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://deepbluecharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://fishportstephensestuarycharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle-0",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle-0",
+      "bytes": 185426
+    },
+    {
+      "page": "https://www.coffscoast.com/article/fishing-on-the-coffs-coast/",
+      "status": 200,
+      "final_url": "https://www.coffscoast.com/article/fishing-on-the-coffs-coast/",
+      "bytes": 12307
+    },
+    {
+      "page": "https://www.coffscoast.com/fishing/",
+      "status": 200,
+      "final_url": "https://www.coffscoast.com/fishing/",
+      "bytes": 12278
+    },
+    {
+      "page": "https://www.discoverballina.com.au/fishing",
+      "status": 404,
+      "final_url": "https://www.discoverballina.com.au/fishing",
+      "bytes": 1349156
+    },
+    {
+      "page": "https://www.visiteden.com.au/experience/fishing/",
+      "status": 200,
+      "final_url": "https://www.visiteden.com.au/experience/fishing/",
+      "bytes": 60592
+    },
+    {
+      "page": "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+      "status": 200,
+      "final_url": "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+      "bytes": 12103
+    },
+    {
+      "page": "https://www.lakemac.com.au/",
+      "status": 403,
+      "final_url": "https://www.lakemac.com.au/",
+      "bytes": 737
+    },
+    {
+      "page": "https://www.portstephens.com.au/see-do/",
+      "status": 404,
+      "final_url": "https://www.portstephens.com.au/see-do",
+      "bytes": 325374
+    },
+    {
+      "page": "https://www.eurobodalla.com.au/visit/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://eurobodalla.com.au/visit/things-to-do/fishing",
+      "bytes": 117770
+    }
+  ]
+}
