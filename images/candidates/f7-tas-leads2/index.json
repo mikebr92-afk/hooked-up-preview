@@ -1,0 +1,88 @@
+{
+  "slug": "f7-tas-leads2",
+  "request_hash": "8c1d11dd9430",
+  "collected_at": "2026-12-21T22:22:09.515Z",
+  "pages_fetched": [
+    "https://paulettacharters.squarespace.com/charters",
+    "https://www.spiritoftasmania.com.au/things-to-do/swansea-fishing",
+    "https://www.spiritoftasmania.com.au/things-to-do/unique-fishing-tours-tasmania",
+    "https://ormistonhouse.com.au/fishing.html",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tamar-river",
+    "https://www.mayflyguiding.com.au/",
+    "https://www.tashighcountry.com.au/",
+    "https://www.gordonrivercruises.com.au/our-cruises/private-charters",
+    "https://paulettacharters.squarespace.com/cart",
+    "https://paulettacharters.squarespace.com/",
+    "https://paulettacharters.squarespace.com/info",
+    "https://paulettacharters.squarespace.com/story"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://paulettacharters.squarespace.com/charters",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/charters",
+      "bytes": 159137
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/swansea-fishing",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/unique-fishing-tours-tasmania",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://ormistonhouse.com.au/fishing.html",
+      "status": 200,
+      "final_url": "https://ormistonhouse.com.au/fishing.html",
+      "bytes": 11955
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tamar-river",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tamar-river",
+      "bytes": 88725
+    },
+    {
+      "page": "https://www.mayflyguiding.com.au/",
+      "status": 200,
+      "final_url": "https://www.mayflyguiding.com.au/",
+      "bytes": 231084
+    },
+    {
+      "page": "https://www.tashighcountry.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.gordonrivercruises.com.au/our-cruises/private-charters",
+      "status": 200,
+      "final_url": "https://www.gordonrivercruises.com.au/cruises/private-charters/",
+      "bytes": 1690948
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/cart",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/cart",
+      "bytes": 118180
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/",
+      "bytes": 245635
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/info",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/info",
+      "bytes": 143344
+    },
+    {
+      "page": "https://paulettacharters.squarespace.com/story",
+      "status": 200,
+      "final_url": "https://paulettacharters.squarespace.com/story",
+      "bytes": 130016
+    }
+  ]
+}

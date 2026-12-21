@@ -1,0 +1,92 @@
+{
+  "slug": "f7-tas-flinders",
+  "request_hash": "cf5a0e114f7b",
+  "collected_at": "2026-12-21T22:21:25.490Z",
+  "pages_fetched": [
+    "https://visitflindersisland.com.au/activity/charter-boats/",
+    "https://visitflindersisland.com.au/attractions/flinders-island-adventures/",
+    "https://rockjawtours.com.au/",
+    "https://rockjawtours.com.au/?p=895",
+    "https://www.spiritoftasmania.com.au/things-to-do/flinders-island-adventures",
+    "https://production.tourismtasmania.com.au/things-to-do/tours/flindersislandadventures/flinders-island-fishing/",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-north-east-coast-and-flinders-island",
+    "https://rockjawtours.com.au/our-tours",
+    "https://rockjawtours.com.au/fishing-tours",
+    "https://rockjawtours.com.au/hunting-tours",
+    "https://rockjawtours.com.au/our-tours-category/history",
+    "https://rockjawtours.com.au/plan-your-trip"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visitflindersisland.com.au/activity/charter-boats/",
+      "status": 403,
+      "final_url": "https://visitflindersisland.com.au/activity/charter-boats/",
+      "bytes": 5480
+    },
+    {
+      "page": "https://visitflindersisland.com.au/attractions/flinders-island-adventures/",
+      "status": 403,
+      "final_url": "https://visitflindersisland.com.au/attractions/flinders-island-adventures/",
+      "bytes": 5540
+    },
+    {
+      "page": "https://rockjawtours.com.au/",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/",
+      "bytes": 26418
+    },
+    {
+      "page": "https://rockjawtours.com.au/?p=895",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/?p=895",
+      "bytes": 26418
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/flinders-island-adventures",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://production.tourismtasmania.com.au/things-to-do/tours/flindersislandadventures/flinders-island-fishing/",
+      "status": 404,
+      "final_url": "https://www.tourismtasmania.com.au/things-to-do/tours/flindersislandadventures/flinders-island-fishing/",
+      "bytes": 791
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-north-east-coast-and-flinders-island",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-north-east-coast-and-flinders-island",
+      "bytes": 88197
+    },
+    {
+      "page": "https://rockjawtours.com.au/our-tours",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/our-tours",
+      "bytes": 21204
+    },
+    {
+      "page": "https://rockjawtours.com.au/fishing-tours",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/fishing-tours",
+      "bytes": 18483
+    },
+    {
+      "page": "https://rockjawtours.com.au/hunting-tours",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/hunting-tours",
+      "bytes": 11453
+    },
+    {
+      "page": "https://rockjawtours.com.au/our-tours-category/history",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/our-tours-category/history",
+      "bytes": 9191
+    },
+    {
+      "page": "https://rockjawtours.com.au/plan-your-trip",
+      "status": 200,
+      "final_url": "https://rockjawtours.com.au/plan-your-trip",
+      "bytes": 9176
+    }
+  ]
+}

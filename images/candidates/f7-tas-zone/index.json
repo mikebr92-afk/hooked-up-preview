@@ -1,0 +1,188 @@
+{
+  "slug": "f7-tas-zone",
+  "request_hash": "b3d872a90ae4",
+  "collected_at": "2026-12-21T22:21:20.857Z",
+  "pages_fetched": [
+    "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+    "https://fishing.tas.gov.au/species/flathead-sand",
+    "https://fishing.tas.gov.au/Pages/Area-Restrictions.aspx"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1712,
+      "height": 2000,
+      "original": "1712x2000",
+      "source": "https://fishing.tas.gov.au/ContentImages/Flathead%20rule%20alterations.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 1859,
+      "height": 2000,
+      "original": "1859x2000",
+      "source": "https://fishing.tas.gov.au/ContentImages/Flathead%20South-Eastern%20Zone%20Janaury%202026%20V2.jpg",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1327,
+      "original": "2000x1327",
+      "source": "https://fishing.tas.gov.au/ContentImages/Flathead%20under%20water%20cropped.JPG",
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1000,
+      "height": 400,
+      "original": "1000x400",
+      "source": "https://fishing.tas.gov.au/ContentImages/Flathead---sand.png",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 720,
+      "height": 600,
+      "original": "720x600",
+      "source": "https://fishing.tas.gov.au/PublishingImages/map-regional-restrictions-flathead.png?rev=2026-03-02",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 2000,
+      "height": 667,
+      "original": "2908x970",
+      "source": "https://fishing.tas.gov.au/ContentImages/Live%20sand%20flathead.jpg",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1614,
+      "height": 1209,
+      "original": "1209x1614",
+      "source": "https://fishing.tas.gov.au/ContentImages/Sand%20Flathead%20spines.jpg",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 1919,
+      "height": 1286,
+      "original": "1919x1286",
+      "source": "https://fishing.tas.gov.au/ContentImages/Sand_flathead_tail2.jpg",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 1909,
+      "height": 947,
+      "original": "1909x947",
+      "source": "https://fishing.tas.gov.au/ContentImages/Sand%20flathead%20ID%20guide.jpg",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-03.png",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-02.png",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 2000,
+      "height": 1854,
+      "original": "2000x1854",
+      "source": "https://fishing.tas.gov.au/ContentImages/Landing%20flathead%20whole-01.png",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 672,
+      "height": 676,
+      "original": "672x676",
+      "source": "https://fishing.tas.gov.au/ContentImages/_w/flathead_melanisation_jpg.jpg",
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "bytes": 110549
+    },
+    {
+      "page": "https://fishing.tas.gov.au/species/flathead-sand",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/species/flathead-sand",
+      "bytes": 113947
+    },
+    {
+      "page": "https://fishing.tas.gov.au/Pages/Area-Restrictions.aspx",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules/area-restrictions",
+      "bytes": 89615
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/website_assets/images/alert.png",
+      "error": "too small 36x34"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/globe.png",
+      "error": "too small 76x74"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/search.png",
+      "error": "too small 38x38"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/Website_Assets/images/translate.png",
+      "error": "too small 38x38"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/_layouts/15/images/icpdf.png",
+      "error": "too small 16x16"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/website_assets/images/bag.png",
+      "error": "too small 36x44"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/website_assets/images/house.png",
+      "error": "too small 38x36"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/Style%20Library/website_assets/images/boat.png",
+      "error": "too small 58x22"
+    },
+    {
+      "image": "https://fishing.tas.gov.au/ContentImages/Sand-Flathead.png",
+      "error": "HTTP 404"
+    },
+    {
+      "dup": "https://fishing.tas.gov.au/ContentImages/Sand-Flathead-1000x400.png"
+    }
+  ]
+}

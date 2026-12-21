@@ -1,55 +1,80 @@
 {
-  "finished_at": "2026-12-21T22:19:33.335Z",
+  "finished_at": "2026-12-21T22:22:16.508Z",
   "summary": [
     {
       "slug": "f7-tas-rules",
-      "candidates": 8,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-divers",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-tfg",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "f7-tas-territory",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-riverfly",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-tales",
-      "candidates": 0,
-      "pages": 12
+      "skipped": true
     },
     {
       "slug": "f7-tas-miena",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "f7-tas-tff",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "f7-tas-flathead",
-      "candidates": 0,
-      "pages": 3
+      "skipped": true
     },
     {
       "slug": "f7-tas-disc",
+      "skipped": true
+    },
+    {
+      "slug": "f7-tas-zone",
+      "candidates": 13,
+      "pages": 3
+    },
+    {
+      "slug": "f7-tas-flinders",
       "candidates": 0,
       "pages": 12
+    },
+    {
+      "slug": "flinders-island-adventures",
+      "candidates": 16,
+      "pages": 12
+    },
+    {
+      "slug": "rockjaw-tours",
+      "candidates": 16,
+      "pages": 11
+    },
+    {
+      "slug": "f7-tas-leads2",
+      "candidates": 0,
+      "pages": 12
+    },
+    {
+      "slug": "f7-tas-retry",
+      "candidates": 0,
+      "pages": 12
+    },
+    {
+      "slug": "f7-tas-flathead2",
+      "candidates": 0,
+      "pages": 5
     }
   ]
 }

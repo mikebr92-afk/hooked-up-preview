@@ -1,0 +1,45 @@
+{
+  "slug": "f7-tas-flathead2",
+  "request_hash": "be8cc55c8540",
+  "collected_at": "2026-12-21T22:22:16.507Z",
+  "pages_fetched": [
+    "https://www.mrflathead.com.au/",
+    "https://www.mrflathead.com.au/tasmania-fishing-charter-tour",
+    "https://www.mrflathead.com.au/fishing-in-tasmania",
+    "https://www.mrflathead.com.au/experience-fishing-tasmania",
+    "https://www.mrflathead.com.au/contact-charters-hobart"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mrflathead.com.au/",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/",
+      "bytes": 376067
+    },
+    {
+      "page": "https://www.mrflathead.com.au/tasmania-fishing-charter-tour",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/tasmania-fishing-charter-tour",
+      "bytes": 370658
+    },
+    {
+      "page": "https://www.mrflathead.com.au/fishing-in-tasmania",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/fishing-in-tasmania",
+      "bytes": 375259
+    },
+    {
+      "page": "https://www.mrflathead.com.au/experience-fishing-tasmania",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/experience-fishing-tasmania",
+      "bytes": 359122
+    },
+    {
+      "page": "https://www.mrflathead.com.au/contact-charters-hobart",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/contact-charters-hobart",
+      "bytes": 390012
+    }
+  ]
+}

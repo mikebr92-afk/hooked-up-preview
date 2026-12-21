@@ -1,0 +1,84 @@
+{
+  "slug": "f7-tas-retry",
+  "request_hash": "e1bd3f84935b",
+  "collected_at": "2026-12-21T22:22:14.642Z",
+  "pages_fetched": [
+    "https://www.mienaguidingtasmania.com.au/",
+    "https://www.spiritoftasmania.com.au/things-to-do/miena-guiding-tasmania",
+    "https://www.spiritoftasmania.com.au/things-to-do/tasmania-fly-fishing",
+    "https://www.redtagtrout.com/tour-options/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide",
+    "https://www.southeastcharters.com.au/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/southeastcharters/",
+    "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+    "https://www.discovertasmania.com.au/things-to-do/tours/",
+    "https://www.discovertasmania.com.au/not-really-for-tourists/",
+    "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.mienaguidingtasmania.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/miena-guiding-tasmania",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/tasmania-fly-fishing",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.redtagtrout.com/tour-options/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/redtagtrouttours/",
+      "bytes": 316340
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide",
+      "bytes": 317385
+    },
+    {
+      "page": "https://www.southeastcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/southeastcharters/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/southeastcharters/",
+      "bytes": 292759
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/road-trips/",
+      "bytes": 311960
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/",
+      "bytes": 314763
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/not-really-for-tourists/",
+      "bytes": 294630
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "bytes": 286944
+    }
+  ]
+}
