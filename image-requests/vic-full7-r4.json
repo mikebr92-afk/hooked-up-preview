@@ -1,0 +1,38 @@
+{
+ "requests": [
+  {
+   "slug": "v10-shark",
+   "pages": [
+    "https://sharky.checkfront.com/reserve/?category_id=49&item_id=75,76&date=20270101",
+    "https://sharky.checkfront.com/reserve/?category_id=49&item_id=77,78&date=20270101",
+    "https://sharky.checkfront.com/reserve/?item_id=75&category_id=49&options=tabs&popup=1&start_date=2027-01-15"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v10-fin",
+   "pages": [
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=2",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=59",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=49",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=59",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=49"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "v10-prored",
+   "pages": [
+    "https://proredfishingcharters.com.au/terms-conditions/",
+    "https://proredfishingcharters.com.au/the-vessel/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
