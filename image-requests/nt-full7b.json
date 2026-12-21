@@ -1,0 +1,107 @@
+{
+ "requests": [
+  {
+   "slug": "f7b-barra-private-tours-darwin",
+   "pages": [
+    "https://barraprivatetours.com.au/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+    "https://barraprivatetours.com.au/faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-dna-barra-fishing",
+   "pages": [
+    "https://dnabarrafishing.com.au/",
+    "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+    "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+    "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+    "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+    "https://dnabarrafishing.com.au/booking-conditions/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-australian-sportfishing-charters",
+   "pages": [
+    "https://australiansportfishingcharters.com/",
+    "https://australiansportfishingcharters.com/terms-conditions/",
+    "https://australiansportfishingcharters.com/arnhem-land-fishing/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-tiwi-island-retreat",
+   "pages": [
+    "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+    "https://tiwiislandretreat.com.au/terms-conditions/",
+    "https://tiwiislandretreat.com.au/faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-kakadu-fishing-tours",
+   "pages": [
+    "https://www.kakadufishingtours.com.au/about/",
+    "https://www.kakadufishingtours.com.au/full-day-tours/",
+    "https://www.kakadufishingtours.com.au/half-day-tours/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-groote",
+   "pages": [
+    "https://www.gelnt.com.au/experiences/private-fishing-charter/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-dhfc",
+   "pages": [
+    "https://www.darwinharbourfishingcharters.com.au/darwin-fishing-charters-2/",
+    "https://www.darwinharbourfishingcharters.com.au/barra-fishing-darwin-corroboree-billabong/",
+    "https://www.darwinharbourfishingcharters.com.au/faq/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7b-rules",
+   "pages": [
+    "https://www.nlc.org.au/nlc-statement-statement-from-the-northern-land-council-on-fishing-access-in-the-finniss-river-area",
+    "https://www.nlc.org.au/fishing-aboriginal-waters/faq",
+    "https://nit.com.au/19-06-2026/24920/finnis-river-closure-line-northern-land-council-warns-illegal-fishing-will-mean-consequences",
+    "https://www.nlc.org.au/media-publications/new-arrangements-for-recreational-fishing-from-1-january-2023",
+    "https://daf.nt.gov.au/news/2025/golden-snapper-and-black-jewfish-stock-assessments-released",
+    "https://daf.nt.gov.au/news",
+    "https://nt.gov.au/marine/recreational-fishing/possession-limits-for-fish",
+    "https://milliondollarfish.com.au/competition",
+    "https://northernterritory.com/darwin-and-surrounds/events/million-dollar-fish-season-12",
+    "https://kakadu.gov.au/news/",
+    "https://kakadu.gov.au/access/",
+    "https://www.dhimurru.com.au/?p=42"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
