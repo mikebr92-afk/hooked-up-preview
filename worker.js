@@ -15,6 +15,7 @@
 // records come from /data/operators.json. Both are written by the listings build.
 
 import * as SEO from './site-seo.js';
+import STATIC_HTML from './static-pages.js';
 
 const { SITE, LOCS } = SEO;
 
@@ -294,6 +295,8 @@ const SSR_CSS = `<style>
 .ssr-chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
 .ssr-chips a{display:inline-block;padding:7px 14px;border:1px solid rgba(11,57,84,.2);border-radius:999px;text-decoration:none;font-size:14px}
 @media(max-width:720px){.ssr-main{padding:28px 20px 48px}}
+.ssr-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 20px}
+.ssr-gallery img{width:100%;height:auto;aspect-ratio:800/550;object-fit:cover;border-radius:8px}
 .ssr-photo{width:100%;max-height:460px;object-fit:cover;border-radius:12px;margin:8px 0 16px}
 .ssr-foot{background:#082B3F;color:#F5F0E8;padding:40px 32px}
 .ssr-foot nav{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}
@@ -348,8 +351,14 @@ function locationChips(cards) {
 }
 
 const ICON = (d) => `<svg viewBox="0 0 24 24" width="16" height="16" stroke-width="1.6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const HOME_HERO = `<header class="nav"><div class="nav-inner"><a class="brand" href="/"><img src="/hooked-trips-logo-nav.webp" alt="Hooked Trips" height="38" style="display:block"/></a><div class="nav-cta"><a class="nav-link-light" href="/charters">Find a charter</a><a class="btn btn-ghost-light" href="/list-your-charter">Add your charter</a></div></div></header>
+const HOME_HERO = `<header class="nav"><div class="nav-inner"><a class="brand" href="/"><img src="/hooked-trips-logo-nav.webp" alt="Hooked Trips" width="67" height="38" style="display:block"/></a><div class="nav-cta"><a class="nav-link-light" href="/charters">Find a charter</a><a class="btn btn-ghost-light" href="/list-your-charter">Add your charter</a></div></div></header>
 <section class="hero"><div class="hero-bg hero-bg--photo"><img src="/images/hero-marlin-1536.webp" srcset="/images/hero-marlin-640.webp 640w, /images/hero-marlin-1024.webp 1024w, /images/hero-marlin-1536.webp 1536w" sizes="100vw" width="1536" height="1024" fetchpriority="high" alt="Angler hooked up to a breaching marlin at sunrise"/><div class="hero-bg--photo-vignette"></div></div><div class="hero-inner"><div class="hero-text"><h1 class="hero-title"><span>Find </span><span>Australia's </span><span class="accent-word">best </span><span>fishing </span><span>charters</span></h1><p class="hero-sub">Hook a marlin offshore. Watch a trout sip your dry fly. Feel a metre barra engulf your lure. We've got the charter for every session.</p></div><div class="hero-search-wrap"><div class="searchbar searchbar--pill"><div class="sb-field"><div class="sb-input">${ICON('<path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/>')}<input placeholder="Where do you want to fish?" aria-label="Where do you want to fish?"/></div></div><div class="sb-divider"></div><div class="sb-field"><div class="sb-input">${ICON('<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M21 18c0-2.5-1.8-4.5-4-4.5"/>')}<select class="sb-placeholder" aria-label="Number of anglers"><option>How many anglers?</option></select></div></div><a class="btn btn-primary sb-search" href="/charters">${ICON('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')}<span>Search</span></a></div></div></div></section>`;
+
+// Links from a charter or destination to the species and trip-style guides that apply to it.
+function collectionChips(title, items, cards) {
+  const c = SEO.collectionsFor(items, cards);
+  return c.length ? `<h2>${esc(title)}</h2><ul class="ssr-chips">${c.map(([k]) => `<li><a href="/fishing-charters/${k}">${esc(LOCS[k].h1)}</a></li>`).join('')}</ul>` : '';
+}
 
 function renderHome(cards) {
   const act = SEO.activeCards(cards);
@@ -360,9 +369,9 @@ function renderHome(cards) {
 <h2>Popular destinations &amp; species</h2><h3>Top destinations</h3><ul class="ssr-chips">${CITY_KEYS.filter(live).map((k) => `<li><a href="/fishing-charters/${k}">${esc(LOCS[k].short)} (${SEO.locItems(cards, LOCS[k]).length})</a></li>`).join('')}</ul>
 <h3>Target species &amp; styles</h3><ul class="ssr-chips">${SPECIES_KEYS.filter(live).map((k) => `<li><a href="/fishing-charters/${k}">${esc(LOCS[k].n)} (${SEO.locItems(cards, LOCS[k]).length})</a></li>`).join('')}</ul>
 <h2>Built by anglers, for anglers</h2>
-<h3>1. Tell us where &amp; what</h3><p>Pick a region, a species you're chasing, or just browse. We feature licensed operators based on quality and reviews — not who pays us most.</p>
+<h3>1. Tell us where &amp; what</h3><p>Pick a region, a species you're chasing, or just browse. Operators can't pay to rank higher.</p>
 <h3>2. Compare honestly</h3><p>Boat specs, target species by season, and what each operator actually offers.</p>
-<h3>3. Book &amp; go fish</h3><p>Send your enquiry — operators typically respond within hours. Confirm directly with the operator and lock in your trip.</p>
+<h3>3. Book &amp; go fish</h3><p>Send your dates and group size. We pass your enquiry to the operator, who confirms availability and price with you.</p>
 ${(() => { const g = SEO.homeGuide(cards); return `<section><h2>${esc(g.h)}</h2>${g.paras.map((x) => `<p>${esc(x)}</p>`).join('')}<h2>Frequently asked questions</h2>${g.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>`; })()}
 </main>`,
     { header: HOME_HERO },
@@ -413,6 +422,7 @@ ${suitsHtml(g)}
 ${g.compare.length ? `<h2>${esc(g.compareTitle)}</h2>${compareTable(g.compare)}` : ''}
 <h2>Frequently asked questions</h2>${g.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}
 ${sourcesHtml(g)}</section>
+${SEO.isSpecies(L) ? '' : collectionChips(`Species and trip types ${L.in}`, items, cards)}
 ${locationChips(cards)}</main>`);
 }
 
@@ -438,6 +448,7 @@ function renderCharter(op, cards) {
 <h1>${esc(op.name)}</h1>
 <p>${esc(op.primary_location)}${ct ? ` · From ${SEO.money(ct.price)} per ${unit(ct.price_model)}` : ''}</p>
 ${imgs[0] ? `<img class="ssr-photo" src="${esc(imgs[0].replace(SITE, ''))}" alt="${esc(SEO.photoAlt(op, 0, cards))}" width="1200" height="800" fetchpriority="high"/>` : ''}
+${imgs.length > 1 ? `<div class="ssr-gallery">${imgs.slice(1).map((u, i) => `<img src="${esc(u.replace(SITE, ''))}" alt="${esc(SEO.photoAlt(op, i + 1, cards))}" width="800" height="550" loading="lazy" decoding="async"/>`).join('')}</div>` : ''}
 <h2>About ${esc(op.name)}</h2>${g.lead ? `<p>${esc(g.lead)}</p>` : ''}<p>${esc(op.description)}</p>
 <h2>${esc(op.name)} at a glance</h2><dl class="ssr-glance">${g.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
 ${g.highlights.length ? `<h3>Highlights</h3>${li(g.highlights)}` : ''}
@@ -451,27 +462,21 @@ ${op.weather_policy ? `<h2>Weather policy</h2><p>${esc(op.weather_policy)}</p>` 
 ${captains ? `<h2>Meet the crew</h2>${captains}` : ''}
 ${op.departure_address ? `<h2>Where you'll meet</h2><p>${esc(op.departure_address)}</p>` : ''}
 <h2>Frequently asked questions about ${esc(op.name)}</h2>${g.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}
+${collectionChips('More charters like this', cards.filter((c) => c.slug === op.slug), cards)}
 ${rel.items.length ? `<h2>More fishing charters ${esc(rel.loc ? rel.loc[1].in : 'nearby')}</h2>${cardList(rel.items)}${rel.loc ? `<p><a href="/fishing-charters/${rel.loc[0]}">See all fishing charters ${esc(rel.loc[1].in)} →</a></p>` : ''}` : ''}
-<p><small>Listings on Hooked Trips are compiled from publicly available information. Always confirm specifics directly with the operator before booking.</small></p></main>`);
+<p><small>${op.partner_status === 'partner' ? 'This listing was supplied by the operator and checked against their website.' : 'Listings on Hooked Trips are compiled from publicly available information.'} Always confirm specifics directly with the operator before booking.</small></p></main>`);
 }
 
-const STATIC_COPY = {
-  '/about': ["We're trying to do this honestly.", 'Hooked Trips is an Australian fishing charter platform built by a real fisherman who got tired of watching mates get squeezed by global platforms that don\'t understand what they do. Flat 10% commission. Australian-based. Run by people who actually fish.'],
-  '/list-your-charter': ['Reach more anglers. Keep more of your booking.', 'Hooked Trips is the Australian-built fishing charter platform connecting operators with serious anglers. Free to list. No monthly fees. No pay-to-play rankings. A flat 10% commission on completed bookings, including payment processing.'],
-  '/contact': ['Contact Us', "Questions about a listing? Want to update your business information? Or just want to say g'day — we're here. Email hello@hookedtrips.com."],
-  '/terms': ['Terms of Service', 'These terms govern your use of Hooked Trips. By using our platform, you agree to these terms.'],
-  '/privacy': ['Privacy Policy', 'We respect your privacy and only collect what we need to run the platform.'],
-};
-
+const STATIC_LINKS = '<p><a href="/charters">Browse fishing charters</a> · <a href="/list-your-charter">List your charter</a> · <a href="mailto:hello@hookedtrips.com">hello@hookedtrips.com</a></p>';
 function renderStatic(path, cards) {
-  const [h1, p] = STATIC_COPY[path];
+  let extra = '';
   if (path === '/about') {
     const m = SEO.methodology(cards);
-    return page(`<main class="ssr-main"><h1>${esc(h1)}</h1><p>${esc(p)}</p>
-<h2>${esc(m.h)}</h2>${m.paras.map((x) => `<p>${esc(x)}</p>`).join('')}<ul>${m.items.map(([a, b]) => `<li><strong>${esc(a)}</strong>: ${esc(b)}</li>`).join('')}</ul>
-<p><a href="/charters">Browse fishing charters</a> · <a href="/list-your-charter">List your charter</a> · <a href="mailto:hello@hookedtrips.com">hello@hookedtrips.com</a></p></main>`);
+    extra = `<h2>${esc(m.h)}</h2>${m.paras.map((x) => `<p>${esc(x)}</p>`).join('')}<ul>${m.items.map(([a, b]) => `<li><strong>${esc(a)}</strong>: ${esc(b)}</li>`).join('')}</ul>`;
+  } else if (path === '/contact') {
+    extra = "<p>Questions about a listing, a trip or your own charter business? Email hello@hookedtrips.com.</p>";
   }
-  return page(`<main class="ssr-main"><h1>${esc(h1)}</h1><p>${esc(p)}</p><p><a href="/charters">Browse fishing charters</a> · <a href="/list-your-charter">List your charter</a> · <a href="mailto:hello@hookedtrips.com">hello@hookedtrips.com</a></p></main>`);
+  return page(`<main class="ssr-main">${STATIC_HTML[path]}${extra}${STATIC_LINKS}</main>`);
 }
 
 function render404(cards) {
@@ -488,10 +493,10 @@ function sitemap(cards, ops) {
   const urls = [
     ...STATIC_PAGES.map((u) => [u, u === '/' || u === '/charters' ? newest(act) : '']),
     ...Object.keys(LOCS).filter(live).map((k) => ['/fishing-charters/' + k, [newest(SEO.locItems(cards, LOCS[k])), LOCS[k].reviewed || ''].sort().pop()]),
-    ...act.map((c) => ['/charters/' + c.slug, when(c.slug)]),
+    ...act.map((c) => ['/charters/' + c.slug, when(c.slug), ops?.get(c.slug) ? SEO.charterImages(ops.get(c.slug)) : []]),
   ];
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-    .map(([u, d]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls
+    .map(([u, d, imgs]) => `  <url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}${(imgs || []).map((i) => `<image:image><image:loc>${esc(i)}</image:loc></image:image>`).join('')}</url>`).join('\n')}\n</urlset>\n`;
 }
 
 // ── AI-assistant friendly versions (llms.txt, llms-full.txt, page.md) ───────
@@ -755,7 +760,7 @@ export default {
         extraHead += `<link rel="alternate" type="text/markdown" href="/fishing-charters/${esc(key)}.md"/>\n`;
         if (guides[key]) guideInline = `${JSON.stringify(key)}:${JSON.stringify(guides[key]).replace(/</g, '\\u003c')}`;
       }
-    } else if (STATIC_COPY[path]) {
+    } else if (Object.hasOwn(STATIC_HTML, path)) {
       meta = SEO.pageMeta(path);
       body = renderStatic(path, c.cards);
     } else if (/^\/admin(\/|$)/.test(path)) {

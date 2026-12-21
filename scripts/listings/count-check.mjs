@@ -26,7 +26,10 @@ const num = (s) => (s == null ? null : parseInt(String(s).replace(/[^0-9]/g, '')
 const b = await chromium.launch();
 const pg = await b.newPage({ viewport: { width: 1280, height: 900 } });
 await pg.route(/^https?:\/\/(?!localhost)/, (r) => r.abort());
-const open = async (u) => { await pg.goto(BASE + u, { waitUntil: 'networkidle' }); };
+const open = async (u) => {
+  await pg.goto(BASE + u, { waitUntil: 'networkidle' });
+  for (let i = 0; i < 12; i++) { const more = await pg.$('.hk-more button'); if (!more) break; await more.click(); }
+};
 const text = () => pg.evaluate(() => document.body.innerText);
 
 // ── home ──
@@ -79,7 +82,7 @@ for (const k of live) {
   const rows = await pg.$$eval('.hk-compare tbody tr', (e) => e.length); if (rows && rows !== n) I(u, `compare table ${rows} rows ≠ ${n}`);
   // region/destination chips (state, region and destination pages)
   if (!SEO.isSpecies(L)) {
-    const ch = await pg.$$eval('.hk-children a', (els) => els.map((e) => [e.getAttribute('href').split('/').pop(), e.innerText.replace(/\s+/g, ' ').trim()]));
+    const ch = await pg.$$eval('.hk-children:not(.hk-collections) a', (els) => els.map((e) => [e.getAttribute('href').split('/').pop(), e.innerText.replace(/\s+/g, ' ').trim()]));
     for (const [ck, tx] of ch) { const m = tx.match(/(\d+)\s*$/); if (m && +m[1] !== count(ck)) I(u, `chip "${tx}" ≠ ${count(ck)}`); }
     const kids = SEO.subLocGroups(cards, k).flatMap(([, ks]) => ks); if (ch.length !== kids.length) I(u, `${ch.length} region/destination chips ≠ ${kids.length}`);
   }

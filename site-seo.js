@@ -699,6 +699,14 @@ export function liveLocKeys(cards) {
   if (cards) { liveCache.set(cards, keys); lastLive = new Set(keys); }
   return keys;
 }
+// Species and trip-style pages that apply to a set of listings (one charter, or everything at a
+// destination), most relevant first: [[key, number of these listings on that page], …].
+export function collectionsFor(items, cards, max = 8) {
+  const live = new Set(liveLocKeys(cards));
+  return Object.keys(LOCS).filter((k) => isSpecies(LOCS[k]) && live.has(k))
+    .map((k) => [k, items.filter((c) => inLoc(c, LOCS[k])).length])
+    .filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]).slice(0, max);
+}
 export const isLive = (cards, key) => liveLocKeys(cards).includes(key);
 // Live destination pages inside a state (for state hub pages), largest first.
 export function childLocs(cards, stateKey) {
@@ -753,7 +761,7 @@ export function inLoc(card, L) {
     return L.sp.some((x) => tags.includes(x));
   }
   if (L.tt) {
-    const tags = (card.trip_type_tags || []).map((s) => s.toLowerCase());
+    const tags = [...(card.trip_type_tags || []), ...(card.experience_tags || [])].map((s) => s.toLowerCase());
     return L.tt.some((x) => tags.includes(x));
   }
   if (L.st) return card.state === L.st;
@@ -766,7 +774,21 @@ export function inLoc(card, L) {
 }
 export const activeCards = (cards) => cards.filter((c) => c.status === 'active');
 // Listings with real photos first (stable otherwise) — completeness/photo quality drives ranking.
-export const photoFirst = (cards) => cards.map((c, i) => [c, i]).sort((a, b) => (!!b[0].image - !!a[0].image) || a[1] - b[1]).map(([c]) => c);
+// Default order: complete listings first (photos, then a published price), and within that a mix of
+// places rather than one state after another. Nothing here depends on who the operator is.
+export function photoFirst(cards) {
+  const score = (c) => (c.image ? 2 : 0) + (c.price ? 1 : 0);
+  const states = new Set(cards.map((c) => c.state));
+  const groupOf = states.size > 1 ? (c) => c.state : (c) => c.hotspot || '';
+  const out = [];
+  for (const tier of [3, 2, 1, 0]) {
+    const groups = new Map();
+    for (const c of cards) if (score(c) === tier) { const g = groupOf(c); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(c); }
+    const queues = [...groups.values()].sort((a, b) => b.length - a.length);
+    while (queues.some((q) => q.length)) for (const q of queues) if (q.length) out.push(q.shift());
+  }
+  return out;
+}
 // Listings based at the destination first, then nearby operators that also run trips there.
 export const locItems = (cards, L) => {
   const items = photoFirst(activeCards(cards).filter((c) => inLoc(c, L)));
@@ -1071,6 +1093,10 @@ function seasonOf(op, name) {
 export const cardAlt = (c) => `${c.name}${/charter|fishing/i.test(c.name) ? '' : ' fishing charter'}, ${c.location}`;
 
 // Descriptive alt text for gallery photos: "Saltwater Playground Co. fishing charter, Hervey Bay — photo 2".
+// How many people the group-size pickers offer. Falls back to 12 when the operator doesn't publish a limit.
+export const groupMax = (op, trip) => (trip && trip.max_group) || op.max_capacity
+  || Math.max(0, ...(op.trips || []).map((t) => t.max_group || 0)) || 12;
+
 export function photoAlt(op, i = 0, cards) {
   const p = charterPlace(op, cards);
   const where = p.L ? p.L.short : townOf(op);
@@ -1102,7 +1128,7 @@ export function charterGuide(op, cards) {
   if (cap) facts.push(['Group size', `Up to ${cap} guests`]);
   if ((op.primary_species || []).length) facts.push(['Target species', op.primary_species.join(', ')]);
   if (exp.length) facts.push(['Suits', exp.join(', ')]);
-  const boat = [op.boat_name, [op.boat_length_m && `${op.boat_length_m}m`, op.boat_type].filter(Boolean).join(' ')].filter(Boolean);
+  const boat = [op.boat_name, [op.boat_length_m && !/\d\s?(m|ft|foot|metre)\b/i.test(op.boat_type || '') && `${op.boat_length_m}m`, op.boat_type].filter(Boolean).join(' ')].filter(Boolean);
   if (boat.length) facts.push(['Boat', boat.join(' — ')]);
   if (op.years_in_business) facts.push(['In business', `${op.years_in_business}+ years`]);
   if (checkedLabel(op.verified_at)) facts.push(['Listing checked', `${checkedLabel(op.verified_at)}, against the operator's own website`]);
@@ -1398,7 +1424,7 @@ export function homeGuide(cards) {
   return {
     h: 'Fishing charters in Australia',
     paras: [
-      `Hooked Trips lists ${act.length} verified fishing charter and fishing-guide operators across ${stateList(cards)}, from ${list(states.map((st) => HOME_HOOKS[st]))}.`,
+      `Hooked Trips lists ${act.length} fishing charter and fishing-guide operators across ${stateList(cards)}, from ${list(states.map((st) => HOME_HOOKS[st]))}.`,
       `Browse ${dests.length} destination guides, compare trips, prices, target species and boats side by side, then send an enquiry straight to the operator.`,
     ],
     faq,
@@ -1416,7 +1442,7 @@ export function methodology(cards) {
       "We re-check listings regularly and show the month each one was last checked on its page. If we can't confirm a business is still trading, we hold the listing back until we can. Operators can update their listing at any time by emailing hello@hookedtrips.com.",
     ],
     items: [
-      [`${n} verified operators`, `across ${stateList(cards)}, each linked to its destination guide`],
+      [`${n} operators listed`, `across ${stateList(cards)}, each linked to its destination guide`],
       ['Sourced details only', 'prices and trips are as published by each operator, so confirm the current price when you enquire'],
       ['No pay-to-play rankings', "listings aren't ordered by who pays us"],
       ['Enquire direct', 'send an enquiry through Hooked Trips and we pass it straight to the operator'],

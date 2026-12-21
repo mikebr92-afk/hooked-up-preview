@@ -18,7 +18,7 @@ async function run(name, { url, width = 1280, fail = false, viaNav = null, phone
   await pg.fill('.modal-form input[type=text]', 'Test Angler');
   await pg.fill('.modal-form input[type=email]', 'test@example.com');
   if (phone) await pg.fill('.modal-form input[type=tel]', '0400 111 222');
-  for (const d of await pg.$$('.modal-form input[type=date]')) await d.fill('2026-12-12');
+  for (const d of await pg.$$('.modal-form input[type=date]')) await d.fill(new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10));
   await pg.fill('.modal-form textarea', 'Test enquiry — please ignore.');
   await pg.click('.modal-form button[type=submit]');
   await pg.waitForTimeout(1500);
@@ -28,6 +28,7 @@ async function run(name, { url, width = 1280, fail = false, viaNav = null, phone
 }
 
 await run('desktop success', { url: '/charters/hooked-on-1770-agnes-water' });
+await run('no published capacity', { url: '/charters/gone-fishing-cairns' });
 await run('desktop email failure', { url: '/charters/hooked-on-1770-agnes-water', fail: true });
 await run('mobile', { url: '/charters/fishabout-tours-sydney', width: 390 });
 

@@ -4,6 +4,7 @@
 .assetsignore
 scripts
 worker.js
+static-pages.js
 wrangler.jsonc
 
 # Internal tooling, agent definitions and research (not for the public site)
