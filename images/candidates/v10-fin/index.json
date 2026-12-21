@@ -1,0 +1,45 @@
+{
+  "slug": "v10-fin",
+  "request_hash": "0974e425fdfd",
+  "collected_at": "2026-12-21T22:26:33.294Z",
+  "pages_fetched": [
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=2",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=59",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=49",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=59",
+    "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=49"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=2",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=2",
+      "bytes": 20190
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=59",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=59",
+      "bytes": 50863
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=49",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/book-the-boat/book-the-boat.php?s=49",
+      "bytes": 52260
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=59",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=59",
+      "bytes": 53488
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=49",
+      "status": 200,
+      "final_url": "https://www.finchaserfishingcharters.com.au/fishing-charters/join-group/join-group.php?s=49",
+      "bytes": 54669
+    }
+  ]
+}

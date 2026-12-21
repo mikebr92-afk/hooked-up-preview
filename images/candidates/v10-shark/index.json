@@ -1,0 +1,31 @@
+{
+  "slug": "v10-shark",
+  "request_hash": "21db02e881b6",
+  "collected_at": "2026-12-21T22:26:31.224Z",
+  "pages_fetched": [
+    "https://sharky.checkfront.com/reserve/?category_id=49&item_id=75,76&date=20270101",
+    "https://sharky.checkfront.com/reserve/?category_id=49&item_id=77,78&date=20270101",
+    "https://sharky.checkfront.com/reserve/?item_id=75&category_id=49&options=tabs&popup=1&start_date=2027-01-15"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sharky.checkfront.com/reserve/?category_id=49&item_id=75,76&date=20270101",
+      "status": 200,
+      "final_url": "https://sharky.checkfront.com/reserve/?category_id=49&item_id=75,76&date=20270101",
+      "bytes": 19570
+    },
+    {
+      "page": "https://sharky.checkfront.com/reserve/?category_id=49&item_id=77,78&date=20270101",
+      "status": 200,
+      "final_url": "https://sharky.checkfront.com/reserve/?category_id=49&item_id=77,78&date=20270101",
+      "bytes": 19570
+    },
+    {
+      "page": "https://sharky.checkfront.com/reserve/?item_id=75&category_id=49&options=tabs&popup=1&start_date=2027-01-15",
+      "status": 200,
+      "final_url": "https://sharky.checkfront.com/reserve/?item_id=75&category_id=49&options=tabs&popup=1&start_date=2027-01-15",
+      "bytes": 19661
+    }
+  ]
+}
