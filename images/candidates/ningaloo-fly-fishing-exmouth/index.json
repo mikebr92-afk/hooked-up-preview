@@ -1,0 +1,541 @@
+{
+  "slug": "ningaloo-fly-fishing-exmouth",
+  "request_hash": "5feec9420346",
+  "collected_at": "2026-12-21T22:38:44.838Z",
+  "pages_fetched": [
+    "https://www.ningalooflyfishing.com.au/",
+    "https://www.ningalooflyfishing.com.au/the-fishing",
+    "https://www.ningalooflyfishing.com.au/gallery",
+    "https://www.ningalooflyfishing.com.au/your-guide",
+    "https://www.ningalooflyfishing.com.au/contact-us",
+    "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+    "https://www.ningalooflyfishing.com.au/sport-fishing",
+    "https://www.ningalooflyfishing.com.au/plan-your-trip",
+    "https://www.ningalooflyfishing.com.au/media",
+    "https://www.ningalooflyfishing.com.au/rates"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 2000,
+      "height": 1414,
+      "original": "3507x2480",
+      "source": "https://static.wixstatic.com/media/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c02.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c03.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2000x1500",
+      "source": "https://static.wixstatic.com/media/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 1200,
+      "height": 652,
+      "original": "1200x652",
+      "source": "https://static.wixstatic.com/media/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png/v1/crop/x_0,y_1,w_3507,h_1907/fill/w_1200,h_652,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 616,
+      "height": 544,
+      "original": "616x544",
+      "source": "https://static.wixstatic.com/media/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg/v1/crop/x_565,y_0,w_3479,h_3072/fill/w_616,h_544,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 602,
+      "height": 540,
+      "original": "602x540",
+      "source": "https://static.wixstatic.com/media/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg/v1/crop/x_50,y_0,w_1950,h_1490/fill/w_602,h_540,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "priority": false
+    },
+    {
+      "file": "c08.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "4032x3024",
+      "source": "https://static.wixstatic.com/media/fba966_46334e3ddfe34a65a10c262839918c26~mv2_d_4032_3024_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c09.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2000x1500",
+      "source": "https://static.wixstatic.com/media/fba966_ebb2e501007249679454b3e2b1bb036a~mv2_d_2000_1500_s_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c10.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_5630db79a62048ad8fbed967b2d7eca6~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c11.webp",
+      "width": 1499,
+      "height": 1000,
+      "original": "1499x1000",
+      "source": "https://static.wixstatic.com/media/fba966_de49261971614b92becdc23a75a2eabd~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c12.webp",
+      "width": 1500,
+      "height": 1000,
+      "original": "1500x1000",
+      "source": "https://static.wixstatic.com/media/fba966_cbbff2e6c4204e7e9f4312bcb044015f~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c13.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_40a0ac1a5a744eb2803af805c41b1da7~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "priority": false
+    },
+    {
+      "file": "c14.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2000x1500",
+      "source": "https://static.wixstatic.com/media/fba966_c2a349679f5a4807858f5c23653fefb3~mv2_d_2000_1500_s_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/your-guide",
+      "priority": false
+    },
+    {
+      "file": "c15.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_7434aaaae85644c5a46dad0299b43e7b~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/contact-us",
+      "priority": false
+    },
+    {
+      "file": "c16.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_c9e8d79267dc4cfbb9fccf3fc2bafdae~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/contact-us",
+      "priority": false
+    },
+    {
+      "file": "c17.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "2000x1500",
+      "source": "https://static.wixstatic.com/media/fba966_1371c73294a5436a8a0863d69609f2d6~mv2_d_2000_1500_s_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/contact-us",
+      "priority": false
+    },
+    {
+      "file": "c18.webp",
+      "width": 1280,
+      "height": 853,
+      "original": "1280x853",
+      "source": "https://static.wixstatic.com/media/fba966_704b9031e54041fe993e6623d791a458~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "priority": false
+    },
+    {
+      "file": "c19.webp",
+      "width": 1280,
+      "height": 853,
+      "original": "1280x853",
+      "source": "https://static.wixstatic.com/media/fba966_20fb454e056349018232bf12af397018~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "priority": false
+    },
+    {
+      "file": "c20.webp",
+      "width": 1280,
+      "height": 853,
+      "original": "1280x853",
+      "source": "https://static.wixstatic.com/media/fba966_cec489bdccb94bc88d9bd8079c4d0761~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "priority": false
+    },
+    {
+      "file": "c21.webp",
+      "width": 1280,
+      "height": 853,
+      "original": "1280x853",
+      "source": "https://static.wixstatic.com/media/fba966_0952788f14484e828e2c8bdabf212bf9~mv2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "priority": false
+    },
+    {
+      "file": "c22.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_66a2efb7a27945d4971a171ffd6386a5~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "priority": false
+    },
+    {
+      "file": "c23.webp",
+      "width": 2000,
+      "height": 1500,
+      "original": "3648x2736",
+      "source": "https://static.wixstatic.com/media/fba966_8d5c0c9c800e4c81880ae208beb4f177~mv2_d_3648_2736_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "priority": false
+    },
+    {
+      "file": "c24.webp",
+      "width": 2000,
+      "height": 1333,
+      "original": "4608x3072",
+      "source": "https://static.wixstatic.com/media/fba966_df6a9675ca0647d0a85454a32323d058~mv2_d_4608_3072_s_4_2.jpg",
+      "page": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "priority": false
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.ningalooflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/",
+      "bytes": 390569
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/the-fishing",
+      "bytes": 422785
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/gallery",
+      "bytes": 364243
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/your-guide",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/your-guide",
+      "bytes": 378198
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/contact-us",
+      "bytes": 383820
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/learn-to-fly-fish",
+      "bytes": 374600
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/sport-fishing",
+      "bytes": 374235
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/plan-your-trip",
+      "bytes": 406728
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/media",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/media",
+      "bytes": 495352
+    },
+    {
+      "page": "https://www.ningalooflyfishing.com.au/rates",
+      "status": 200,
+      "final_url": "https://www.ningalooflyfishing.com.au/rates",
+      "bytes": 388489
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png",
+      "error": "too small 470x326"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png/v1/crop/x_14,y_0,w_442,h_326/fill/w_111,h_82,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png",
+      "error": "too small 111x82"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/4057345bcf57474b96976284050c00df.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/4057345bcf57474b96976284050c00df.png/v1/fill/w_29,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4057345bcf57474b96976284050c00df.png",
+      "error": "too small 29x29"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_29,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "error": "too small 29x29"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_65,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 65x65"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 200x200"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_65,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 65x65"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/4057345bcf57474b96976284050c00df.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png/v1/crop/x_14,y_0,w_442,h_326/fill/w_222,h_164,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_f9c05d5b2764470fad7c911a1fb1248b~mv2.png",
+      "error": "too small 222x164"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png/v1/crop/x_0,y_1,w_3507,h_1907/fill/w_600,h_326,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_1f4d3e5a8f9a40e9a8d36b0ac82f2d13~mv2_d_3507_2480_s_4_2.png",
+      "error": "too small 600x326"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/4057345bcf57474b96976284050c00df.png/v1/fill/w_58,h_58,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4057345bcf57474b96976284050c00df.png",
+      "error": "too small 58x58"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_58,h_58,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "error": "too small 58x58"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg/v1/crop/x_565,y_0,w_3479,h_3072/fill/w_308,h_272,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_057a54263a3f4c0ba44765cdcecd624a~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 308x272"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg/v1/crop/x_649,y_0,w_3309,h_3072/fill/w_293,h_272,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 293x272"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg/v1/crop/x_649,y_0,w_3309,h_3072/fill/w_586,h_544,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_9228d72474fe4752b3ffacc79640eb32~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 586x544"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg/v1/crop/x_50,y_0,w_1950,h_1490/fill/w_301,h_270,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fba966_aed5c62242bd4962a8280ccaf77e6ede~mv2_d_2000_1500_s_2.jpg",
+      "error": "too small 301x270"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_130,h_130,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 130x130"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_130,h_130,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+      "error": "too small 130x130"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_155,h_94,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_148,h_90,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_168,h_102,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_182,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_206,h_125,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_235,h_142,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_46334e3ddfe34a65a10c262839918c26~mv2_d_4032_3024_s_4_2.jpg/v1/fill/w_123,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_46334e3ddfe34a65a10c262839918c26~mv2_d_4032_3024_s_4_2.jpg",
+      "error": "too small 123x92"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_ebb2e501007249679454b3e2b1bb036a~mv2_d_2000_1500_s_2.jpg/v1/fill/w_123,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_ebb2e501007249679454b3e2b1bb036a~mv2_d_2000_1500_s_2.jpg",
+      "error": "too small 123x92"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_5630db79a62048ad8fbed967b2d7eca6~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_5630db79a62048ad8fbed967b2d7eca6~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 123x82"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_de49261971614b92becdc23a75a2eabd~mv2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_de49261971614b92becdc23a75a2eabd~mv2.jpg",
+      "error": "too small 123x82"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_cbbff2e6c4204e7e9f4312bcb044015f~mv2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_cbbff2e6c4204e7e9f4312bcb044015f~mv2.jpg",
+      "error": "too small 123x82"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_40a0ac1a5a744eb2803af805c41b1da7~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_40a0ac1a5a744eb2803af805c41b1da7~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 123x82"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_c2a349679f5a4807858f5c23653fefb3~mv2_d_2000_1500_s_2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_c2a349679f5a4807858f5c23653fefb3~mv2_d_2000_1500_s_2.jpg",
+      "error": "too small 147x110"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_61,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 61x61"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_7434aaaae85644c5a46dad0299b43e7b~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_83,h_56,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_7434aaaae85644c5a46dad0299b43e7b~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 83x56"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_c9e8d79267dc4cfbb9fccf3fc2bafdae~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_81,h_54,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_c9e8d79267dc4cfbb9fccf3fc2bafdae~mv2_d_4608_3072_s_4_2.jpg",
+      "error": "too small 81x54"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_1371c73294a5436a8a0863d69609f2d6~mv2_d_2000_1500_s_2.jpg/v1/fill/w_81,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fba966_1371c73294a5436a8a0863d69609f2d6~mv2_d_2000_1500_s_2.jpg",
+      "error": "too small 81x61"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_122,h_122,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "error": "too small 122x122"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/thumbnail_DSC_6772%202.jpg",
+      "error": "HTTP 429"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/DSC_6578.jpg",
+      "error": "HTTP 429"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_704b9031e54041fe993e6623d791a458~mv2.jpg/v1/fill/w_453,h_299,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_6772%202.jpg",
+      "error": "too small 453x299"
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/fba966_704b9031e54041fe993e6623d791a458~mv2.jpg/v1/fill/w_906,h_598,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_6772%202.jpg"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_20fb454e056349018232bf12af397018~mv2.jpg/v1/crop/x_53,y_34,w_1183,h_787/fill/w_450,h_299,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_6578.jpg",
+      "error": "too small 450x299"
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/fba966_20fb454e056349018232bf12af397018~mv2.jpg/v1/crop/x_53,y_34,w_1183,h_787/fill/w_900,h_598,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_6578.jpg"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/thumbnail_DSC_6351.jpg",
+      "error": "HTTP 429"
+    },
+    {
+      "image": "https://www.ningalooflyfishing.com.au/quality_auto/thumbnail_DSC_4339.jpg",
+      "error": "HTTP 429"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_cec489bdccb94bc88d9bd8079c4d0761~mv2.jpg/v1/crop/x_21,y_14,w_1233,h_822/fill/w_426,h_284,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_6351.jpg",
+      "error": "too small 426x284"
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/fba966_cec489bdccb94bc88d9bd8079c4d0761~mv2.jpg/v1/crop/x_21,y_14,w_1233,h_822/fill/w_852,h_568,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_6351.jpg"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/fba966_0952788f14484e828e2c8bdabf212bf9~mv2.jpg/v1/crop/x_0,y_35,w_1234,h_818/fill/w_428,h_284,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_4339.jpg",
+      "error": "too small 428x284"
+    },
+    {
+      "dup": "https://static.wixstatic.com/media/fba966_0952788f14484e828e2c8bdabf212bf9~mv2.jpg/v1/crop/x_0,y_35,w_1234,h_818/fill/w_856,h_568,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_DSC_4339.jpg"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_144,h_87,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "image": "https://static.wixstatic.com/media/12c18de97a854bbe961f4b3d52f13b46.jpg/v1/fill/w_174,h_106,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12c18de97a854bbe961f4b3d52f13b46.jpg",
+      "error": "HTTP 403"
+    }
+  ]
+}

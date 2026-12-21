@@ -1,0 +1,38 @@
+{
+  "slug": "f7-podcast",
+  "request_hash": "6a06c3e5b715",
+  "collected_at": "2026-12-21T22:38:20.468Z",
+  "pages_fetched": [
+    "https://ammoflies.podbean.com/e/episode-167-brett-wolf",
+    "https://fishingworld.com.au/?p=15839",
+    "https://recfishwest.org.au/news/a-gulf-in-class-scott-coghlan-on-the-magnificent-wilderness-fishing-available-in-exmouth-gulf/",
+    "https://yellowdogflyfishing.com/destinations/ningaloo-fly-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://ammoflies.podbean.com/e/episode-167-brett-wolf",
+      "status": 200,
+      "final_url": "https://ammoflies.podbean.com/e/episode-167-brett-wolf",
+      "bytes": 38995
+    },
+    {
+      "page": "https://fishingworld.com.au/?p=15839",
+      "status": 200,
+      "final_url": "https://fishingworld.com.au/news/report-the-challenge-of-the-flats/",
+      "bytes": 281340
+    },
+    {
+      "page": "https://recfishwest.org.au/news/a-gulf-in-class-scott-coghlan-on-the-magnificent-wilderness-fishing-available-in-exmouth-gulf/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/news/a-gulf-in-class-scott-coghlan-on-the-magnificent-wilderness-fishing-available-in-exmouth-gulf/",
+      "bytes": 125968
+    },
+    {
+      "page": "https://yellowdogflyfishing.com/destinations/ningaloo-fly-fishing",
+      "status": 200,
+      "final_url": "https://www.yellowdogflyfishing.com/",
+      "bytes": 1135098
+    }
+  ]
+}

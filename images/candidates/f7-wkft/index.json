@@ -1,0 +1,90 @@
+{
+  "slug": "f7-wkft",
+  "request_hash": "b9821789712f",
+  "collected_at": "2026-12-21T22:38:56.453Z",
+  "pages_fetched": [
+    "https://visitbroome.com.au/members/west-kimberley-fishing-tours",
+    "https://www.visitbroome.com.au/tours/fishing-tours",
+    "https://www.visitbroome.com.au/see-and-do/fishing-trips",
+    "https://www.westkimberleyfishingtours.com.au/",
+    "https://westkimberleyfishingtours.com.au/",
+    "https://www.visitbroome.com.au/contact-us",
+    "https://www.visitbroome.com.au/see-and-do/pearl-tours",
+    "https://www.visitbroome.com.au/see-and-do/town-tours",
+    "https://www.visitbroome.com.au/see-and-do/gibb-river-road-guided-tours",
+    "https://www.visitbroome.com.au/tours",
+    "https://www.visitbroome.com.au/tours/cultural-tours",
+    "https://www.visitbroome.com.au/tours/camel-rides"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visitbroome.com.au/members/west-kimberley-fishing-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/tours/fishing-tours",
+      "bytes": 88597
+    },
+    {
+      "page": "https://www.visitbroome.com.au/tours/fishing-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/tours/fishing-tours",
+      "bytes": 88597
+    },
+    {
+      "page": "https://www.visitbroome.com.au/see-and-do/fishing-trips",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/see-and-do/fishing-trips",
+      "bytes": 113509
+    },
+    {
+      "page": "https://www.westkimberleyfishingtours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://westkimberleyfishingtours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitbroome.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/contact-us",
+      "bytes": 65004
+    },
+    {
+      "page": "https://www.visitbroome.com.au/see-and-do/pearl-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/see-and-do/pearl-tours",
+      "bytes": 109871
+    },
+    {
+      "page": "https://www.visitbroome.com.au/see-and-do/town-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/see-and-do/town-tours",
+      "bytes": 189115
+    },
+    {
+      "page": "https://www.visitbroome.com.au/see-and-do/gibb-river-road-guided-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/see-and-do/gibb-river-road-guided-tours",
+      "bytes": 83787
+    },
+    {
+      "page": "https://www.visitbroome.com.au/tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/tours",
+      "bytes": 69574
+    },
+    {
+      "page": "https://www.visitbroome.com.au/tours/cultural-tours",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/tours/cultural-tours",
+      "bytes": 141082
+    },
+    {
+      "page": "https://www.visitbroome.com.au/tours/camel-rides",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/tours/camel-rides",
+      "bytes": 61004
+    }
+  ]
+}
