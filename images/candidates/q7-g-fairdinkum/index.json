@@ -1,0 +1,52 @@
+{
+  "slug": "q7-g-fairdinkum",
+  "request_hash": "675149b8a0b2",
+  "collected_at": "2026-12-21T22:30:01.271Z",
+  "pages_fetched": [
+    "https://www.fairdinkumfishing.com.au/services/the-punt",
+    "https://www.fairdinkumfishing.com.au/services/lil-punt",
+    "https://www.fairdinkumfishing.com.au/terms-conditions",
+    "https://www.fairdinkumfishing.com.au/contact-us",
+    "https://www.fairdinkumfishing.com.au/about",
+    "https://www.fairdinkumfishing.com.au/services"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services/the-punt",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services/the-punt",
+      "bytes": 12065
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services/lil-punt",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services/lil-punt",
+      "bytes": 12065
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/terms-conditions",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/terms-conditions",
+      "bytes": 12046
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/contact-us",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/contact-us",
+      "bytes": 12040
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/about",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/about",
+      "bytes": 11975
+    },
+    {
+      "page": "https://www.fairdinkumfishing.com.au/services",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/services",
+      "bytes": 12067
+    }
+  ]
+}

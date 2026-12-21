@@ -1,0 +1,20 @@
+{
+  "slug": "q7-g-emc",
+  "request_hash": "c5bb077b2cd5",
+  "collected_at": "2026-12-21T22:31:03.389Z",
+  "pages_fetched": [
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+    "https://www2.gbrmpa.gov.au/node/289"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/node/289",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

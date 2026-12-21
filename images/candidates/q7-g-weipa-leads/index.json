@@ -1,0 +1,36 @@
+{
+  "slug": "q7-g-weipa-leads",
+  "request_hash": "89f49d8e1730",
+  "collected_at": "2026-12-21T22:30:13.387Z",
+  "pages_fetched": [
+    "https://www.eclipsefnq.com.au/",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+    "https://www.weipatownauthority.com.au/",
+    "https://nccharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.eclipsefnq.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-65e5328f9bc070dd538408e8-far-north-sports-fishingnomad",
+      "bytes": 17744
+    },
+    {
+      "page": "https://www.weipatownauthority.com.au/",
+      "status": 403,
+      "final_url": "https://www.weipatownauthority.com.au/",
+      "bytes": 387
+    },
+    {
+      "page": "https://nccharters.com.au/",
+      "status": 202,
+      "final_url": "https://nccharters.com.au/",
+      "bytes": 167
+    }
+  ]
+}
