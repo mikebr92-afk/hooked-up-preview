@@ -1,0 +1,66 @@
+{
+  "slug": "v9-gov",
+  "request_hash": "1af1426af6a5",
+  "collected_at": "2026-12-21T22:24:13.139Z",
+  "pages_fetched": [
+    "https://water.vic.gov.au/waterways/blue-green-algae",
+    "https://health.vic.gov.au/water/gippsland-lakes-seafood",
+    "https://www.parks.vic.gov.au/places-to-see/parks/portsea-pier",
+    "https://www.parks.vic.gov.au/mariners-notices/2026/08/14/06/43/No-386T--2026",
+    "https://www.parks.vic.gov.au/news/2026/05/25/03/49/portsea-pier-maintenance-works-june-2026",
+    "https://betterboating.vic.gov.au/",
+    "https://www.parks.vic.gov.au/places-to-see/sites/sorrento-pier",
+    "https://www.parks.vic.gov.au/places-to-see/sites/rhyll-jetty"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://water.vic.gov.au/waterways/blue-green-algae",
+      "status": 403,
+      "final_url": "https://water.vic.gov.au/waterways/blue-green-algae",
+      "bytes": 5553
+    },
+    {
+      "page": "https://health.vic.gov.au/water/gippsland-lakes-seafood",
+      "status": 200,
+      "final_url": "https://www.health.vic.gov.au/water/gippsland-lakes-seafood",
+      "bytes": 443809
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/parks/portsea-pier",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/parks/portsea-pier",
+      "bytes": 62624
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/mariners-notices/2026/08/14/06/43/No-386T--2026",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/mariners-notices/2026/08/14/06/43/No-386T--2026",
+      "bytes": 20639
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/news/2026/05/25/03/49/portsea-pier-maintenance-works-june-2026",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/news/2026/05/25/03/49/portsea-pier-maintenance-works-june-2026",
+      "bytes": 60609
+    },
+    {
+      "page": "https://betterboating.vic.gov.au/",
+      "status": 200,
+      "final_url": "https://betterboating.vic.gov.au/",
+      "bytes": 121700
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/sites/sorrento-pier",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/sites/sorrento-pier",
+      "bytes": 74554
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/sites/rhyll-jetty",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/sites/rhyll-jetty",
+      "bytes": 72200
+    }
+  ]
+}

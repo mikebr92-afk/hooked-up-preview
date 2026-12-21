@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:22:11.114Z",
+  "finished_at": "2026-12-21T22:24:14.471Z",
   "summary": [
     {
       "slug": "v7-nh",
@@ -87,73 +87,69 @@
     },
     {
       "slug": "v8-shark",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "v8-kraken",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "v8-free",
-      "candidates": 0,
-      "pages": 5
+      "skipped": true
     },
     {
       "slug": "v8-bagout",
+      "skipped": true
+    },
+    {
+      "slug": "v8-gv",
+      "skipped": true
+    },
+    {
+      "slug": "v8-bob",
+      "skipped": true
+    },
+    {
+      "slug": "v8-fin",
+      "skipped": true
+    },
+    {
+      "slug": "v8-hooked",
+      "skipped": true
+    },
+    {
+      "slug": "v8-vrf",
+      "skipped": true
+    },
+    {
+      "slug": "v8-local",
+      "skipped": true
+    },
+    {
+      "slug": "v8-lms",
+      "skipped": true
+    },
+    {
+      "slug": "v8-gone",
+      "skipped": true
+    },
+    {
+      "slug": "v8-sorr",
+      "skipped": true
+    },
+    {
+      "slug": "v8-unreel",
+      "skipped": true
+    },
+    {
+      "slug": "v9-gov",
       "candidates": 0,
       "pages": 8
     },
     {
-      "slug": "v8-gv",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "v8-bob",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "v8-fin",
-      "candidates": 0,
-      "pages": 5
-    },
-    {
-      "slug": "v8-hooked",
+      "slug": "v9-nh",
       "candidates": 0,
       "pages": 4
-    },
-    {
-      "slug": "v8-vrf",
-      "candidates": 0,
-      "pages": 12
-    },
-    {
-      "slug": "v8-local",
-      "candidates": 0,
-      "pages": 7
-    },
-    {
-      "slug": "v8-lms",
-      "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "v8-gone",
-      "candidates": 0,
-      "pages": 2
-    },
-    {
-      "slug": "v8-sorr",
-      "candidates": 0,
-      "pages": 1
-    },
-    {
-      "slug": "v8-unreel",
-      "candidates": 0,
-      "pages": 2
     }
   ]
 }
