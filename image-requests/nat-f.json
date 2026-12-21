@@ -1,0 +1,22 @@
+{
+ "requests": [
+  {
+   "slug": "nat-f",
+   "pages": [
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-fish-poisoning",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/poisoning/ciguatera-poisoning",
+    "https://www.qld.gov.au/health/condition/accidents-injuries-and-poisonings/ciguatera-fish-poisoning",
+    "https://www.betterhealth.vic.gov.au/health/healthyliving/ciguatera-fish-poisoning",
+    "https://www.healthdirect.gov.au/ciguatera-fish-poisoning",
+    "https://www.health.qld.gov.au/news-events/news/ciguatera-fish-poisoning-symptoms-treatment",
+    "https://www.ifs.tas.gov.au/news",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
