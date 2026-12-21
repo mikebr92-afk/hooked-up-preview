@@ -1,0 +1,92 @@
+{
+  "slug": "f7-disc-b",
+  "request_hash": "15f24da1f6a0",
+  "collected_at": "2026-12-21T22:18:44.246Z",
+  "pages_fetched": [
+    "https://www.pelicancharters.com.au/",
+    "https://www.bluejuicecharters.com.au/",
+    "https://fremantleboatcharters.com.au/",
+    "https://www.evolutionfishingcharters.com.au/",
+    "https://www.bluelightningcharters.com.au/",
+    "https://www.legendcharters.com.au/",
+    "https://www.abrolhosadventures.com.au/",
+    "https://www.mackerelislands.com.au/fishing/",
+    "https://www.pelicancharters.com.au/swan-river-cruise-boat-hire-perth/",
+    "https://www.pelicancharters.com.au/carnac-island-charters/",
+    "https://www.pelicancharters.com.au/boat-hire-perth-to-rottnest-island-wa/",
+    "https://www.pelicancharters.com.au/perth-birthday-boat-hire/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.pelicancharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/",
+      "bytes": 1239094
+    },
+    {
+      "page": "https://www.bluejuicecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.bluejuicecharters.com.au/",
+      "bytes": 27681
+    },
+    {
+      "page": "https://fremantleboatcharters.com.au/",
+      "status": 200,
+      "final_url": "https://fremantleboatcharters.com.au/",
+      "bytes": 92807
+    },
+    {
+      "page": "https://www.evolutionfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://evolutionfishingcharters.com.au/",
+      "bytes": 144070
+    },
+    {
+      "page": "https://www.bluelightningcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.bluelightningfishingcharters.com.au/",
+      "bytes": 225355
+    },
+    {
+      "page": "https://www.legendcharters.com.au/",
+      "status": 500,
+      "final_url": "https://www.legendcharters.com.au/",
+      "bytes": 2805
+    },
+    {
+      "page": "https://www.abrolhosadventures.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.mackerelislands.com.au/fishing/",
+      "status": 200,
+      "final_url": "https://mackerelislands.com.au/fishing/",
+      "bytes": 3792
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/swan-river-cruise-boat-hire-perth/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/swan-river-cruise-boat-hire-perth/",
+      "bytes": 1221166
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/carnac-island-charters/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/carnac-island-charters/",
+      "bytes": 1206200
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/boat-hire-perth-to-rottnest-island-wa/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/boat-hire-perth-to-rottnest-island-wa/",
+      "bytes": 1222670
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/perth-birthday-boat-hire/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/perth-birthday-boat-hire/",
+      "bytes": 1047504
+    }
+  ]
+}

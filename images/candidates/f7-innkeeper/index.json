@@ -1,0 +1,94 @@
+{
+  "slug": "f7-innkeeper",
+  "request_hash": "23625e9aed60",
+  "collected_at": "2026-12-21T22:19:46.385Z",
+  "pages_fetched": [
+    "https://innkeepersportfishing.com/packages/billfishing/",
+    "https://innkeepersportfishing.com/packages/reef-fishing/",
+    "https://innkeepersportfishing.com/packages/live-aboards/",
+    "https://innkeepersportfishing.com/packages/exmouth-gulf-sailfish-adventure/",
+    "https://innkeepersportfishing.com/terms/",
+    "https://innkeepersportfishing.com/contact/",
+    "https://innkeepersportfishing.com/the-skipper/",
+    "https://innkeepersportfishing.com/",
+    "https://innkeepersportfishing.com/about/",
+    "https://innkeepersportfishing.com/packages/",
+    "https://innkeepersportfishing.com/the-boat/",
+    "https://innkeepersportfishing.com/gallery/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://innkeepersportfishing.com/packages/billfishing/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/packages/billfishing/",
+      "bytes": 74925
+    },
+    {
+      "page": "https://innkeepersportfishing.com/packages/reef-fishing/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/packages/reef-fishing/",
+      "bytes": 77637
+    },
+    {
+      "page": "https://innkeepersportfishing.com/packages/live-aboards/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/packages/live-aboards/",
+      "bytes": 78933
+    },
+    {
+      "page": "https://innkeepersportfishing.com/packages/exmouth-gulf-sailfish-adventure/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/packages/exmouth-gulf-sailfish-adventure/",
+      "bytes": 74449
+    },
+    {
+      "page": "https://innkeepersportfishing.com/terms/",
+      "status": 404,
+      "final_url": "https://innkeepersportfishing.com/terms/",
+      "bytes": 61384
+    },
+    {
+      "page": "https://innkeepersportfishing.com/contact/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/contact/",
+      "bytes": 73178
+    },
+    {
+      "page": "https://innkeepersportfishing.com/the-skipper/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/the-skipper/",
+      "bytes": 81076
+    },
+    {
+      "page": "https://innkeepersportfishing.com/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/",
+      "bytes": 92255
+    },
+    {
+      "page": "https://innkeepersportfishing.com/about/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/about/",
+      "bytes": 84059
+    },
+    {
+      "page": "https://innkeepersportfishing.com/packages/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/packages/",
+      "bytes": 83798
+    },
+    {
+      "page": "https://innkeepersportfishing.com/the-boat/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/the-boat/",
+      "bytes": 89198
+    },
+    {
+      "page": "https://innkeepersportfishing.com/gallery/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/gallery/",
+      "bytes": 136486
+    }
+  ]
+}

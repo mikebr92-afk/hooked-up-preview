@@ -1,0 +1,64 @@
+{
+  "slug": "f7-disc-a",
+  "request_hash": "b7b80b923bb8",
+  "collected_at": "2026-12-21T22:17:54.489Z",
+  "pages_fetched": [
+    "https://www.karrathavisitorcentre.com.au/",
+    "https://www.karrathaiscalling.com.au/things-to-do/fishing",
+    "https://www.australiasgoldenoutback.com/things-to-do/fishing",
+    "https://www.margaretriver.com/things-to-do/fishing/",
+    "https://www.amazingalbany.com.au/things-to-do/fishing/",
+    "https://www.sharkbayvisit.com.au/things-to-do/fishing",
+    "https://www.visitesperance.com/things-to-do/fishing",
+    "https://www.visitmandurah.com/things-to-do/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.karrathavisitorcentre.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.karrathaiscalling.com.au/things-to-do/fishing",
+      "status": 200,
+      "final_url": "https://www.karrathaiscalling.com.au/activities/fishing-charters/",
+      "bytes": 69248
+    },
+    {
+      "page": "https://www.australiasgoldenoutback.com/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://www.australiasgoldenoutback.com/things-to-do/fishing",
+      "bytes": 129440
+    },
+    {
+      "page": "https://www.margaretriver.com/things-to-do/fishing/",
+      "status": 403,
+      "final_url": "https://www.margaretriver.com/things-to-do/fishing/",
+      "bytes": 5516
+    },
+    {
+      "page": "https://www.amazingalbany.com.au/things-to-do/fishing/",
+      "status": 404,
+      "final_url": "https://www.amazingalbany.com.au/things-to-do/fishing/",
+      "bytes": 1245
+    },
+    {
+      "page": "https://www.sharkbayvisit.com.au/things-to-do/fishing",
+      "status": 200,
+      "final_url": "https://images.impartmedia.com/sharkbayvisit.com.au/banners/fishing.jpg",
+      "bytes": 362286
+    },
+    {
+      "page": "https://www.visitesperance.com/things-to-do/fishing",
+      "status": 200,
+      "final_url": "https://www.visitesperance.com/things-to-do/fishing",
+      "bytes": 415495
+    },
+    {
+      "page": "https://www.visitmandurah.com/things-to-do/fishing",
+      "status": 404,
+      "final_url": "https://visitmandurah.com/things-to-do/fishing/",
+      "bytes": 105635
+    }
+  ]
+}

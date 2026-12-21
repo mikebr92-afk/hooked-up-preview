@@ -1,0 +1,87 @@
+{
+  "slug": "f7-apache",
+  "request_hash": "7151bbb229c8",
+  "collected_at": "2026-12-21T22:19:50.519Z",
+  "pages_fetched": [
+    "https://www.apachecharters.com.au/abrolhos-fishing-charters",
+    "https://www.apachecharters.com.au/shark-bay-fishing-charters",
+    "https://www.apachecharters.com.au/montebello-islands-fishing-charters",
+    "https://www.apachecharters.com.au/fremantle-deep-sea-fishing-and-rock-lobster-tour",
+    "https://www.apachecharters.com.au/about",
+    "https://www.apachecharters.com.au/contact",
+    "https://www.apachecharters.com.au/cart",
+    "https://www.apachecharters.com.au/",
+    "https://www.apachecharters.com.au/rottnest-island-boat-charters",
+    "https://www.apachecharters.com.au/carnac-island-boat-charters",
+    "https://www.apachecharters.com.au/swan-river-cruises"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.apachecharters.com.au/abrolhos-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/abrolhos-fishing-charters",
+      "bytes": 441570
+    },
+    {
+      "page": "https://www.apachecharters.com.au/shark-bay-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/shark-bay-fishing-charters",
+      "bytes": 394094
+    },
+    {
+      "page": "https://www.apachecharters.com.au/montebello-islands-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/montebello-islands-fishing-charters",
+      "bytes": 439626
+    },
+    {
+      "page": "https://www.apachecharters.com.au/fremantle-deep-sea-fishing-and-rock-lobster-tour",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/fremantle-deep-sea-fishing-and-rock-lobster-tour",
+      "bytes": 408303
+    },
+    {
+      "page": "https://www.apachecharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/about",
+      "bytes": 245513
+    },
+    {
+      "page": "https://www.apachecharters.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/contact",
+      "bytes": 206617
+    },
+    {
+      "page": "https://www.apachecharters.com.au/cart",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/cart",
+      "bytes": 160927
+    },
+    {
+      "page": "https://www.apachecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/",
+      "bytes": 413844
+    },
+    {
+      "page": "https://www.apachecharters.com.au/rottnest-island-boat-charters",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/rottnest-island-boat-charters",
+      "bytes": 341589
+    },
+    {
+      "page": "https://www.apachecharters.com.au/carnac-island-boat-charters",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/carnac-island-boat-charters",
+      "bytes": 431707
+    },
+    {
+      "page": "https://www.apachecharters.com.au/swan-river-cruises",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/swan-river-cruises",
+      "bytes": 456811
+    }
+  ]
+}

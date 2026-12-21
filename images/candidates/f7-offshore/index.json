@@ -1,0 +1,52 @@
+{
+  "slug": "f7-offshore",
+  "request_hash": "8c576ba7c6b0",
+  "collected_at": "2026-12-21T22:19:51.190Z",
+  "pages_fetched": [
+    "https://www.offshorecharterswa.com.au/fishing-charters",
+    "https://www.offshorecharterswa.com.au/crayfish-charters",
+    "https://www.offshorecharterswa.com.au/abrolhos-islands",
+    "https://www.offshorecharterswa.com.au/about-1",
+    "https://www.offshorecharterswa.com.au/",
+    "https://www.offshorecharterswa.com.au/gallery"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.offshorecharterswa.com.au/fishing-charters",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/fishing-charters",
+      "bytes": 853840
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/crayfish-charters",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/crayfish-charters",
+      "bytes": 606942
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/abrolhos-islands",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/abrolhos-islands",
+      "bytes": 744473
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/about-1",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/about-1",
+      "bytes": 576342
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/",
+      "bytes": 939612
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/gallery",
+      "bytes": 607211
+    }
+  ]
+}

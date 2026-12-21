@@ -1,0 +1,94 @@
+{
+  "slug": "f7-billfish",
+  "request_hash": "cd347a898d84",
+  "collected_at": "2026-12-21T22:19:25.913Z",
+  "pages_fetched": [
+    "https://broomebillfish.com.au/chartres_tours/",
+    "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-shared-charter/",
+    "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-private-charter/",
+    "https://broomebillfish.com.au/chartres_tours/reef-fishing-private-charter/",
+    "https://broomebillfish.com.au/chartres_tours/reef-fishing-shared-charter/",
+    "https://broomebillfish.com.au/chartres_tours/fly-fishing-broome/",
+    "https://broomebillfish.com.au/about/",
+    "https://broomebillfish.com.au/contact-us/",
+    "https://broomebillfish.com.au/boats",
+    "https://broomebillfish.com.au/charters_tours",
+    "https://broomebillfish.com.au/boats/billistic/",
+    "https://broomebillfish.com.au/booking-terms-conditions/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/",
+      "bytes": 362995
+    },
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-shared-charter/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-shared-charter/",
+      "bytes": 298426
+    },
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-private-charter/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/full-day-sports-fishing-private-charter/",
+      "bytes": 298545
+    },
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/reef-fishing-private-charter/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/reef-fishing-private-charter/",
+      "bytes": 295474
+    },
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/reef-fishing-shared-charter/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/reef-fishing-shared-charter/",
+      "bytes": 295144
+    },
+    {
+      "page": "https://broomebillfish.com.au/chartres_tours/fly-fishing-broome/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/fly-fishing-broome/",
+      "bytes": 296003
+    },
+    {
+      "page": "https://broomebillfish.com.au/about/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/about/",
+      "bytes": 253359
+    },
+    {
+      "page": "https://broomebillfish.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/contact-us/",
+      "bytes": 290630
+    },
+    {
+      "page": "https://broomebillfish.com.au/boats",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/boats/billistic/",
+      "bytes": 315476
+    },
+    {
+      "page": "https://broomebillfish.com.au/charters_tours",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/chartres_tours/",
+      "bytes": 362995
+    },
+    {
+      "page": "https://broomebillfish.com.au/boats/billistic/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/boats/billistic/",
+      "bytes": 315476
+    },
+    {
+      "page": "https://broomebillfish.com.au/booking-terms-conditions/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/booking-terms-conditions/",
+      "bytes": 250831
+    }
+  ]
+}

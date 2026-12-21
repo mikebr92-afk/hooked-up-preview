@@ -1,0 +1,73 @@
+{
+  "slug": "f7-akame",
+  "request_hash": "23789c8ac624",
+  "collected_at": "2026-12-21T22:18:58.478Z",
+  "pages_fetched": [
+    "https://akamesportfishing.com.au/",
+    "https://akamesportfishing.com.au/vessels/",
+    "https://akamesportfishing.com.au/creekfishing-livescope/",
+    "https://akamesportfishing.com.au/game-fishing/",
+    "https://akamesportfishing.com.au/remote-charters/",
+    "https://akamesportfishing.com.au/contact/",
+    "https://akamesportfishing.com.au/about/",
+    "https://akamesportfishing.com.au/fly-fishing/",
+    "https://akamesportfishing.com.au/topwater-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://akamesportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/",
+      "bytes": 131269
+    },
+    {
+      "page": "https://akamesportfishing.com.au/vessels/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/vessels/",
+      "bytes": 118179
+    },
+    {
+      "page": "https://akamesportfishing.com.au/creekfishing-livescope/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/creekfishing-livescope/",
+      "bytes": 89766
+    },
+    {
+      "page": "https://akamesportfishing.com.au/game-fishing/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/game-fishing/",
+      "bytes": 88678
+    },
+    {
+      "page": "https://akamesportfishing.com.au/remote-charters/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/remote-charters/",
+      "bytes": 89688
+    },
+    {
+      "page": "https://akamesportfishing.com.au/contact/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/contact/",
+      "bytes": 92580
+    },
+    {
+      "page": "https://akamesportfishing.com.au/about/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/about/",
+      "bytes": 119112
+    },
+    {
+      "page": "https://akamesportfishing.com.au/fly-fishing/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/fly-fishing/",
+      "bytes": 90095
+    },
+    {
+      "page": "https://akamesportfishing.com.au/topwater-fishing/",
+      "status": 200,
+      "final_url": "https://akamesportfishing.com.au/topwater-fishing/",
+      "bytes": 88186
+    }
+  ]
+}

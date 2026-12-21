@@ -1,0 +1,94 @@
+{
+  "slug": "f7-gametime",
+  "request_hash": "e5ed859b0ab9",
+  "collected_at": "2026-12-21T22:20:05.441Z",
+  "pages_fetched": [
+    "https://www.gametimecharters.com.au/private-game-fishing-charters",
+    "https://www.gametimecharters.com.au/booking-page",
+    "https://www.gametimecharters.com.au/departing-from-jurien-bay",
+    "https://www.gametimecharters.com.au/departing-from-hillarys-boat-harbour-perth",
+    "https://www.gametimecharters.com.au/rottnest-island-private-charters",
+    "https://www.gametimecharters.com.au/",
+    "https://www.gametimecharters.com.au/our-story",
+    "https://www.gametimecharters.com.au/gallery",
+    "https://www.gametimecharters.com.au/apparel",
+    "https://www.gametimecharters.com.au/enquiries-contact",
+    "https://www.gametimecharters.com.au/game-fishing-gallery",
+    "https://www.gametimecharters.com.au/rottnest-gallery"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gametimecharters.com.au/private-game-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/private-game-fishing-charters",
+      "bytes": 76054
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/booking-page",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/booking-page",
+      "bytes": 50605
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/departing-from-jurien-bay",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/departing-from-jurien-bay",
+      "bytes": 62584
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/departing-from-hillarys-boat-harbour-perth",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/departing-from-hillarys-boat-harbour-perth",
+      "bytes": 64032
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/rottnest-island-private-charters",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/rottnest-island-private-charters",
+      "bytes": 111408
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/",
+      "bytes": 76414
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/our-story",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/our-story",
+      "bytes": 69234
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/gallery",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/gallery",
+      "bytes": 57561
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/apparel",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/apparel",
+      "bytes": 68185
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/enquiries-contact",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/enquiries-contact",
+      "bytes": 61182
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/game-fishing-gallery",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/game-fishing-gallery",
+      "bytes": 80310
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/rottnest-gallery",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/rottnest-gallery",
+      "bytes": 61241
+    }
+  ]
+}

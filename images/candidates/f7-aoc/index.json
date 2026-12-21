@@ -1,0 +1,66 @@
+{
+  "slug": "f7-aoc",
+  "request_hash": "60a8f4a21ace",
+  "collected_at": "2026-12-21T22:18:55.771Z",
+  "pages_fetched": [
+    "https://www.absoluteoceancharters.com.au/broome-fishing-charters/",
+    "https://www.absoluteoceancharters.com.au/creek-and-estuary-fishing-charters/",
+    "https://www.absoluteoceancharters.com.au/faqs/",
+    "https://www.absoluteoceancharters.com.au/terms-and-conditions/",
+    "https://www.absoluteoceancharters.com.au/rowley-shoals/",
+    "https://www.absoluteoceancharters.com.au/overnight-fishing-charters/",
+    "https://www.absoluteoceancharters.com.au/our-boats/",
+    "https://www.absoluteoceancharters.com.au/about/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.absoluteoceancharters.com.au/broome-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/broome-fishing-charters/",
+      "bytes": 178760
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/creek-and-estuary-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/creek-and-estuary-fishing-charters/",
+      "bytes": 188239
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/faqs/",
+      "bytes": 147338
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/terms-and-conditions/",
+      "bytes": 94209
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/rowley-shoals/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/rowley-shoals/",
+      "bytes": 180932
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/overnight-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/overnight-fishing-charters/",
+      "bytes": 196959
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/our-boats/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/our-boats/",
+      "bytes": 101083
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/about/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/about/",
+      "bytes": 108126
+    }
+  ]
+}

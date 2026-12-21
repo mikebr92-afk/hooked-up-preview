@@ -1,0 +1,73 @@
+{
+  "slug": "f7-atgni",
+  "request_hash": "0d3cd0875451",
+  "collected_at": "2026-12-21T22:19:34.676Z",
+  "pages_fetched": [
+    "https://allthegearnoideasportfishing.com/our-charters/",
+    "https://allthegearnoideasportfishing.com/faq/",
+    "https://allthegearnoideasportfishing.com/book-now/",
+    "https://allthegearnoideasportfishing.com/terms-condition/",
+    "https://allthegearnoideasportfishing.com/",
+    "https://allthegearnoideasportfishing.com/about/",
+    "https://allthegearnoideasportfishing.com/vessel-3/",
+    "https://allthegearnoideasportfishing.com/contact-us/",
+    "https://allthegearnoideasportfishing.com/accessibility-statement/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://allthegearnoideasportfishing.com/our-charters/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/our-charters/",
+      "bytes": 302610
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/faq/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/faq/",
+      "bytes": 409503
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/book-now/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/book-now/",
+      "bytes": 202504
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/terms-condition/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/terms-condition/",
+      "bytes": 263914
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/",
+      "bytes": 675970
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/about/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/about/",
+      "bytes": 372978
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/vessel-3/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/vessel-3/",
+      "bytes": 377881
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/contact-us/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/contact-us/",
+      "bytes": 349940
+    },
+    {
+      "page": "https://allthegearnoideasportfishing.com/accessibility-statement/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/accessibility-statement/",
+      "bytes": 187426
+    }
+  ]
+}
