@@ -1,0 +1,85 @@
+{
+  "slug": "nat-d",
+  "request_hash": "d7b7912a0121",
+  "collected_at": "2026-12-21T22:25:47.410Z",
+  "pages_fetched": [
+    "https://tunachampions.com.au/about-tuna/bluefin",
+    "https://tunachampions.com.au/caring-for-your-catch",
+    "https://tunachampions.com.au/ambassador-type/golden-tuna-charter",
+    "https://tunachampions.com.au/about-tuna/longtail",
+    "https://www.amsa.gov.au/safety-navigation/safety-equipment/lifejackets",
+    "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejackets-domestic-commercial-vessels",
+    "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejacket-requirements-domestic-commercial-vessels",
+    "https://www.msq.qld.gov.au/safety/life-jackets",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/lifejackets",
+    "https://rules.fish.wa.gov.au/",
+    "https://www.gbrmpa.gov.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tunachampions.com.au/about-tuna/bluefin",
+      "status": 200,
+      "final_url": "https://tunachampions.com.au/about-tuna/bluefin",
+      "bytes": 93131
+    },
+    {
+      "page": "https://tunachampions.com.au/caring-for-your-catch",
+      "status": 200,
+      "final_url": "https://tunachampions.com.au/caring-for-your-catch",
+      "bytes": 40166
+    },
+    {
+      "page": "https://tunachampions.com.au/ambassador-type/golden-tuna-charter",
+      "status": 200,
+      "final_url": "https://tunachampions.com.au/ambassador-type/golden-tuna-charter",
+      "bytes": 39145
+    },
+    {
+      "page": "https://tunachampions.com.au/about-tuna/longtail",
+      "status": 200,
+      "final_url": "https://tunachampions.com.au/about-tuna/longtail",
+      "bytes": 93549
+    },
+    {
+      "page": "https://www.amsa.gov.au/safety-navigation/safety-equipment/lifejackets",
+      "status": 404,
+      "final_url": "https://www.amsa.gov.au/safety-navigation/safety-equipment/lifejackets",
+      "bytes": 173062
+    },
+    {
+      "page": "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejackets-domestic-commercial-vessels",
+      "status": 404,
+      "final_url": "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejackets-domestic-commercial-vessels",
+      "bytes": 173101
+    },
+    {
+      "page": "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejacket-requirements-domestic-commercial-vessels",
+      "status": 404,
+      "final_url": "https://www.amsa.gov.au/vessels-operators/domestic-commercial-vessels/lifejacket-requirements-domestic-commercial-vessels",
+      "bytes": 173113
+    },
+    {
+      "page": "https://www.msq.qld.gov.au/safety/life-jackets",
+      "status": 403,
+      "final_url": "https://www.msq.qld.gov.au/safety/life-jackets",
+      "bytes": 5519
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/lifejackets",
+      "status": 404,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/lifejackets",
+      "bytes": 123994
+    },
+    {
+      "page": "https://rules.fish.wa.gov.au/",
+      "status": 200,
+      "final_url": "https://rules.fish.wa.gov.au/",
+      "bytes": 22395
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

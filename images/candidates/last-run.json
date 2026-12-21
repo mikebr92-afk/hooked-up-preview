@@ -1,55 +1,60 @@
 {
-  "finished_at": "2026-12-21T22:23:31.297Z",
+  "finished_at": "2026-12-21T22:27:07.029Z",
   "summary": [
     {
-      "slug": "nat-fed-gen-a",
+      "slug": "nat-c",
       "candidates": 0,
-      "pages": 7
+      "pages": 11
+    },
+    {
+      "slug": "nat-d",
+      "candidates": 0,
+      "pages": 11
+    },
+    {
+      "slug": "nat-e",
+      "candidates": 0,
+      "pages": 11
+    },
+    {
+      "slug": "nat-fed-gen-a",
+      "skipped": true
     },
     {
       "slug": "nat-fed-gen-b",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "nat-nsw-a",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "nat-nsw-b",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "nat-nt-wa-a",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "nat-nt-wa-b",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "nat-qld-a",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "nat-qld-b",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     },
     {
       "slug": "nat-vic-tas-a",
-      "candidates": 0,
-      "pages": 7
+      "skipped": true
     },
     {
       "slug": "nat-vic-tas-b",
-      "candidates": 0,
-      "pages": 6
+      "skipped": true
     }
   ]
 }

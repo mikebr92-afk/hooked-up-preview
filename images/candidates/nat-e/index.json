@@ -1,0 +1,79 @@
+{
+  "slug": "nat-e",
+  "request_hash": "ff72ee1d7e43",
+  "collected_at": "2026-12-21T22:27:07.028Z",
+  "pages_fetched": [
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www2.gbrmpa.gov.au/access/zoning",
+    "https://www.foodstandards.gov.au/consumer/chemicals/ciguatera",
+    "https://www.foodstandards.gov.au/publications/Pages/Ciguatera.aspx",
+    "https://www.sa.gov.au/topics/boating-and-marine",
+    "https://topwatersportfishing.com.au/",
+    "https://saltwaterplayground.com.au/",
+    "https://www.saltwaterplaygroundco.com.au/",
+    "https://parks.dbca.wa.gov.au/",
+    "https://www.queensland.com/au/en/things-to-do/adventure/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www2.gbrmpa.gov.au/access/zoning",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.foodstandards.gov.au/consumer/chemicals/ciguatera",
+      "status": 404,
+      "final_url": "https://www.foodstandards.gov.au/consumer/chemicals/ciguatera",
+      "bytes": 142828
+    },
+    {
+      "page": "https://www.foodstandards.gov.au/publications/Pages/Ciguatera.aspx",
+      "status": 404,
+      "final_url": "https://www.foodstandards.gov.au/publications/Pages/Ciguatera.aspx",
+      "bytes": 142713
+    },
+    {
+      "page": "https://www.sa.gov.au/topics/boating-and-marine",
+      "status": 200,
+      "final_url": "https://www.sa.gov.au/topics/boating-and-marine",
+      "bytes": 34672
+    },
+    {
+      "page": "https://topwatersportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/",
+      "bytes": 946708
+    },
+    {
+      "page": "https://saltwaterplayground.com.au/",
+      "status": 200,
+      "final_url": "https://www.saltwaterplayground.com.au/",
+      "bytes": 594468
+    },
+    {
+      "page": "https://www.saltwaterplaygroundco.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://parks.dbca.wa.gov.au/",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/",
+      "bytes": 558
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/adventure/fishing",
+      "status": 404,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/adventure/fishing",
+      "bytes": 13733
+    }
+  ]
+}

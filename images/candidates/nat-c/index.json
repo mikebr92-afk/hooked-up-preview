@@ -1,0 +1,87 @@
+{
+  "slug": "nat-c",
+  "request_hash": "a5de1cb56db2",
+  "collected_at": "2026-12-21T22:25:13.412Z",
+  "pages_fetched": [
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closures",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/responsible-fishing",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/tinaroo-falls",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations",
+    "https://www.safefood.qld.gov.au/newsroom/avoid-getting-sick-with-ciguatera-fish-poisoning/",
+    "https://www.health.nsw.gov.au/environment/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+    "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+    "https://www.qld.gov.au/health/condition/child-health/poisons/ciguatera-fish-poisoning",
+    "https://conditions.health.qld.gov.au/HealthCondition/condition/14/33/20/ciguatera-fish-poisoning",
+    "https://conditions.health.qld.gov.au/HealthCondition/condition/14/217/20/ciguatera-poisoning"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closures",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/closures",
+      "bytes": 188895
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh",
+      "bytes": 212122
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/responsible-fishing",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/responsible-fishing",
+      "bytes": 200200
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/tinaroo-falls",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/tinaroo-falls",
+      "bytes": 203040
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations",
+      "bytes": 206647
+    },
+    {
+      "page": "https://www.safefood.qld.gov.au/newsroom/avoid-getting-sick-with-ciguatera-fish-poisoning/",
+      "status": 404,
+      "final_url": "https://www.safefood.qld.gov.au/newsroom/avoid-getting-sick-with-ciguatera-fish-poisoning/",
+      "bytes": 47246
+    },
+    {
+      "page": "https://www.health.nsw.gov.au/environment/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+      "status": 404,
+      "final_url": "https://www.health.nsw.gov.au/environment/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+      "bytes": 725
+    },
+    {
+      "page": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+      "status": 404,
+      "final_url": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/ciguatera-fish-poisoning.aspx",
+      "bytes": 724
+    },
+    {
+      "page": "https://www.qld.gov.au/health/condition/child-health/poisons/ciguatera-fish-poisoning",
+      "status": 404,
+      "final_url": "https://www.qld.gov.au/health/condition/child-health/poisons/ciguatera-fish-poisoning",
+      "bytes": 178939
+    },
+    {
+      "page": "https://conditions.health.qld.gov.au/HealthCondition/condition/14/33/20/ciguatera-fish-poisoning",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/health/condition",
+      "bytes": 184684
+    },
+    {
+      "page": "https://conditions.health.qld.gov.au/HealthCondition/condition/14/217/20/ciguatera-poisoning",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/health/condition",
+      "bytes": 184684
+    }
+  ]
+}
