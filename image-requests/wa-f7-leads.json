@@ -1,0 +1,107 @@
+{
+ "requests": [
+  {
+   "slug": "f7-sharkbay-a",
+   "pages": [
+    "https://sharkbayvisit.com.au/fishing",
+    "https://www.sharkbayvisit.com.au/shark-bay-charters",
+    "https://www.sharkbayvisit.com.au/mac-attack-fishing-charters",
+    "https://waholidayguide.com.au/mac-attack-fishing-charters-shark-bay",
+    "https://www.waholidayguide.com.au/shark-bay-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-macattack",
+   "pages": [
+    "https://www.mac-attack.com.au/",
+    "https://www.macattackfishingcharters.com.au/",
+    "https://macattackfishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-sharkbaycharters",
+   "pages": [
+    "https://www.sharkbaycharters.com.au/",
+    "https://sharkbaycharters.com/",
+    "https://www.unrealfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-southwest",
+   "pages": [
+    "https://www.margaretriver.com/?p=1899469",
+    "https://www.margaretriver.com/members/all-sea-charters-whale-watching-deep-sea-fishing/",
+    "https://www.margaretriver.com/?p=1849732",
+    "https://www.epicmarinecharters.com.au/",
+    "https://epicmarinecharters.com.au/",
+    "https://www.allseacharters.com.au/",
+    "https://watravel.com.au/south-west/activities/fishing-charters/",
+    "https://watravel.com.au/albany/albany-fishing-charters/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-esperance",
+   "pages": [
+    "https://www.visitesperance.com/tours/black-jack-charters",
+    "https://visitesperance.com/esperance-diving-and-fishing",
+    "https://www.esperancedivingandfishing.com.au/",
+    "https://app.advcollective.com/local-experts/ultimate-full-day-offshore-fishing-in-esperance-aboard-jaws"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-rules",
+   "pages": [
+    "https://yoursay.dpird.wa.gov.au/statewide-charter-review",
+    "https://www.dpird.wa.gov.au/siteassets/documents/fisheries/commercial/guides-and-infographics/operational-guidelines-for-wccds-tag-system.pdf",
+    "https://fish.wa.gov.au/About-Us/Media-releases/Pages/Demersal-'catch-to-cook'-option-for-charter-operators.aspx"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-coralbay",
+   "pages": [
+    "https://www.australiascoralcoast.com/products/mahi-mahi-fishing-charters",
+    "https://www.mahimahifishingcharters.com.au/",
+    "https://mahimahicoralbay.rezdy.com/",
+    "https://coralbaytours.rezdy.com/164177/full-day-light-game-and-bottom-fishing-st",
+    "https://www.seaforcecharters.com.au/",
+    "https://www.waholidayguide.com.au/seaforce-charters",
+    "https://www.coralbaytours.com.au/",
+    "https://www.coralbaywa.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-epic-tour",
+   "pages": [
+    "https://www.westernaustralia.com/en/tour/epic-marine-charters/659cb5e0b95a790739762d54",
+    "https://waholidayguide.com.au/epic-marine-charters",
+    "https://australiassouthwest.com/listings/all-sea-charters/",
+    "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/fishing",
+    "https://www.australiascoralcoast.com/fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
