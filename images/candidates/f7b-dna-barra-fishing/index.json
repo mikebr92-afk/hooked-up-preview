@@ -1,0 +1,40 @@
+{
+  "slug": "f7b-dna-barra-fishing",
+  "request_hash": "f0b9be94bfaf",
+  "collected_at": "2026-12-21T22:33:04.955Z",
+  "pages_fetched": [
+    "https://dnabarrafishing.com.au/",
+    "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+    "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+    "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+    "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+    "https://dnabarrafishing.com.au/booking-conditions/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://dnabarrafishing.com.au/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/booking-conditions/",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

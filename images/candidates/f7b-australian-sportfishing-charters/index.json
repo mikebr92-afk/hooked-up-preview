@@ -1,0 +1,25 @@
+{
+  "slug": "f7b-australian-sportfishing-charters",
+  "request_hash": "1407105f9c1a",
+  "collected_at": "2026-12-21T22:33:06.768Z",
+  "pages_fetched": [
+    "https://australiansportfishingcharters.com/",
+    "https://australiansportfishingcharters.com/terms-conditions/",
+    "https://australiansportfishingcharters.com/arnhem-land-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://australiansportfishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/terms-conditions/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "error": "fetch failed"
+    }
+  ]
+}

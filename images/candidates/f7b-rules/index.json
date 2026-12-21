@@ -1,0 +1,94 @@
+{
+  "slug": "f7b-rules",
+  "request_hash": "88e3a7a3032e",
+  "collected_at": "2026-12-21T22:33:27.104Z",
+  "pages_fetched": [
+    "https://www.nlc.org.au/nlc-statement-statement-from-the-northern-land-council-on-fishing-access-in-the-finniss-river-area",
+    "https://www.nlc.org.au/fishing-aboriginal-waters/faq",
+    "https://nit.com.au/19-06-2026/24920/finnis-river-closure-line-northern-land-council-warns-illegal-fishing-will-mean-consequences",
+    "https://www.nlc.org.au/media-publications/new-arrangements-for-recreational-fishing-from-1-january-2023",
+    "https://daf.nt.gov.au/news/2025/golden-snapper-and-black-jewfish-stock-assessments-released",
+    "https://daf.nt.gov.au/news",
+    "https://nt.gov.au/marine/recreational-fishing/possession-limits-for-fish",
+    "https://milliondollarfish.com.au/competition",
+    "https://northernterritory.com/darwin-and-surrounds/events/million-dollar-fish-season-12",
+    "https://kakadu.gov.au/news/",
+    "https://kakadu.gov.au/access/",
+    "https://www.dhimurru.com.au/?p=42"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.nlc.org.au/nlc-statement-statement-from-the-northern-land-council-on-fishing-access-in-the-finniss-river-area",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/nlc-statement-statement-from-the-northern-land-council-on-fishing-access-in-the-finniss-river-area",
+      "bytes": 123562
+    },
+    {
+      "page": "https://www.nlc.org.au/fishing-aboriginal-waters/faq",
+      "status": 404,
+      "final_url": "https://www.nlc.org.au/fishing-aboriginal-waters/faq",
+      "bytes": 229288
+    },
+    {
+      "page": "https://nit.com.au/19-06-2026/24920/finnis-river-closure-line-northern-land-council-warns-illegal-fishing-will-mean-consequences",
+      "status": 403,
+      "final_url": "https://nit.com.au/19-06-2026/24920/finnis-river-closure-line-northern-land-council-warns-illegal-fishing-will-mean-consequences",
+      "bytes": 5867
+    },
+    {
+      "page": "https://www.nlc.org.au/media-publications/new-arrangements-for-recreational-fishing-from-1-january-2023",
+      "status": 404,
+      "final_url": "https://www.nlc.org.au/media-publications/new-arrangements-for-recreational-fishing-from-1-january-2023",
+      "bytes": 229288
+    },
+    {
+      "page": "https://daf.nt.gov.au/news/2025/golden-snapper-and-black-jewfish-stock-assessments-released",
+      "status": 403,
+      "final_url": "https://daf.nt.gov.au/news/2025/golden-snapper-and-black-jewfish-stock-assessments-released",
+      "bytes": 5725
+    },
+    {
+      "page": "https://daf.nt.gov.au/news",
+      "status": 403,
+      "final_url": "https://daf.nt.gov.au/news",
+      "bytes": 5439
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/possession-limits-for-fish",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/possession-limits-for-fish",
+      "bytes": 5636
+    },
+    {
+      "page": "https://milliondollarfish.com.au/competition",
+      "status": 200,
+      "final_url": "https://milliondollarfish.com.au/competition",
+      "bytes": 445444
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/events/million-dollar-fish-season-12",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/events/million-dollar-fish-season-12",
+      "bytes": 549964
+    },
+    {
+      "page": "https://kakadu.gov.au/news/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/news/",
+      "bytes": 1300629
+    },
+    {
+      "page": "https://kakadu.gov.au/access/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/news/access-and-alerts/",
+      "bytes": 874142
+    },
+    {
+      "page": "https://www.dhimurru.com.au/?p=42",
+      "status": 200,
+      "final_url": "https://www.dhimurru.com.au/fishing-permit/",
+      "bytes": 137442
+    }
+  ]
+}

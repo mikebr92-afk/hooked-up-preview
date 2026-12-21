@@ -1,0 +1,66 @@
+{
+  "slug": "f7b-barra-private-tours-darwin",
+  "request_hash": "b214446da626",
+  "collected_at": "2026-12-21T22:30:34.950Z",
+  "pages_fetched": [
+    "https://barraprivatetours.com.au/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+    "https://barraprivatetours.com.au/faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://barraprivatetours.com.au/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/",
+      "bytes": 205263
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+      "bytes": 91246
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+      "bytes": 90740
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+      "bytes": 89867
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+      "bytes": 90466
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+      "bytes": 98368
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+      "bytes": 126428
+    },
+    {
+      "page": "https://barraprivatetours.com.au/faq/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/faq/",
+      "bytes": 96089
+    }
+  ]
+}
