@@ -1,0 +1,22 @@
+{
+ "requests": [
+  {
+   "slug": "q7-legis",
+   "pages": [
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0143",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2026-0179",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2025-0170",
+    "https://www.legislation.qld.gov.au/view/whole/html/asmade/sl-2024-0189",
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0076",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge/what-are-charges",
+    "https://www.daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+    "https://daf.qld.gov.au/business-priorities/fisheries/closures/tidal/seasons",
+    "https://www2.gbrmpa.gov.au/node/289",
+    "https://burke.qld.gov.au/our-region/about-burke-shire/fishing-size-possession-limits"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
