@@ -1,0 +1,31 @@
+{
+  "slug": "f9-lhi",
+  "request_hash": "15b201880fb8",
+  "collected_at": "2026-12-21T22:26:36.292Z",
+  "pages_fetched": [
+    "https://sealordhowe.com.au/",
+    "https://visitnsw.com/destinations/lord-howe-island/fishing",
+    "https://www.lhib.nsw.gov.au/sites/default/files/2022-09/LHIMP_Guide.pdf"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://sealordhowe.com.au/",
+      "status": 200,
+      "final_url": "https://www.sealordhowe.com.au/",
+      "bytes": 513185
+    },
+    {
+      "page": "https://visitnsw.com/destinations/lord-howe-island/fishing",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/articles/must-try-experiences-on-lord-howe-island",
+      "bytes": 250210
+    },
+    {
+      "page": "https://www.lhib.nsw.gov.au/sites/default/files/2022-09/LHIMP_Guide.pdf",
+      "status": 200,
+      "final_url": "https://www.lhib.nsw.gov.au/sites/default/files/2022-09/LHIMP_Guide.pdf",
+      "bytes": 2632878
+    }
+  ]
+}

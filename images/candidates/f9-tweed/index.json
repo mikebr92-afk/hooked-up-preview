@@ -1,0 +1,41 @@
+{
+  "slug": "f9-tweed",
+  "request_hash": "0cd8853dcf29",
+  "collected_at": "2026-12-21T22:26:34.900Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/things-to-do/tours/cushy-fishing-charters-tweed-heads",
+    "https://www.visitnsw.com/things-to-do/tours/northern-rivers-sportfishing",
+    "https://www.addicttackle.com.au/pages/charter-partners",
+    "https://www.kingsclifffishingcharters.com.au/",
+    "https://kingsclifffishingcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/cushy-fishing-charters-tweed-heads",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/cushy-fishing-charters-tweed-heads",
+      "bytes": 185454
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/northern-rivers-sportfishing",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/northern-rivers-sportfishing",
+      "bytes": 185435
+    },
+    {
+      "page": "https://www.addicttackle.com.au/pages/charter-partners",
+      "status": 200,
+      "final_url": "https://www.addicttackle.com.au/pages/charter-partners",
+      "bytes": 381523
+    },
+    {
+      "page": "https://www.kingsclifffishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://kingsclifffishingcharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

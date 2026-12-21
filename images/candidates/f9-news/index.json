@@ -1,0 +1,52 @@
+{
+  "slug": "f9-news",
+  "request_hash": "3f7252097190",
+  "collected_at": "2026-12-21T22:26:43.939Z",
+  "pages_fetched": [
+    "https://www.nsw.gov.au/ministerial-releases/new-offshore-artificial-reefs",
+    "https://www.nswgfa.com.au/interclub",
+    "https://www.nswgfa.com.au/tournaments/nelson-bay-port-stephens",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+    "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/lifejackets",
+    "https://www.service.nsw.gov.au/node/563"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.nsw.gov.au/ministerial-releases/new-offshore-artificial-reefs",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/ministerial-releases/new-offshore-artificial-reefs",
+      "bytes": 146012
+    },
+    {
+      "page": "https://www.nswgfa.com.au/interclub",
+      "status": 200,
+      "final_url": "https://www.nswgfa.com.au/interclub",
+      "bytes": 15839
+    },
+    {
+      "page": "https://www.nswgfa.com.au/tournaments/nelson-bay-port-stephens",
+      "status": 200,
+      "final_url": "https://www.nswgfa.com.au/tournaments/nelson-bay-port-stephens",
+      "bytes": 15337
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/batemans-bay",
+      "bytes": 147980
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/lifejackets",
+      "status": 404,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/boating-and-marine/lifejackets",
+      "bytes": 123963
+    },
+    {
+      "page": "https://www.service.nsw.gov.au/node/563",
+      "status": 200,
+      "final_url": "https://www.service.nsw.gov.au/transaction/apply-for-a-recreational-fishing-licence-1-year-or-3-year",
+      "bytes": 88893
+    }
+  ]
+}
