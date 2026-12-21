@@ -1,0 +1,66 @@
+{
+  "slug": "f7-point-stuart-wilderness-lodge",
+  "request_hash": "ad6188dc5817",
+  "collected_at": "2026-12-21T22:26:35.065Z",
+  "pages_fetched": [
+    "https://www.pointstuart.com.au/",
+    "https://www.pointstuart.com.au/barramundi-fishing",
+    "https://www.pointstuart.com.au/boat-tackle-hire",
+    "https://www.pointstuart.com.au/about",
+    "https://www.pointstuart.com.au/contact",
+    "https://www.pointstuart.com.au/birding-wildlife-tours",
+    "https://www.pointstuart.com.au/4wd-safari-tour",
+    "https://www.pointstuart.com.au/tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.pointstuart.com.au/",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/",
+      "bytes": 141270
+    },
+    {
+      "page": "https://www.pointstuart.com.au/barramundi-fishing",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/barramundi-fishing",
+      "bytes": 171007
+    },
+    {
+      "page": "https://www.pointstuart.com.au/boat-tackle-hire",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/boat-tackle-hire",
+      "bytes": 116707
+    },
+    {
+      "page": "https://www.pointstuart.com.au/about",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/our-history",
+      "bytes": 149739
+    },
+    {
+      "page": "https://www.pointstuart.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/contact",
+      "bytes": 138234
+    },
+    {
+      "page": "https://www.pointstuart.com.au/birding-wildlife-tours",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/birding-wildlife-tours",
+      "bytes": 170252
+    },
+    {
+      "page": "https://www.pointstuart.com.au/4wd-safari-tour",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/4wd-safari-tour",
+      "bytes": 147131
+    },
+    {
+      "page": "https://www.pointstuart.com.au/tours",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/barramundi-fishing",
+      "bytes": 171007
+    }
+  ]
+}

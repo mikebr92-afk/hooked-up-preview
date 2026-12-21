@@ -1,0 +1,94 @@
+{
+  "slug": "f7-alure-fishing-charters-nt",
+  "request_hash": "865fc59e92bd",
+  "collected_at": "2026-12-21T22:17:20.516Z",
+  "pages_fetched": [
+    "https://alurefishingchartersnt.com.au/fishing-charters/",
+    "https://alurefishingchartersnt.com.au/barramundi-fishing-charters/",
+    "https://alurefishingchartersnt.com.au/darwin-fishing-charters/",
+    "https://alurefishingchartersnt.com.au/dundee-beach-charters/",
+    "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+    "https://alurefishingchartersnt.com.au/terms-conditions/",
+    "https://alurefishingchartersnt.com.au/about-us/",
+    "https://alurefishingchartersnt.com.au/",
+    "https://alurefishingchartersnt.com.au/darwin-ocean-fishing-tours/",
+    "https://alurefishingchartersnt.com.au/fishing-charters/gift-card/",
+    "https://alurefishingchartersnt.com.au/boat-charters/",
+    "https://alurefishingchartersnt.com.au/faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://alurefishingchartersnt.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/fishing-charters/",
+      "bytes": 288532
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/barramundi-fishing-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/barramundi-fishing-charters/",
+      "bytes": 307084
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/darwin-fishing-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/darwin-fishing-charters/",
+      "bytes": 320073
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/dundee-beach-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/dundee-beach-charters/",
+      "bytes": 366082
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+      "bytes": 301460
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/terms-conditions/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/terms-conditions/",
+      "bytes": 219585
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/about-us/",
+      "bytes": 280576
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/",
+      "bytes": 476337
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/darwin-ocean-fishing-tours/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/darwin-ocean-fishing-tours/",
+      "bytes": 303584
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/fishing-charters/gift-card/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/fishing-charters/gift-card/",
+      "bytes": 335497
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/boat-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/boat-charters/",
+      "bytes": 280527
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/faq/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/faq/",
+      "bytes": 301024
+    }
+  ]
+}

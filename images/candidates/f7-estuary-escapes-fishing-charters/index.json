@@ -1,0 +1,87 @@
+{
+  "slug": "f7-estuary-escapes-fishing-charters",
+  "request_hash": "4315eb873768",
+  "collected_at": "2026-12-21T22:22:43.727Z",
+  "pages_fetched": [
+    "https://estuaryescapes.com.au/",
+    "https://estuaryescapes.com.au/booking/",
+    "https://estuaryescapes.com.au/terms-and-conditions/",
+    "https://estuaryescapes.com.au/about-us/",
+    "https://estuaryescapes.com.au/fishing-reports/",
+    "https://estuaryescapes.com.au/gallery",
+    "https://estuaryescapes.com.au/trips/half-day-escape",
+    "https://estuaryescapes.com.au/trips/full-day-escape",
+    "https://estuaryescapes.com.au/trips/multi-day-escape",
+    "https://estuaryescapes.com.au/trips/half-day-crabbing",
+    "https://estuaryescapes.com.au/trips/full-day-crabbing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://estuaryescapes.com.au/",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/",
+      "bytes": 58801
+    },
+    {
+      "page": "https://estuaryescapes.com.au/booking/",
+      "status": 404,
+      "final_url": "https://estuaryescapes.com.au/booking/",
+      "bytes": 12932
+    },
+    {
+      "page": "https://estuaryescapes.com.au/terms-and-conditions/",
+      "status": 404,
+      "final_url": "https://estuaryescapes.com.au/terms-and-conditions/",
+      "bytes": 12932
+    },
+    {
+      "page": "https://estuaryescapes.com.au/about-us/",
+      "status": 404,
+      "final_url": "https://estuaryescapes.com.au/about-us/",
+      "bytes": 12932
+    },
+    {
+      "page": "https://estuaryescapes.com.au/fishing-reports/",
+      "status": 404,
+      "final_url": "https://estuaryescapes.com.au/fishing-reports/",
+      "bytes": 12932
+    },
+    {
+      "page": "https://estuaryescapes.com.au/gallery",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/gallery/",
+      "bytes": 22084
+    },
+    {
+      "page": "https://estuaryescapes.com.au/trips/half-day-escape",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/trips/half-day-escape/",
+      "bytes": 25955
+    },
+    {
+      "page": "https://estuaryescapes.com.au/trips/full-day-escape",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/trips/full-day-escape/",
+      "bytes": 25906
+    },
+    {
+      "page": "https://estuaryescapes.com.au/trips/multi-day-escape",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/trips/multi-day-escape/",
+      "bytes": 26249
+    },
+    {
+      "page": "https://estuaryescapes.com.au/trips/half-day-crabbing",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/trips/half-day-crabbing/",
+      "bytes": 23286
+    },
+    {
+      "page": "https://estuaryescapes.com.au/trips/full-day-crabbing",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/trips/full-day-crabbing/",
+      "bytes": 23261
+    }
+  ]
+}

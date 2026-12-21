@@ -1,0 +1,94 @@
+{
+  "slug": "f7-anglers-choice-fishing-safaris",
+  "request_hash": "bcf8bdb96dee",
+  "collected_at": "2026-12-21T22:17:22.719Z",
+  "pages_fetched": [
+    "https://www.anglerschoice.com.au/",
+    "https://www.anglerschoice.com.au/boats",
+    "https://www.anglerschoice.com.au/day-tour",
+    "https://www.anglerschoice.com.au/contact",
+    "https://www.anglerschoice.com.au/blog",
+    "https://fareharbor.com/embeds/book/anglerschoice/?full-items=yes",
+    "https://www.anglerschoice.com.au/the-fishing",
+    "https://www.anglerschoice.com.au/b/million-dollar-fish-fishing-for-a-fortune",
+    "https://www.anglerschoice.com.au/b/a-million-reasons-to-book-in-and-hook-in",
+    "https://fareharbor.com/embeds/book/anglerschoice/[!%20translationToggleCtrl.urlForLanguageCode(language)%20!]",
+    "https://fareharbor.com/embeds/book/anglerschoice/[!%20physicalLocation.googleDirectionsUrl%20!]",
+    "https://fareharbor.com/embeds/book/anglerschoice/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.anglerschoice.com.au/",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/",
+      "bytes": 112287
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/boats",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/boats",
+      "bytes": 109741
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/day-tour",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/day-tour",
+      "bytes": 119006
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/contact",
+      "bytes": 107119
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/blog",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/blog",
+      "bytes": 111472
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/anglerschoice/?full-items=yes",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/anglerschoice/?full-items=yes",
+      "bytes": 2033813
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/the-fishing",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/the-fishing",
+      "bytes": 113478
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/b/million-dollar-fish-fishing-for-a-fortune",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/b/million-dollar-fish-fishing-for-a-fortune",
+      "bytes": 111741
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/b/a-million-reasons-to-book-in-and-hook-in",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/b/a-million-reasons-to-book-in-and-hook-in",
+      "bytes": 107687
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/anglerschoice/[!%20translationToggleCtrl.urlForLanguageCode(language)%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/anglerschoice/[!%20translationToggleCtrl.urlForLanguageCode(language)%20!]",
+      "bytes": 2033911
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/anglerschoice/[!%20physicalLocation.googleDirectionsUrl%20!]",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/anglerschoice/[!%20physicalLocation.googleDirectionsUrl%20!]",
+      "bytes": 2033883
+    },
+    {
+      "page": "https://fareharbor.com/embeds/book/anglerschoice/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+",
+      "status": 200,
+      "final_url": "https://fareharbor.com/embeds/book/anglerschoice/[!%20storedValueCard.$url(urls.company.storedValueCard.index)%20+",
+      "bytes": 2033917
+    }
+  ]
+}

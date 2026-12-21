@@ -1,0 +1,94 @@
+{
+  "slug": "f7-australian-sportfishing-charters",
+  "request_hash": "6f0d1f227c91",
+  "collected_at": "2026-12-21T22:17:28.532Z",
+  "pages_fetched": [
+    "https://australiansportfishingcharters.com/",
+    "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+    "https://australiansportfishingcharters.com/barra-fishing-nt/",
+    "https://australiansportfishingcharters.com/roper-river-charters/",
+    "https://australiansportfishingcharters.com/terms-conditions/",
+    "https://australiansportfishingcharters.com/the-experience/",
+    "https://northernterritory.com/tours/australian-sportfishing-charters",
+    "https://northernterritory.com/us/en/tours/australian-sportfishing-charters",
+    "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+    "https://northernterritory.com/tours",
+    "https://northernterritory.com/tours/australian-sportfishing-charters/4-day-fishing-charter-in-east-arnhem-land",
+    "https://northernterritory.com/tours/australian-sportfishing-charters/4-7-day-sportfishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://australiansportfishingcharters.com/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/",
+      "bytes": 168
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "bytes": 190
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/barra-fishing-nt/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/barra-fishing-nt/",
+      "bytes": 187
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/roper-river-charters/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/roper-river-charters/",
+      "bytes": 191
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/terms-conditions/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/terms-conditions/",
+      "bytes": 187
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/the-experience/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/the-experience/",
+      "bytes": 185
+    },
+    {
+      "page": "https://northernterritory.com/tours/australian-sportfishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/australian-sportfishing-charters",
+      "bytes": 556876
+    },
+    {
+      "page": "https://northernterritory.com/us/en/tours/australian-sportfishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/us/en/tours/australian-sportfishing-charters",
+      "bytes": 557017
+    },
+    {
+      "page": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "bytes": 565276
+    },
+    {
+      "page": "https://northernterritory.com/tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours",
+      "bytes": 1273452
+    },
+    {
+      "page": "https://northernterritory.com/tours/australian-sportfishing-charters/4-day-fishing-charter-in-east-arnhem-land",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/australian-sportfishing-charters/4-day-fishing-charter-in-east-arnhem-land",
+      "bytes": 551441
+    },
+    {
+      "page": "https://northernterritory.com/tours/australian-sportfishing-charters/4-7-day-sportfishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/australian-sportfishing-charters/4-7-day-sportfishing-charters",
+      "bytes": 551252
+    }
+  ]
+}

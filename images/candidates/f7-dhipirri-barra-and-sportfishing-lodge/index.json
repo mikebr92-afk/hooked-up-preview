@@ -1,0 +1,94 @@
+{
+  "slug": "f7-dhipirri-barra-and-sportfishing-lodge",
+  "request_hash": "2c1929f5b645",
+  "collected_at": "2026-12-21T22:19:24.001Z",
+  "pages_fetched": [
+    "https://dhipirribarra.com.au/",
+    "https://dhipirribarra.com.au/category/trip-reports/",
+    "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+    "https://dhipirribarra.com.au/fishing/the-team/",
+    "https://dhipirribarra.com.au/terms-of-service/",
+    "https://dhipirribarra.com.au/2026/10/every-metre-barramundi-caught-at-dhipirri-lodge-in-2026-available-boats/",
+    "https://dhipirribarra.com.au/fishing/",
+    "https://dhipirribarra.com.au/fishing/the-fish/",
+    "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+    "https://dhipirribarra.com.au/fishing/the-boats-and-tackle/",
+    "https://dhipirribarra.com.au/contact-us/",
+    "https://dhipirribarra.com.au/2026/07/available-boats-at-dhipirri-barra-lodge-for-2nd-half-of-2026/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://dhipirribarra.com.au/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/",
+      "bytes": 82496
+    },
+    {
+      "page": "https://dhipirribarra.com.au/category/trip-reports/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/category/trip-reports/",
+      "bytes": 59533
+    },
+    {
+      "page": "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+      "bytes": 69843
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/the-team/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/the-team/",
+      "bytes": 89712
+    },
+    {
+      "page": "https://dhipirribarra.com.au/terms-of-service/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/terms-of-service/",
+      "bytes": 53176
+    },
+    {
+      "page": "https://dhipirribarra.com.au/2026/10/every-metre-barramundi-caught-at-dhipirri-lodge-in-2026-available-boats/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/2026/11/every-metre-barramundi-caught-at-dhipirri-lodge-in-2026/",
+      "bytes": 112549
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/",
+      "bytes": 51540
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/the-fish/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/the-fish/",
+      "bytes": 83736
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+      "bytes": 78215
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/the-boats-and-tackle/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/the-boats-and-tackle/",
+      "bytes": 61875
+    },
+    {
+      "page": "https://dhipirribarra.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/contact-us/",
+      "bytes": 64085
+    },
+    {
+      "page": "https://dhipirribarra.com.au/2026/07/available-boats-at-dhipirri-barra-lodge-for-2nd-half-of-2026/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/2026/07/available-boats-at-dhipirri-barra-lodge-for-2nd-half-of-2026/",
+      "bytes": 61812
+    }
+  ]
+}

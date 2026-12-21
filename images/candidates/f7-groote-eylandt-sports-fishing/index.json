@@ -1,0 +1,94 @@
+{
+  "slug": "f7-groote-eylandt-sports-fishing",
+  "request_hash": "75c37e53ba32",
+  "collected_at": "2026-12-21T22:22:50.268Z",
+  "pages_fetched": [
+    "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+    "https://www.gelnt.com.au/",
+    "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://northernterritory.com/us/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+    "https://northernterritory.com/tours",
+    "https://northernterritory.com/tours/groote-eylandt-tours",
+    "https://northernterritory.com/find-out-more/contact-us",
+    "https://northernterritory.com/gb/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://northernterritory.com/sg/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://northernterritory.com/fr/fr/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://northernterritory.com/it/it/tours/groote-eylandt-tours/groote-eylandt-sports-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+      "bytes": 12036
+    },
+    {
+      "page": "https://www.gelnt.com.au/",
+      "status": 200,
+      "final_url": "https://www.gelnt.com.au/",
+      "bytes": 11978
+    },
+    {
+      "page": "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 550229
+    },
+    {
+      "page": "https://northernterritory.com/us/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/us/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 550497
+    },
+    {
+      "page": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "bytes": 565276
+    },
+    {
+      "page": "https://northernterritory.com/tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours",
+      "bytes": 1273452
+    },
+    {
+      "page": "https://northernterritory.com/tours/groote-eylandt-tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/groote-eylandt-tours",
+      "bytes": 548363
+    },
+    {
+      "page": "https://northernterritory.com/find-out-more/contact-us",
+      "status": 200,
+      "final_url": "https://northernterritory.com/find-out-more/contact-us",
+      "bytes": 521233
+    },
+    {
+      "page": "https://northernterritory.com/gb/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/gb/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 551465
+    },
+    {
+      "page": "https://northernterritory.com/sg/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/sg/en/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 551694
+    },
+    {
+      "page": "https://northernterritory.com/fr/fr/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/fr/fr/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 515296
+    },
+    {
+      "page": "https://northernterritory.com/it/it/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/it/it/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 515169
+    }
+  ]
+}

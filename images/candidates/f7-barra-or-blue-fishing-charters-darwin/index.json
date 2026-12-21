@@ -1,0 +1,59 @@
+{
+  "slug": "f7-barra-or-blue-fishing-charters-darwin",
+  "request_hash": "13e4ba12cd31",
+  "collected_at": "2026-12-21T22:17:34.593Z",
+  "pages_fetched": [
+    "https://barraorblue.com.au/",
+    "https://barraorblue.com.au/day-charters/",
+    "https://barraorblue.com.au/extended-fishing-charters-2/",
+    "https://barraorblue.com.au/about/",
+    "https://barraorblue.com.au/terms-of-use",
+    "https://barraorblue.com.au/vessels/",
+    "https://barraorblue.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://barraorblue.com.au/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/",
+      "bytes": 225239
+    },
+    {
+      "page": "https://barraorblue.com.au/day-charters/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/day-charters/",
+      "bytes": 202105
+    },
+    {
+      "page": "https://barraorblue.com.au/extended-fishing-charters-2/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/extended-fishing-charters-2/",
+      "bytes": 322056
+    },
+    {
+      "page": "https://barraorblue.com.au/about/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/about/",
+      "bytes": 213946
+    },
+    {
+      "page": "https://barraorblue.com.au/terms-of-use",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/terms-of-use",
+      "bytes": 185225
+    },
+    {
+      "page": "https://barraorblue.com.au/vessels/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/vessels/",
+      "bytes": 219805
+    },
+    {
+      "page": "https://barraorblue.com.au/contact/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/contact/",
+      "bytes": 232494
+    }
+  ]
+}

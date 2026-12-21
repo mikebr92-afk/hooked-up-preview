@@ -1,0 +1,55 @@
+{
+  "slug": "f7-barra-private-tours-darwin",
+  "request_hash": "8cd618bdc941",
+  "collected_at": "2026-12-21T22:19:09.031Z",
+  "pages_fetched": [
+    "https://barraprivatetours.com.au/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+    "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+    "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+    "https://barraprivatetours.com.au/faq/",
+    "https://barraprivatetours.com.au/about-us/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://barraprivatetours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/full-day-private/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/full-day-shared/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/half-day-private/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/half-day-shared/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charter/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/fishing-charters/multi-days-private-charters-dry-season/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/faq/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://barraprivatetours.com.au/about-us/",
+      "error": "fetch failed"
+    }
+  ]
+}

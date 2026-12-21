@@ -1,0 +1,94 @@
+{
+  "slug": "f7-kakadu-fishing-tours",
+  "request_hash": "29c42e57e754",
+  "collected_at": "2026-12-21T22:23:04.695Z",
+  "pages_fetched": [
+    "https://www.kakadufishingtours.com.au/",
+    "https://www.kakadufishingtours.com.au/about/",
+    "https://www.kakadufishingtours.com.au/half-day-tours/",
+    "https://www.kakadufishingtours.com.au/full-day-tours/",
+    "https://www.kakadufishingtours.com.au/contact-us/",
+    "https://www.kakadufishingtours.com.au/our-equipment/",
+    "https://northernterritory.com/tours/kakadu-fishing-tours/half-day-fishing-tour",
+    "https://northernterritory.com/us/en/tours/kakadu-fishing-tours/half-day-fishing-tour",
+    "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+    "https://northernterritory.com/tours",
+    "https://northernterritory.com/tours/kakadu-fishing-tours",
+    "https://northernterritory.com/find-out-more/contact-us"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.kakadufishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/",
+      "bytes": 12140
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/about/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/about/",
+      "bytes": 12218
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/half-day-tours/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/half-day-tours/",
+      "bytes": 12191
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/full-day-tours/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/full-day-tours/",
+      "bytes": 12191
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/contact-us/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/contact-us/",
+      "bytes": 12177
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/our-equipment/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/our-equipment/",
+      "bytes": 12207
+    },
+    {
+      "page": "https://northernterritory.com/tours/kakadu-fishing-tours/half-day-fishing-tour",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/kakadu-fishing-tours/half-day-fishing-tour",
+      "bytes": 538889
+    },
+    {
+      "page": "https://northernterritory.com/us/en/tours/kakadu-fishing-tours/half-day-fishing-tour",
+      "status": 200,
+      "final_url": "https://northernterritory.com/us/en/tours/kakadu-fishing-tours/half-day-fishing-tour",
+      "bytes": 539185
+    },
+    {
+      "page": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/things-to-do/outdoor-activities/fishing",
+      "bytes": 565276
+    },
+    {
+      "page": "https://northernterritory.com/tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours",
+      "bytes": 1273452
+    },
+    {
+      "page": "https://northernterritory.com/tours/kakadu-fishing-tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/kakadu-fishing-tours",
+      "bytes": 549857
+    },
+    {
+      "page": "https://northernterritory.com/find-out-more/contact-us",
+      "status": 200,
+      "final_url": "https://northernterritory.com/find-out-more/contact-us",
+      "bytes": 521233
+    }
+  ]
+}

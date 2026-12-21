@@ -1,0 +1,92 @@
+{
+  "slug": "f7-official",
+  "request_hash": "0aa407eb3b2c",
+  "collected_at": "2026-12-21T22:29:33.357Z",
+  "pages_fetched": [
+    "https://www.nlc.org.au/permits",
+    "https://kakadu.gov.au/plan/passes/",
+    "https://kakadu.gov.au/about/frequently-asked-questions/",
+    "https://kakadu.gov.au/things-do/activities/fishing-boating/",
+    "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+    "https://nt.gov.au/parks/find-a-park/mary-river-national-park",
+    "https://nt.gov.au/parks/parks-pass",
+    "https://northernterritory.com/plan/before-you-go/park-passes",
+    "https://million-dollar-fish.com.au/",
+    "https://www.milliondollarfish.com.au/",
+    "https://www.tiwilandcouncil.com/index.cfm?fuseaction=page&p=247&l=2&id=60&smid=117",
+    "https://www.tiwilandcouncil.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.nlc.org.au/permits",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/permits",
+      "bytes": 659405
+    },
+    {
+      "page": "https://kakadu.gov.au/plan/passes/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/plan/passes/",
+      "bytes": 839501
+    },
+    {
+      "page": "https://kakadu.gov.au/about/frequently-asked-questions/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/about/frequently-asked-questions/",
+      "bytes": 839341
+    },
+    {
+      "page": "https://kakadu.gov.au/things-do/activities/fishing-boating/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/things-do/activities/fishing-boating/",
+      "bytes": 878298
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "bytes": 5655
+    },
+    {
+      "page": "https://nt.gov.au/parks/find-a-park/mary-river-national-park",
+      "status": 403,
+      "final_url": "https://nt.gov.au/parks/find-a-park/mary-river-national-park",
+      "bytes": 5593
+    },
+    {
+      "page": "https://nt.gov.au/parks/parks-pass",
+      "status": 403,
+      "final_url": "https://nt.gov.au/parks/parks-pass",
+      "bytes": 5483
+    },
+    {
+      "page": "https://northernterritory.com/plan/before-you-go/park-passes",
+      "status": 404,
+      "final_url": "https://northernterritory.com/plan/before-you-go/park-passes",
+      "bytes": 542569
+    },
+    {
+      "page": "https://million-dollar-fish.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.milliondollarfish.com.au/",
+      "status": 200,
+      "final_url": "https://milliondollarfish.com.au/",
+      "bytes": 526276
+    },
+    {
+      "page": "https://www.tiwilandcouncil.com/index.cfm?fuseaction=page&p=247&l=2&id=60&smid=117",
+      "status": 404,
+      "final_url": "https://www.tiwilandcouncil.com/index.cfm?fuseaction=page&p=247&l=2&id=60&smid=117",
+      "bytes": 2045
+    },
+    {
+      "page": "https://www.tiwilandcouncil.com/",
+      "status": 200,
+      "final_url": "https://www.tiwilandcouncil.com/",
+      "bytes": 1556783
+    }
+  ]
+}

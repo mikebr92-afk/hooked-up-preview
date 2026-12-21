@@ -1,0 +1,85 @@
+{
+  "slug": "f7-river-and-reef-fishing-charters",
+  "request_hash": "2b6e2112f0df",
+  "collected_at": "2026-12-21T22:29:24.880Z",
+  "pages_fetched": [
+    "https://riverandreef.com.au/",
+    "https://riverandreef.com.au/booking-conditions/",
+    "https://riverandreef.com.au/run-off-barra-fishing-2/",
+    "https://riverandreef.com.au/corroboree-barra-fishing-day-tours/",
+    "https://riverandreef.com.au/darwin-harbour-fishing-charters-half-day/",
+    "https://riverandreef.com.au/live-aboard-charters/",
+    "https://riverandreef.com.au/dundee-beach-fishing-charters/",
+    "https://riverandreef.com.au/salt-water-barra-fishing/",
+    "https://riverandreef.com.au/conditions/",
+    "https://riverandreef.com.au/darwin-harbour-sport-fishing/",
+    "https://riverandreef.com.au/contact/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://riverandreef.com.au/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/",
+      "bytes": 225799
+    },
+    {
+      "page": "https://riverandreef.com.au/booking-conditions/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/booking-conditions/",
+      "bytes": 161930
+    },
+    {
+      "page": "https://riverandreef.com.au/run-off-barra-fishing-2/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/run-off-barra-fishing-2/",
+      "bytes": 215576
+    },
+    {
+      "page": "https://riverandreef.com.au/corroboree-barra-fishing-day-tours/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/corroboree-barra-fishing-day-tours/",
+      "bytes": 215738
+    },
+    {
+      "page": "https://riverandreef.com.au/darwin-harbour-fishing-charters-half-day/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/darwin-harbour-fishing-charters-half-day/",
+      "bytes": 210506
+    },
+    {
+      "page": "https://riverandreef.com.au/live-aboard-charters/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/live-aboard-charters/",
+      "bytes": 218177
+    },
+    {
+      "page": "https://riverandreef.com.au/dundee-beach-fishing-charters/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/dundee-beach-fishing-charters/",
+      "bytes": 222388
+    },
+    {
+      "page": "https://riverandreef.com.au/salt-water-barra-fishing/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/salt-water-barra-fishing/",
+      "bytes": 208769
+    },
+    {
+      "page": "https://riverandreef.com.au/conditions/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://riverandreef.com.au/darwin-harbour-sport-fishing/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/darwin-harbour-sport-fishing/",
+      "bytes": 208717
+    },
+    {
+      "page": "https://riverandreef.com.au/contact/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/contact/",
+      "bytes": 182389
+    }
+  ]
+}
