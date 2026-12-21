@@ -1,0 +1,489 @@
+{
+ "requests": [
+  {
+   "slug": "f7-evans",
+   "pages": [
+    "https://www.evansheadfishingcharters.com.au/",
+    "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-fishbermi",
+   "pages": [
+    "https://www.fishbermicharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-gameon",
+   "pages": [
+    "https://gameoncharters.net.au/",
+    "https://gameoncharters.net.au/charter-info/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-ccreef",
+   "pages": [
+    "http://www.reefandgamefishing.com/",
+    "http://www.reefandgamefishing.com/info.html"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-terrigal",
+   "pages": [
+    "https://terrigalfishingtours.com.au/",
+    "https://terrigalfishingtours.com.au/fishing-charter-tour-information/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-coffs",
+   "pages": [
+    "https://coffsharbourfishing.com.au/",
+    "https://coffsharbourfishing.com.au/charters/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-freedom",
+   "pages": [
+    "https://freedomcharters.com.au/",
+    "https://freedomcharters.com.au/prices.html"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-escape",
+   "pages": [
+    "https://www.escapefishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-jb",
+   "pages": [
+    "https://jbfishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-seabuoys",
+   "pages": [
+    "https://seabuoys.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-seasummit",
+   "pages": [
+    "https://www.lordhoweislandtours.net/charter-fishing",
+    "https://www.lordhoweislandtours.net/",
+    "https://lordhoweisland.info/experiences/tours/sea-to-summit-expeditions/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-fishpen",
+   "pages": [
+    "https://fishpen-charters.squarespace.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-sapphire",
+   "pages": [
+    "https://www.sapphirecoastaladventures.com.au/",
+    "https://www.sapphirecoastaladventures.com.au/fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-narooma",
+   "pages": [
+    "https://naroomacharters.com.au/",
+    "https://naroomacharters.com.au/fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-capns",
+   "pages": [
+    "https://www.capnschartersnewcastle.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-daytrippin",
+   "pages": [
+    "https://day-trippin-charters.squarespace.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-castaway",
+   "pages": [
+    "https://www.castawayfishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-pmq",
+   "pages": [
+    "https://www.portmacquariefishingcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-calypso",
+   "pages": [
+    "https://www.marlinfishingaustralia.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-fishps",
+   "pages": [
+    "https://fishportstephensestuarycharters.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-hammerhead",
+   "pages": [
+    "https://hammerheadcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-pacificblue",
+   "pages": [
+    "https://pacificbluecharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-reelcontagious",
+   "pages": [
+    "https://www.reelcontagiouscharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-rocks",
+   "pages": [
+    "https://www.southwestrocksfishcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-wildside",
+   "pages": [
+    "https://www.wildsidesportfishing.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-ambition",
+   "pages": [
+    "https://ambitioncharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-cronulla",
+   "pages": [
+    "https://cronullareeffishingcharters.com/",
+    "https://cronullareeffishingcharters.com/pricing/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-deepblue",
+   "pages": [
+    "https://deepbluecharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-fishabout",
+   "pages": [
+    "https://www.fishaboutsydney.com.au/",
+    "https://fishabout.com.au/sydney-charters/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-reeladventure",
+   "pages": [
+    "https://www.fishsydney.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-shoki",
+   "pages": [
+    "https://www.shokicharters.com/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-scf",
+   "pages": [
+    "https://sydneycharterfishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-flyfishing",
+   "pages": [
+    "https://www.sydneyflyfishing.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-premium",
+   "pages": [
+    "https://www.sydneypremiumcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-wahoo",
+   "pages": [
+    "https://wahoocharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-calmwater",
+   "pages": [
+    "https://calmwaterfishing.com/",
+    "https://www.facebook.com/calmwaterfishing",
+    "https://www.visitnsw.com/things-to-do/tours/calm-water-fishing"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-cushy",
+   "pages": [
+    "https://cushyfishingcharters.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/cushy-fishing-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-aquilla",
+   "pages": [
+    "https://www.aquillacharters.com.au/",
+    "https://www.aquillacharters.com.au/per-person-charters",
+    "https://www.aquillacharters.com.au/faq"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-local",
+   "pages": [
+    "https://fishingwithalocal.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-fiveisland",
+   "pages": [
+    "https://www.fiveislandcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-kiama",
+   "pages": [
+    "https://kiamafishing.com.au/",
+    "https://kiama.com.au/listings/tours/kiama-charter-service"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-gofish",
+   "pages": [
+    "https://www.gofishyamba.com.au/",
+    "https://www.gofishyamba.com.au/trip-pricings"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-yambafc",
+   "pages": [
+    "https://www.yambafishingandcharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-byron",
+   "pages": [
+    "https://byronbaycharters.com.au/"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": true
+  },
+  {
+   "slug": "f7-tour1",
+   "pages": [
+    "https://www.visitnsw.com/things-to-do/tours/hammerhead-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/pacific-blue-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/reel-contagious-charters",
+    "https://www.visitnsw.com/things-to-do/tours/fish-port-stephens-estuary-charters",
+    "https://www.visitnsw.com/things-to-do/tours/byron-bay-charters",
+    "https://www.visitnsw.com/things-to-do/tours/capns-charters-newcastle",
+    "https://www.visitnsw.com/things-to-do/tours/wildside-sportfishing",
+    "https://www.visitnsw.com/things-to-do/tours/sea-to-summit-expeditions",
+    "https://www.visitnsw.com/things-to-do/tours/day-trippin-charters",
+    "https://www.visitnsw.com/things-to-do/tours/freedom-charters",
+    "https://www.visitnsw.com/things-to-do/tours/jb-fishing-charters",
+    "https://www.visitnsw.com/things-to-do/tours/five-island-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-tour2",
+   "pages": [
+    "https://www.sydney.com/things-to-do/tours/deep-blue-charters",
+    "https://www.sydney.com/things-to-do/tours/fishabout-tours",
+    "https://www.sydney.com/things-to-do/tours/cronulla-reef-fishing-charters",
+    "https://www.sydney.com/things-to-do/tours/sydney-premium-charters",
+    "https://www.sydney.com/things-to-do/tours/wahoo-fishing-charters",
+    "https://www.sydney.com/things-to-do/tours/ambition-charters",
+    "https://www.sydney.com/things-to-do/tours/shoki-charters",
+    "https://www.sydney.com/things-to-do/tours/sydney-charter-fishing",
+    "https://www.sydney.com/things-to-do/tours/sydney-flyfishing-tours"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-tour3",
+   "pages": [
+    "https://www.portstephens.com.au/products/hammerhead-fishing-charters",
+    "https://www.portstephens.com.au/products/hammerhead-charters",
+    "https://www.portstephens.com.au/products/calypso-fishing-adventures",
+    "https://www.portstephens.com.au/products/pacific-blue-fishing-charters",
+    "https://www.portstephens.com.au/products/reel-contagious-charters",
+    "https://www.portstephens.com.au/products/reel-contagious-fishing-charters",
+    "https://www.portstephens.com.au/fishing",
+    "https://lordhoweisland.info/experiences/tours/",
+    "https://www.visitnewcastle.com.au/see-do/capns-charters"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  },
+  {
+   "slug": "f7-rules",
+   "pages": [
+    "https://www.service.nsw.gov.au/transaction/pay-the-recreational-fishing-fee",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/boating-safety-rules-and-regulations/lifejackets",
+    "https://www.nsw.gov.au/environment-land-and-water/fishing/recreational-fishing",
+    "https://www.lhib.nsw.gov.au/environment/marine-park",
+    "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/lord-howe-island-marine-park",
+    "https://parksaustralia.gov.au/marine/parks/temperate-east/lord-howe/",
+    "https://parksaustralia.gov.au/marine/parks/temperate-east/solitary-islands/",
+    "https://www.marine.nsw.gov.au/marine-estate/marine-parks"
+   ],
+   "text": true,
+   "max": 0,
+   "follow": false
+  }
+ ]
+}
