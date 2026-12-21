@@ -1,0 +1,461 @@
+{
+  "slug": "pelican-charters-dampier",
+  "request_hash": "7cc8346c379c",
+  "collected_at": "2026-12-21T22:48:30.533Z",
+  "pages_fetched": [
+    "https://www.pelicancharters.com.au/montebello-islands-fishing/",
+    "https://www.pelicancharters.com.au/trip-dates/",
+    "https://www.pelicancharters.com.au/livewire/",
+    "https://www.pelicancharters.com.au/destinations/",
+    "https://www.pelicancharters.com.au/what-to-bring/",
+    "https://www.pelicancharters.com.au/frequently-asked-questions/",
+    "https://www.pelicancharters.com.au/terms-and-conditions/",
+    "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/"
+  ],
+  "candidates": [
+    {
+      "file": "c01.webp",
+      "width": 1000,
+      "height": 667,
+      "original": "1000x667",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2024/04/clean-crisp-livewire.jpg",
+      "page": "https://www.pelicancharters.com.au/montebello-islands-fishing/",
+      "priority": true
+    },
+    {
+      "file": "c02.webp",
+      "width": 1210,
+      "height": 774,
+      "original": "1210x774",
+      "source": "https://pelicancharters.com.au/wp-content/uploads/2024/03/pelican-charters-luxury-boat-booking-western-australia.png",
+      "page": "https://www.pelicancharters.com.au/montebello-islands-fishing/",
+      "priority": true
+    },
+    {
+      "file": "c03.webp",
+      "width": 1024,
+      "height": 576,
+      "original": "1024x576",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2026/06/The-Livewire-Vessel-Cruising-Through-Montebello-Waters.jpg",
+      "page": "https://www.pelicancharters.com.au/destinations/",
+      "priority": false
+    },
+    {
+      "file": "c04.webp",
+      "width": 1024,
+      "height": 559,
+      "original": "1024x559",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2026/06/pelican-charters-liveaboard-packing-essentials.jpg",
+      "page": "https://www.pelicancharters.com.au/what-to-bring/",
+      "priority": false
+    },
+    {
+      "file": "c05.webp",
+      "width": 600,
+      "height": 426,
+      "original": "600x426",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/10802014_1572596699626348_867046043708786381_n.jpg",
+      "page": "https://www.pelicancharters.com.au/terms-and-conditions/",
+      "priority": false
+    },
+    {
+      "file": "c06.webp",
+      "width": 600,
+      "height": 400,
+      "original": "600x400",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2024/02/Dampier-Harbour.jpg",
+      "page": "https://www.pelicancharters.com.au/terms-and-conditions/",
+      "priority": false
+    },
+    {
+      "file": "c07.webp",
+      "width": 1000,
+      "height": 667,
+      "original": "1000x667",
+      "source": "https://www.pelicancharters.com.au/wp-content/uploads/2024/04/livewire-back-flick.jpg",
+      "page": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/",
+      "priority": true
+    }
+  ],
+  "log": [
+    {
+      "page": "https://www.pelicancharters.com.au/montebello-islands-fishing/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/montebello-islands-fishing/",
+      "bytes": 1235700
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/trip-dates/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/trip-dates/",
+      "bytes": 1195871
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/livewire/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/livewire/",
+      "bytes": 1176669
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/destinations/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/destinations/",
+      "bytes": 1188701
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/what-to-bring/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/what-to-bring/",
+      "bytes": 1204950
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/frequently-asked-questions/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/frequently-asked-questions/",
+      "bytes": 1184122
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/terms-and-conditions/",
+      "bytes": 1202414
+    },
+    {
+      "page": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/",
+      "status": 200,
+      "final_url": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/",
+      "bytes": 1229538
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/party-boats-perth-bucks-party-western-australia-e1780828049724.png",
+      "error": "too small 60x19"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/fishing-charters-western-Australia.jpg",
+      "error": "too small 600x399"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/04/montebello-islands-fishing.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-fishing-safari.jpg",
+      "error": "too small 400x267"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-island-exmouth.jpg",
+      "error": "too small 400x267"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/liveaboard-fishing-tours-wa.jpg",
+      "error": "too small 600x399"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/pelican-charters-boat-bookings-perth-western-australia-e1781167469906.png",
+      "error": "too small 110x47"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/twitter.png",
+      "error": "too small 48x48"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/fb.png",
+      "error": "too small 48x48"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/linkedin.png",
+      "error": "too small 48x48"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/yelp.png",
+      "error": "too small 48x48"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/youtube.png",
+      "error": "too small 48x48"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/montebello-islands-fishing/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/livewire-back-flick.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/montebello-islands-fishing/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/relaxing-fishing.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/montebello-islands-fishing/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Livewire-on-the-beach.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/montebello-islands-fishing/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/clean-crisp-livewire.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/07/perth-charter-boat-perth-australia.png",
+      "error": "too small 224x224"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/07/footer-image-pelicancharters.jpeg",
+      "error": "too small 299x168"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/themes/Avada/assets/images/patterns/pattern1.png",
+      "error": "too small 27x27"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/fishing-charters-western-Australia-200x133.jpg",
+      "error": "too small 200x133"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/fishing-charters-western-Australia-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/fishing-charters-western-Australia-400x266.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/04/montebello-islands-fishing-200x133.jpg",
+      "error": "too small 200x133"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/04/montebello-islands-fishing-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-fishing-safari-200x134.jpg",
+      "error": "too small 200x134"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-fishing-safari-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-island-exmouth-200x134.jpg",
+      "error": "too small 200x134"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-island-exmouth-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/livewire-back-flick.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/relaxing-fishing.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/liveaboard-fishing-tours-wa-200x133.jpg",
+      "error": "too small 200x133"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/liveaboard-fishing-tours-wa-300x200.jpg",
+      "error": "too small 300x200"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/03/liveaboard-fishing-tours-wa-400x266.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Livewire-on-the-beach.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/clean-crisp-livewire.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "dup": "https://www.pelicancharters.com.au/wp-content/uploads/2024/04/pelican-charters-luxury-boat-booking-western-australia.webp"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2016/10/livewire-7-e1530975171617.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/fishing-boats-charter-price-perth.jpg",
+      "error": "too small 400x267"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/news-updates-blog-pelicancharters.png",
+      "error": "too small 169x40"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2019/09/fishing-boats-charter-price-perth-200x134.jpg",
+      "error": "too small 200x134"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/livewire/&quot;https://www.pelicancharters.com.au/wp-content/uploads/2024/04/clean-crisp-livewire.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/livewire/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Aerial-View-of-Live-Wire-on-the-Swan-River.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Aerial-View-of-Live-Wire-on-the-Swan-River.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;https://www.pelicancharters.com.au/wp-content/uploads/2026/06/The-Livewire-Vessel-Cruising-Through-Montebello-Waters.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Jewels-of-the-Pilbara-Coast.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Abrolhos-at-sunset-2.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/View-of-the-Livewire-Vessel-at-the-montes.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Islands-of-History-and-Horizon.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/02/Dampier-Harbour.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/destinations/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Dampier-Archipelago-Island-Tours-Fishing-Pilbara-Coastline.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Jewels-of-the-Pilbara-Coast.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Abrolhos-at-sunset-2.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/View-of-the-Livewire-Vessel-at-the-montes.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Islands-of-History-and-Horizon.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/02/Dampier-Harbour.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Dampier-Archipelago-Island-Tours-Fishing-Pilbara-Coastline.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/what-to-bring/&quot;https://www.pelicancharters.com.au/wp-content/uploads/2026/06/pelican-charters-liveaboard-packing-essentials.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/what-to-bring/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/pelican-charters-what-to-bring-infographic-guide.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/pelican-charters-what-to-bring-infographic-guide.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/07/bow-area.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2023/06/party-bucks-night-e1685976419572.jpg",
+      "error": "too small 400x267"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/06/best-fishing-trips-e1530637794637.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/06/Perth-swan-river-birthday-party-e1530637724940.jpg",
+      "error": "too small 400x266"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2018/07/bow-area-200x133.jpg",
+      "error": "too small 200x133"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2023/06/party-bucks-night-e1685976419572-200x134.jpg",
+      "error": "too small 200x134"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/10802014_1572596699626348_867046043708786381_n-200x142.jpg",
+      "error": "too small 200x142"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/03/10802014_1572596699626348_867046043708786381_n-400x284.jpg",
+      "error": "too small 400x284"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/02/Dampier-Harbour-200x133.jpg",
+      "error": "too small 200x133"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/wp-content/uploads/2024/02/Dampier-Harbour-400x267.jpg",
+      "error": "too small 400x267"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Abrolhos-at-sunset-2.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Rock-wall.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Abrolhos-Islands-Fishing-Charters-Remote-Western-Australia-Adventures.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Diving-with-baldchin.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-islands-surfing-charters.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/clean-crisp-livewire.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/livewire-back-flick.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://www.pelicancharters.com.au/abrolhos-islands-charters-tours-trips-cruises/&quot;data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Abrplhos-Islands-tours.jpg&quot;",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "https://pelicancharters.com.au/wp-content/uploads/livewire-hero.jpg",
+      "error": "HTTP 404"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Rock-wall.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2026/06/Abrolhos-Islands-Fishing-Charters-Remote-Western-Australia-Adventures.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Diving-with-baldchin.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2019/09/montebello-islands-surfing-charters.jpg",
+      "error": "HTTP 400"
+    },
+    {
+      "image": "http://www.w3.org/2000/svg%22%20viewBox=%220%200%20%20%22%3E%3C/svg%3E#}https://www.pelicancharters.com.au/wp-content/uploads/2024/04/Abrplhos-Islands-tours.jpg",
+      "error": "HTTP 400"
+    }
+  ]
+}
