@@ -1,0 +1,94 @@
+{
+  "slug": "lk-30",
+  "request_hash": "55f73b374bcc",
+  "collected_at": "2026-12-21T22:06:43.413Z",
+  "pages_fetched": [
+    "https://www.tripadvisor.com.au/Attraction_Review-g255344-d6436661-Reviews-RiverFly_1864-Launceston_Tasmania.html",
+    "https://www.discovertasmania.com.au/things-to-do/tours/riverflytasmania/",
+    "https://www.troutguidestasmania.com.au/listing/riverfly-1864/",
+    "https://www.spiritoftasmania.com.au/things-to-do/riverfly-1864/",
+    "https://tasmaniaflyfishing.com.au",
+    "https://discovertasmania.com.au/things-to-do/tours/allroundguide",
+    "https://www.troutguidestasmania.com.au/listing/tasmania-fly-fishing/",
+    "https://www.mrflathead.com.au",
+    "https://www.tripadvisor.com/Attraction_Review-g504294-d10375373-Reviews-Eaglehawk_Neck_Fishing_Charters-Eaglehawk_Neck_Tasmania.html",
+    "https://tasmanspiritcharters.com",
+    "https://playsport.com/tasmanspiritcharters_ag_617f92d5",
+    "https://www.1770tours.com/hooked/calendar.php"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255344-d6436661-Reviews-RiverFly_1864-Launceston_Tasmania.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255344-d6436661-Reviews-RiverFly_1864-Launceston_Tasmania.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/riverflytasmania/",
+      "status": 404,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/riverflytasmania/",
+      "bytes": 261235
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/riverfly-1864/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/riverfly-1864/",
+      "bytes": 140682
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/riverfly-1864/",
+      "status": 202,
+      "final_url": "https://www.spiritoftasmania.com.au/things-to-do/riverfly-1864/",
+      "bytes": 198
+    },
+    {
+      "page": "https://tasmaniaflyfishing.com.au",
+      "status": 200,
+      "final_url": "https://tasmaniaflyfishing.com.au/",
+      "bytes": 12646
+    },
+    {
+      "page": "https://discovertasmania.com.au/things-to-do/tours/allroundguide",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/allroundguide",
+      "bytes": 317385
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/tasmania-fly-fishing/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/tasmania-fly-fishing/",
+      "bytes": 146529
+    },
+    {
+      "page": "https://www.mrflathead.com.au",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/",
+      "bytes": 363622
+    },
+    {
+      "page": "https://www.tripadvisor.com/Attraction_Review-g504294-d10375373-Reviews-Eaglehawk_Neck_Fishing_Charters-Eaglehawk_Neck_Tasmania.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com/Attraction_Review-g504294-d10375373-Reviews-Eaglehawk_Neck_Fishing_Charters-Eaglehawk_Neck_Tasmania.html",
+      "bytes": 775
+    },
+    {
+      "page": "https://tasmanspiritcharters.com",
+      "status": 200,
+      "final_url": "https://tasmanspiritcharters.com/",
+      "bytes": 12698
+    },
+    {
+      "page": "https://playsport.com/tasmanspiritcharters_ag_617f92d5",
+      "status": 200,
+      "final_url": "https://playsport.com/tasmanspiritcharters_ag_617f92d5",
+      "bytes": 257178
+    },
+    {
+      "page": "https://www.1770tours.com/hooked/calendar.php",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/hooked/calendar.php",
+      "bytes": 54505
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "lk-06",
+  "request_hash": "507985fdf5d8",
+  "collected_at": "2026-12-21T22:00:50.495Z",
+  "pages_fetched": [
+    "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+    "https://kiama.com.au/listings/tours/fishing-with-a-local-2",
+    "https://www.youtube.com/@fishingwithalocal",
+    "https://www.tiktok.com/@fishingwithalocal",
+    "https://www.fiveislandcharters.com.au/",
+    "https://kiamafishing.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/kiama-charter-service",
+    "https://maps.google.com/?cid=9088421714354442239",
+    "https://www.gofishyamba.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/go-fish-yamba-charters",
+    "https://www.yambafishingandcharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g529051-d12379233-Reviews-Yamba_Fishing_and_Charters-Yamba_New_South_Wales.html"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/fishing-local",
+      "bytes": 282349
+    },
+    {
+      "page": "https://kiama.com.au/listings/tours/fishing-with-a-local-2",
+      "status": 200,
+      "final_url": "https://kiama.com.au/listings/tours/fishing-with-a-local-2",
+      "bytes": 148552
+    },
+    {
+      "page": "https://www.youtube.com/@fishingwithalocal",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@fishingwithalocal",
+      "bytes": 1322614
+    },
+    {
+      "page": "https://www.tiktok.com/@fishingwithalocal",
+      "status": 200,
+      "final_url": "https://www.tiktok.com/@fishingwithalocal",
+      "bytes": 407293
+    },
+    {
+      "page": "https://www.fiveislandcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.fiveislandcharters.com.au/",
+      "bytes": 54618
+    },
+    {
+      "page": "https://kiamafishing.com.au/",
+      "status": 200,
+      "final_url": "https://kiamafishing.com.au/",
+      "bytes": 12053
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/kiama-charter-service",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/kiama-charter-service",
+      "bytes": 252938
+    },
+    {
+      "page": "https://maps.google.com/?cid=9088421714354442239",
+      "status": 200,
+      "final_url": "https://www.google.com/maps?cid=9088421714354442239",
+      "bytes": 216962
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/",
+      "bytes": 301046
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/go-fish-yamba-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/go-fish-yamba-charters",
+      "bytes": 260225
+    },
+    {
+      "page": "https://www.yambafishingandcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.yambafishingandcharters.com.au/",
+      "bytes": 744992
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g529051-d12379233-Reviews-Yamba_Fishing_and_Charters-Yamba_New_South_Wales.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g529051-d12379233-Reviews-Yamba_Fishing_and_Charters-Yamba_New_South_Wales.html",
+      "bytes": 778
+    }
+  ]
+}

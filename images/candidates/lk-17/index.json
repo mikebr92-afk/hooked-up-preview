@@ -1,0 +1,92 @@
+{
+  "slug": "lk-17",
+  "request_hash": "5a8da79b4c5a",
+  "collected_at": "2026-12-21T22:03:22.665Z",
+  "pages_fetched": [
+    "https://www.cobourgfishingsafaris.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255066-d6453913-Reviews-Cobourg_Fishing_Safaris-Darwin_Top_End_Northern_Territory.html",
+    "https://www.youtube.com/channel/UCabZKR4HMqOK6KZkFXlokUQ",
+    "https://northernterritory.com/tours/cobourg-fishing-safaris",
+    "https://venturenorth.com.au/tours/fishing-charters/",
+    "https://dhipirribarra.com.au/",
+    "https://northernterritory.com/tours/dhipirri-barra-and-sportfishing-lodge-arnhemland",
+    "https://www.youtube.com/@dhipirribarratv",
+    "https://www.objadventures.com.au/",
+    "https://northernterritory.com/tours/obj-adventures-nhulunbuy-fishing-charters",
+    "https://www.youtube.com/@objadventures-nhulunbuyfis7988",
+    "https://fishingcharterdarwin.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.cobourgfishingsafaris.com.au/",
+      "status": 403,
+      "final_url": "https://www.cobourgfishingsafaris.com.au/",
+      "bytes": 40547
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d6453913-Reviews-Cobourg_Fishing_Safaris-Darwin_Top_End_Northern_Territory.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d6453913-Reviews-Cobourg_Fishing_Safaris-Darwin_Top_End_Northern_Territory.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCabZKR4HMqOK6KZkFXlokUQ",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCabZKR4HMqOK6KZkFXlokUQ",
+      "bytes": 1128593
+    },
+    {
+      "page": "https://northernterritory.com/tours/cobourg-fishing-safaris",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/cobourg-fishing-safaris",
+      "bytes": 549948
+    },
+    {
+      "page": "https://venturenorth.com.au/tours/fishing-charters/",
+      "status": 403,
+      "final_url": "https://venturenorth.com.au/tours/fishing-charters/",
+      "bytes": 40547
+    },
+    {
+      "page": "https://dhipirribarra.com.au/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/",
+      "bytes": 82496
+    },
+    {
+      "page": "https://northernterritory.com/tours/dhipirri-barra-and-sportfishing-lodge-arnhemland",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/dhipirri-barra-and-sportfishing-lodge-arnhemland",
+      "bytes": 551147
+    },
+    {
+      "page": "https://www.youtube.com/@dhipirribarratv",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@dhipirribarratv",
+      "bytes": 1273115
+    },
+    {
+      "page": "https://www.objadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.objadventures.com.au/",
+      "bytes": 179876
+    },
+    {
+      "page": "https://northernterritory.com/tours/obj-adventures-nhulunbuy-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/obj-adventures-nhulunbuy-fishing-charters",
+      "bytes": 557081
+    },
+    {
+      "page": "https://www.youtube.com/@objadventures-nhulunbuyfis7988",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@objadventures-nhulunbuyfis7988",
+      "bytes": 1083603
+    },
+    {
+      "page": "https://fishingcharterdarwin.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

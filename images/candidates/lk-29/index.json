@@ -1,0 +1,94 @@
+{
+  "slug": "lk-29",
+  "request_hash": "fe717474201c",
+  "collected_at": "2026-12-21T22:06:38.050Z",
+  "pages_fetched": [
+    "https://www.tasyachttrip.com.au",
+    "https://www.discovertasmania.com.au/things-to-do/tours/divers-fishing-charters-hobart",
+    "https://www.spiritoftasmania.com.au/things-to-do/divers-fishing-charters-hobart/",
+    "https://hobartandbeyond.com.au/place/divers-fishing-charters-hobart/",
+    "https://tassieflyguide.com.au",
+    "https://www.troutguidestasmania.com.au/listing/tassie-fly-guide/",
+    "https://discovertasmania.com.au/things-to-do/tours/tassie-fly-guide",
+    "https://troutterritory.com.au",
+    "https://www.discovertasmania.com.au/things-to-do/tours/troutterritory/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g4013752-d6695270-Reviews-Trout_Territory-Cressy_Tasmania.html",
+    "https://www.spiritoftasmania.com.au/things-to-do/trout-territory-fly-fishing-tours/",
+    "https://riverfly.com.au"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.tasyachttrip.com.au",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/",
+      "bytes": 85800
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/divers-fishing-charters-hobart",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/divers-fishing-charters-hobart",
+      "bytes": 321613
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/divers-fishing-charters-hobart/",
+      "status": 202,
+      "final_url": "https://www.spiritoftasmania.com.au/things-to-do/divers-fishing-charters-hobart/",
+      "bytes": 215
+    },
+    {
+      "page": "https://hobartandbeyond.com.au/place/divers-fishing-charters-hobart/",
+      "status": 200,
+      "final_url": "https://hobartandbeyond.com.au/place/divers-fishing-charters-hobart/",
+      "bytes": 12252
+    },
+    {
+      "page": "https://tassieflyguide.com.au",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/",
+      "bytes": 143283
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/tassie-fly-guide/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/tassie-fly-guide/",
+      "bytes": 139803
+    },
+    {
+      "page": "https://discovertasmania.com.au/things-to-do/tours/tassie-fly-guide",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/tassie-fly-guide",
+      "bytes": 305359
+    },
+    {
+      "page": "https://troutterritory.com.au",
+      "status": 200,
+      "final_url": "https://troutterritory.com.au/",
+      "bytes": 100243
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/tours/troutterritory/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/tours/troutterritory/",
+      "bytes": 323695
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g4013752-d6695270-Reviews-Trout_Territory-Cressy_Tasmania.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g4013752-d6695270-Reviews-Trout_Territory-Cressy_Tasmania.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.spiritoftasmania.com.au/things-to-do/trout-territory-fly-fishing-tours/",
+      "status": 202,
+      "final_url": "https://www.spiritoftasmania.com.au/things-to-do/trout-territory-fly-fishing-tours/",
+      "bytes": 218
+    },
+    {
+      "page": "https://riverfly.com.au",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/",
+      "bytes": 70430
+    }
+  ]
+}

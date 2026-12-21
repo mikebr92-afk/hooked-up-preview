@@ -1,0 +1,92 @@
+{
+  "slug": "lk-11",
+  "request_hash": "ac0dc2fca917",
+  "collected_at": "2026-12-21T22:01:50.732Z",
+  "pages_fetched": [
+    "https://www.queensland.com/au/en/things-to-do/tours/p-6530b3970d07fc6636b739f2-beachcomber-charters",
+    "https://bksfishing.com.au/",
+    "https://www.youtube.com/channel/UCvoa5NMbCQveCAdfjE1NpKg",
+    "https://www.fishthedeep.com/",
+    "https://goldcoastfishingtrips.net.au/",
+    "https://paradisefishingcharters.com.au/",
+    "https://wildthingfishingcharters.com.au/",
+    "https://herveybaysportfishing.com.au/",
+    "https://www.youtube.com/user/HBsportfishing",
+    "https://www.saltwaterplayground.com.au/",
+    "https://www.australia.com/en/atdw/product.6045f4108fc1e7796a9d63ac.html",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-6045f4108fc1e7796a9d63ac-ian-moody-sportfishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-6530b3970d07fc6636b739f2-beachcomber-charters",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-6530b3970d07fc6636b739f2-beachcomber-charters",
+      "bytes": 18845
+    },
+    {
+      "page": "https://bksfishing.com.au/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCvoa5NMbCQveCAdfjE1NpKg",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCvoa5NMbCQveCAdfjE1NpKg",
+      "bytes": 1147300
+    },
+    {
+      "page": "https://www.fishthedeep.com/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/",
+      "bytes": 12080
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/",
+      "bytes": 143508
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/",
+      "bytes": 78527
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/",
+      "bytes": 353797
+    },
+    {
+      "page": "https://www.youtube.com/user/HBsportfishing",
+      "status": 200,
+      "final_url": "https://www.youtube.com/user/HBsportfishing",
+      "bytes": 1257147
+    },
+    {
+      "page": "https://www.saltwaterplayground.com.au/",
+      "status": 200,
+      "final_url": "https://www.saltwaterplayground.com.au/",
+      "bytes": 594468
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.6045f4108fc1e7796a9d63ac.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.6045f4108fc1e7796a9d63ac.html",
+      "bytes": 280812
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-6045f4108fc1e7796a9d63ac-ian-moody-sportfishing-charters",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-6045f4108fc1e7796a9d63ac-ian-moody-sportfishing-charters",
+      "bytes": 16682
+    }
+  ]
+}

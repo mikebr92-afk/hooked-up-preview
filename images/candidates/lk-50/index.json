@@ -1,0 +1,94 @@
+{
+  "slug": "lk-50",
+  "request_hash": "296f402411f7",
+  "collected_at": "2026-12-21T22:12:00.160Z",
+  "pages_fetched": [
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/gascoyne-coast-bioregion/",
+    "https://recfishwest.org.au/news/new-demersal-rules-and-50-tackle-rebate-announced/",
+    "https://exploreparks.dbca.wa.gov.au/marine-park-conservation",
+    "https://exploreparks.dbca.wa.gov.au/site/tantabiddi-boat-ramp",
+    "https://exploreparks.dbca.wa.gov.au/sites/default/files/2024-06/nyinggulu-ningaloo-coast-visitor-guide.pdf",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/north-coast-bioregion/",
+    "https://parks.dbca.wa.gov.au/sites/default/files/2021-12/Be-CROCWISE-Factsheet.pdf",
+    "https://www.australiasnorthwest.com/see-do/fishing/",
+    "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/water-sports-and-activities",
+    "https://www.visitkununurra.com/kimberley-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/",
+      "bytes": 109825
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/recreational-bag-and-size-limits/",
+      "bytes": 134432
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/gascoyne-coast-bioregion/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/gascoyne-coast-bioregion/",
+      "bytes": 91962
+    },
+    {
+      "page": "https://recfishwest.org.au/news/new-demersal-rules-and-50-tackle-rebate-announced/",
+      "status": 200,
+      "final_url": "https://recfishwest.org.au/news/new-demersal-rules-and-50-tackle-rebate-announced/",
+      "bytes": 103935
+    },
+    {
+      "page": "https://exploreparks.dbca.wa.gov.au/marine-park-conservation",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/marine-park-conservation",
+      "bytes": 558
+    },
+    {
+      "page": "https://exploreparks.dbca.wa.gov.au/site/tantabiddi-boat-ramp",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/site/tantabiddi-boat-ramp",
+      "bytes": 558
+    },
+    {
+      "page": "https://exploreparks.dbca.wa.gov.au/sites/default/files/2024-06/nyinggulu-ningaloo-coast-visitor-guide.pdf",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/sites/default/files/2024-06/nyinggulu-ningaloo-coast-visitor-guide.pdf",
+      "bytes": 558
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/north-coast-bioregion/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/recreational-fishing-rules/north-coast-bioregion/",
+      "bytes": 91684
+    },
+    {
+      "page": "https://parks.dbca.wa.gov.au/sites/default/files/2021-12/Be-CROCWISE-Factsheet.pdf",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/sites/default/files/2021-12/Be-CROCWISE-Factsheet.pdf",
+      "bytes": 558
+    },
+    {
+      "page": "https://www.australiasnorthwest.com/see-do/fishing/",
+      "status": 200,
+      "final_url": "https://www.australiasnorthwest.com/see-do/fishing/",
+      "bytes": 421847
+    },
+    {
+      "page": "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/water-sports-and-activities",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/things-to-do/beaches-and-lakes/water-sports-and-activities",
+      "bytes": 1590567
+    },
+    {
+      "page": "https://www.visitkununurra.com/kimberley-fishing",
+      "status": 200,
+      "final_url": "https://www.visitkununurra.com/kimberley-fishing",
+      "bytes": 48467
+    }
+  ]
+}

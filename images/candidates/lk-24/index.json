@@ -1,0 +1,90 @@
+{
+  "slug": "lk-24",
+  "request_hash": "4c46cccc8dd2",
+  "collected_at": "2026-12-21T22:05:36.283Z",
+  "pages_fetched": [
+    "https://www.australias.guide/wa/attraction-tour/greater-geraldton/geraldton/apache-charters-abrolhos-islands-dirk-hartog-island/",
+    "https://www.westernaustralia.com/au/tour/apache-charters---fremantle/56b26979aeeeaaf773cfbf95",
+    "https://www.tiktok.com/@apachecharters",
+    "https://www.offshorecharterswa.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255365-d20939645-Reviews-Offshore_Charters_WA-Geraldton_Western_Australia.html",
+    "https://waholidayguide.com.au/offshore-charters",
+    "https://australiasguide.com/wa/attraction-tour/greater-geraldton/geraldton/offshore-charters-western-australia/",
+    "https://birchysfishingtours.com.au/",
+    "https://www.visitkununurra.com/business-directory/birchys-fishing-tours",
+    "https://www.westernaustralia.com/en/tour/birchy%27s-fishing-tours/6a3b8b515afc2a331f0e01cb",
+    "https://www.kuribaysportfishingtours.com.au/",
+    "https://www.australiasnorthwest.com/listing/kuri-bay-sport-fishing-and-adventures/53/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.australias.guide/wa/attraction-tour/greater-geraldton/geraldton/apache-charters-abrolhos-islands-dirk-hartog-island/",
+      "status": 200,
+      "final_url": "https://www.australias.guide/wa/attraction-tour/greater-geraldton/geraldton/apache-charters-abrolhos-islands-dirk-hartog-island/",
+      "bytes": 12387
+    },
+    {
+      "page": "https://www.westernaustralia.com/au/tour/apache-charters---fremantle/56b26979aeeeaaf773cfbf95",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/au/tour/apache-charters---fremantle/56b26979aeeeaaf773cfbf95",
+      "bytes": 1418253
+    },
+    {
+      "page": "https://www.tiktok.com/@apachecharters",
+      "status": 200,
+      "final_url": "https://www.tiktok.com/@apachecharters",
+      "bytes": 407449
+    },
+    {
+      "page": "https://www.offshorecharterswa.com.au/",
+      "status": 200,
+      "final_url": "https://www.offshorecharterswa.com.au/",
+      "bytes": 941853
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255365-d20939645-Reviews-Offshore_Charters_WA-Geraldton_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255365-d20939645-Reviews-Offshore_Charters_WA-Geraldton_Western_Australia.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://waholidayguide.com.au/offshore-charters",
+      "status": 200,
+      "final_url": "https://www.waholidayguide.com.au/western-australia-tours-things-to-do",
+      "bytes": 593573
+    },
+    {
+      "page": "https://australiasguide.com/wa/attraction-tour/greater-geraldton/geraldton/offshore-charters-western-australia/",
+      "status": 403,
+      "final_url": "https://australiasguide.com/wa/attraction-tour/greater-geraldton/geraldton/offshore-charters-western-australia/",
+      "bytes": 5772
+    },
+    {
+      "page": "https://birchysfishingtours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitkununurra.com/business-directory/birchys-fishing-tours",
+      "status": 200,
+      "final_url": "https://www.visitkununurra.com/business-directory/birchys-fishing-tours",
+      "bytes": 46293
+    },
+    {
+      "page": "https://www.westernaustralia.com/en/tour/birchy%27s-fishing-tours/6a3b8b515afc2a331f0e01cb",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/tour/birchy%27s-fishing-tours/6a3b8b515afc2a331f0e01cb",
+      "bytes": 1384747
+    },
+    {
+      "page": "https://www.kuribaysportfishingtours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.australiasnorthwest.com/listing/kuri-bay-sport-fishing-and-adventures/53/",
+      "status": 200,
+      "final_url": "https://www.australiasnorthwest.com/listing/kuri-bay-sport-fishing-and-adventures/53/",
+      "bytes": 164194
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "lk-46",
+  "request_hash": "517f83b92c6d",
+  "collected_at": "2026-12-21T22:10:47.343Z",
+  "pages_fetched": [
+    "https://www.deepseafishingco.com.au/fishing-charters/",
+    "https://www.deepseafishingco.com.au/booking-and-refund-policy/",
+    "https://noosabluefishing.com.au/fishing-charters/",
+    "https://noosabluefishing.com.au/private-fishing-charters/",
+    "https://noosabluefishing.com.au/bar-report/",
+    "https://saltyfishingcharters.com.au/charters/",
+    "https://whatacatchfishing.com.au/pages/our-trips",
+    "https://whatacatchfishing.com.au/pages/terms-and-conditions-of-bookings",
+    "https://keelyrosefishingcharters.com.au/Details/Details-373/",
+    "https://keelyrosefishingcharters.com.au/Details/PricesBooking-449/",
+    "https://keelyrosefishingcharters.com.au/Details/Departure-448/",
+    "https://keelyrosefishingcharters.com.au/Accommodation/Accommodation-453/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.deepseafishingco.com.au/fishing-charters/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.deepseafishingco.com.au/booking-and-refund-policy/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://noosabluefishing.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/fishing-charters/",
+      "bytes": 179806
+    },
+    {
+      "page": "https://noosabluefishing.com.au/private-fishing-charters/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/private-fishing-charters/",
+      "bytes": 185960
+    },
+    {
+      "page": "https://noosabluefishing.com.au/bar-report/",
+      "status": 200,
+      "final_url": "https://noosabluefishing.com.au/bar-report/",
+      "bytes": 117036
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/charters/",
+      "bytes": 12166
+    },
+    {
+      "page": "https://whatacatchfishing.com.au/pages/our-trips",
+      "status": 200,
+      "final_url": "https://whatacatchfishing.com.au/pages/our-trips",
+      "bytes": 124010
+    },
+    {
+      "page": "https://whatacatchfishing.com.au/pages/terms-and-conditions-of-bookings",
+      "status": 200,
+      "final_url": "https://whatacatchfishing.com.au/pages/terms-and-conditions-of-bookings",
+      "bytes": 140710
+    },
+    {
+      "page": "https://keelyrosefishingcharters.com.au/Details/Details-373/",
+      "status": 200,
+      "final_url": "https://keelyrosefishingcharters.com.au/Details/Details-373/",
+      "bytes": 24261
+    },
+    {
+      "page": "https://keelyrosefishingcharters.com.au/Details/PricesBooking-449/",
+      "status": 200,
+      "final_url": "https://keelyrosefishingcharters.com.au/Details/PricesBooking-449/",
+      "bytes": 25359
+    },
+    {
+      "page": "https://keelyrosefishingcharters.com.au/Details/Departure-448/",
+      "status": 200,
+      "final_url": "https://keelyrosefishingcharters.com.au/Details/Departure-448/",
+      "bytes": 31652
+    },
+    {
+      "page": "https://keelyrosefishingcharters.com.au/Accommodation/Accommodation-453/",
+      "status": 200,
+      "final_url": "https://keelyrosefishingcharters.com.au/Accommodation/Accommodation-453/",
+      "bytes": 24755
+    }
+  ]
+}

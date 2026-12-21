@@ -1,0 +1,92 @@
+{
+  "slug": "lk-26",
+  "request_hash": "963494136092",
+  "collected_at": "2026-12-21T22:06:07.789Z",
+  "pages_fetched": [
+    "https://www.melbourneplaygrounds.com.au/lakes-entrance-far-out-charters",
+    "https://www.finchaserfishingcharters.com.au/",
+    "https://www.geelongfishingcharter.com.au/",
+    "https://www.gonefishing.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g552246-d5480569-Reviews-Gone_Fishing_Charters-Queenscliff_Victoria.html",
+    "https://www.youtube.com/gonefishingcharters",
+    "https://www.melbourneplaygrounds.com.au/gone-fishing-charters-queenscliff",
+    "https://gottalovefishingvic.com.au/",
+    "https://search.google.com/local/reviews?placeid=ChIJy8ouVtJQ1moRjV13p6cjV78",
+    "https://proredfishingcharters.com.au/",
+    "https://www.melbourneplaygrounds.com.au/pro-red-fishing-charters-carrum",
+    "https://ripcharters.fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/lakes-entrance-far-out-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/lakes-entrance-far-out-charters",
+      "bytes": 48659
+    },
+    {
+      "page": "https://www.finchaserfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.geelongfishingcharter.com.au/",
+      "status": 200,
+      "final_url": "https://www.geelongfishingcharter.com.au/",
+      "bytes": 52777
+    },
+    {
+      "page": "https://www.gonefishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/",
+      "bytes": 98666
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g552246-d5480569-Reviews-Gone_Fishing_Charters-Queenscliff_Victoria.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g552246-d5480569-Reviews-Gone_Fishing_Charters-Queenscliff_Victoria.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.youtube.com/gonefishingcharters",
+      "status": 200,
+      "final_url": "https://www.youtube.com/gonefishingcharters",
+      "bytes": 1270698
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/gone-fishing-charters-queenscliff",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/gone-fishing-charters-queenscliff",
+      "bytes": 49478
+    },
+    {
+      "page": "https://gottalovefishingvic.com.au/",
+      "status": 200,
+      "final_url": "https://gottalovefishingvic.com.au/",
+      "bytes": 232816
+    },
+    {
+      "page": "https://search.google.com/local/reviews?placeid=ChIJy8ouVtJQ1moRjV13p6cjV78",
+      "status": 200,
+      "final_url": "https://search.google.com/local/reviews?placeid=ChIJy8ouVtJQ1moRjV13p6cjV78",
+      "bytes": 785
+    },
+    {
+      "page": "https://proredfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://proredfishingcharters.com.au/",
+      "bytes": 12011
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/pro-red-fishing-charters-carrum",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/pro-red-fishing-charters-carrum",
+      "bytes": 50468
+    },
+    {
+      "page": "https://ripcharters.fishing/",
+      "status": 200,
+      "final_url": "https://ripcharters.fishing/",
+      "bytes": 131705
+    }
+  ]
+}

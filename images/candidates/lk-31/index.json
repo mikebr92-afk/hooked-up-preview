@@ -1,0 +1,92 @@
+{
+  "slug": "lk-31",
+  "request_hash": "ddac2849547f",
+  "collected_at": "2026-12-21T22:07:00.619Z",
+  "pages_fetched": [
+    "https://www.1770tours.com/charters.html",
+    "https://www.1770tours.com/index.php",
+    "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+    "https://www.visitagnes1770.com.au/how-to-get-here/",
+    "https://www.publications.qld.gov.au/dataset/e1c1c312-418b-44de-97c7-4a554915cc23/resource/480578ec-d889-4fa4-9b84-9f9434998348/download/discoverycoastbeacon.pdf",
+    "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+    "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+    "https://mediareleases.nt.gov.au/article?id=14713",
+    "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river",
+    "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+    "https://northernterritory.com/darwin-and-surrounds/see-and-do/outdoor-activities/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.1770tours.com/charters.html",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/charters.html",
+      "bytes": 15694
+    },
+    {
+      "page": "https://www.1770tours.com/index.php",
+      "status": 200,
+      "final_url": "https://www.1770tours.com/index.php",
+      "bytes": 2161
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/fishing-agnes-water-1770/",
+      "bytes": 12287
+    },
+    {
+      "page": "https://www.visitagnes1770.com.au/how-to-get-here/",
+      "status": 200,
+      "final_url": "https://www.visitagnes1770.com.au/how-to-get-here/",
+      "bytes": 12278
+    },
+    {
+      "page": "https://www.publications.qld.gov.au/dataset/e1c1c312-418b-44de-97c7-4a554915cc23/resource/480578ec-d889-4fa4-9b84-9f9434998348/download/discoverycoastbeacon.pdf",
+      "status": 200,
+      "final_url": "https://www.publications.qld.gov.au/ckan-publications-attachments-prod/resources/480578ec-d889-4fa4-9b84-9f9434998348/discoverycoastbeacon.pdf?ETag=5eb9f0f9f47b3348c5a2c219fa85a66d",
+      "bytes": 9683872
+    },
+    {
+      "page": "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+      "status": 403,
+      "final_url": "https://www.msq.qld.gov.au/Safety/Crossing-a-bar",
+      "bytes": 5520
+    },
+    {
+      "page": "https://fishandboat.com.au/1770-a-beginners-guide-by-gyula-vari/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/mary-river-fish-management-zone",
+      "bytes": 5795
+    },
+    {
+      "page": "https://mediareleases.nt.gov.au/article?id=14713",
+      "status": 403,
+      "final_url": "https://mediareleases.nt.gov.au/article?id=14713",
+      "bytes": 5542
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/destinations/mary-river",
+      "bytes": 586711
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/shady-camp",
+      "bytes": 548746
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/see-and-do/outdoor-activities/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/see-and-do/outdoor-activities/fishing",
+      "bytes": 742673
+    }
+  ]
+}

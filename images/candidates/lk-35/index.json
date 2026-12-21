@@ -1,0 +1,90 @@
+{
+  "slug": "lk-35",
+  "request_hash": "95ca98c16870",
+  "collected_at": "2026-12-21T22:08:05.396Z",
+  "pages_fetched": [
+    "https://www.yambafishingandcharters.com.au/faq",
+    "https://byronbaycharters.com.au/pricelist/",
+    "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/",
+    "https://www.evansheadfishingcharters.com.au/about-us/",
+    "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks",
+    "https://byronbaycharters.com.au/about/",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/artificial-reef/ballina-offshore-artificial-reef",
+    "https://seabuoys.com.au/faqs/",
+    "https://www.lhib.nsw.gov.au/",
+    "https://lordhoweisland.info/experiences/fishing/",
+    "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/lord-howe-island-marine-park/recreational-fishing",
+    "https://seabuoys.com.au/offshore-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.yambafishingandcharters.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.yambafishingandcharters.com.au/faq",
+      "bytes": 642631
+    },
+    {
+      "page": "https://byronbaycharters.com.au/pricelist/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/pricelist/",
+      "bytes": 12110
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/fishing-charter-prices/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/about-us/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks",
+      "bytes": 5616
+    },
+    {
+      "page": "https://byronbaycharters.com.au/about/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/about/",
+      "bytes": 12061
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/artificial-reef/ballina-offshore-artificial-reef",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/artificial-reef/ballina-offshore-artificial-reef",
+      "bytes": 5761
+    },
+    {
+      "page": "https://seabuoys.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/faqs/",
+      "bytes": 113033
+    },
+    {
+      "page": "https://www.lhib.nsw.gov.au/",
+      "status": 200,
+      "final_url": "https://www.lhib.nsw.gov.au/",
+      "bytes": 123658
+    },
+    {
+      "page": "https://lordhoweisland.info/experiences/fishing/",
+      "status": 200,
+      "final_url": "https://lordhoweisland.info/experiences/fishing/",
+      "bytes": 131499
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/lord-howe-island-marine-park/recreational-fishing",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/lord-howe-island-marine-park/recreational-fishing",
+      "bytes": 5812
+    },
+    {
+      "page": "https://seabuoys.com.au/offshore-fishing/",
+      "status": 200,
+      "final_url": "https://seabuoys.com.au/offshore-fishing/",
+      "bytes": 122674
+    }
+  ]
+}

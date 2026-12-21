@@ -1,0 +1,94 @@
+{
+  "slug": "lk-32",
+  "request_hash": "ac132adbc4ef",
+  "collected_at": "2026-12-21T22:07:09.798Z",
+  "pages_fetched": [
+    "https://northernterritory.com/articles/11-of-the-best-fishing-spots-to-visit-in-the-top-end",
+    "https://www.visittopend.com.au/wildlife-wetlands-region",
+    "https://www.pointstuart.com.au/barramundi-fishing",
+    "http://www.reefandgamefishing.com/info.html",
+    "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+    "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+    "http://www.reefandgamefishing.com/fishing.html",
+    "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+    "https://www.capnschartersnewcastle.com.au/bookings/",
+    "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+    "https://day-trippin-charters.squarespace.com/faqs"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://northernterritory.com/articles/11-of-the-best-fishing-spots-to-visit-in-the-top-end",
+      "status": 200,
+      "final_url": "https://northernterritory.com/articles/11-of-the-best-fishing-spots-to-visit-in-the-top-end",
+      "bytes": 580830
+    },
+    {
+      "page": "https://www.visittopend.com.au/wildlife-wetlands-region",
+      "status": 200,
+      "final_url": "https://www.visittopend.com.au/wildlife-wetlands-region",
+      "bytes": 55438
+    },
+    {
+      "page": "https://www.pointstuart.com.au/barramundi-fishing",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/barramundi-fishing",
+      "bytes": 171007
+    },
+    {
+      "page": "http://www.reefandgamefishing.com/info.html",
+      "status": 200,
+      "final_url": "http://www.reefandgamefishing.com/info.html",
+      "bytes": 9430
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/fishing-charter-gift-vouchers/",
+      "bytes": 179619
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/hardys-bay-charters/",
+      "bytes": 187547
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/charter/go-charter-fishing-in-nsw",
+      "bytes": 5653
+    },
+    {
+      "page": "http://www.reefandgamefishing.com/fishing.html",
+      "status": 200,
+      "final_url": "http://www.reefandgamefishing.com/fishing.html",
+      "bytes": 9727
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/fishing-charter-tour-information/",
+      "bytes": 199306
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/bookings/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/bookings/",
+      "bytes": 12165
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/one-on-one-charters/",
+      "bytes": 12125
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/faqs",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/faqs",
+      "bytes": 173889
+    }
+  ]
+}

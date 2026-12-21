@@ -1,0 +1,94 @@
+{
+  "slug": "lk-21",
+  "request_hash": "8f9961c1bc04",
+  "collected_at": "2026-12-21T22:04:19.507Z",
+  "pages_fetched": [
+    "https://www.estuaryescapes.com.au/",
+    "https://northernterritory.com/tours/estuary-escapes-fishing-charters",
+    "https://www.justdoonit.com.au/",
+    "https://northernterritory.com/tours/just-doon-it-barramundi-fishing-charters",
+    "https://www.tiktok.com/@justdoonit",
+    "https://obsessionfishing.com.au/",
+    "https://www.pointstuart.com.au/",
+    "https://www.tripadvisor.com.au/Hotel_Review-g255066-d1483099-Reviews-Point_Stuart_Wilderness_Lodge-Darwin_Top_End_Northern_Territory.html",
+    "https://northernterritory.com/darwin-and-surrounds/accommodation/point-stuart-wilderness-lodge",
+    "https://alurefishingchartersnt.com.au/",
+    "https://northernterritory.com/tours/alure-fishing-charters-nt",
+    "https://tiwiislandretreat.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.estuaryescapes.com.au/",
+      "status": 200,
+      "final_url": "https://estuaryescapes.com.au/",
+      "bytes": 58801
+    },
+    {
+      "page": "https://northernterritory.com/tours/estuary-escapes-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/estuary-escapes-fishing-charters",
+      "bytes": 554079
+    },
+    {
+      "page": "https://www.justdoonit.com.au/",
+      "status": 200,
+      "final_url": "https://www.justdoonit.com.au/",
+      "bytes": 1373482
+    },
+    {
+      "page": "https://northernterritory.com/tours/just-doon-it-barramundi-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/just-doon-it-barramundi-fishing-charters",
+      "bytes": 547126
+    },
+    {
+      "page": "https://www.tiktok.com/@justdoonit",
+      "status": 200,
+      "final_url": "https://www.tiktok.com/@justdoonit",
+      "bytes": 409065
+    },
+    {
+      "page": "https://obsessionfishing.com.au/",
+      "status": 200,
+      "final_url": "https://obsessionfishing.com.au/",
+      "bytes": 259062
+    },
+    {
+      "page": "https://www.pointstuart.com.au/",
+      "status": 200,
+      "final_url": "https://www.pointstuart.com.au/",
+      "bytes": 141270
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Hotel_Review-g255066-d1483099-Reviews-Point_Stuart_Wilderness_Lodge-Darwin_Top_End_Northern_Territory.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Hotel_Review-g255066-d1483099-Reviews-Point_Stuart_Wilderness_Lodge-Darwin_Top_End_Northern_Territory.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/accommodation/point-stuart-wilderness-lodge",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/accommodation/point-stuart-wilderness-lodge",
+      "bytes": 549373
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/",
+      "bytes": 476337
+    },
+    {
+      "page": "https://northernterritory.com/tours/alure-fishing-charters-nt",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/alure-fishing-charters-nt",
+      "bytes": 549888
+    },
+    {
+      "page": "https://tiwiislandretreat.com.au/",
+      "status": 202,
+      "final_url": "https://tiwiislandretreat.com.au/",
+      "bytes": 534
+    }
+  ]
+}

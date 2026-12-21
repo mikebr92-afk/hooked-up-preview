@@ -1,0 +1,94 @@
+{
+  "slug": "lk-47",
+  "request_hash": "e415781fb706",
+  "collected_at": "2026-12-21T22:11:00.581Z",
+  "pages_fetched": [
+    "https://www.rainbowbeachfishing.com/services",
+    "https://www.rainbowbeachfishing.com/about",
+    "https://www.rainbowbeachfishing.com/terms-and-conditions",
+    "https://herveybaysportfishing.com.au/fishing-packages/",
+    "https://herveybaysportfishing.com.au/faqs/",
+    "https://herveybaysportfishing.com.au/hervey-bay-fishing/",
+    "https://herveybaysportfishing.com.au/hervey-bays-famous-flats/",
+    "https://www.saltwaterplayground.com.au/pricing",
+    "https://www.saltwaterplayground.com.au/faq",
+    "https://www.saltwaterplayground.com.au/hervey-bay-fishing-charters",
+    "https://fishandboat.com.au/guide-to-hervey-bay-luke-fitzpatrick-2016/",
+    "https://truansea.com.au/full-day-reef-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.rainbowbeachfishing.com/services",
+      "status": 200,
+      "final_url": "https://www.rainbowbeachfishing.com/services",
+      "bytes": 228816
+    },
+    {
+      "page": "https://www.rainbowbeachfishing.com/about",
+      "status": 200,
+      "final_url": "https://www.rainbowbeachfishing.com/about",
+      "bytes": 252489
+    },
+    {
+      "page": "https://www.rainbowbeachfishing.com/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://www.rainbowbeachfishing.com/terms-and-conditions",
+      "bytes": 172931
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/fishing-packages/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/fishing-packages/",
+      "bytes": 378323
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/faqs/",
+      "bytes": 320952
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/hervey-bay-fishing/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/hervey-bay-fishing/",
+      "bytes": 326362
+    },
+    {
+      "page": "https://herveybaysportfishing.com.au/hervey-bays-famous-flats/",
+      "status": 200,
+      "final_url": "https://herveybaysportfishing.com.au/hervey-bays-famous-flats/",
+      "bytes": 363770
+    },
+    {
+      "page": "https://www.saltwaterplayground.com.au/pricing",
+      "status": 200,
+      "final_url": "https://www.saltwaterplayground.com.au/pricing",
+      "bytes": 395336
+    },
+    {
+      "page": "https://www.saltwaterplayground.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.saltwaterplayground.com.au/faq",
+      "bytes": 260991
+    },
+    {
+      "page": "https://www.saltwaterplayground.com.au/hervey-bay-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.saltwaterplayground.com.au/hervey-bay-fishing-charters",
+      "bytes": 721170
+    },
+    {
+      "page": "https://fishandboat.com.au/guide-to-hervey-bay-luke-fitzpatrick-2016/",
+      "status": 403,
+      "final_url": "https://fishandboat.com.au/guide-to-hervey-bay-luke-fitzpatrick-2016/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://truansea.com.au/full-day-reef-fishing",
+      "status": 200,
+      "final_url": "https://truansea.com.au/full-day-reef-fishing",
+      "bytes": 86055
+    }
+  ]
+}

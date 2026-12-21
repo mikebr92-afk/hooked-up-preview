@@ -1,0 +1,88 @@
+{
+  "slug": "lk-00",
+  "request_hash": "f88d68fbe794",
+  "collected_at": "2026-12-21T21:59:17.442Z",
+  "pages_fetched": [
+    "https://byronbaycharters.com.au/",
+    "https://www.evansheadfishingcharters.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/evans-head-fishing-charters",
+    "https://www.fishbermicharters.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/fishbermi-bermagui-fishing-charters",
+    "https://gameoncharters.net.au/",
+    "https://www.visitnsw.com/things-to-do/tours/game-charters-batemans-bay",
+    "http://www.reefandgamefishing.com/",
+    "https://www.google.com/maps/place/Central+Coast+Reef+%26+Game+Fishing+Charters/@-33.447521,151.4465603,17z/data=!3m1!4b1!4m5!3m4!1s0x6b72c9dcaf8d3a8b:0xfa193d74a8651281!8m2!3d-33.447521!4d151.448749",
+    "https://terrigalfishingtours.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/terrigal-fishing-tours",
+    "https://coffsharbourfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://byronbaycharters.com.au/",
+      "status": 200,
+      "final_url": "https://byronbaycharters.com.au/",
+      "bytes": 12005
+    },
+    {
+      "page": "https://www.evansheadfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/evans-head-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/evans-head-fishing-charters",
+      "bytes": 207851
+    },
+    {
+      "page": "https://www.fishbermicharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/fishbermi-bermagui-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/fishbermi-bermagui-fishing-charters",
+      "bytes": 225191
+    },
+    {
+      "page": "https://gameoncharters.net.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/game-charters-batemans-bay",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/game-charters-batemans-bay",
+      "bytes": 238320
+    },
+    {
+      "page": "http://www.reefandgamefishing.com/",
+      "status": 200,
+      "final_url": "http://www.reefandgamefishing.com/",
+      "bytes": 9461
+    },
+    {
+      "page": "https://www.google.com/maps/place/Central+Coast+Reef+%26+Game+Fishing+Charters/@-33.447521,151.4465603,17z/data=!3m1!4b1!4m5!3m4!1s0x6b72c9dcaf8d3a8b:0xfa193d74a8651281!8m2!3d-33.447521!4d151.448749",
+      "status": 200,
+      "final_url": "https://www.google.com/maps/place/Central+Coast+Reef+%26+Game+Fishing+Charters/@-33.447521,151.4465603,17z/data=!3m1!4b1!4m5!3m4!1s0x6b72c9dcaf8d3a8b:0xfa193d74a8651281!8m2!3d-33.447521!4d151.448749",
+      "bytes": 216507
+    },
+    {
+      "page": "https://terrigalfishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://terrigalfishingtours.com.au/",
+      "bytes": 186780
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/terrigal-fishing-tours",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/terrigal-fishing-tours",
+      "bytes": 237013
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/",
+      "bytes": 34251
+    }
+  ]
+}

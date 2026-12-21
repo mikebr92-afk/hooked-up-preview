@@ -1,0 +1,94 @@
+{
+  "slug": "lk-42",
+  "request_hash": "63a455458346",
+  "collected_at": "2026-12-21T22:09:27.530Z",
+  "pages_fetched": [
+    "https://www.topnotchgamefishing.com.au/faq/",
+    "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+    "https://mvnorseman.com.au/faq/",
+    "https://mvnorseman.com.au/norseman-sportfishing/",
+    "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+    "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+    "https://akulasportfishing.com.au/reef-fishing-port-douglas/",
+    "https://akulasportfishing.com.au/extended-liveaboard-mothership-fishing-trips/",
+    "https://www.mackaysportfishing.com.au/mackay-fishery",
+    "https://www.mackaysportfishing.com.au/freshwater-fishing-packages",
+    "https://www.hookedonmackay.com/offshore",
+    "https://www.hookedonmackay.com/inshore"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.topnotchgamefishing.com.au/faq/",
+      "status": 403,
+      "final_url": "https://www.topnotchgamefishing.com.au/faq/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/whitsundays-tours",
+      "bytes": 172768
+    },
+    {
+      "page": "https://mvnorseman.com.au/faq/",
+      "status": 200,
+      "final_url": "https://mvnorseman.com.au/faq/",
+      "bytes": 131258
+    },
+    {
+      "page": "https://mvnorseman.com.au/norseman-sportfishing/",
+      "status": 200,
+      "final_url": "https://mvnorseman.com.au/norseman-sportfishing/",
+      "bytes": 149307
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/shared-half-day-charter/",
+      "bytes": 162745
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/private-full-day-charter/",
+      "bytes": 164879
+    },
+    {
+      "page": "https://akulasportfishing.com.au/reef-fishing-port-douglas/",
+      "status": 403,
+      "final_url": "https://akulasportfishing.com.au/reef-fishing-port-douglas/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://akulasportfishing.com.au/extended-liveaboard-mothership-fishing-trips/",
+      "status": 403,
+      "final_url": "https://akulasportfishing.com.au/extended-liveaboard-mothership-fishing-trips/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.mackaysportfishing.com.au/mackay-fishery",
+      "status": 200,
+      "final_url": "https://www.mackaysportfishing.com.au/mackay-fishery",
+      "bytes": 581598
+    },
+    {
+      "page": "https://www.mackaysportfishing.com.au/freshwater-fishing-packages",
+      "status": 200,
+      "final_url": "https://www.mackaysportfishing.com.au/freshwater-fishing-packages",
+      "bytes": 576318
+    },
+    {
+      "page": "https://www.hookedonmackay.com/offshore",
+      "status": 200,
+      "final_url": "https://www.hookedonmackay.com/offshore",
+      "bytes": 140823
+    },
+    {
+      "page": "https://www.hookedonmackay.com/inshore",
+      "status": 200,
+      "final_url": "https://www.hookedonmackay.com/inshore",
+      "bytes": 141028
+    }
+  ]
+}

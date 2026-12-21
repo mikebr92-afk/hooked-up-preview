@@ -1,0 +1,94 @@
+{
+  "slug": "lk-10",
+  "request_hash": "943853c037fa",
+  "collected_at": "2026-12-21T22:01:33.537Z",
+  "pages_fetched": [
+    "https://www.sublimesportfishing.com.au/",
+    "https://easternvoyager.com.au/",
+    "https://www.smarterfishingcharters.com.au/charters/details/376",
+    "https://www.youtube.com/channel/UChthpnbRx4Knct2TuT45SkA",
+    "https://www.linkedin.com/company/easternvoyager/",
+    "https://mikatcharters.com.au/",
+    "https://www.smarterfishingcharters.com.au/charters/details/97",
+    "https://nightcrossing.com.au/",
+    "https://www.smarterfishingcharters.com.au/charters/details/326",
+    "https://www.beachcombercharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255337-d23422250-Reviews-Beachcomber_Charters-Gold_Coast_Queensland.html",
+    "https://experiencegoldcoast.com/places-to-go/northern-gold-coast/things-to-do/beachcomber-charters-au1349917"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sublimesportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sublimesportfishing.com.au/",
+      "bytes": 12096
+    },
+    {
+      "page": "https://easternvoyager.com.au/",
+      "status": 202,
+      "final_url": "https://easternvoyager.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.smarterfishingcharters.com.au/charters/details/376",
+      "status": 200,
+      "final_url": "https://www.smarterfishingcharters.com.au/charters/details/376",
+      "bytes": 13488
+    },
+    {
+      "page": "https://www.youtube.com/channel/UChthpnbRx4Knct2TuT45SkA",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UChthpnbRx4Knct2TuT45SkA",
+      "bytes": 1127836
+    },
+    {
+      "page": "https://www.linkedin.com/company/easternvoyager/",
+      "status": 200,
+      "final_url": "https://www.linkedin.com/company/easternvoyager/",
+      "bytes": 105262
+    },
+    {
+      "page": "https://mikatcharters.com.au/",
+      "status": 202,
+      "final_url": "https://mikatcharters.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.smarterfishingcharters.com.au/charters/details/97",
+      "status": 200,
+      "final_url": "https://www.smarterfishingcharters.com.au/charters/details/97",
+      "bytes": 15543
+    },
+    {
+      "page": "https://nightcrossing.com.au/",
+      "status": 202,
+      "final_url": "https://nightcrossing.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.smarterfishingcharters.com.au/charters/details/326",
+      "status": 200,
+      "final_url": "https://www.smarterfishingcharters.com.au/charters/details/326",
+      "bytes": 14879
+    },
+    {
+      "page": "https://www.beachcombercharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.beachcombercharters.com.au/",
+      "bytes": 12205
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255337-d23422250-Reviews-Beachcomber_Charters-Gold_Coast_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255337-d23422250-Reviews-Beachcomber_Charters-Gold_Coast_Queensland.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://experiencegoldcoast.com/places-to-go/northern-gold-coast/things-to-do/beachcomber-charters-au1349917",
+      "status": 200,
+      "final_url": "https://experiencegoldcoast.com/places-to-go/northern-gold-coast/things-to-do/beachcomber-charters-au1349917",
+      "bytes": 113457
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "lk-13",
+  "request_hash": "feb8aa080389",
+  "collected_at": "2026-12-21T22:02:24.439Z",
+  "pages_fetched": [
+    "https://tourismportdouglas.com.au/akula-sportfishing-port-douglas",
+    "https://www.youtube.com/channel/UCaMj9Scbksx__tIw-CaMK0w",
+    "https://aquisreefcharters.com.au/",
+    "https://www.hookupfishing.com.au/",
+    "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+    "https://www.australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255070-d12388344-Reviews-Hook_Up_Charters-Port_Douglas_Queensland.html",
+    "https://mvnorseman.com.au/",
+    "https://g.page/mvnorseman",
+    "https://youtube.com/c/MvnorsemanAu",
+    "https://www.outnaboutfishing.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255070-d3857062-Reviews-Out_n_About_Sportfishing_Tours-Port_Douglas_Queensland.html"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tourismportdouglas.com.au/akula-sportfishing-port-douglas",
+      "status": 200,
+      "final_url": "https://tourismportdouglas.com.au/akula-sportfishing-port-douglas",
+      "bytes": 104467
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCaMj9Scbksx__tIw-CaMK0w",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCaMj9Scbksx__tIw-CaMK0w",
+      "bytes": 1428730
+    },
+    {
+      "page": "https://aquisreefcharters.com.au/",
+      "status": 200,
+      "final_url": "https://aquisreefcharters.com.au/",
+      "bytes": 179042
+    },
+    {
+      "page": "https://www.hookupfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.hookupfishing.com.au/",
+      "bytes": 488345
+    },
+    {
+      "page": "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+      "status": 403,
+      "final_url": "https://www.visitportdouglasdaintree.com/day-tours/hook-up-charters",
+      "bytes": 40547
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.5eb8d90cb3235cda613eb6e1.html",
+      "bytes": 276837
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255070-d12388344-Reviews-Hook_Up_Charters-Port_Douglas_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255070-d12388344-Reviews-Hook_Up_Charters-Port_Douglas_Queensland.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://mvnorseman.com.au/",
+      "status": 200,
+      "final_url": "https://mvnorseman.com.au/",
+      "bytes": 155531
+    },
+    {
+      "page": "https://g.page/mvnorseman",
+      "status": 200,
+      "final_url": "https://www.google.com/search?q=mvnorseman",
+      "bytes": 96401
+    },
+    {
+      "page": "https://youtube.com/c/MvnorsemanAu",
+      "status": 200,
+      "final_url": "https://www.youtube.com/c/MvnorsemanAu",
+      "bytes": 942843
+    },
+    {
+      "page": "https://www.outnaboutfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.outnaboutfishing.com.au/",
+      "bytes": 190772
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255070-d3857062-Reviews-Out_n_About_Sportfishing_Tours-Port_Douglas_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255070-d3857062-Reviews-Out_n_About_Sportfishing_Tours-Port_Douglas_Queensland.html",
+      "bytes": 778
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "lk-44",
+  "request_hash": "6bf9c104e2c2",
+  "collected_at": "2026-12-21T22:10:17.584Z",
+  "pages_fetched": [
+    "https://www.farnorthfishingweipa.com.au/charters",
+    "https://www.farnorthfishingweipa.com.au/charters/four-day",
+    "https://www.farnorthfishingweipa.com.au/charters/mother-shipping",
+    "https://www.fluxflyfishing.com/faq",
+    "https://www.fluxflyfishing.com/weipa-lodge-based",
+    "https://www.fluxflyfishing.com/west-cape-mothership",
+    "https://www.fluxflyfishing.com/east-cape-mothership",
+    "https://kerrydfishing.com.au/fishing-charters/",
+    "https://kerrydfishing.com.au/frequently-asked-questions/",
+    "https://kerrydfishing.com.au/boats/",
+    "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+    "https://fullonfishn.com.au/charter-faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/charters",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/charters",
+      "bytes": 12099
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/charters/four-day",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/charters/four-day",
+      "bytes": 12110
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/charters/mother-shipping",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/charters/mother-shipping",
+      "bytes": 12117
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/faq",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/faq",
+      "bytes": 386509
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/weipa-lodge-based",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/weipa-lodge-based",
+      "bytes": 260742
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/west-cape-mothership",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/west-cape-mothership",
+      "bytes": 322179
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/east-cape-mothership",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/east-cape-mothership",
+      "bytes": 336027
+    },
+    {
+      "page": "https://kerrydfishing.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/fishing-charters/",
+      "bytes": 28837
+    },
+    {
+      "page": "https://kerrydfishing.com.au/frequently-asked-questions/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/frequently-asked-questions/",
+      "bytes": 22655
+    },
+    {
+      "page": "https://kerrydfishing.com.au/boats/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/boats/",
+      "bytes": 23221
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/multi-day-trips/kurumba-multi-day-trip/",
+      "bytes": 237323
+    },
+    {
+      "page": "https://fullonfishn.com.au/charter-faq/",
+      "status": 200,
+      "final_url": "https://fullonfishn.com.au/charter-faq/",
+      "bytes": 103517
+    }
+  ]
+}

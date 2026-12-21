@@ -1,0 +1,92 @@
+{
+  "slug": "lk-08",
+  "request_hash": "9369fc9ea722",
+  "collected_at": "2026-12-21T22:01:15.167Z",
+  "pages_fetched": [
+    "https://truansea.com.au/",
+    "https://alltacklesportfishing.com/",
+    "https://www.youtube.com/user/AllTackleSportfish",
+    "https://www.cairnsreeffishing.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255069-d3681587-Reviews-Cairns_Reef_Fishing-Cairns_Cairns_Region_Queensland.html",
+    "https://maps.app.goo.gl/CesfDW8NqU8LGKAN7",
+    "https://www.cairnssportfishing.com.au/",
+    "https://fishtales.com.au/",
+    "https://www.australia.com/en/atdw/product.5f3a1403d7250b7a09ff4db6.html",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255069-d2103685-Reviews-Fish_Tales_Charters-Cairns_Cairns_Region_Queensland.html",
+    "https://www.youtube.com/@fishtalescharters",
+    "https://www.fnqfishingadventures.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://truansea.com.au/",
+      "status": 200,
+      "final_url": "https://truansea.com.au/",
+      "bytes": 183644
+    },
+    {
+      "page": "https://alltacklesportfishing.com/",
+      "status": 200,
+      "final_url": "https://alltacklesportfishing.com/",
+      "bytes": 33371
+    },
+    {
+      "page": "https://www.youtube.com/user/AllTackleSportfish",
+      "status": 200,
+      "final_url": "https://www.youtube.com/user/AllTackleSportfish",
+      "bytes": 1314888
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255069-d3681587-Reviews-Cairns_Reef_Fishing-Cairns_Cairns_Region_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255069-d3681587-Reviews-Cairns_Reef_Fishing-Cairns_Cairns_Region_Queensland.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://maps.app.goo.gl/CesfDW8NqU8LGKAN7",
+      "status": 200,
+      "final_url": "https://maps.app.goo.gl/CesfDW8NqU8LGKAN7",
+      "bytes": 39577
+    },
+    {
+      "page": "https://www.cairnssportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.cairnssportfishing.com.au/",
+      "bytes": 12207
+    },
+    {
+      "page": "https://fishtales.com.au/",
+      "status": 429,
+      "final_url": "https://fishtales.com.au/",
+      "bytes": 12142
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.5f3a1403d7250b7a09ff4db6.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.5f3a1403d7250b7a09ff4db6.html",
+      "bytes": 283498
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255069-d2103685-Reviews-Fish_Tales_Charters-Cairns_Cairns_Region_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255069-d2103685-Reviews-Fish_Tales_Charters-Cairns_Cairns_Region_Queensland.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.youtube.com/@fishtalescharters",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@fishtalescharters",
+      "bytes": 1170119
+    },
+    {
+      "page": "https://www.fnqfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.fnqfishingadventures.com.au/",
+      "bytes": 528684
+    }
+  ]
+}

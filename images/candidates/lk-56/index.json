@@ -1,0 +1,94 @@
+{
+  "slug": "lk-56",
+  "request_hash": "8c33051f895f",
+  "collected_at": "2026-12-21T22:13:09.343Z",
+  "pages_fetched": [
+    "https://www.egsportfishing.com.au/charter-locations/bemm-river-charter-fishing",
+    "https://www.lakemulwalasportfishing.com.au/charter-information",
+    "https://www.lakemulwalasportfishing.com.au/aboutus",
+    "https://www.yarrawongamulwala.com.au/things-to-do/fishing",
+    "https://www.visitthemurray.com.au/see-do/the-river/fishing",
+    "https://www.visitvictoria.com/regions/the-murray/see-and-do/outdoor-and-adventure/fishing",
+    "https://vfa.vic.gov.au/murraycod",
+    "https://vfa.vic.gov.au/recreational-fishing/fishing-locations/inland-angling-guide/special-articles/murray-river-nsw",
+    "https://backofbeyondflyfishing.com/guided-trout-fishing",
+    "https://backofbeyondflyfishing.com/guided-murray-cod-fishing",
+    "https://backofbeyondflyfishing.com/frequently-asked-question",
+    "https://gvflyfishing.com/prices/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.egsportfishing.com.au/charter-locations/bemm-river-charter-fishing",
+      "status": 200,
+      "final_url": "https://www.egsportfishing.com.au/charter-locations/bemm-river-charter-fishing",
+      "bytes": 910992
+    },
+    {
+      "page": "https://www.lakemulwalasportfishing.com.au/charter-information",
+      "status": 200,
+      "final_url": "https://www.lakemulwalasportfishing.com.au/charter-information",
+      "bytes": 177887
+    },
+    {
+      "page": "https://www.lakemulwalasportfishing.com.au/aboutus",
+      "status": 200,
+      "final_url": "https://www.lakemulwalasportfishing.com.au/aboutus",
+      "bytes": 163305
+    },
+    {
+      "page": "https://www.yarrawongamulwala.com.au/things-to-do/fishing",
+      "status": 200,
+      "final_url": "https://www.yarrawongamulwala.com.au/things-to-do/fishing",
+      "bytes": 89699
+    },
+    {
+      "page": "https://www.visitthemurray.com.au/see-do/the-river/fishing",
+      "status": 200,
+      "final_url": "https://www.visitthemurray.com.au/see-do/the-river/fishing",
+      "bytes": 194613
+    },
+    {
+      "page": "https://www.visitvictoria.com/regions/the-murray/see-and-do/outdoor-and-adventure/fishing",
+      "status": 403,
+      "final_url": "https://www.visitvictoria.com/regions/the-murray/see-and-do/outdoor-and-adventure/fishing",
+      "bytes": 5688
+    },
+    {
+      "page": "https://vfa.vic.gov.au/murraycod",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/murraycod",
+      "bytes": 5464
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/fishing-locations/inland-angling-guide/special-articles/murray-river-nsw",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/fishing-locations/inland-angling-guide/special-articles/murray-river-nsw",
+      "bytes": 5807
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/guided-trout-fishing",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/guided-trout-fishing",
+      "bytes": 201357
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/guided-murray-cod-fishing",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/guided-murray-cod-fishing",
+      "bytes": 228985
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/frequently-asked-question",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/frequently-asked-question",
+      "bytes": 148630
+    },
+    {
+      "page": "https://gvflyfishing.com/prices/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/prices/",
+      "bytes": 12051
+    }
+  ]
+}

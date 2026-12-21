@@ -1,0 +1,94 @@
+{
+  "slug": "lk-57",
+  "request_hash": "6aa385e9ed88",
+  "collected_at": "2026-12-21T22:13:15.712Z",
+  "pages_fetched": [
+    "https://gvflyfishing.com/all_services/",
+    "https://www.service.vic.gov.au/fishing",
+    "https://vfa.vic.gov.au/recreational-fishing/fishing-licence",
+    "https://vfa.vic.gov.au/about/media-releases/murray-cod-closed-season-removed-at-lake-eildon",
+    "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+    "https://vrfish.com.au/2026/06/01/last-cast-for-river-trout-2026/",
+    "https://vfa.vic.gov.au/recreational-fishing/restricted-fishing-locations/restricted-areas-marine-national-parks",
+    "https://www.parks.vic.gov.au/places-to-see/parks/port-phillip-heads-marine-national-park",
+    "https://cushyfishingcharters.com.au/fishing-charters/",
+    "https://cushyfishingcharters.com.au/contact-us/",
+    "https://www.calmwaterfishing.com/tweed-river-fishing-tour",
+    "https://www.addicttackle.com.au/pages/fishing-the-tweed-river-where-and-how-to-get-started"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://gvflyfishing.com/all_services/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/all_services/",
+      "bytes": 12057
+    },
+    {
+      "page": "https://www.service.vic.gov.au/fishing",
+      "status": 200,
+      "final_url": "https://www.service.vic.gov.au/fishing",
+      "bytes": 287928
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/fishing-licence",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/fishing-licence",
+      "bytes": 5573
+    },
+    {
+      "page": "https://vfa.vic.gov.au/about/media-releases/murray-cod-closed-season-removed-at-lake-eildon",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/about/media-releases/murray-cod-closed-season-removed-at-lake-eildon",
+      "bytes": 5714
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/recreational-fishing-guide/trout-and-salmon-regulations",
+      "bytes": 5724
+    },
+    {
+      "page": "https://vrfish.com.au/2026/06/01/last-cast-for-river-trout-2026/",
+      "status": 200,
+      "final_url": "https://vrfish.com.au/2026/06/01/last-cast-for-river-trout-2026/",
+      "bytes": 145305
+    },
+    {
+      "page": "https://vfa.vic.gov.au/recreational-fishing/restricted-fishing-locations/restricted-areas-marine-national-parks",
+      "status": 403,
+      "final_url": "https://vfa.vic.gov.au/recreational-fishing/restricted-fishing-locations/restricted-areas-marine-national-parks",
+      "bytes": 5773
+    },
+    {
+      "page": "https://www.parks.vic.gov.au/places-to-see/parks/port-phillip-heads-marine-national-park",
+      "status": 200,
+      "final_url": "https://www.parks.vic.gov.au/places-to-see/parks/port-phillip-heads-marine-national-park",
+      "bytes": 87805
+    },
+    {
+      "page": "https://cushyfishingcharters.com.au/fishing-charters/",
+      "status": 403,
+      "final_url": "https://cushyfishingcharters.com.au/fishing-charters/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://cushyfishingcharters.com.au/contact-us/",
+      "status": 403,
+      "final_url": "https://cushyfishingcharters.com.au/contact-us/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.calmwaterfishing.com/tweed-river-fishing-tour",
+      "status": 404,
+      "final_url": "https://www.calmwaterfishing.com/tweed-river-fishing-tour",
+      "bytes": 2355
+    },
+    {
+      "page": "https://www.addicttackle.com.au/pages/fishing-the-tweed-river-where-and-how-to-get-started",
+      "status": 200,
+      "final_url": "https://www.addicttackle.com.au/pages/fishing-the-tweed-river-where-and-how-to-get-started",
+      "bytes": 393483
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "lk-23",
+  "request_hash": "641041aab003",
+  "collected_at": "2026-12-21T22:04:53.567Z",
+  "pages_fetched": [
+    "https://allthegearnoideasportfishing.com/",
+    "https://www.tripadvisor.com/Attraction_Review-g488342-d26722230-Reviews-All_The_Gear_No_Idea_Sportfishing-Exmouth_Western_Australia.html",
+    "https://www.westernaustralia.com/en/tour/all-the-gear-no-idea-sportfishing/65af5a540643122808f62539",
+    "https://www.youtube.com/@allthegearnoideasportfishing",
+    "https://www.bluehorizoncharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g488342-d6580612-Reviews-Blue_Horizon_Fishing_Charters-Exmouth_Western_Australia.html",
+    "https://www.ningaloocentre.com.au/tours/blue-horizon-fishing-charters",
+    "https://innkeepersportfishing.com/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g488342-d12864198-Reviews-Innkeeper_Sport_Fishing-Exmouth_Western_Australia.html",
+    "https://www.apachecharters.com.au/",
+    "https://www.tripadvisor.com/Attraction_Review-g285726-d3957005-Reviews-Apache_Charters-Fremantle_Greater_Perth_Western_Australia.html",
+    "https://www.australiasnorthwest.com/listing/apache-charters/218/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://allthegearnoideasportfishing.com/",
+      "status": 200,
+      "final_url": "https://allthegearnoideasportfishing.com/",
+      "bytes": 12075
+    },
+    {
+      "page": "https://www.tripadvisor.com/Attraction_Review-g488342-d26722230-Reviews-All_The_Gear_No_Idea_Sportfishing-Exmouth_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com/Attraction_Review-g488342-d26722230-Reviews-All_The_Gear_No_Idea_Sportfishing-Exmouth_Western_Australia.html",
+      "bytes": 775
+    },
+    {
+      "page": "https://www.westernaustralia.com/en/tour/all-the-gear-no-idea-sportfishing/65af5a540643122808f62539",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/en/tour/all-the-gear-no-idea-sportfishing/65af5a540643122808f62539",
+      "bytes": 1420639
+    },
+    {
+      "page": "https://www.youtube.com/@allthegearnoideasportfishing",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@allthegearnoideasportfishing",
+      "bytes": 1154295
+    },
+    {
+      "page": "https://www.bluehorizoncharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.bluehorizoncharters.com.au/",
+      "bytes": 12563
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g488342-d6580612-Reviews-Blue_Horizon_Fishing_Charters-Exmouth_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g488342-d6580612-Reviews-Blue_Horizon_Fishing_Charters-Exmouth_Western_Australia.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.ningaloocentre.com.au/tours/blue-horizon-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.ningaloocentre.com.au/tours/blue-horizon-fishing-charters",
+      "bytes": 60520
+    },
+    {
+      "page": "https://innkeepersportfishing.com/",
+      "status": 200,
+      "final_url": "https://innkeepersportfishing.com/",
+      "bytes": 91512
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g488342-d12864198-Reviews-Innkeeper_Sport_Fishing-Exmouth_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g488342-d12864198-Reviews-Innkeeper_Sport_Fishing-Exmouth_Western_Australia.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.apachecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.apachecharters.com.au/",
+      "bytes": 413844
+    },
+    {
+      "page": "https://www.tripadvisor.com/Attraction_Review-g285726-d3957005-Reviews-Apache_Charters-Fremantle_Greater_Perth_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com/Attraction_Review-g285726-d3957005-Reviews-Apache_Charters-Fremantle_Greater_Perth_Western_Australia.html",
+      "bytes": 775
+    },
+    {
+      "page": "https://www.australiasnorthwest.com/listing/apache-charters/218/",
+      "status": 200,
+      "final_url": "https://www.australiasnorthwest.com/listing/apache-charters/218/",
+      "bytes": 166126
+    }
+  ]
+}

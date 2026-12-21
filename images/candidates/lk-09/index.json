@@ -1,0 +1,94 @@
+{
+  "slug": "lk-09",
+  "request_hash": "bb9b9b5541bc",
+  "collected_at": "2026-12-21T22:01:26.286Z",
+  "pages_fetched": [
+    "https://www.youtube.com/@Tropicbarraadventures-jq7vv",
+    "https://gonefishingcairns.com.au/",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+    "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+    "https://www.topwatersportfishing.com.au/",
+    "https://www.youtube.com/user/saltwater141",
+    "https://www.tropicbarraadventures.com.au/",
+    "https://www.tropicalsportfisher.com/",
+    "https://daintreefishing.com.au/",
+    "https://www.australia.com/en/atdw/product.56b260b3aeeeaaf773cf3a2b.html",
+    "https://tourismportdouglas.com.au/daintree-river-fishing-with-david-patterson",
+    "https://tropicalnorthqueensland.org.au/listing/product/daintree-river-fishing-and-photography-tours/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.youtube.com/@Tropicbarraadventures-jq7vv",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Tropicbarraadventures-jq7vv",
+      "bytes": 1018122
+    },
+    {
+      "page": "https://gonefishingcairns.com.au/",
+      "status": 200,
+      "final_url": "https://gonefishingcairns.com.au/",
+      "bytes": 7111
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-6848f460a336f92654f82c2d-gone-fishing-cairns",
+      "bytes": 19299
+    },
+    {
+      "page": "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+      "status": 403,
+      "final_url": "https://tropicalnorthqueensland.org.au/listing/product/gone-fishing-cairns/",
+      "bytes": 5653
+    },
+    {
+      "page": "https://www.topwatersportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.topwatersportfishing.com.au/",
+      "bytes": 946290
+    },
+    {
+      "page": "https://www.youtube.com/user/saltwater141",
+      "status": 200,
+      "final_url": "https://www.youtube.com/user/saltwater141",
+      "bytes": 999650
+    },
+    {
+      "page": "https://www.tropicbarraadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.tropicbarraadventures.com.au/",
+      "bytes": 468410
+    },
+    {
+      "page": "https://www.tropicalsportfisher.com/",
+      "status": 200,
+      "final_url": "https://www.tropicalsportfisher.com/",
+      "bytes": 300222
+    },
+    {
+      "page": "https://daintreefishing.com.au/",
+      "status": 200,
+      "final_url": "https://daintreefishing.com.au/",
+      "bytes": 80896
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.56b260b3aeeeaaf773cf3a2b.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.56b260b3aeeeaaf773cf3a2b.html",
+      "bytes": 277600
+    },
+    {
+      "page": "https://tourismportdouglas.com.au/daintree-river-fishing-with-david-patterson",
+      "status": 200,
+      "final_url": "https://tourismportdouglas.com.au/daintree-river-fishing-with-david-patterson",
+      "bytes": 99177
+    },
+    {
+      "page": "https://tropicalnorthqueensland.org.au/listing/product/daintree-river-fishing-and-photography-tours/",
+      "status": 403,
+      "final_url": "https://tropicalnorthqueensland.org.au/listing/product/daintree-river-fishing-and-photography-tours/",
+      "bytes": 5767
+    }
+  ]
+}

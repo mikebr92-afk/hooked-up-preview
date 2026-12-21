@@ -1,0 +1,92 @@
+{
+  "slug": "lk-16",
+  "request_hash": "6f54210744ae",
+  "collected_at": "2026-12-21T22:03:05.962Z",
+  "pages_fetched": [
+    "https://www.razorfishcharters.com.au/",
+    "https://www.topnotchgamefishing.com.au/",
+    "https://www.youtube.com/channel/UCP27054W4MA7GkfdyP07lGQ",
+    "https://www.whitsundayfishingcharters.com.au/",
+    "https://www.doublethreatchartersyeppoon.com.au/",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-5ee31f87ee940c6e4f1bac76-double-threat-charters-yeppoon",
+    "https://capricornenterprise.com.au/member-directory/double-threat-charters-yeppoon/",
+    "https://www.smarterfishingcharters.com.au/charters/details/364",
+    "https://www.kanimblacharters.net.au/",
+    "https://www.smarterfishingcharters.com.au/charters/details/354",
+    "https://australiansportfishingcharters.com/",
+    "https://northernterritory.com/tours/australian-sportfishing-charters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.razorfishcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.razorfishcharters.com.au/",
+      "bytes": 12031
+    },
+    {
+      "page": "https://www.topnotchgamefishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCP27054W4MA7GkfdyP07lGQ",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCP27054W4MA7GkfdyP07lGQ",
+      "bytes": 1126429
+    },
+    {
+      "page": "https://www.whitsundayfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.whitsundayfishingcharters.com.au/",
+      "bytes": 252344
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/",
+      "bytes": 625394
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-5ee31f87ee940c6e4f1bac76-double-threat-charters-yeppoon",
+      "status": 404,
+      "final_url": "https://www.queensland.com/au/en/errors/404",
+      "bytes": 13733
+    },
+    {
+      "page": "https://capricornenterprise.com.au/member-directory/double-threat-charters-yeppoon/",
+      "status": 200,
+      "final_url": "https://capricornenterprise.com.au/member-directory/double-threat-charters-yeppoon/",
+      "bytes": 558861
+    },
+    {
+      "page": "https://www.smarterfishingcharters.com.au/charters/details/364",
+      "status": 200,
+      "final_url": "https://www.smarterfishingcharters.com.au/charters/details/364",
+      "bytes": 16157
+    },
+    {
+      "page": "https://www.kanimblacharters.net.au/",
+      "status": 200,
+      "final_url": "https://www.kanimblacharters.net.au/",
+      "bytes": 39812
+    },
+    {
+      "page": "https://www.smarterfishingcharters.com.au/charters/details/354",
+      "status": 200,
+      "final_url": "https://www.smarterfishingcharters.com.au/charters/details/354",
+      "bytes": 13809
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/",
+      "bytes": 167
+    },
+    {
+      "page": "https://northernterritory.com/tours/australian-sportfishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/australian-sportfishing-charters",
+      "bytes": 556876
+    }
+  ]
+}

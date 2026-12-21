@@ -1,0 +1,94 @@
+{
+  "slug": "lk-33",
+  "request_hash": "a0683fcabc65",
+  "collected_at": "2026-12-21T22:07:31.167Z",
+  "pages_fetched": [
+    "https://day-trippin-charters.squarespace.com/the-fish",
+    "https://day-trippin-charters.squarespace.com/half-day-fishing",
+    "https://www.dpi.nsw.gov.au/fishing/recreational/resources/info/fishing-locations/go-fishing-lake-macquarie",
+    "https://www.reelcontagiouscharters.com.au/charters/",
+    "https://hammerheadcharters.com.au/reef-fishing/",
+    "https://hammerheadcharters.com.au/estuary-fishing/",
+    "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/port-stephens-marine-park/recreational-fishing",
+    "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/",
+    "https://www.castawayfishing.com.au/castaway-guided-estuary-sportfishing",
+    "https://www.castawayfishing.com.au/faq"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://day-trippin-charters.squarespace.com/the-fish",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/the-fish",
+      "bytes": 171115
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/half-day-fishing",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/half-day-fishing",
+      "bytes": 232100
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/info/fishing-locations/go-fishing-lake-macquarie",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/recreational/resources/info/fishing-locations/go-fishing-lake-macquarie",
+      "bytes": 5755
+    },
+    {
+      "page": "https://www.reelcontagiouscharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://www.reelcontagiouscharters.com.au/charters/",
+      "bytes": 75254
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/reef-fishing/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/reef-fishing/",
+      "bytes": 42557
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/estuary-fishing/",
+      "status": 200,
+      "final_url": "https://hammerheadcharters.com.au/estuary-fishing/",
+      "bytes": 41284
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/port-stephens-marine-park/recreational-fishing",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/port-stephens-marine-park/recreational-fishing",
+      "bytes": 5798
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+      "status": 200,
+      "final_url": "https://www.marlinfishingaustralia.com.au/marlin-fishing-port-stephens/",
+      "bytes": 151155
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-deep-sea-fishing-charter-boats-port-macquarie/",
+      "bytes": 90854
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-on-ocean-star-contact/",
+      "bytes": 47293
+    },
+    {
+      "page": "https://www.castawayfishing.com.au/castaway-guided-estuary-sportfishing",
+      "status": 200,
+      "final_url": "https://www.castawayfishing.com.au/castaway-guided-estuary-sportfishing",
+      "bytes": 43009
+    },
+    {
+      "page": "https://www.castawayfishing.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.castawayfishing.com.au/faq",
+      "bytes": 36310
+    }
+  ]
+}

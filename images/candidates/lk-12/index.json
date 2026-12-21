@@ -1,0 +1,92 @@
+{
+  "slug": "lk-12",
+  "request_hash": "17b184d7498e",
+  "collected_at": "2026-12-21T22:02:17.181Z",
+  "pages_fetched": [
+    "https://www.carpentariabarra.com.au/",
+    "https://kerrydfishing.com.au/",
+    "https://www.outbackqueensland.com.au/tours/kerry-d-charters/",
+    "https://www.queensland.com/au/en/things-to-do/tours/p-682e55feb2fdf61558e1dc1e-kerry-d-charters",
+    "https://crackfish.com/",
+    "https://www.australia.com/en/atdw/product.640eaf483568d2ae140d96c8.html",
+    "https://fullonfishn.com.au/",
+    "https://www.australia.com/en/atdw/product.68896625dbcf07dd134c4c57.html",
+    "https://castandcatch.com.au/",
+    "https://www.mackaysportfishing.com.au/",
+    "https://www.youtube.com/channel/UCd8_9XYHAm9ByNgYdwZAJMQ",
+    "https://akulasportfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.carpentariabarra.com.au/",
+      "status": 200,
+      "final_url": "https://www.carpentariabarra.com.au/",
+      "bytes": 11948
+    },
+    {
+      "page": "https://kerrydfishing.com.au/",
+      "status": 200,
+      "final_url": "https://kerrydfishing.com.au/",
+      "bytes": 32901
+    },
+    {
+      "page": "https://www.outbackqueensland.com.au/tours/kerry-d-charters/",
+      "status": 200,
+      "final_url": "https://www.outbackqueensland.com.au/tours/kerry-d-charters/",
+      "bytes": 12085
+    },
+    {
+      "page": "https://www.queensland.com/au/en/things-to-do/tours/p-682e55feb2fdf61558e1dc1e-kerry-d-charters",
+      "status": 200,
+      "final_url": "https://www.queensland.com/au/en/things-to-do/tours/p-682e55feb2fdf61558e1dc1e-kerry-d-charters",
+      "bytes": 18942
+    },
+    {
+      "page": "https://crackfish.com/",
+      "status": 200,
+      "final_url": "https://crackfish.com/",
+      "bytes": 136850
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.640eaf483568d2ae140d96c8.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.640eaf483568d2ae140d96c8.html",
+      "bytes": 281406
+    },
+    {
+      "page": "https://fullonfishn.com.au/",
+      "status": 200,
+      "final_url": "https://fullonfishn.com.au/",
+      "bytes": 152234
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.68896625dbcf07dd134c4c57.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.68896625dbcf07dd134c4c57.html",
+      "bytes": 279420
+    },
+    {
+      "page": "https://castandcatch.com.au/",
+      "status": 200,
+      "final_url": "https://castandcatch.com.au/",
+      "bytes": 11963
+    },
+    {
+      "page": "https://www.mackaysportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.mackaysportfishing.com.au/",
+      "bytes": 836144
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCd8_9XYHAm9ByNgYdwZAJMQ",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCd8_9XYHAm9ByNgYdwZAJMQ",
+      "bytes": 1127436
+    },
+    {
+      "page": "https://akulasportfishing.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

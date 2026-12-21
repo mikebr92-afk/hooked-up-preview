@@ -1,0 +1,94 @@
+{
+  "slug": "lk-45",
+  "request_hash": "37db78c9b8c1",
+  "collected_at": "2026-12-21T22:10:23.292Z",
+  "pages_fetched": [
+    "https://www.fishthedeep.com/tour/full-day/",
+    "https://bksfishing.com.au/half-day-fishing-charter/",
+    "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+    "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+    "https://goldcoastfishingtrips.net.au/our-packages/",
+    "https://paradisefishingcharters.com.au/prices/",
+    "https://www.frenzycharters.com.au/about",
+    "https://www.frenzycharters.com.au/fishing_report",
+    "https://moretonislandfishingcharters.com.au/rates/",
+    "https://moretonislandfishingcharters.com.au/the-charters/",
+    "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+    "https://www.fishmoreton.com.au/tourscharters"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fishthedeep.com/tour/full-day/",
+      "status": 200,
+      "final_url": "https://www.fishthedeep.com/tour/full-day/",
+      "bytes": 12041
+    },
+    {
+      "page": "https://bksfishing.com.au/half-day-fishing-charter/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/half-day-fishing-charter/",
+      "bytes": 194
+    },
+    {
+      "page": "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/gold-coast-calm-water-charters/",
+      "bytes": 200
+    },
+    {
+      "page": "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+      "status": 202,
+      "final_url": "https://bksfishing.com.au/gold-coast-fishing-tours-faqs/",
+      "bytes": 199
+    },
+    {
+      "page": "https://goldcoastfishingtrips.net.au/our-packages/",
+      "status": 200,
+      "final_url": "https://goldcoastfishingtrips.net.au/our-packages/",
+      "bytes": 436537
+    },
+    {
+      "page": "https://paradisefishingcharters.com.au/prices/",
+      "status": 403,
+      "final_url": "https://paradisefishingcharters.com.au/prices/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/about",
+      "bytes": 22937
+    },
+    {
+      "page": "https://www.frenzycharters.com.au/fishing_report",
+      "status": 200,
+      "final_url": "https://www.frenzycharters.com.au/fishing_report",
+      "bytes": 32242
+    },
+    {
+      "page": "https://moretonislandfishingcharters.com.au/rates/",
+      "status": 200,
+      "final_url": "https://moretonislandfishingcharters.com.au/rates/",
+      "bytes": 152596
+    },
+    {
+      "page": "https://moretonislandfishingcharters.com.au/the-charters/",
+      "status": 200,
+      "final_url": "https://moretonislandfishingcharters.com.au/the-charters/",
+      "bytes": 149009
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/copy-of-bay-fishing",
+      "bytes": 731617
+    },
+    {
+      "page": "https://www.fishmoreton.com.au/tourscharters",
+      "status": 200,
+      "final_url": "https://www.fishmoreton.com.au/tourscharters",
+      "bytes": 805629
+    }
+  ]
+}

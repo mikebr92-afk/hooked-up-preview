@@ -1,0 +1,94 @@
+{
+  "slug": "lk-40",
+  "request_hash": "239e3e5539c6",
+  "collected_at": "2026-12-21T22:09:14.262Z",
+  "pages_fetched": [
+    "https://northernterritory.com/darwin-and-surrounds/destinations/tiwi-islands",
+    "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+    "https://alurefishingchartersnt.com.au/faq/",
+    "https://tiwiislandretreat.com.au/faq/",
+    "https://offshoreboats.com.au/mothership-fishing-charters/",
+    "https://www.nlc.org.au/permits",
+    "https://northernterritory.com/arnhem-land/see-and-do/fishing",
+    "https://www.objadventures.com.au/Nhulunbuy-Fishing-Charters",
+    "https://www.objadventures.com.au/faq",
+    "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+    "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+    "https://australiansportfishingcharters.com/arnhem-land-fishing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/destinations/tiwi-islands",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/destinations/tiwi-islands",
+      "bytes": 564997
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/tiwi-islands-charters/",
+      "bytes": 301460
+    },
+    {
+      "page": "https://alurefishingchartersnt.com.au/faq/",
+      "status": 200,
+      "final_url": "https://alurefishingchartersnt.com.au/faq/",
+      "bytes": 301024
+    },
+    {
+      "page": "https://tiwiislandretreat.com.au/faq/",
+      "status": 202,
+      "final_url": "https://tiwiislandretreat.com.au/faq/",
+      "bytes": 540
+    },
+    {
+      "page": "https://offshoreboats.com.au/mothership-fishing-charters/",
+      "status": 200,
+      "final_url": "https://offshoreboats.com.au/mothership-fishing-charters/",
+      "bytes": 163265
+    },
+    {
+      "page": "https://www.nlc.org.au/permits",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/permits",
+      "bytes": 659405
+    },
+    {
+      "page": "https://northernterritory.com/arnhem-land/see-and-do/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/arnhem-land/see-and-do/fishing",
+      "bytes": 603197
+    },
+    {
+      "page": "https://www.objadventures.com.au/Nhulunbuy-Fishing-Charters",
+      "status": 200,
+      "final_url": "https://www.objadventures.com.au/Nhulunbuy-Fishing-Charters",
+      "bytes": 179301
+    },
+    {
+      "page": "https://www.objadventures.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.objadventures.com.au/faq",
+      "bytes": 229800
+    },
+    {
+      "page": "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/2026/01/faqs-for-dhipirri-lodge/",
+      "bytes": 69843
+    },
+    {
+      "page": "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+      "status": 200,
+      "final_url": "https://dhipirribarra.com.au/fishing/the-rivers-and-islands/",
+      "bytes": 78215
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "status": 202,
+      "final_url": "https://australiansportfishingcharters.com/arnhem-land-fishing/",
+      "bytes": 189
+    }
+  ]
+}

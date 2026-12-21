@@ -1,0 +1,92 @@
+{
+  "slug": "lk-19",
+  "request_hash": "c41c52cb2797",
+  "collected_at": "2026-12-21T22:03:56.967Z",
+  "pages_fetched": [
+    "https://northernterritory.com/tours/darwin-harbour-fishing-charters",
+    "https://www.google.com/maps/place/Darwin+Harbour+Fishing+Charters/@-12.4706687,130.8464441,17z/data=!3m1!4b1!4m5!3m4!1s0x2cc0911c6155c9b3:0x299a4be2383d2bfe!8m2!3d-12.4706845!4d130.8486012",
+    "https://www.equinoxcharters.com.au/",
+    "https://northernterritory.com/tours/equinox-fishing-charters",
+    "https://offshoreboats.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255066-d12003124-Reviews-Offshore_Boats_Darwin_Reef_Sport_Fishing_Charters-Darwin_Top_End_Northern_Territ.html",
+    "https://northernterritory.com/tours/offshore-boats",
+    "https://www.youtube.com/channel/UCTgFnlumGQg1nw_aStU3fCQ",
+    "https://riverandreef.com.au/",
+    "https://northernterritory.com/tours/river--reef-fishing-charters",
+    "https://www.yknot.com.au/",
+    "https://www.anglerschoice.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://northernterritory.com/tours/darwin-harbour-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/darwin-harbour-fishing-charters",
+      "bytes": 559003
+    },
+    {
+      "page": "https://www.google.com/maps/place/Darwin+Harbour+Fishing+Charters/@-12.4706687,130.8464441,17z/data=!3m1!4b1!4m5!3m4!1s0x2cc0911c6155c9b3:0x299a4be2383d2bfe!8m2!3d-12.4706845!4d130.8486012",
+      "status": 200,
+      "final_url": "https://www.google.com/maps/place/Darwin+Harbour+Fishing+Charters/@-12.4706687,130.8464441,17z/data=!3m1!4b1!4m5!3m4!1s0x2cc0911c6155c9b3:0x299a4be2383d2bfe!8m2!3d-12.4706845!4d130.8486012",
+      "bytes": 215217
+    },
+    {
+      "page": "https://www.equinoxcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.equinoxcharters.com.au/",
+      "bytes": 161516
+    },
+    {
+      "page": "https://northernterritory.com/tours/equinox-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/equinox-fishing-charters",
+      "bytes": 544595
+    },
+    {
+      "page": "https://offshoreboats.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d12003124-Reviews-Offshore_Boats_Darwin_Reef_Sport_Fishing_Charters-Darwin_Top_End_Northern_Territ.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d12003124-Reviews-Offshore_Boats_Darwin_Reef_Sport_Fishing_Charters-Darwin_Top_End_Northern_Territ.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://northernterritory.com/tours/offshore-boats",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/offshore-boats",
+      "bytes": 554796
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCTgFnlumGQg1nw_aStU3fCQ",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCTgFnlumGQg1nw_aStU3fCQ",
+      "bytes": 1101657
+    },
+    {
+      "page": "https://riverandreef.com.au/",
+      "status": 200,
+      "final_url": "https://riverandreef.com.au/",
+      "bytes": 225799
+    },
+    {
+      "page": "https://northernterritory.com/tours/river--reef-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/river--reef-fishing-charters",
+      "bytes": 540150
+    },
+    {
+      "page": "https://www.yknot.com.au/",
+      "status": 200,
+      "final_url": "https://www.yknot.com.au/",
+      "bytes": 1255707
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/",
+      "bytes": 112287
+    }
+  ]
+}

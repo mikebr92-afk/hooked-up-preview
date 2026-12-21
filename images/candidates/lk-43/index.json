@@ -1,0 +1,92 @@
+{
+  "slug": "lk-43",
+  "request_hash": "0f6efdc00947",
+  "collected_at": "2026-12-21T22:10:04.835Z",
+  "pages_fetched": [
+    "https://www.hookedonmackay.com/seasonal-calendar",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/kinchant",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/teemburra",
+    "https://audacitymarine.com.au/fishing-charters/",
+    "https://audacitymarine.com.au/our-fleet/",
+    "https://www.magneticislandfishingcharters.com.au/faq-1",
+    "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+    "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+    "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+    "https://www.sublimesportfishing.com.au/daintree-river-coastal-fishing.html",
+    "https://www.tropicbarraadventures.com.au/locations/fishing-charters-daintree",
+    "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.hookedonmackay.com/seasonal-calendar",
+      "status": 200,
+      "final_url": "https://www.hookedonmackay.com/seasonal-calendar",
+      "bytes": 128742
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/kinchant",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/kinchant",
+      "bytes": 202967
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/teemburra",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/locations/teemburra",
+      "bytes": 202516
+    },
+    {
+      "page": "https://audacitymarine.com.au/fishing-charters/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/fishing-charters/",
+      "bytes": 186
+    },
+    {
+      "page": "https://audacitymarine.com.au/our-fleet/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/our-fleet/",
+      "bytes": 179
+    },
+    {
+      "page": "https://www.magneticislandfishingcharters.com.au/faq-1",
+      "status": 200,
+      "final_url": "https://www.magneticislandfishingcharters.com.au/faq-1",
+      "bytes": 145651
+    },
+    {
+      "page": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "status": 403,
+      "final_url": "https://www.dpi.qld.gov.au/services/fisheries/closures/tidal-seasons",
+      "bytes": 5621
+    },
+    {
+      "page": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+      "bytes": 249270
+    },
+    {
+      "page": "https://www.gbrmpa.gov.au/access/environmental-management-charge",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "page": "https://www.sublimesportfishing.com.au/daintree-river-coastal-fishing.html",
+      "status": 200,
+      "final_url": "https://www.sublimesportfishing.com.au/daintree-river-coastal-fishing.html",
+      "bytes": 12265
+    },
+    {
+      "page": "https://www.tropicbarraadventures.com.au/locations/fishing-charters-daintree",
+      "status": 200,
+      "final_url": "https://www.tropicbarraadventures.com.au/locations/fishing-charters-daintree",
+      "bytes": 249580
+    },
+    {
+      "page": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise",
+      "status": 200,
+      "final_url": "https://www.qld.gov.au/environment/plants-animals/animals/living-with/crocodiles/becrocwise",
+      "bytes": 190139
+    }
+  ]
+}

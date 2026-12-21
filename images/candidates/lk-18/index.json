@@ -1,0 +1,92 @@
+{
+  "slug": "lk-18",
+  "request_hash": "fd687d404d5e",
+  "collected_at": "2026-12-21T22:03:38.466Z",
+  "pages_fetched": [
+    "https://northernterritory.com/tours/humbug-fishing",
+    "https://www.ntfish4x4.com/",
+    "https://northernterritory.com/tours/nt-fish-and-4x4",
+    "https://www.youtube.com/channel/UCyqGZXdDa2IPncTU3zgiP_Q",
+    "https://barraorblue.com.au/",
+    "https://northernterritory.com/tours/barra-or-blue-fishing-charters",
+    "https://www.youtube.com/@barraorbluefishingcharters1905",
+    "https://barraprivatetours.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255066-d25343739-Reviews-Barra_Private_Tours-Darwin_Top_End_Northern_Territory.html",
+    "https://www.youtube.com/channel/UCQFGxH82WSDauWajcpMJ7-A",
+    "https://northernterritory.com/tours/barra-private-tours",
+    "https://www.darwinharbourfishingcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://northernterritory.com/tours/humbug-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/humbug-fishing",
+      "bytes": 549966
+    },
+    {
+      "page": "https://www.ntfish4x4.com/",
+      "status": 200,
+      "final_url": "https://www.ntfish4x4.com/",
+      "bytes": 626445
+    },
+    {
+      "page": "https://northernterritory.com/tours/nt-fish-and-4x4",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/nt-fish-and-4x4",
+      "bytes": 546301
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCyqGZXdDa2IPncTU3zgiP_Q",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCyqGZXdDa2IPncTU3zgiP_Q",
+      "bytes": 1141305
+    },
+    {
+      "page": "https://barraorblue.com.au/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/",
+      "bytes": 225239
+    },
+    {
+      "page": "https://northernterritory.com/tours/barra-or-blue-fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/barra-or-blue-fishing-charters",
+      "bytes": 548862
+    },
+    {
+      "page": "https://www.youtube.com/@barraorbluefishingcharters1905",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@barraorbluefishingcharters1905",
+      "bytes": 1097153
+    },
+    {
+      "page": "https://barraprivatetours.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d25343739-Reviews-Barra_Private_Tours-Darwin_Top_End_Northern_Territory.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255066-d25343739-Reviews-Barra_Private_Tours-Darwin_Top_End_Northern_Territory.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCQFGxH82WSDauWajcpMJ7-A",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCQFGxH82WSDauWajcpMJ7-A",
+      "bytes": 1113876
+    },
+    {
+      "page": "https://northernterritory.com/tours/barra-private-tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/barra-private-tours",
+      "bytes": 552901
+    },
+    {
+      "page": "https://www.darwinharbourfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.darwinharbourfishingcharters.com.au/",
+      "bytes": 211453
+    }
+  ]
+}

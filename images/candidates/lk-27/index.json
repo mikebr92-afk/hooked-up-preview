@@ -1,0 +1,92 @@
+{
+  "slug": "lk-27",
+  "request_hash": "c72ccc785ecd",
+  "collected_at": "2026-12-21T22:06:23.224Z",
+  "pages_fetched": [
+    "https://visitvictoria.com/regions/mornington-peninsula/things-to-do/tours/cruises-and-boat-tours/rip-charters-fishing-trips",
+    "https://sharkmen.com.au/",
+    "https://www.melbourneplaygrounds.com.au/sharkmen-fishing-charters-carrum",
+    "https://www.sorrentofishing.com.au/",
+    "https://www.unreelfishingcharters.com.au/",
+    "https://www.melbourneplaygrounds.com.au/unreel-fishing-charters",
+    "https://www.lakemulwalasportfishing.com.au/",
+    "https://lakemulwalasportfishing.rezdy.com/",
+    "https://www.newhavenfishingcharters.com.au",
+    "https://www.saltydogcharters.com.au/",
+    "https://visitgreatoceanroad.org.au/tours/salty-dog-charters/",
+    "https://www.standard.net.au/story/9176714/dan-hoeys-fishing-passion-fuels-port-fairy-business-success/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://visitvictoria.com/regions/mornington-peninsula/things-to-do/tours/cruises-and-boat-tours/rip-charters-fishing-trips",
+      "status": 403,
+      "final_url": "https://visitvictoria.com/regions/mornington-peninsula/things-to-do/tours/cruises-and-boat-tours/rip-charters-fishing-trips",
+      "bytes": 5834
+    },
+    {
+      "page": "https://sharkmen.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/sharkmen-fishing-charters-carrum",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/sharkmen-fishing-charters-carrum",
+      "bytes": 48576
+    },
+    {
+      "page": "https://www.sorrentofishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sorrentofishing.com.au/",
+      "bytes": 632352
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/",
+      "bytes": 373696
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/unreel-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/unreel-fishing-charters",
+      "bytes": 48541
+    },
+    {
+      "page": "https://www.lakemulwalasportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.lakemulwalasportfishing.com.au/",
+      "bytes": 209814
+    },
+    {
+      "page": "https://lakemulwalasportfishing.rezdy.com/",
+      "status": 403,
+      "final_url": "https://lakemulwalasportfishing.rezdy.com/",
+      "bytes": 5209
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/",
+      "bytes": 692221
+    },
+    {
+      "page": "https://www.saltydogcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.saltydogcharters.com.au/",
+      "bytes": 208029
+    },
+    {
+      "page": "https://visitgreatoceanroad.org.au/tours/salty-dog-charters/",
+      "status": 200,
+      "final_url": "https://visitgreatoceanroad.org.au/tours/salty-dog-charters/",
+      "bytes": 294847
+    },
+    {
+      "page": "https://www.standard.net.au/story/9176714/dan-hoeys-fishing-passion-fuels-port-fairy-business-success/",
+      "status": 200,
+      "final_url": "https://www.standard.net.au/story/9176714/dan-hoeys-fishing-passion-fuels-port-fairy-business-success/",
+      "bytes": 303797
+    }
+  ]
+}

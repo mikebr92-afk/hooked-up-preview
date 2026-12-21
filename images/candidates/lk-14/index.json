@@ -1,0 +1,90 @@
+{
+  "slug": "lk-14",
+  "request_hash": "5bbc81a1a2c5",
+  "collected_at": "2026-12-21T22:02:50.700Z",
+  "pages_fetched": [
+    "https://tourismportdouglas.com.au/out-n-about-sportfishing",
+    "https://g.page/OutnAboutSportfishing",
+    "https://keelyrosefishingcharters.com.au/",
+    "https://www.deepseafishingco.com.au/",
+    "https://noosabluefishing.com.au/",
+    "https://www.youtube.com/c/fishingnoosa",
+    "https://saltyfishingcharters.com.au/",
+    "https://www.youtube.com/@SFCCaloundra",
+    "https://whatacatchfishing.com.au/",
+    "https://www.rainbowbeachfishing.com/",
+    "https://audacitymarine.com.au/",
+    "https://www.youtube.com/@AudacityCrew"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tourismportdouglas.com.au/out-n-about-sportfishing",
+      "status": 200,
+      "final_url": "https://tourismportdouglas.com.au/out-n-about-sportfishing",
+      "bytes": 104341
+    },
+    {
+      "page": "https://g.page/OutnAboutSportfishing",
+      "status": 200,
+      "final_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x6982a7a64042b169:0xe04b4c5893bd01bc?source=g.page.default",
+      "bytes": 217559
+    },
+    {
+      "page": "https://keelyrosefishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://keelyrosefishingcharters.com.au/",
+      "bytes": 37944
+    },
+    {
+      "page": "https://www.deepseafishingco.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://noosabluefishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.youtube.com/c/fishingnoosa",
+      "status": 200,
+      "final_url": "https://www.youtube.com/c/fishingnoosa",
+      "bytes": 1452459
+    },
+    {
+      "page": "https://saltyfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://saltyfishingcharters.com.au/",
+      "bytes": 12138
+    },
+    {
+      "page": "https://www.youtube.com/@SFCCaloundra",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@SFCCaloundra",
+      "bytes": 1075494
+    },
+    {
+      "page": "https://whatacatchfishing.com.au/",
+      "status": 200,
+      "final_url": "https://whatacatchfishing.com.au/",
+      "bytes": 142611
+    },
+    {
+      "page": "https://www.rainbowbeachfishing.com/",
+      "status": 200,
+      "final_url": "https://www.rainbowbeachfishing.com/",
+      "bytes": 289554
+    },
+    {
+      "page": "https://audacitymarine.com.au/",
+      "status": 202,
+      "final_url": "https://audacitymarine.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.youtube.com/@AudacityCrew",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@AudacityCrew",
+      "bytes": 1018390
+    }
+  ]
+}

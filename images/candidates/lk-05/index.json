@@ -1,0 +1,92 @@
+{
+  "slug": "lk-05",
+  "request_hash": "47951e593df1",
+  "collected_at": "2026-12-21T22:00:41.150Z",
+  "pages_fetched": [
+    "https://www.sydneypremiumcharters.com.au/",
+    "https://www.youtube.com/channel/UCEODqGoQwkf9nVYNAsMdrRA",
+    "https://wahoocharters.com.au/",
+    "https://www.youtube.com/user/wahoofishingcharters",
+    "https://www.calmwaterfishing.com/",
+    "https://cushyfishingcharters.com.au/",
+    "https://www.aquillacharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255333-d14120566-Reviews-Aquilla_Fishing_Charters-Wollongong_New_South_Wales.html",
+    "https://www.visitwollongong.com.au/operators/transport-and-tours/tour/aquilla-fishing-charters/",
+    "https://www.visitnsw.com/things-to-do/tours/aquilla-fishing-charters",
+    "https://www.youtube.com/@aquillacharters",
+    "https://fishingwithalocal.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sydneypremiumcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.sydneypremiumcharters.com.au/",
+      "bytes": 12071
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCEODqGoQwkf9nVYNAsMdrRA",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCEODqGoQwkf9nVYNAsMdrRA",
+      "bytes": 1335891
+    },
+    {
+      "page": "https://wahoocharters.com.au/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/",
+      "bytes": 588006
+    },
+    {
+      "page": "https://www.youtube.com/user/wahoofishingcharters",
+      "status": 200,
+      "final_url": "https://www.youtube.com/user/wahoofishingcharters",
+      "bytes": 944221
+    },
+    {
+      "page": "https://www.calmwaterfishing.com/",
+      "status": 404,
+      "final_url": "https://www.calmwaterfishing.com/",
+      "bytes": 2356
+    },
+    {
+      "page": "https://cushyfishingcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/",
+      "bytes": 221173
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255333-d14120566-Reviews-Aquilla_Fishing_Charters-Wollongong_New_South_Wales.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255333-d14120566-Reviews-Aquilla_Fishing_Charters-Wollongong_New_South_Wales.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.visitwollongong.com.au/operators/transport-and-tours/tour/aquilla-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.visitwollongong.com.au/operators/transport-and-tours/tour/aquilla-fishing-charters/",
+      "bytes": 227290
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/aquilla-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/aquilla-fishing-charters",
+      "bytes": 248626
+    },
+    {
+      "page": "https://www.youtube.com/@aquillacharters",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@aquillacharters",
+      "bytes": 950069
+    },
+    {
+      "page": "https://fishingwithalocal.com.au/",
+      "status": 200,
+      "final_url": "https://fishingwithalocal.com.au/",
+      "bytes": 134862
+    }
+  ]
+}

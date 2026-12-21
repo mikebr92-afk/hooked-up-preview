@@ -1,0 +1,94 @@
+{
+  "slug": "lk-15",
+  "request_hash": "2344482b16c3",
+  "collected_at": "2026-12-21T22:02:57.848Z",
+  "pages_fetched": [
+    "https://www.fairdinkumfishing.com.au/",
+    "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+    "https://www.magneticislandfishingcharters.com.au/",
+    "https://www.australia.com/en/atdw/product.616f4a148b6c65fa3189dad9.html",
+    "https://www.farnorthfishingweipa.com.au/",
+    "https://www.fluxflyfishing.com/",
+    "https://www.weipaflyfish.com.au/",
+    "https://www.youtube.com/channel/UCCM60BaAlV2gY0brDlfiAjQ",
+    "https://www.airliebeachfishingadventures.com.au/",
+    "https://airliebeachfishingcharters.com.au/",
+    "https://www.tripadvisor.com/Attraction_Review-g261596-d2573188-Reviews-Airlie_Beach_Fishing_Charters-Airlie_Beach_Queensland.html",
+    "https://maps.app.goo.gl/y831FBrs7r3qkTwK8"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fairdinkumfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.fairdinkumfishing.com.au/",
+      "bytes": 12122
+    },
+    {
+      "page": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+      "status": 200,
+      "final_url": "https://playsport.com/fairdinkumfishingcharters_ag_677f5e95",
+      "bytes": 299830
+    },
+    {
+      "page": "https://www.magneticislandfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.magneticislandfishingcharters.com.au/",
+      "bytes": 353645
+    },
+    {
+      "page": "https://www.australia.com/en/atdw/product.616f4a148b6c65fa3189dad9.html",
+      "status": 200,
+      "final_url": "https://www.australia.com/en/atdw/product.616f4a148b6c65fa3189dad9.html",
+      "bytes": 283931
+    },
+    {
+      "page": "https://www.farnorthfishingweipa.com.au/",
+      "status": 200,
+      "final_url": "https://www.farnorthfishingweipa.com.au/",
+      "bytes": 12180
+    },
+    {
+      "page": "https://www.fluxflyfishing.com/",
+      "status": 200,
+      "final_url": "https://www.fluxflyfishing.com/",
+      "bytes": 522110
+    },
+    {
+      "page": "https://www.weipaflyfish.com.au/",
+      "status": 200,
+      "final_url": "https://www.weipaflyfish.com.au/",
+      "bytes": 179584
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCCM60BaAlV2gY0brDlfiAjQ",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCCM60BaAlV2gY0brDlfiAjQ",
+      "bytes": 975118
+    },
+    {
+      "page": "https://www.airliebeachfishingadventures.com.au/",
+      "status": 200,
+      "final_url": "https://www.airliebeachfishingadventures.com.au/",
+      "bytes": 2011008
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/",
+      "bytes": 185753
+    },
+    {
+      "page": "https://www.tripadvisor.com/Attraction_Review-g261596-d2573188-Reviews-Airlie_Beach_Fishing_Charters-Airlie_Beach_Queensland.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com/Attraction_Review-g261596-d2573188-Reviews-Airlie_Beach_Fishing_Charters-Airlie_Beach_Queensland.html",
+      "bytes": 775
+    },
+    {
+      "page": "https://maps.app.goo.gl/y831FBrs7r3qkTwK8",
+      "status": 200,
+      "final_url": "https://maps.app.goo.gl/y831FBrs7r3qkTwK8",
+      "bytes": 39577
+    }
+  ]
+}

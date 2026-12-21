@@ -1,0 +1,88 @@
+{
+  "slug": "lk-55",
+  "request_hash": "c47e296abd10",
+  "collected_at": "2026-12-21T22:13:04.620Z",
+  "pages_fetched": [
+    "https://www.westernportfishingcharters.com.au/fishing-trip-price",
+    "https://www.westernportfishingcharters.com.au/about",
+    "https://www.newhavenfishingcharters.com.au/",
+    "https://www.newhavenfishingcharters.com.au/faqs",
+    "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters",
+    "https://www.saltydogcharters.com.au/about",
+    "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+    "https://faroutcharters.com.au/charter-faq/",
+    "https://faroutcharters.com.au/bookings-enquiry/",
+    "https://faroutcharters.com.au/snapper-gummies/",
+    "https://www.egsportfishing.com.au/termsandconditions",
+    "https://www.egsportfishing.com.au/charter-locations/lake-tyers-charter-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.westernportfishingcharters.com.au/fishing-trip-price",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/fishing-trip-price",
+      "bytes": 12819
+    },
+    {
+      "page": "https://www.westernportfishingcharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/about",
+      "bytes": 14747
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/",
+      "bytes": 692221
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/faqs",
+      "bytes": 235579
+    },
+    {
+      "page": "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.newhavenfishingcharters.com.au/whiting-fishing-charters",
+      "bytes": 340017
+    },
+    {
+      "page": "https://www.saltydogcharters.com.au/about",
+      "status": 200,
+      "final_url": "https://www.saltydogcharters.com.au/about",
+      "bytes": 137065
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/king-fish-1-1",
+      "bytes": 265511
+    },
+    {
+      "page": "https://faroutcharters.com.au/charter-faq/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://faroutcharters.com.au/bookings-enquiry/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://faroutcharters.com.au/snapper-gummies/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.egsportfishing.com.au/termsandconditions",
+      "status": 200,
+      "final_url": "https://www.egsportfishing.com.au/termsandconditions",
+      "bytes": 852528
+    },
+    {
+      "page": "https://www.egsportfishing.com.au/charter-locations/lake-tyers-charter-fishing",
+      "status": 200,
+      "final_url": "https://www.egsportfishing.com.au/charter-locations/lake-tyers-charter-fishing",
+      "bytes": 911500
+    }
+  ]
+}

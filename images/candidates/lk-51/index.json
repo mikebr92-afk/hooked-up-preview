@@ -1,0 +1,94 @@
+{
+  "slug": "lk-51",
+  "request_hash": "5a2e6a7ecd3b",
+  "collected_at": "2026-12-21T22:12:06.355Z",
+  "pages_fetched": [
+    "https://www.dpird.wa.gov.au/businesses/charter-boat-fishing/west-coast-demersal-scalefish--information-for-charter-operators/",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/west-coast-demersal-scalefish--information-for-recreational-fishers",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/recreational-fishing-at-the-houtman-abrolhos-islands/",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/houtman-abrolhos-islands-visitor-information/",
+    "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa",
+    "https://exploreparks.dbca.wa.gov.au/park/houtman-abrolhos-islands-national-park",
+    "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/",
+    "https://www.tasyachttrip.com.au/faq",
+    "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+    "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+    "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+    "https://tassieflyguide.com.au/guiding"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpird.wa.gov.au/businesses/charter-boat-fishing/west-coast-demersal-scalefish--information-for-charter-operators/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/businesses/charter-boat-fishing/west-coast-demersal-scalefish--information-for-charter-operators/",
+      "bytes": 196297
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/west-coast-demersal-scalefish--information-for-recreational-fishers",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/west-coast-demersal-scalefish--information-for-recreational-fishers",
+      "bytes": 99486
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/recreational-fishing-at-the-houtman-abrolhos-islands/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/recreational-fishing-at-the-houtman-abrolhos-islands/",
+      "bytes": 88717
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/houtman-abrolhos-islands-visitor-information/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/marine-protected-areas/houtman-abrolhos-islands/houtman-abrolhos-islands-visitor-information/",
+      "bytes": 103064
+    },
+    {
+      "page": "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa",
+      "status": 200,
+      "final_url": "https://www.wa.gov.au/government/announcements/new-statewide-reforms-demersal-fishing-wa",
+      "bytes": 82287
+    },
+    {
+      "page": "https://exploreparks.dbca.wa.gov.au/park/houtman-abrolhos-islands-national-park",
+      "status": 406,
+      "final_url": "https://exploreparks.dbca.wa.gov.au/park/houtman-abrolhos-islands-national-park",
+      "bytes": 558
+    },
+    {
+      "page": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/",
+      "status": 200,
+      "final_url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/",
+      "bytes": 134061
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/faq",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/faq",
+      "bytes": 57124
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/half-day-fishing-charter-hobart",
+      "bytes": 45358
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/hobart-fishing-cruise",
+      "bytes": 44670
+    },
+    {
+      "page": "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+      "status": 200,
+      "final_url": "https://www.tasyachttrip.com.au/private-boat-charter-hobart",
+      "bytes": 46486
+    },
+    {
+      "page": "https://tassieflyguide.com.au/guiding",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/guiding",
+      "bytes": 130840
+    }
+  ]
+}

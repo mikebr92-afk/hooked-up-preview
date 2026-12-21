@@ -1,0 +1,94 @@
+{
+  "slug": "lk-58",
+  "request_hash": "1ab65fa66de3",
+  "collected_at": "2026-12-21T22:13:26.552Z",
+  "pages_fetched": [
+    "https://www.dpird.nsw.gov.au/fishing/closures/location-closures/tweed-river",
+    "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/cudgen",
+    "https://coffsharbourfishing.com.au/about-us/",
+    "https://coffsharbourfishing.com.au/charters/",
+    "https://coffsharbourfishing.rezdy.com/545447/south-solitary-sportfishing-experience",
+    "https://www.coffscoast.com.au/article/fishing-on-the-coffs-coast/",
+    "https://northernterritory.com/katherine-and-surrounds/destinations/king-ash-bay",
+    "https://northernterritory.com/katherine-and-surrounds/destinations/borroloola",
+    "https://www.kingashbay.com.au/",
+    "https://wildthingfishingcharters.com.au/charters/",
+    "https://wildthingfishingcharters.com.au/charters/private-charters/",
+    "https://mienaguidingtasmania.com.au/fly-fishing-tasmanias-central-highlands/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.dpird.nsw.gov.au/fishing/closures/location-closures/tweed-river",
+      "status": 403,
+      "final_url": "https://www.dpird.nsw.gov.au/fishing/closures/location-closures/tweed-river",
+      "bytes": 5630
+    },
+    {
+      "page": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/cudgen",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/driving-boating-and-transport/using-waterways-boating-and-transport-information/conditions-weather-and-tides/webcams/cudgen",
+      "bytes": 148374
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/about-us/",
+      "bytes": 29971
+    },
+    {
+      "page": "https://coffsharbourfishing.com.au/charters/",
+      "status": 200,
+      "final_url": "https://coffsharbourfishing.com.au/charters/",
+      "bytes": 29644
+    },
+    {
+      "page": "https://coffsharbourfishing.rezdy.com/545447/south-solitary-sportfishing-experience",
+      "status": 403,
+      "final_url": "https://coffsharbourfishing.rezdy.com/545447/south-solitary-sportfishing-experience",
+      "bytes": 5209
+    },
+    {
+      "page": "https://www.coffscoast.com.au/article/fishing-on-the-coffs-coast/",
+      "status": 200,
+      "final_url": "https://www.coffscoast.com.au/article/fishing-on-the-coffs-coast/",
+      "bytes": 12199
+    },
+    {
+      "page": "https://northernterritory.com/katherine-and-surrounds/destinations/king-ash-bay",
+      "status": 200,
+      "final_url": "https://northernterritory.com/katherine-and-surrounds/destinations/king-ash-bay",
+      "bytes": 529205
+    },
+    {
+      "page": "https://northernterritory.com/katherine-and-surrounds/destinations/borroloola",
+      "status": 200,
+      "final_url": "https://northernterritory.com/katherine-and-surrounds/destinations/borroloola",
+      "bytes": 569447
+    },
+    {
+      "page": "https://www.kingashbay.com.au/",
+      "status": 200,
+      "final_url": "https://www.kingashbay.com.au/",
+      "bytes": 98098
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/",
+      "bytes": 70844
+    },
+    {
+      "page": "https://wildthingfishingcharters.com.au/charters/private-charters/",
+      "status": 200,
+      "final_url": "https://wildthingfishingcharters.com.au/charters/private-charters/",
+      "bytes": 66547
+    },
+    {
+      "page": "https://mienaguidingtasmania.com.au/fly-fishing-tasmanias-central-highlands/",
+      "status": 202,
+      "final_url": "https://mienaguidingtasmania.com.au/fly-fishing-tasmanias-central-highlands/",
+      "bytes": 209
+    }
+  ]
+}

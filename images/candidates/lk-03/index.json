@@ -1,0 +1,90 @@
+{
+  "slug": "lk-03",
+  "request_hash": "d2190b11e2c1",
+  "collected_at": "2026-12-21T22:00:06.654Z",
+  "pages_fetched": [
+    "https://www.portmacquarieinfo.com.au/products/port-macquarie-fishing-charters",
+    "https://www.youtube.com/channel/UCb9fV26HH6rJoECAMUYMt0w",
+    "https://www.marlinfishingaustralia.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/calypso-fishing-adventures",
+    "https://fishportstephensestuarycharters.com/",
+    "https://www.portstephens.com.au/products/fish-port-stephens-estuary-charters",
+    "https://hammerheadcharters.com.au/",
+    "https://pacificbluecharters.com.au/",
+    "https://www.reelcontagiouscharters.com.au/",
+    "https://www.southwestrocksfishcharters.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/south-west-rocks-fishing-charters",
+    "https://www.wildsidesportfishing.com/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.portmacquarieinfo.com.au/products/port-macquarie-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.portmacquarieinfo.com.au/products/port-macquarie-fishing-charters",
+      "bytes": 251957
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCb9fV26HH6rJoECAMUYMt0w",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCb9fV26HH6rJoECAMUYMt0w",
+      "bytes": 1148063
+    },
+    {
+      "page": "https://www.marlinfishingaustralia.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/calypso-fishing-adventures",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/calypso-fishing-adventures",
+      "bytes": 243493
+    },
+    {
+      "page": "https://fishportstephensestuarycharters.com/",
+      "status": 202,
+      "final_url": "https://fishportstephensestuarycharters.com/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.portstephens.com.au/products/fish-port-stephens-estuary-charters",
+      "status": 200,
+      "final_url": "https://www.portstephens.com.au/products/fish-port-stephens-estuary-charters",
+      "bytes": 245277
+    },
+    {
+      "page": "https://hammerheadcharters.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://pacificbluecharters.com.au/",
+      "status": 200,
+      "final_url": "https://pacificbluecharters.com.au/",
+      "bytes": 12029
+    },
+    {
+      "page": "https://www.reelcontagiouscharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.reelcontagiouscharters.com.au/",
+      "bytes": 68142
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/",
+      "bytes": 126458
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/south-west-rocks-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/south-west-rocks-fishing-charters",
+      "bytes": 206262
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/",
+      "bytes": 7135
+    }
+  ]
+}

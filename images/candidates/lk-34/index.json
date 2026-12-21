@@ -1,0 +1,94 @@
+{
+  "slug": "lk-34",
+  "request_hash": "168febe54bd4",
+  "collected_at": "2026-12-21T22:07:39.342Z",
+  "pages_fetched": [
+    "https://www.castawayfishing.com.au/target-species",
+    "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+    "https://www.southwestrocksfishcharters.com.au/packages/",
+    "https://www.wildsidesportfishing.com/fishing-charters-tours/",
+    "https://www.wildsidesportfishing.com/fishing-locations/",
+    "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+    "https://www.wildsidesportfishing.com/offshore-fishing-charters-south-west-rocks/",
+    "https://www.wildsidesportfishing.com/game-fishing/",
+    "https://www.gofishyamba.com.au/trip-pricings",
+    "https://www.gofishyamba.com.au/faqs",
+    "https://www.yambafishingandcharters.com.au/terms-and-conditions",
+    "https://www.gofishyamba.com.au/about"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.castawayfishing.com.au/target-species",
+      "status": 200,
+      "final_url": "https://www.castawayfishing.com.au/target-species",
+      "bytes": 32084
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/port-macquarie-fishing-information-holidays-charter-boat-port-macquarie-fishing-charters/",
+      "bytes": 67301
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/packages/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/packages/",
+      "bytes": 97044
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/fishing-charters-tours/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/fishing-charters-tours/",
+      "bytes": 7063
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/fishing-locations/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/fishing-locations/",
+      "bytes": 7013
+    },
+    {
+      "page": "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+      "status": 200,
+      "final_url": "https://www.southwestrocksfishcharters.com.au/questions-and-answers/",
+      "bytes": 91208
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/offshore-fishing-charters-south-west-rocks/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/offshore-fishing-charters-south-west-rocks/",
+      "bytes": 7097
+    },
+    {
+      "page": "https://www.wildsidesportfishing.com/game-fishing/",
+      "status": 200,
+      "final_url": "https://www.wildsidesportfishing.com/game-fishing/",
+      "bytes": 7199
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/trip-pricings",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/trip-pricings",
+      "bytes": 219993
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/faqs",
+      "bytes": 152835
+    },
+    {
+      "page": "https://www.yambafishingandcharters.com.au/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://www.yambafishingandcharters.com.au/terms-and-conditions",
+      "bytes": 639042
+    },
+    {
+      "page": "https://www.gofishyamba.com.au/about",
+      "status": 200,
+      "final_url": "https://www.gofishyamba.com.au/about",
+      "bytes": 157845
+    }
+  ]
+}

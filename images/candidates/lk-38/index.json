@@ -1,0 +1,94 @@
+{
+  "slug": "lk-38",
+  "request_hash": "3a7294981c27",
+  "collected_at": "2026-12-21T22:08:53.944Z",
+  "pages_fetched": [
+    "https://www.fiveislandcharters.com.au/pricing/",
+    "https://sydneycharterfishing.com.au/charters/reef-fishing-trips/",
+    "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+    "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+    "https://northernterritory.com/things-to-do/outdoor-activities/fishing/fishing-charters",
+    "https://www.darwinharbourfishingcharters.com.au/darwin-fishing-charters-2/",
+    "https://www.darwinharbourfishingcharters.com.au/faq/",
+    "https://www.equinoxcharters.com.au/bookings/",
+    "https://offshoreboats.com.au/reef-sport-fishing-charters/",
+    "https://barraorblue.com.au/day-charters/",
+    "https://kakadu.gov.au/plan/passes/",
+    "https://kakadu.gov.au/things-do/activities/fishing-boating/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.fiveislandcharters.com.au/pricing/",
+      "status": 200,
+      "final_url": "https://www.fiveislandcharters.com.au/pricing/",
+      "bytes": 59664
+    },
+    {
+      "page": "https://sydneycharterfishing.com.au/charters/reef-fishing-trips/",
+      "status": 200,
+      "final_url": "https://sydneycharterfishing.com.au/charters/reef-fishing-trips/",
+      "bytes": 117604
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/kids-fishing-charter/",
+      "bytes": 12248
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+      "bytes": 5643
+    },
+    {
+      "page": "https://northernterritory.com/things-to-do/outdoor-activities/fishing/fishing-charters",
+      "status": 200,
+      "final_url": "https://northernterritory.com/things-to-do/outdoor-activities/fishing/fishing-charters",
+      "bytes": 634354
+    },
+    {
+      "page": "https://www.darwinharbourfishingcharters.com.au/darwin-fishing-charters-2/",
+      "status": 200,
+      "final_url": "https://www.darwinharbourfishingcharters.com.au/darwin-fishing-charters-2/",
+      "bytes": 7035
+    },
+    {
+      "page": "https://www.darwinharbourfishingcharters.com.au/faq/",
+      "status": 200,
+      "final_url": "https://www.darwinharbourfishingcharters.com.au/faq/",
+      "bytes": 6971
+    },
+    {
+      "page": "https://www.equinoxcharters.com.au/bookings/",
+      "status": 200,
+      "final_url": "https://www.equinoxcharters.com.au/bookings/",
+      "bytes": 140567
+    },
+    {
+      "page": "https://offshoreboats.com.au/reef-sport-fishing-charters/",
+      "status": 200,
+      "final_url": "https://offshoreboats.com.au/reef-sport-fishing-charters/",
+      "bytes": 172079
+    },
+    {
+      "page": "https://barraorblue.com.au/day-charters/",
+      "status": 200,
+      "final_url": "https://barraorblue.com.au/day-charters/",
+      "bytes": 202105
+    },
+    {
+      "page": "https://kakadu.gov.au/plan/passes/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/plan/passes/",
+      "bytes": 839501
+    },
+    {
+      "page": "https://kakadu.gov.au/things-do/activities/fishing-boating/",
+      "status": 200,
+      "final_url": "https://kakadu.gov.au/things-do/activities/fishing-boating/",
+      "bytes": 878298
+    }
+  ]
+}

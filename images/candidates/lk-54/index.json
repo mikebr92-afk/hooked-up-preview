@@ -1,0 +1,94 @@
+{
+  "slug": "lk-54",
+  "request_hash": "4f95ed99664f",
+  "collected_at": "2026-12-21T22:12:26.098Z",
+  "pages_fetched": [
+    "https://fishing.tas.gov.au/commercial-fishing/commercial-fishing-licences/charter-and-seafood-tourism",
+    "https://www.unreelfishingcharters.com.au/charter-prices-1",
+    "https://www.unreelfishingcharters.com.au/snapper-1",
+    "https://www.cassarfishingcharters.com.au/snapper-fishing-charters-melbourne",
+    "https://www.gonefishing.com.au/charter-locations/pricing/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-5-hour-fishing-charter/",
+    "https://www.gonefishing.com.au/charter-locations/queenscliff-king-fish-tuna-charter/",
+    "https://www.gonefishing.com.au/charter-locations/geelong-gummy-shark-charter/",
+    "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+    "https://imhookedfishingcharters.com.au/fishing-charter-faq",
+    "https://www.cassarfishingcharters.com.au/tuna-fishing-charters-portland",
+    "https://www.cassarfishingcharters.com.au/gummy-shark-fishing-charters-melbourne"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishing.tas.gov.au/commercial-fishing/commercial-fishing-licences/charter-and-seafood-tourism",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/commercial-fishing/commercial-fishing-licences/charter-and-seafood-tourism",
+      "bytes": 90917
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/charter-prices-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/charter-prices-1",
+      "bytes": 333539
+    },
+    {
+      "page": "https://www.unreelfishingcharters.com.au/snapper-1",
+      "status": 200,
+      "final_url": "https://www.unreelfishingcharters.com.au/snapper-1",
+      "bytes": 280952
+    },
+    {
+      "page": "https://www.cassarfishingcharters.com.au/snapper-fishing-charters-melbourne",
+      "status": 200,
+      "final_url": "https://www.cassarfishingcharters.com.au/snapper-fishing-charters-melbourne",
+      "bytes": 643126
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/pricing/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/pricing/",
+      "bytes": 101311
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-5-hour-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-5-hour-fishing-charter/",
+      "bytes": 107455
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/queenscliff-king-fish-tuna-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/queenscliff-king-fish-tuna-charter/",
+      "bytes": 105767
+    },
+    {
+      "page": "https://www.gonefishing.com.au/charter-locations/geelong-gummy-shark-charter/",
+      "status": 200,
+      "final_url": "https://www.gonefishing.com.au/charter-locations/geelong-gummy-shark-charter/",
+      "bytes": 106028
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/snapper-fishing-charters",
+      "bytes": 74068
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/fishing-charter-faq",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/fishing-charter-faq",
+      "bytes": 111165
+    },
+    {
+      "page": "https://www.cassarfishingcharters.com.au/tuna-fishing-charters-portland",
+      "status": 200,
+      "final_url": "https://www.cassarfishingcharters.com.au/tuna-fishing-charters-portland",
+      "bytes": 110599
+    },
+    {
+      "page": "https://www.cassarfishingcharters.com.au/gummy-shark-fishing-charters-melbourne",
+      "status": 200,
+      "final_url": "https://www.cassarfishingcharters.com.au/gummy-shark-fishing-charters-melbourne",
+      "bytes": 132279
+    }
+  ]
+}

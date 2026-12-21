@@ -1,0 +1,90 @@
+{
+  "slug": "lk-48",
+  "request_hash": "5a255e2a3506",
+  "collected_at": "2026-12-21T22:11:04.517Z",
+  "pages_fetched": [
+    "https://truansea.com.au/half-day-reef-fishing",
+    "https://truansea.com.au/half-day-river-fishing",
+    "https://truansea.com.au/about",
+    "https://bundabergriverfishing.com.au/charters",
+    "https://bundabergriverfishing.com.au/about",
+    "https://easternvoyager.com.au/faqs/",
+    "https://easternvoyager.com.au/trip/swain-reefs/",
+    "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+    "https://easternvoyager.com.au/trip-types/organised-trip/",
+    "https://mikatcharters.com.au/about-us/",
+    "https://nightcrossing.com.au/fishing-trips/",
+    "https://www.doublethreatchartersyeppoon.com.au/fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://truansea.com.au/half-day-reef-fishing",
+      "status": 200,
+      "final_url": "https://truansea.com.au/half-day-reef-fishing",
+      "bytes": 84396
+    },
+    {
+      "page": "https://truansea.com.au/half-day-river-fishing",
+      "status": 200,
+      "final_url": "https://truansea.com.au/half-day-river-fishing",
+      "bytes": 91543
+    },
+    {
+      "page": "https://truansea.com.au/about",
+      "status": 200,
+      "final_url": "https://truansea.com.au/about",
+      "bytes": 109552
+    },
+    {
+      "page": "https://bundabergriverfishing.com.au/charters",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://bundabergriverfishing.com.au/about",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://easternvoyager.com.au/faqs/",
+      "status": 202,
+      "final_url": "https://easternvoyager.com.au/faqs/",
+      "bytes": 174
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip/swain-reefs/",
+      "status": 202,
+      "final_url": "https://easternvoyager.com.au/trip/swain-reefs/",
+      "bytes": 188
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+      "status": 202,
+      "final_url": "https://easternvoyager.com.au/trip/fish-the-swain-reefs-6-nights/",
+      "bytes": 206
+    },
+    {
+      "page": "https://easternvoyager.com.au/trip-types/organised-trip/",
+      "status": 202,
+      "final_url": "https://easternvoyager.com.au/trip-types/organised-trip/",
+      "bytes": 197
+    },
+    {
+      "page": "https://mikatcharters.com.au/about-us/",
+      "status": 202,
+      "final_url": "https://mikatcharters.com.au/about-us/",
+      "bytes": 178
+    },
+    {
+      "page": "https://nightcrossing.com.au/fishing-trips/",
+      "status": 202,
+      "final_url": "https://nightcrossing.com.au/fishing-trips/",
+      "bytes": 183
+    },
+    {
+      "page": "https://www.doublethreatchartersyeppoon.com.au/fishing",
+      "status": 200,
+      "final_url": "https://www.doublethreatchartersyeppoon.com.au/fishing",
+      "bytes": 637059
+    }
+  ]
+}

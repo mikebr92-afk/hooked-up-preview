@@ -1,0 +1,94 @@
+{
+  "slug": "lk-41",
+  "request_hash": "723e32a49c7d",
+  "collected_at": "2026-12-21T22:09:20.148Z",
+  "pages_fetched": [
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/introduction",
+    "https://www.cairnsreeffishing.com.au/shared-charters/",
+    "https://www.cairnsreeffishing.com.au/private-charters/",
+    "https://www.cairnsreeffishing.com.au/faqs/",
+    "https://www.cairnsreeffishing.com.au/reef-closures/",
+    "https://fishtales.com.au/cairns-reef-fishing/",
+    "https://fishtales.com.au/cairns-estuary-fishing/",
+    "https://fishtales.com.au/cairns-river-fishing/",
+    "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+    "https://www.razorfishcharters.com.au/faqs/",
+    "https://www.topnotchgamefishing.com.au/hamilton-island-fishing-charters/",
+    "https://www.topnotchgamefishing.com.au/whitsundays-sailfish-fishing-charters/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/introduction",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/introduction",
+      "bytes": 5715
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/shared-charters/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/shared-charters/",
+      "bytes": 161361
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/private-charters/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/private-charters/",
+      "bytes": 204398
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/faqs/",
+      "bytes": 140015
+    },
+    {
+      "page": "https://www.cairnsreeffishing.com.au/reef-closures/",
+      "status": 200,
+      "final_url": "https://www.cairnsreeffishing.com.au/reef-closures/",
+      "bytes": 126131
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-reef-fishing/",
+      "status": 429,
+      "final_url": "https://fishtales.com.au/cairns-reef-fishing/",
+      "bytes": 12053
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-estuary-fishing/",
+      "status": 429,
+      "final_url": "https://fishtales.com.au/cairns-estuary-fishing/",
+      "bytes": 12056
+    },
+    {
+      "page": "https://fishtales.com.au/cairns-river-fishing/",
+      "status": 429,
+      "final_url": "https://fishtales.com.au/cairns-river-fishing/",
+      "bytes": 12084
+    },
+    {
+      "page": "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://airliebeachfishingcharters.com.au/private-fishing-charter/",
+      "bytes": 154072
+    },
+    {
+      "page": "https://www.razorfishcharters.com.au/faqs/",
+      "status": 200,
+      "final_url": "https://www.razorfishcharters.com.au/faqs/",
+      "bytes": 12076
+    },
+    {
+      "page": "https://www.topnotchgamefishing.com.au/hamilton-island-fishing-charters/",
+      "status": 403,
+      "final_url": "https://www.topnotchgamefishing.com.au/hamilton-island-fishing-charters/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.topnotchgamefishing.com.au/whitsundays-sailfish-fishing-charters/",
+      "status": 403,
+      "final_url": "https://www.topnotchgamefishing.com.au/whitsundays-sailfish-fishing-charters/",
+      "bytes": 40180
+    }
+  ]
+}

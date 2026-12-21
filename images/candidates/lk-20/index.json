@@ -1,0 +1,94 @@
+{
+  "slug": "lk-20",
+  "request_hash": "09ca7480b69b",
+  "collected_at": "2026-12-21T22:04:10.189Z",
+  "pages_fetched": [
+    "https://www.youtube.com/c/AnglersChoiceFishingChartersDarwin/videos",
+    "https://www.dundeebeachfishingcharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g4713526-d7313525-Reviews-Dundee_Beach_Fishing_Charters-Dundee_Beach_Top_End_Northern_Territory.html",
+    "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+    "https://northernterritory.com/tours/groote-eylandt-tours",
+    "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+    "https://www.youtube.com/@grooteeylandtlodge5158",
+    "https://dnabarrafishing.com.au/",
+    "https://northernterritory.com/tours/dna-barra-fishing",
+    "https://www.kakadufishingtours.com.au/",
+    "https://www.tripadvisor.com.ph/Attraction_Review-g256202-d5005375-Reviews-Kakadu_Fishing_Tours-Kakadu_National_Park_Top_End_Northern_Territory.html",
+    "https://northernterritory.com/tours/kakadu-fishing-tours"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.youtube.com/c/AnglersChoiceFishingChartersDarwin/videos",
+      "status": 200,
+      "final_url": "https://www.youtube.com/c/AnglersChoiceFishingChartersDarwin/videos",
+      "bytes": 1096081
+    },
+    {
+      "page": "https://www.dundeebeachfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.dundeebeachfishingcharters.com.au/",
+      "bytes": 1477236
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g4713526-d7313525-Reviews-Dundee_Beach_Fishing_Charters-Dundee_Beach_Top_End_Northern_Territory.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g4713526-d7313525-Reviews-Dundee_Beach_Fishing_Charters-Dundee_Beach_Top_End_Northern_Territory.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+      "status": 200,
+      "final_url": "https://www.gelnt.com.au/experiences/private-fishing-charter/",
+      "bytes": 12056
+    },
+    {
+      "page": "https://northernterritory.com/tours/groote-eylandt-tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/groote-eylandt-tours",
+      "bytes": 548363
+    },
+    {
+      "page": "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/groote-eylandt-tours/groote-eylandt-sports-fishing",
+      "bytes": 550229
+    },
+    {
+      "page": "https://www.youtube.com/@grooteeylandtlodge5158",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@grooteeylandtlodge5158",
+      "bytes": 931020
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/",
+      "bytes": 153370
+    },
+    {
+      "page": "https://northernterritory.com/tours/dna-barra-fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/dna-barra-fishing",
+      "bytes": 552974
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/",
+      "bytes": 12193
+    },
+    {
+      "page": "https://www.tripadvisor.com.ph/Attraction_Review-g256202-d5005375-Reviews-Kakadu_Fishing_Tours-Kakadu_National_Park_Top_End_Northern_Territory.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.ph/Attraction_Review-g256202-d5005375-Reviews-Kakadu_Fishing_Tours-Kakadu_National_Park_Top_End_Northern_Territory.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://northernterritory.com/tours/kakadu-fishing-tours",
+      "status": 200,
+      "final_url": "https://northernterritory.com/tours/kakadu-fishing-tours",
+      "bytes": 549857
+    }
+  ]
+}

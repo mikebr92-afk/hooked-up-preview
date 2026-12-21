@@ -1,0 +1,92 @@
+{
+  "slug": "lk-25",
+  "request_hash": "da7a92129c84",
+  "collected_at": "2026-12-21T22:05:50.918Z",
+  "pages_fetched": [
+    "https://fishabout.com.au/destinations/kuri-bay/",
+    "https://reelteaserfishingadventures.com/",
+    "https://fishabout.com.au/destinations/kimberley-fishing-safari/",
+    "https://www.youtube.com/channel/UCYV0-qE8d2W3074xzMCb3ow",
+    "https://www.gametimecharters.com.au/",
+    "https://www.egsportfishing.com.au/",
+    "https://www.visiteastgippsland.com.au/operator/east-gippsland-sportfishing/",
+    "https://backofbeyondflyfishing.com/",
+    "https://www.victoriashighcountry.com.au/listing/back-of-beyond-fly-fishing-mansfield/",
+    "https://gvflyfishing.com/",
+    "https://www.melbourneplaygrounds.com.au/thornton-goulburn-valley-fly-fishing-centre",
+    "https://faroutcharters.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://fishabout.com.au/destinations/kuri-bay/",
+      "status": 202,
+      "final_url": "https://fishabout.com.au/destinations/kuri-bay/",
+      "bytes": 193
+    },
+    {
+      "page": "https://reelteaserfishingadventures.com/",
+      "status": 202,
+      "final_url": "https://reelteaserfishingadventures.com/",
+      "bytes": 167
+    },
+    {
+      "page": "https://fishabout.com.au/destinations/kimberley-fishing-safari/",
+      "status": 202,
+      "final_url": "https://fishabout.com.au/destinations/kimberley-fishing-safari/",
+      "bytes": 209
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCYV0-qE8d2W3074xzMCb3ow",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCYV0-qE8d2W3074xzMCb3ow",
+      "bytes": 1128762
+    },
+    {
+      "page": "https://www.gametimecharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.gametimecharters.com.au/",
+      "bytes": 76414
+    },
+    {
+      "page": "https://www.egsportfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.egsportfishing.com.au/",
+      "bytes": 1507637
+    },
+    {
+      "page": "https://www.visiteastgippsland.com.au/operator/east-gippsland-sportfishing/",
+      "status": 200,
+      "final_url": "https://www.visiteastgippsland.com.au/operator/east-gippsland-sportfishing/",
+      "bytes": 300852
+    },
+    {
+      "page": "https://backofbeyondflyfishing.com/",
+      "status": 200,
+      "final_url": "https://backofbeyondflyfishing.com/",
+      "bytes": 199771
+    },
+    {
+      "page": "https://www.victoriashighcountry.com.au/listing/back-of-beyond-fly-fishing-mansfield/",
+      "status": 403,
+      "final_url": "https://www.victoriashighcountry.com.au/listing/back-of-beyond-fly-fishing-mansfield/",
+      "bytes": 5660
+    },
+    {
+      "page": "https://gvflyfishing.com/",
+      "status": 200,
+      "final_url": "https://gvflyfishing.com/",
+      "bytes": 12044
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/thornton-goulburn-valley-fly-fishing-centre",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/thornton-goulburn-valley-fly-fishing-centre",
+      "bytes": 49165
+    },
+    {
+      "page": "https://faroutcharters.com.au/",
+      "error": "fetch failed"
+    }
+  ]
+}

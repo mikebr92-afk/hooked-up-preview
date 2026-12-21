@@ -1,0 +1,94 @@
+{
+  "slug": "lk-39",
+  "request_hash": "7ef650c25bfb",
+  "collected_at": "2026-12-21T22:09:08.188Z",
+  "pages_fetched": [
+    "https://www.kakadufishingtours.com.au/half-day-tours/",
+    "https://www.kakadufishingtours.com.au/full-day-tours/",
+    "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+    "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+    "https://northernterritory.com/katherine-and-surrounds/see-and-do/outdoor-activities/fishing",
+    "https://www.ntfish4x4.com/charters-tours",
+    "https://fishingcharterdarwin.com.au/daly-river-reynold-flood-plains/",
+    "https://fishingcharterdarwin.com.au/live-aboard-fishing-charters/",
+    "https://www.dundeebeachfishingcharters.com.au/charters",
+    "https://www.dundeebeachfishingcharters.com.au/accommodation",
+    "https://www.anglerschoice.com.au/the-fishing",
+    "https://www.anglerschoice.com.au/day-tour"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.kakadufishingtours.com.au/half-day-tours/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/half-day-tours/",
+      "bytes": 12117
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/full-day-tours/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/full-day-tours/",
+      "bytes": 12117
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+      "bytes": 152283
+    },
+    {
+      "page": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+      "status": 403,
+      "final_url": "https://nt.gov.au/marine/recreational-fishing/rules-for-fishing-in-specific-areas/daly-river-fish-management-zone",
+      "bytes": 5800
+    },
+    {
+      "page": "https://northernterritory.com/katherine-and-surrounds/see-and-do/outdoor-activities/fishing",
+      "status": 200,
+      "final_url": "https://northernterritory.com/katherine-and-surrounds/see-and-do/outdoor-activities/fishing",
+      "bytes": 575554
+    },
+    {
+      "page": "https://www.ntfish4x4.com/charters-tours",
+      "status": 200,
+      "final_url": "https://www.ntfish4x4.com/charters-tours",
+      "bytes": 677615
+    },
+    {
+      "page": "https://fishingcharterdarwin.com.au/daly-river-reynold-flood-plains/",
+      "status": 200,
+      "final_url": "https://fishingcharterdarwin.com.au/daly-river-reynold-flood-plains/",
+      "bytes": 358695
+    },
+    {
+      "page": "https://fishingcharterdarwin.com.au/live-aboard-fishing-charters/",
+      "status": 200,
+      "final_url": "https://fishingcharterdarwin.com.au/live-aboard-fishing-charters/",
+      "bytes": 336899
+    },
+    {
+      "page": "https://www.dundeebeachfishingcharters.com.au/charters",
+      "status": 200,
+      "final_url": "https://www.dundeebeachfishingcharters.com.au/charters",
+      "bytes": 1262593
+    },
+    {
+      "page": "https://www.dundeebeachfishingcharters.com.au/accommodation",
+      "status": 200,
+      "final_url": "https://www.dundeebeachfishingcharters.com.au/accommodation",
+      "bytes": 1456399
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/the-fishing",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/the-fishing",
+      "bytes": 113478
+    },
+    {
+      "page": "https://www.anglerschoice.com.au/day-tour",
+      "status": 200,
+      "final_url": "https://www.anglerschoice.com.au/day-tour",
+      "bytes": 119006
+    }
+  ]
+}

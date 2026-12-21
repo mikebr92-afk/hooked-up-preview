@@ -1,0 +1,92 @@
+{
+  "slug": "lk-37",
+  "request_hash": "f4e580456f18",
+  "collected_at": "2026-12-21T22:08:29.651Z",
+  "pages_fetched": [
+    "https://www.escapefishingcharters.com.au/about.html",
+    "https://gameoncharters.net.au/charter-info/",
+    "https://naroomacharters.com.au/narooma-fishing-charters",
+    "https://www.fishbermicharters.com.au/fishing-charters/",
+    "https://www.fishbermicharters.com.au/contact/",
+    "https://freedomcharters.com.au/prices.html",
+    "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+    "https://www.sapphirecoast.com.au/fishing",
+    "https://www.visiteden.com.au/experience/fishing/",
+    "https://freedomcharters.com.au/reef-fishing.html",
+    "https://freedomcharters.com.au/sports-fishing.html",
+    "https://cronullareeffishingcharters.com/pricing/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.escapefishingcharters.com.au/about.html",
+      "status": 200,
+      "final_url": "https://www.escapefishingcharters.com.au/about.html",
+      "bytes": 8720
+    },
+    {
+      "page": "https://gameoncharters.net.au/charter-info/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://naroomacharters.com.au/narooma-fishing-charters",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/fishing-charters",
+      "bytes": 48128
+    },
+    {
+      "page": "https://www.fishbermicharters.com.au/fishing-charters/",
+      "status": 403,
+      "final_url": "https://www.fishbermicharters.com.au/fishing-charters/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://www.fishbermicharters.com.au/contact/",
+      "status": 403,
+      "final_url": "https://www.fishbermicharters.com.au/contact/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://freedomcharters.com.au/prices.html",
+      "status": 200,
+      "final_url": "https://freedomcharters.com.au/prices.html",
+      "bytes": 8975
+    },
+    {
+      "page": "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+      "status": 200,
+      "final_url": "https://www.sapphirecoastaladventures.com.au/fishing-charters",
+      "bytes": 231617
+    },
+    {
+      "page": "https://www.sapphirecoast.com.au/fishing",
+      "status": 200,
+      "final_url": "https://www.sapphirecoast.com.au/fishing",
+      "bytes": 159781
+    },
+    {
+      "page": "https://www.visiteden.com.au/experience/fishing/",
+      "status": 403,
+      "final_url": "https://www.visiteden.com.au/experience/fishing/",
+      "bytes": 40180
+    },
+    {
+      "page": "https://freedomcharters.com.au/reef-fishing.html",
+      "status": 200,
+      "final_url": "https://freedomcharters.com.au/reef-fishing.html",
+      "bytes": 8484
+    },
+    {
+      "page": "https://freedomcharters.com.au/sports-fishing.html",
+      "status": 200,
+      "final_url": "https://freedomcharters.com.au/sports-fishing.html",
+      "bytes": 8592
+    },
+    {
+      "page": "https://cronullareeffishingcharters.com/pricing/",
+      "status": 202,
+      "final_url": "https://cronullareeffishingcharters.com/pricing/",
+      "bytes": 177
+    }
+  ]
+}

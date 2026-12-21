@@ -1,0 +1,94 @@
+{
+  "slug": "lk-02",
+  "request_hash": "7dd5102ebd7d",
+  "collected_at": "2026-12-21T21:59:38.385Z",
+  "pages_fetched": [
+    "https://www.escapetomerimbula.com.au/sapphire-coastal-adventures",
+    "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+    "https://naroomacharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g529005-d2471158-Reviews-Narooma_Charters-Narooma_Eurobodalla_New_South_Wales.html",
+    "https://www.visitnsw.com/things-to-do/tours/narooma-charters-and-barunguba-montague-island-tours",
+    "https://www.capnschartersnewcastle.com.au/",
+    "https://day-trippin-charters.squarespace.com/",
+    "https://www.castawayfishing.com.au/",
+    "https://www.visitnsw.com/things-to-do/tours/castaway-estuary-fishing-charters",
+    "https://www.youtube.com/@Castawayestuarycharters",
+    "https://www.portmacquariefishingcharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255329-d4587538-Reviews-Port_Macquarie_Fishing_Charters-Port_Macquarie_New_South_Wales.html"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.escapetomerimbula.com.au/sapphire-coastal-adventures",
+      "status": 200,
+      "final_url": "https://www.escapetomerimbula.com.au/sapphire-coastal-adventures",
+      "bytes": 890847
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/montague-island-game-and-sport-fishing-charters",
+      "bytes": 230135
+    },
+    {
+      "page": "https://naroomacharters.com.au/",
+      "status": 200,
+      "final_url": "https://naroomacharters.com.au/",
+      "bytes": 40819
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g529005-d2471158-Reviews-Narooma_Charters-Narooma_Eurobodalla_New_South_Wales.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g529005-d2471158-Reviews-Narooma_Charters-Narooma_Eurobodalla_New_South_Wales.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/narooma-charters-and-barunguba-montague-island-tours",
+      "status": 200,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/narooma-charters-and-barunguba-montague-island-tours",
+      "bytes": 305242
+    },
+    {
+      "page": "https://www.capnschartersnewcastle.com.au/",
+      "status": 200,
+      "final_url": "https://www.capnschartersnewcastle.com.au/",
+      "bytes": 12136
+    },
+    {
+      "page": "https://day-trippin-charters.squarespace.com/",
+      "status": 200,
+      "final_url": "https://day-trippin-charters.squarespace.com/",
+      "bytes": 226340
+    },
+    {
+      "page": "https://www.castawayfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.castawayfishing.com.au/",
+      "bytes": 60846
+    },
+    {
+      "page": "https://www.visitnsw.com/things-to-do/tours/castaway-estuary-fishing-charters",
+      "status": 404,
+      "final_url": "https://www.visitnsw.com/things-to-do/tours/castaway-estuary-fishing-charters",
+      "bytes": 185451
+    },
+    {
+      "page": "https://www.youtube.com/@Castawayestuarycharters",
+      "status": 404,
+      "final_url": "https://www.youtube.com/@Castawayestuarycharters",
+      "bytes": 758
+    },
+    {
+      "page": "https://www.portmacquariefishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.portmacquariefishingcharters.com.au/",
+      "bytes": 60441
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255329-d4587538-Reviews-Port_Macquarie_Fishing_Charters-Port_Macquarie_New_South_Wales.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255329-d4587538-Reviews-Port_Macquarie_Fishing_Charters-Port_Macquarie_New_South_Wales.html",
+      "bytes": 778
+    }
+  ]
+}

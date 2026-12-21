@@ -1,0 +1,92 @@
+{
+  "slug": "lk-04",
+  "request_hash": "9a21d1b1d2d5",
+  "collected_at": "2026-12-21T22:00:23.289Z",
+  "pages_fetched": [
+    "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+    "https://www.youtube.com/channel/UCYlK3vxG7JXatdo8Gjyn-ug",
+    "https://ambitioncharters.com.au/",
+    "https://cronullareeffishingcharters.com/",
+    "https://deepbluecharters.com.au/",
+    "https://www.fishaboutsydney.com.au/",
+    "https://fishabout.com.au/sydney-charters/",
+    "https://www.fishsydney.com.au/",
+    "https://www.sydney.com/things-to-do/tours/reel-adventure-fishing",
+    "https://www.shokicharters.com/",
+    "https://sydneycharterfishing.com.au/",
+    "https://www.sydneyflyfishing.com.au/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+      "status": 200,
+      "final_url": "https://macleayvalleycoast.com.au/tours/wildside-sportfishing/",
+      "bytes": 12107
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCYlK3vxG7JXatdo8Gjyn-ug",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCYlK3vxG7JXatdo8Gjyn-ug",
+      "bytes": 1142497
+    },
+    {
+      "page": "https://ambitioncharters.com.au/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/",
+      "bytes": 150329
+    },
+    {
+      "page": "https://cronullareeffishingcharters.com/",
+      "status": 202,
+      "final_url": "https://cronullareeffishingcharters.com/",
+      "bytes": 167
+    },
+    {
+      "page": "https://deepbluecharters.com.au/",
+      "status": 202,
+      "final_url": "https://deepbluecharters.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.fishaboutsydney.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://fishabout.com.au/sydney-charters/",
+      "status": 202,
+      "final_url": "https://fishabout.com.au/sydney-charters/",
+      "bytes": 185
+    },
+    {
+      "page": "https://www.fishsydney.com.au/",
+      "status": 200,
+      "final_url": "https://www.fishsydney.com.au/",
+      "bytes": 1313478
+    },
+    {
+      "page": "https://www.sydney.com/things-to-do/tours/reel-adventure-fishing",
+      "status": 200,
+      "final_url": "https://www.sydney.com/things-to-do/tours/reel-adventure-fishing",
+      "bytes": 236979
+    },
+    {
+      "page": "https://www.shokicharters.com/",
+      "status": 200,
+      "final_url": "https://www.shokicharters.com/",
+      "bytes": 246215
+    },
+    {
+      "page": "https://sydneycharterfishing.com.au/",
+      "status": 200,
+      "final_url": "https://sydneycharterfishing.com.au/",
+      "bytes": 211184
+    },
+    {
+      "page": "https://www.sydneyflyfishing.com.au/",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/",
+      "bytes": 1091261
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "lk-52",
+  "request_hash": "943b2713e56b",
+  "collected_at": "2026-12-21T22:12:14.135Z",
+  "pages_fetched": [
+    "https://tassieflyguide.com.au/blog",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+    "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+    "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tasman-peninsula-region",
+    "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+    "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+    "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+    "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+    "https://www.mrflathead.com.au/",
+    "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+    "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+    "https://www.ifs.tas.gov.au/get-expert-advice"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tassieflyguide.com.au/blog",
+      "status": 200,
+      "final_url": "https://tassieflyguide.com.au/blog",
+      "bytes": 500665
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules/recreational-fishing-seasons",
+      "bytes": 88391
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/rules/size-and-bag-limits",
+      "bytes": 137179
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tasman-peninsula-region",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/fishing-around-the-tasman-peninsula-region",
+      "bytes": 88224
+    },
+    {
+      "page": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/community/flathead-for-the-future/new-rules-and-research-to-rebuild-tasmanias-sand-flathead-fishery",
+      "bytes": 110549
+    },
+    {
+      "page": "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/species/southern-bluefin-tuna",
+      "bytes": 95214
+    },
+    {
+      "page": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+      "status": 200,
+      "final_url": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+      "bytes": 93336
+    },
+    {
+      "page": "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+      "status": 200,
+      "final_url": "https://eastcoasttasmania.com/to-do/adventure/itinerary/fishing/",
+      "bytes": 96080
+    },
+    {
+      "page": "https://www.mrflathead.com.au/",
+      "status": 200,
+      "final_url": "https://www.mrflathead.com.au/",
+      "bytes": 376067
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+      "bytes": 42495
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+      "bytes": 51350
+    },
+    {
+      "page": "https://www.ifs.tas.gov.au/get-expert-advice",
+      "status": 200,
+      "final_url": "https://www.ifs.tas.gov.au/get-expert-advice",
+      "bytes": 42532
+    }
+  ]
+}

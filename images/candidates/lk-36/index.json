@@ -1,0 +1,94 @@
+{
+  "slug": "lk-36",
+  "request_hash": "a934213894fb",
+  "collected_at": "2026-12-21T22:08:13.045Z",
+  "pages_fetched": [
+    "https://www.sydneyflyfishing.com.au/tours-pricing",
+    "https://wahoocharters.com.au/fishing-charters/",
+    "https://deepbluecharters.com.au/wharfs/",
+    "https://ambitioncharters.com.au/fishing/",
+    "https://www.aquillacharters.com.au/per-person-charters",
+    "https://www.aquillacharters.com.au/whole-boat-charters",
+    "https://www.aquillacharters.com.au/junior-anglers",
+    "https://kiamafishing.com.au/reef-fishing/",
+    "https://kiamafishing.com.au/faq/",
+    "https://www.aquillacharters.com.au/faq",
+    "https://kiamafishing.com.au/deep-sea-fishing/",
+    "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/jervis-bay-marine-park/recreational-fishing"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.sydneyflyfishing.com.au/tours-pricing",
+      "status": 200,
+      "final_url": "https://www.sydneyflyfishing.com.au/tours-pricing",
+      "bytes": 1227233
+    },
+    {
+      "page": "https://wahoocharters.com.au/fishing-charters/",
+      "status": 200,
+      "final_url": "https://wahoocharters.com.au/fishing-charters/",
+      "bytes": 499712
+    },
+    {
+      "page": "https://deepbluecharters.com.au/wharfs/",
+      "status": 202,
+      "final_url": "https://deepbluecharters.com.au/wharfs/",
+      "bytes": 176
+    },
+    {
+      "page": "https://ambitioncharters.com.au/fishing/",
+      "status": 200,
+      "final_url": "https://ambitioncharters.com.au/fishing/",
+      "bytes": 151129
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/per-person-charters",
+      "status": 503,
+      "final_url": "https://www.aquillacharters.com.au/per-person-charters",
+      "bytes": 1590
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/whole-boat-charters",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/whole-boat-charters",
+      "bytes": 173771
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/junior-anglers",
+      "status": 200,
+      "final_url": "https://www.aquillacharters.com.au/junior-anglers",
+      "bytes": 207752
+    },
+    {
+      "page": "https://kiamafishing.com.au/reef-fishing/",
+      "status": 200,
+      "final_url": "https://kiamafishing.com.au/reef-fishing/",
+      "bytes": 12040
+    },
+    {
+      "page": "https://kiamafishing.com.au/faq/",
+      "status": 200,
+      "final_url": "https://kiamafishing.com.au/faq/",
+      "bytes": 12093
+    },
+    {
+      "page": "https://www.aquillacharters.com.au/faq",
+      "status": 503,
+      "final_url": "https://www.aquillacharters.com.au/faq",
+      "bytes": 1590
+    },
+    {
+      "page": "https://kiamafishing.com.au/deep-sea-fishing/",
+      "status": 200,
+      "final_url": "https://kiamafishing.com.au/deep-sea-fishing/",
+      "bytes": 12106
+    },
+    {
+      "page": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/jervis-bay-marine-park/recreational-fishing",
+      "status": 403,
+      "final_url": "https://www.dpi.nsw.gov.au/fishing/marine-protected-areas/marine-parks/jervis-bay-marine-park/recreational-fishing",
+      "bytes": 5781
+    }
+  ]
+}

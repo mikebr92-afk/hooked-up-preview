@@ -1,0 +1,94 @@
+{
+  "slug": "lk-28",
+  "request_hash": "97f97c479fa3",
+  "collected_at": "2026-12-21T22:06:29.677Z",
+  "pages_fetched": [
+    "https://www.cassarfishingcharters.com.au/",
+    "https://cassarfishingcharters.rezdy.com/catalog/449352/tuna-charters",
+    "https://imhookedfishingcharters.com.au/",
+    "https://www.melbourneplaygrounds.com.au/im-hooked-fishing-charters",
+    "https://www.westernportfishingcharters.com.au/",
+    "https://www.melbourneplaygrounds.com.au/westernport-fishing-charters",
+    "https://mienaguidingtasmania.com.au",
+    "https://www.troutguidestasmania.com.au/listing/miena-guiding-tasmania/",
+    "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+    "https://www.trouttalestasmania.com.au",
+    "https://www.troutguidestasmania.com.au/listing/trout-tales-tasmania/",
+    "https://www.youtube.com/@trouttalestasmania/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.cassarfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.cassarfishingcharters.com.au/",
+      "bytes": 120644
+    },
+    {
+      "page": "https://cassarfishingcharters.rezdy.com/catalog/449352/tuna-charters",
+      "status": 403,
+      "final_url": "https://cassarfishingcharters.rezdy.com/catalog/449352/tuna-charters",
+      "bytes": 5209
+    },
+    {
+      "page": "https://imhookedfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://imhookedfishingcharters.com.au/",
+      "bytes": 124707
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/im-hooked-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/im-hooked-fishing-charters",
+      "bytes": 50462
+    },
+    {
+      "page": "https://www.westernportfishingcharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.westernportfishingcharters.com.au/",
+      "bytes": 24935
+    },
+    {
+      "page": "https://www.melbourneplaygrounds.com.au/westernport-fishing-charters",
+      "status": 200,
+      "final_url": "https://www.melbourneplaygrounds.com.au/westernport-fishing-charters",
+      "bytes": 48992
+    },
+    {
+      "page": "https://mienaguidingtasmania.com.au",
+      "status": 202,
+      "final_url": "https://mienaguidingtasmania.com.au/",
+      "bytes": 167
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/miena-guiding-tasmania/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/miena-guiding-tasmania/",
+      "bytes": 144293
+    },
+    {
+      "page": "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+      "status": 200,
+      "final_url": "https://www.orvis.com/product/miena-guiding-tasmania/3LAX.html",
+      "bytes": 474701
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/",
+      "bytes": 75209
+    },
+    {
+      "page": "https://www.troutguidestasmania.com.au/listing/trout-tales-tasmania/",
+      "status": 200,
+      "final_url": "https://www.troutguidestasmania.com.au/listing/trout-tales-tasmania/",
+      "bytes": 144668
+    },
+    {
+      "page": "https://www.youtube.com/@trouttalestasmania/",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@trouttalestasmania/",
+      "bytes": 1427110
+    }
+  ]
+}

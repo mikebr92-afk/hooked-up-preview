@@ -1,0 +1,92 @@
+{
+  "slug": "lk-22",
+  "request_hash": "3fd9652d5f91",
+  "collected_at": "2026-12-21T22:04:43.678Z",
+  "pages_fetched": [
+    "https://northernterritory.com/darwin-and-surrounds/accommodation/tiwi-island-retreat",
+    "https://www.youtube.com/channel/UCnhptnuCW8cjz6MYSMnq7Zw",
+    "https://www.tiktok.com/@tiwiislandretreat",
+    "https://www.absoluteoceancharters.com.au/",
+    "https://www.tripadvisor.com.au/Attraction_Review-g255102-d2234834-Reviews-Absolute_Ocean_Charters-Broome_Kimberley_Region_Western_Australia.html",
+    "https://www.westernaustralia.com/au/tour/absolute-ocean-charters/56b268f02880253d74c5107f",
+    "https://www.australiasnorthwest.com/listing/absolute-ocean-charters/196/",
+    "https://www.visitbroome.com.au/members/absolute-ocean-charters",
+    "https://akamesportfishing.com.au/",
+    "https://www.visitbroome.com.au/members/akame-sportfishing",
+    "https://broomebillfish.com.au/",
+    "https://www.australiasnorthwest.com/listing/broome-billfish-fishing-charters/559/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://northernterritory.com/darwin-and-surrounds/accommodation/tiwi-island-retreat",
+      "status": 200,
+      "final_url": "https://northernterritory.com/darwin-and-surrounds/accommodation/tiwi-island-retreat",
+      "bytes": 553771
+    },
+    {
+      "page": "https://www.youtube.com/channel/UCnhptnuCW8cjz6MYSMnq7Zw",
+      "status": 200,
+      "final_url": "https://www.youtube.com/channel/UCnhptnuCW8cjz6MYSMnq7Zw",
+      "bytes": 1145647
+    },
+    {
+      "page": "https://www.tiktok.com/@tiwiislandretreat",
+      "status": 200,
+      "final_url": "https://www.tiktok.com/@tiwiislandretreat",
+      "bytes": 407684
+    },
+    {
+      "page": "https://www.absoluteoceancharters.com.au/",
+      "status": 200,
+      "final_url": "https://www.absoluteoceancharters.com.au/",
+      "bytes": 122448
+    },
+    {
+      "page": "https://www.tripadvisor.com.au/Attraction_Review-g255102-d2234834-Reviews-Absolute_Ocean_Charters-Broome_Kimberley_Region_Western_Australia.html",
+      "status": 403,
+      "final_url": "https://www.tripadvisor.com.au/Attraction_Review-g255102-d2234834-Reviews-Absolute_Ocean_Charters-Broome_Kimberley_Region_Western_Australia.html",
+      "bytes": 778
+    },
+    {
+      "page": "https://www.westernaustralia.com/au/tour/absolute-ocean-charters/56b268f02880253d74c5107f",
+      "status": 200,
+      "final_url": "https://www.westernaustralia.com/au/tour/absolute-ocean-charters/56b268f02880253d74c5107f",
+      "bytes": 1434609
+    },
+    {
+      "page": "https://www.australiasnorthwest.com/listing/absolute-ocean-charters/196/",
+      "status": 200,
+      "final_url": "https://www.australiasnorthwest.com/listing/absolute-ocean-charters/196/",
+      "bytes": 171691
+    },
+    {
+      "page": "https://www.visitbroome.com.au/members/absolute-ocean-charters",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/members/absolute-ocean-charters",
+      "bytes": 61611
+    },
+    {
+      "page": "https://akamesportfishing.com.au/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://www.visitbroome.com.au/members/akame-sportfishing",
+      "status": 200,
+      "final_url": "https://www.visitbroome.com.au/members/akame-sportfishing",
+      "bytes": 57460
+    },
+    {
+      "page": "https://broomebillfish.com.au/",
+      "status": 200,
+      "final_url": "https://broomebillfish.com.au/",
+      "bytes": 374204
+    },
+    {
+      "page": "https://www.australiasnorthwest.com/listing/broome-billfish-fishing-charters/559/",
+      "status": 200,
+      "final_url": "https://www.australiasnorthwest.com/listing/broome-billfish-fishing-charters/559/",
+      "bytes": 167616
+    }
+  ]
+}

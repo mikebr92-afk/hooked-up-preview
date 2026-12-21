@@ -1,0 +1,94 @@
+{
+  "slug": "lk-53",
+  "request_hash": "d79f7597f5ad",
+  "collected_at": "2026-12-21T22:12:19.583Z",
+  "pages_fetched": [
+    "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+    "https://www.trouttalestasmania.com.au/fly-fishing-tasmania-packages",
+    "https://www.trouttalestasmania.com.au/packages/day-fishing-trip-tasmania",
+    "https://www.trouttalestasmania.com.au/packages/three-fly-fishing-package-tasmania",
+    "https://www.trouttalestasmania.com.au/packages/five-day-fishing-package-tasmania",
+    "https://riverfly.com.au/fly-fishing-tasmania/",
+    "https://riverfly.com.au/fly-fishing-tasmania/one-day/",
+    "https://riverfly.com.au/fly-fishing-tasmania/three-day/",
+    "https://riverfly.com.au/fly-fishing-tasmania/three-day-huts/",
+    "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+    "https://tasmaniaflyfishing.com.au/places-to-stay-fly-fishing-tasmania/",
+    "https://www.discovertasmania.com.au/regions/east-coast/st-helens/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/things-to-do/outdoor-and-adventure/fishing-and-fly-fishing/",
+      "bytes": 286944
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/fly-fishing-tasmania-packages",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/fly-fishing-tasmania-packages",
+      "bytes": 62193
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/day-fishing-trip-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/day-fishing-trip-tasmania",
+      "bytes": 127263
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/three-fly-fishing-package-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/three-fly-fishing-package-tasmania",
+      "bytes": 130361
+    },
+    {
+      "page": "https://www.trouttalestasmania.com.au/packages/five-day-fishing-package-tasmania",
+      "status": 200,
+      "final_url": "https://www.trouttalestasmania.com.au/packages/five-day-fishing-package-tasmania",
+      "bytes": 130855
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania/",
+      "bytes": 82523
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania/one-day/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania/one-day/",
+      "bytes": 102084
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania/three-day/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania/three-day/",
+      "bytes": 101898
+    },
+    {
+      "page": "https://riverfly.com.au/fly-fishing-tasmania/three-day-huts/",
+      "status": 200,
+      "final_url": "https://riverfly.com.au/fly-fishing-tasmania/three-day-huts/",
+      "bytes": 108431
+    },
+    {
+      "page": "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+      "status": 200,
+      "final_url": "https://tasmaniaflyfishing.com.au/tasmania-fly-fishing-charters-rates-tours/",
+      "bytes": 12639
+    },
+    {
+      "page": "https://tasmaniaflyfishing.com.au/places-to-stay-fly-fishing-tasmania/",
+      "status": 200,
+      "final_url": "https://tasmaniaflyfishing.com.au/places-to-stay-fly-fishing-tasmania/",
+      "bytes": 12563
+    },
+    {
+      "page": "https://www.discovertasmania.com.au/regions/east-coast/st-helens/",
+      "status": 200,
+      "final_url": "https://www.discovertasmania.com.au/regions/east-coast/st-helens/",
+      "bytes": 291462
+    }
+  ]
+}
