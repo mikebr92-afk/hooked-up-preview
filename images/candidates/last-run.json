@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-21T22:33:27.104Z",
+  "finished_at": "2026-12-21T22:36:35.567Z",
   "summary": [
     {
       "slug": "f7-alure-fishing-charters-nt",
@@ -103,43 +103,70 @@
     },
     {
       "slug": "f7b-barra-private-tours-darwin",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-dna-barra-fishing",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-australian-sportfishing-charters",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-tiwi-island-retreat",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-kakadu-fishing-tours",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-groote",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-dhfc",
+      "skipped": true
+    },
+    {
+      "slug": "f7b-rules",
+      "skipped": true
+    },
+    {
+      "slug": "f7c-kakadu-fishing-tours",
       "candidates": 0,
       "pages": 8
     },
     {
-      "slug": "f7b-dna-barra-fishing",
+      "slug": "f7c-estuary-escapes-fishing-charters",
+      "candidates": 0,
+      "pages": 4
+    },
+    {
+      "slug": "f7c-obsession-fishing-safaris",
       "candidates": 0,
       "pages": 6
     },
     {
-      "slug": "f7b-australian-sportfishing-charters",
+      "slug": "f7c-dna-barra-fishing",
+      "candidates": 0,
+      "pages": 5
+    },
+    {
+      "slug": "f7c-australian-sportfishing-charters",
       "candidates": 0,
       "pages": 3
     },
     {
-      "slug": "f7b-tiwi-island-retreat",
+      "slug": "f7c-tiwi-island-retreat",
       "candidates": 0,
       "pages": 3
     },
     {
-      "slug": "f7b-kakadu-fishing-tours",
+      "slug": "f7c-misc",
       "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "f7b-groote",
-      "candidates": 0,
-      "pages": 1
-    },
-    {
-      "slug": "f7b-dhfc",
-      "candidates": 0,
-      "pages": 3
-    },
-    {
-      "slug": "f7b-rules",
-      "candidates": 0,
-      "pages": 12
+      "pages": 7
     }
   ]
 }

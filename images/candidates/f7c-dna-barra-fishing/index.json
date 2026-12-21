@@ -1,0 +1,45 @@
+{
+  "slug": "f7c-dna-barra-fishing",
+  "request_hash": "8b6918328a2c",
+  "collected_at": "2026-12-21T22:36:19.433Z",
+  "pages_fetched": [
+    "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+    "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+    "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+    "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+    "https://dnabarrafishing.com.au/booking-conditions/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/acitivities/barra-fishing-day-tours/",
+      "bytes": 147068
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/acitivities/run-off-barra-fishing-kakadu/",
+      "bytes": 152282
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/acitivities/darwin-harbour-fishing-charters/",
+      "bytes": 148500
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/acitivities/arnhem-land-barra-fishing-camp/",
+      "bytes": 200855
+    },
+    {
+      "page": "https://dnabarrafishing.com.au/booking-conditions/",
+      "status": 200,
+      "final_url": "https://dnabarrafishing.com.au/booking-conditions/",
+      "bytes": 123001
+    }
+  ]
+}

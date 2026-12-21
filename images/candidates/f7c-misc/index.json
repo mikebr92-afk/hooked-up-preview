@@ -1,0 +1,59 @@
+{
+  "slug": "f7c-misc",
+  "request_hash": "5213608d5d5f",
+  "collected_at": "2026-12-21T22:36:35.567Z",
+  "pages_fetched": [
+    "https://offshoreboats.com.au/terms-conditions/",
+    "https://offshoreboats.com.au/terms-and-conditions/",
+    "https://www.nlc.org.au/news-and-publications",
+    "https://www.nlc.org.au/agreements",
+    "https://barraprivatetours.com.au/about-us/",
+    "https://riverandreef.com.au/tariff/",
+    "https://www.dhimurru.com.au/permit-information/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://offshoreboats.com.au/terms-conditions/",
+      "status": 404,
+      "final_url": "https://offshoreboats.com.au/terms-conditions/",
+      "bytes": 102780
+    },
+    {
+      "page": "https://offshoreboats.com.au/terms-and-conditions/",
+      "status": 404,
+      "final_url": "https://offshoreboats.com.au/terms-and-conditions/",
+      "bytes": 102780
+    },
+    {
+      "page": "https://www.nlc.org.au/news-and-publications",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/news-and-publications",
+      "bytes": 143390
+    },
+    {
+      "page": "https://www.nlc.org.au/agreements",
+      "status": 200,
+      "final_url": "https://www.nlc.org.au/agreements",
+      "bytes": 305802
+    },
+    {
+      "page": "https://barraprivatetours.com.au/about-us/",
+      "status": 200,
+      "final_url": "https://barraprivatetours.com.au/about-us/",
+      "bytes": 120388
+    },
+    {
+      "page": "https://riverandreef.com.au/tariff/",
+      "status": 404,
+      "final_url": "https://riverandreef.com.au/tariff/",
+      "bytes": 69589
+    },
+    {
+      "page": "https://www.dhimurru.com.au/permit-information/",
+      "status": 200,
+      "final_url": "https://www.dhimurru.com.au/permit-information/",
+      "bytes": 164411
+    }
+  ]
+}

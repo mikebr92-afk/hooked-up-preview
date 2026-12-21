@@ -1,0 +1,31 @@
+{
+  "slug": "f7c-tiwi-island-retreat",
+  "request_hash": "54edfb6fc9c1",
+  "collected_at": "2026-12-21T22:36:22.953Z",
+  "pages_fetched": [
+    "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+    "https://tiwiislandretreat.com.au/terms-conditions/",
+    "https://tiwiislandretreat.com.au/faq/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+      "status": 520,
+      "final_url": "https://tiwiislandretreat.com.au/p/fishing-adventure/",
+      "bytes": 7399
+    },
+    {
+      "page": "https://tiwiislandretreat.com.au/terms-conditions/",
+      "status": 520,
+      "final_url": "https://tiwiislandretreat.com.au/terms-conditions/",
+      "bytes": 7399
+    },
+    {
+      "page": "https://tiwiislandretreat.com.au/faq/",
+      "status": 520,
+      "final_url": "https://tiwiislandretreat.com.au/faq/",
+      "bytes": 7399
+    }
+  ]
+}

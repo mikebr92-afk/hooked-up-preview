@@ -1,0 +1,66 @@
+{
+  "slug": "f7c-kakadu-fishing-tours",
+  "request_hash": "3e6be78a6c4a",
+  "collected_at": "2026-12-21T22:34:36.947Z",
+  "pages_fetched": [
+    "https://www.kakadufishingtours.com.au/",
+    "https://www.kakadufishingtours.com.au/run-off-fishing",
+    "https://www.kakadufishingtours.com.au/dry-season-charters",
+    "https://www.kakadufishingtours.com.au/build-up-fishing",
+    "https://www.kakadufishingtours.com.au/fishing-locations",
+    "https://www.kakadufishingtours.com.au/faqs",
+    "https://www.kakadufishingtours.com.au/booking-terms",
+    "https://www.kakadufishingtours.com.au/contact"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://www.kakadufishingtours.com.au/",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/",
+      "bytes": 48193
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/run-off-fishing",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/run-off-fishing",
+      "bytes": 32794
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/dry-season-charters",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/dry-season-charters",
+      "bytes": 32060
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/build-up-fishing",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/build-up-fishing",
+      "bytes": 32750
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/fishing-locations",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/fishing-locations",
+      "bytes": 28491
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/faqs",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/faqs",
+      "bytes": 47085
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/booking-terms",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/booking-terms",
+      "bytes": 24662
+    },
+    {
+      "page": "https://www.kakadufishingtours.com.au/contact",
+      "status": 200,
+      "final_url": "https://www.kakadufishingtours.com.au/contact",
+      "bytes": 28986
+    }
+  ]
+}

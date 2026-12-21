@@ -1,0 +1,25 @@
+{
+  "slug": "f7c-australian-sportfishing-charters",
+  "request_hash": "a4dcd0fad1a0",
+  "collected_at": "2026-12-21T22:36:21.121Z",
+  "pages_fetched": [
+    "https://australiansportfishingcharters.com/",
+    "https://australiansportfishingcharters.com/terms-conditions/",
+    "https://australiansportfishingcharters.com/roper-river-charters/"
+  ],
+  "candidates": [],
+  "log": [
+    {
+      "page": "https://australiansportfishingcharters.com/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/terms-conditions/",
+      "error": "fetch failed"
+    },
+    {
+      "page": "https://australiansportfishingcharters.com/roper-river-charters/",
+      "error": "fetch failed"
+    }
+  ]
+}
