@@ -447,8 +447,8 @@ function renderCharter(op, cards) {
   return page(`<main class="ssr-main">${crumbsHtml(trail)}
 <h1>${esc(op.name)}</h1>
 <p>${esc(op.primary_location)}${ct ? ` · From ${SEO.money(ct.price)} per ${unit(ct.price_model)}` : ''}</p>
-${imgs[0] ? `<img class="ssr-photo" src="${esc(imgs[0].replace(SITE, ''))}" alt="${esc(SEO.photoAlt(op, 0, cards))}" width="1200" height="800" fetchpriority="high"/>` : ''}
-${imgs.length > 1 ? `<div class="ssr-gallery">${imgs.slice(1).map((u, i) => `<img src="${esc(u.replace(SITE, ''))}" alt="${esc(SEO.photoAlt(op, i + 1, cards))}" width="800" height="550" loading="lazy" decoding="async"/>`).join('')}</div>` : ''}
+${imgs[0] ? `<img class="ssr-photo" src="${esc(imgs[0].replace(SITE, ''))}" srcset="${esc(SEO.photoSet(imgs[0].replace(SITE, '')) || imgs[0].replace(SITE, ''))}" sizes="${SEO.PHOTO_SIZES}" alt="${esc(SEO.photoAlt(op, 0, cards))}" width="1200" height="800" fetchpriority="high"/>` : ''}
+${imgs.length > 1 ? `<div class="ssr-gallery">${imgs.slice(1).map((u, i) => `<img src="${esc(SEO.photoSmall(u.replace(SITE, '')))}" alt="${esc(SEO.photoAlt(op, i + 1, cards))}" width="800" height="550" loading="lazy" decoding="async"/>`).join('')}</div>` : ''}
 <h2>About ${esc(op.name)}</h2>${g.lead ? `<p>${esc(g.lead)}</p>` : ''}<p>${esc(op.description)}</p>
 <h2>${esc(op.name)} at a glance</h2><dl class="ssr-glance">${g.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
 ${g.highlights.length ? `<h3>Highlights</h3>${li(g.highlights)}` : ''}

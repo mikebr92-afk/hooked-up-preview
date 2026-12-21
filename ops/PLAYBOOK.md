@@ -324,3 +324,5 @@ record, `guides.json` for every page, `knowledge-updates.txt`, `held.json`), wit
 - `desc` (110–158 characters) and `cost` are hand-written. Prices must be for that kind of trip, not each operator's cheapest trip.
 - After a price change in a state round, check the operators named on these pages.
 - To add a page, add its matching rule to `MATCH` in the script first.
+
+**After any photo change** run `/usr/bin/python3 -I scripts/listings/small_photos.py .` to make the 800px versions phones use. `qa.mjs` fails without them.

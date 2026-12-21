@@ -44,6 +44,8 @@ for (const o of ops) {
   // images
   for (const u of [o.hero_image, o.og_image, ...(o.gallery || []), c.image].filter(Boolean)) {
     if (u.startsWith('/') && !fs.existsSync(REPO + u)) I(o.slug, 'missing image ' + u);
+    const small = u.replace(/(\/images\/operators\/[^/]+\/\d\d)\.webp$/, '$1-800.webp');
+    if (small !== u && !fs.existsSync(REPO + small)) I(o.slug, 'missing small photo (run small_photos.py) ' + small);
   }
   if (o.hero_image && !c.image) I(o.slug, 'hero but no card image');
   // geography

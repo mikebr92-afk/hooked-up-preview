@@ -1043,11 +1043,21 @@ function seasonOf(op, name) {
 // Alt text for a listing card photo.
 export const cardAlt = (c) => `${c.name}${/charter|fishing/i.test(c.name) ? '' : ' fishing charter'}, ${c.location}`;
 
-// Descriptive alt text for gallery photos: "Saltwater Playground Co. fishing charter, Hervey Bay — photo 2".
+// "departs 6:30 AM", but "Darwin hotel pick-up" and "Set by the tide" stand on their own.
+export const departs = (t) => (/^(from |about |around )?\d/i.test(t) ? `departs ${t}` : lcFirst(String(t).replace(/^departs /i, 'departs ')));
+const lcFirst = (t) => (/^(morning|afternoon|early|hotel|pick|set|varies|first|pre-|usually|your|confirmed|charter|light|board|arrive|meet|sunset|by|evening|departs)/i.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
+
+// Listing photos also come 800px wide (NN-800.webp, made by scripts/listings/small_photos.py).
+export const photoSmall = (u) => String(u).replace(/(\/images\/operators\/[^/]+\/\d\d)\.webp$/, '$1-800.webp');
+export const photoSet = (u) => (photoSmall(u) === u ? undefined : `${photoSmall(u)} 800w, ${u} 1600w`);
+// 62vw on small screens: phones with 3x displays get the 800px photo, which is still about twice their width.
+export const PHOTO_SIZES = '(max-width: 900px) 62vw, 1180px';
+
 // How many people the group-size pickers offer. Falls back to 12 when the operator doesn't publish a limit.
 export const groupMax = (op, trip) => (trip && trip.max_group) || op.max_capacity
   || Math.max(0, ...(op.trips || []).map((t) => t.max_group || 0)) || 12;
 
+// Descriptive alt text for gallery photos: "Saltwater Playground Co. fishing charter, Hervey Bay — photo 2".
 export function photoAlt(op, i = 0, cards) {
   const p = charterPlace(op, cards);
   const where = p.L ? p.L.short : townOf(op);
@@ -1226,7 +1236,7 @@ export function charterMeta(op, cards) {
   }
   if (trips.length) {
     biz.makesOffer = trips.map((x) => {
-      const d = [x.duration_hours && hrs(x.duration_hours), x.departure_time && `departs ${x.departure_time}`,
+      const d = [x.duration_hours && hrs(x.duration_hours), x.departure_time && departs(x.departure_time),
         x.max_group && `up to ${x.max_group} guests`, (x.target_species || []).length && `targets ${list(x.target_species.slice(0, 4))}`].filter(Boolean).join(', ');
       const o = { '@type': 'Offer', name: x.name, itemOffered: { '@type': 'TouristTrip', name: x.name, ...(d ? { description: d } : {}), provider: { '@id': url + '#business' } } };
       if (x.price > 0) {
